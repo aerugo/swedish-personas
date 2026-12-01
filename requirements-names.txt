@@ -1,5 +1,3 @@
 -r requirements.txt
-# Optional dependency for the experimental name/family-birthplace sampler.
-# Verification environment: Python 3.11, NumPy 2.4.6.
-numpy==2.4.6
-duckdb>=1.4,<2
+# Compatibility alias. Name generation and population querying are now included
+# in the default uv project and its exported requirements.txt.

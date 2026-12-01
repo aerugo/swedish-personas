@@ -1,0 +1,56 @@
+{
+  "schema_version": "fresh-setup-1",
+  "status": "passed",
+  "verified_utc": "2026-12-01T14:51:44.778593+00:00",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "python": "3.11.16",
+  "uv": "0.12.10",
+  "cold_python_and_dependency_install": true,
+  "second_source_only_checkout": true,
+  "runtime_install_source": "anonymous HTTPS release download; no copied local data or encoder weights",
+  "asset": {
+    "url": "https://github.com/aerugo/swedish-personas/releases/download/runtime-inputs-v1/runtime-inputs-v1.tar.gz",
+    "bytes": 22292009,
+    "sha256": "14d70034865f218338b4c13cc4fdff949294aa889adb3b93074a99e074da88e6"
+  },
+  "input_files_verified": 121,
+  "bundled_inputs_installed": 12,
+  "repeat_setup_installed": 0,
+  "unit_tests_passed": 93,
+  "runtime_checks": {
+    "status": "passed",
+    "sampled_people": 12,
+    "repeatable_prefix": 4,
+    "full_writer_cli_sampled_people": 4,
+    "materialized_population": 32,
+    "name_model": "family-birthplaces",
+    "recipe": "rich-swedish-development-0.30",
+    "name_and_family_provenance": true,
+    "provider_calls": 0,
+    "regional_migration_inputs": true,
+    "scope": "Fresh-install runtime check; no historical large-run fixtures required."
+  },
+  "historical_population_modified": false,
+  "scope": "Local macOS acceptance. Ubuntu/macOS hosted workflow results are reported separately after pushing. Historical fixture-dependent tests are not claimed.",
+  "source_sha256": {
+    "pyproject.toml": "78b4adc54e34f245b370085412ec6b3683919c3d4755e9a0144310acaa5ce582",
+    "uv.lock": "7dfe9be1edc901d9fd812065a6281f4fbef8b77f644e3b41eb9eb77600fe9b9f",
+    ".python-version": "03520ee77719f14d31fd23cdbe29ea0e6dc6e7f181f8d8f99ef053500c192223",
+    "requirements.txt": "636ae863f6ee21e4beca9b3b3bcbdca1acf9329178062bf2de6899547e0c82f8",
+    "requirements-names.txt": "7b7bbb1a2ee7da63adfa2073ad2a810bd7a85a5a829fbad1b43373db021eaea4",
+    "config/runtime-inputs.json": "5f5efd272dfa2f9fa963d44297f3a1f4612fb94195444ae5a290dc57232eca55",
+    "scripts/setup_data.py": "276da0f7550903c1b69c2c42dcc45123d1c4ac03eb8a8f3522e5afcbdca2efe5",
+    "scripts/build_runtime_inputs.py": "fc7dd65b56eb80afb4a1495603883735d89cdb6207ec992fb469c6bc1c8748e5",
+    "scripts/check_fresh_setup.py": "999003b5330b25159ee2dccd3ebc49a58cef9b2c18c6f378121f47406567b454",
+    "tests/test_setup_data.py": "2d7cbfb43ce8c01575d39a10fbd1e6872c900478db26fbffbc86735344b9df73",
+    ".github/workflows/fresh-setup.yml": "c6e72ed148f938a17d2ad5b9bc67710fdea963db4d926d7d2d25e0bced13c3ec",
+    "Open Population Report.command": "2905b5b38da7f4025d190109cf9332551ed249d0ed3b23e383f2548ea1473cc2"
+  },
+  "local_logs_sha256": {
+    "artifacts/setup-acceptance/fresh-runtime.log": "afbabfaa56d06c779e9048c07d2a001e2c50b2983e8b14bee23b9ec808df48b2",
+    "artifacts/setup-acceptance/anonymous-bootstrap.log": "8ae1da218a78ef9cf6939ae1c8017b4a0986ba9ac3ff829a1afa28622b70ece3",
+    "artifacts/setup-acceptance/fresh-sync.log": "e3a1198d897bd6bffda4dc673feff067d3da566326e85e1c2d2ff97427484da7",
+    "artifacts/setup-acceptance/cold-python-dependencies.log": "4f55431df141a72fc6182008a4cecd36357623c3f9b1827cf2c434e7e3381e79",
+    "artifacts/setup-acceptance/fresh-tests.log": "70b727052487f5b4deec52ef657495d8bc403c6a9d35d5c9b6bff14b383b0055"
+  }
+}

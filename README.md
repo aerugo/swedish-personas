@@ -14,8 +14,9 @@ not been published to a hosted site or dataset service.
 
 This fork tracks the implementation, small reference inputs and release
 documentation. Large local datasets, generated runs, model assets and the atlas
-data bundle are Git-ignored. A fresh clone needs the corresponding data restored
-before it can run the complete pipeline or 10M report. See
+data bundle are Git-ignored. The fresh-install commands below automatically
+restore the exact runtime inputs for name generation and statistical sampling.
+The original 10M population and biographies remain separate run artifacts. See
 [Git and local data](docs/GIT_AND_DATA.md) and the
 [local asset inventory](config/local-data-files.json).
 
@@ -49,20 +50,29 @@ files available: opening HTML alone cannot query all 10M records. See the
 
 ## Local development
 
-Use Python 3.11 and the frozen statistical/model assets referenced by the run
-manifests. Installing Python dependencies alone does not recreate those inputs.
-The existing `.venv-names` environment supports the joint birthplace model and
-population query tools; on a fresh checkout:
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run:
 
 ```sh
-python3.11 -m venv .venv-names
-.venv-names/bin/python -m pip install -r requirements-names.txt
+git clone https://github.com/aerugo/swedish-personas.git
+cd swedish-personas
+uv sync --locked
+uv run --locked python scripts/setup_data.py
+uv run --locked python scripts/check_fresh_setup.py
 ```
+
+uv installs the pinned Python 3.11.16 and locked dependencies into `.venv`.
+The data installer downloads a versioned **22.3 MB runtime archive**, checks its
+SHA-256 and every member, and verifies all 121 required input files. This includes
+the fitted name-cluster model, statistical evidence, education crosswalks, work
+catalogue and writer-budget tokenizer. No API key, encoder-model download,
+name-model training or biography inference is required. Repeating setup verifies
+the installed files without downloading again. See [setup details](docs/SETUP.md)
+for offline installation, repair and the boundary around historical fixtures.
 
 Generate a small **statistical-only development sample**, without model calls:
 
 ```sh
-OPENBLAS_NUM_THREADS=1 .venv-names/bin/python src/rich_generate.py \
+OPENBLAS_NUM_THREADS=1 uv run --locked python src/rich_generate.py \
   --output artifacts/rich/v4_smoke --size 12 --seed 20261201 \
   --religious-practice --name-model family-birthplaces --sample-only
 ```
@@ -87,14 +97,14 @@ requests using the configured service credentials. These are release operations,
 not smoke tests:
 
 ```sh
-.venv-names/bin/python src/release_campaign.py population
-.venv-names/bin/python src/release_campaign.py supplement
-.venv-names/bin/python src/release_campaign.py validate-population
-.venv-names/bin/python src/release_campaign.py prepare-bios
-.venv-names/bin/python src/release_campaign.py bios
-.venv-names/bin/python src/release_campaign.py export-bios
-.venv-names/bin/python src/release_campaign.py attach-report
-.venv-names/bin/python src/release_campaign.py serve --port 0
+uv run --locked python src/release_campaign.py population
+uv run --locked python src/release_campaign.py supplement
+uv run --locked python src/release_campaign.py validate-population
+uv run --locked python src/release_campaign.py prepare-bios
+uv run --locked python src/release_campaign.py bios
+uv run --locked python src/release_campaign.py export-bios
+uv run --locked python src/release_campaign.py attach-report
+uv run --locked python src/release_campaign.py serve --port 0
 ```
 
 Open the loopback URL printed by the server; population lookup needs
@@ -123,11 +133,13 @@ delivery separately requires accepted revision chains and every confirmed
 finding resolved. Original requests, original life-record limitations and
 accepted corrections remain inspectable in the report.
 
-Run the complete offline regression suite, including archived research tests:
+After restoring the additional historical fixtures, run the complete offline
+regression suite, including archived research tests. For a fresh clone, use
+`scripts/check_fresh_setup.py` and the core checks in the `Fresh setup` workflow:
 
 ```sh
 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 \
-  .venv-names/bin/python -m unittest discover -s tests -v
+  uv run --locked python -m unittest discover -s tests -v
 ```
 
 The [archived experiment guide](experiments/archive/README.md) provides separate

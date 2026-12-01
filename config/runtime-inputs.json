@@ -1,0 +1,739 @@
+{
+  "schema_version": 1,
+  "version": "runtime-inputs-v1",
+  "description": "Exact runtime inputs for recipe 0.30 with family-birthplace names and full statistical sampling; also supplies the writer tokenizer and work catalogue. No generated people, inference credentials, encoder weights or historical runs.",
+  "source_policy": "Source definitions, publishers and licenses are recorded in the accompanying research catalogs. Fitted name clusters are synthetic modeling parameters, not calibrated ethnicity predictions.",
+  "archive": {
+    "url": "https://github.com/aerugo/swedish-personas/releases/download/runtime-inputs-v1/runtime-inputs-v1.tar.gz",
+    "bytes": 22292009,
+    "sha256": "14d70034865f218338b4c13cc4fdff949294aa889adb3b93074a99e074da88e6"
+  },
+  "files": [
+    {
+      "path": "data/grounded_sources/education_metadata.json",
+      "bytes": 16035,
+      "sha256": "ce96d97d71786dcbfaa02ae71eeaea5b5f69c955313b5b29458e7d19dde2fa5a",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/education_national_2024_query.json",
+      "bytes": 894,
+      "sha256": "fbec5ad0d515573d4b8c3a096447b8b2f55c8a70e267060abe619ed110513a87",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/education_national_2024_raw.json",
+      "bytes": 68510,
+      "sha256": "3697431a5e53dd3b7e103df6ef4cc9bd6b0569e8588f072d0a279fed4003287e",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_0_metadata.json",
+      "bytes": 1608,
+      "sha256": "22d07963bf96c4a1774fab3b1498ec3bc311eb3203ec64107a52ced27dfc3a1c",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_0_query.json",
+      "bytes": 1053,
+      "sha256": "a18f1ae7f346300aac7d07bca7eb211cd75aa21925861083de8f1591272785af",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_0_raw.json",
+      "bytes": 22782,
+      "sha256": "e8eee56b5dd52037981248a4cb057e53b1bd72d07889b4a8fb46e48f73f6b162",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_1_metadata.json",
+      "bytes": 1203,
+      "sha256": "d859435ee8a1757eaf9ed3989c82d4f4558893bec4e10bb1da52916a62847ffc",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_1_query.json",
+      "bytes": 909,
+      "sha256": "05e9bfad868f2161b16b9c326a0aa8717ae9d8b4d2654af792c91aad9cb9e238",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_1_raw.json",
+      "bytes": 5086,
+      "sha256": "0c86d8275f3216b8afab59bcf8b31a7e6b40751fe64b01c65ef302b8736a8f04",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_2_metadata.json",
+      "bytes": 1357,
+      "sha256": "aaf66c183a100d8e2dec990931d82b06582573fd7bff3d8a298f653376b75a8e",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_2_query.json",
+      "bytes": 904,
+      "sha256": "8917e610fb89477463a32679526189b63de83c803e7f38d4f011dfc8aaf84cc9",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_2_raw.json",
+      "bytes": 2891,
+      "sha256": "f91b5d633848a384e2c8506e9624244b130f3111757da0a3a73edf84e212c24e",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_3_metadata.json",
+      "bytes": 1686,
+      "sha256": "5aaffca9f20338f248d919b59bca14841da135748d8331e628839c718def8d29",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_3_query.json",
+      "bytes": 934,
+      "sha256": "d79e7df44de218e0c0aada8feb260770046d879ad2165496250a1cd59440430c",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/fhm_3_raw.json",
+      "bytes": 7180,
+      "sha256": "3c5890d077eb9c00f964ae1f2b73847f2a27e9bd872cf292ff90ee3e63f319f3",
+      "bundled": false
+    },
+    {
+      "path": "data/grounded_sources/manifest.json",
+      "bytes": 20977,
+      "sha256": "10d5c09561c947c6437fa3e3f2c5effc6197cf4431334452cf7f532c9e84adf0",
+      "bundled": false
+    },
+    {
+      "path": "data/health_source.json",
+      "bytes": 798,
+      "sha256": "34158b317430b4c2b340e1cd8d74224dd20c9e136a0b1628ee592c4f1ec82822",
+      "bundled": false
+    },
+    {
+      "path": "data/heritage/name_heritage.csv",
+      "bytes": 167703,
+      "sha256": "1504e6c643b28ca122db1c0cd50e95f348ee933be60d11bd47c666b33edb5512",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/background_by_county_age_sex_2025.csv",
+      "bytes": 1566248,
+      "sha256": "ec5ed7f7f6247f7bb03ac32d06e98d8f879e00b12c959f894e127d059d46928e",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/birth_country_by_age_2025.csv",
+      "bytes": 341134,
+      "sha256": "74c82abf74d16e2577341532cb1e440ed30e7e36f3e18a6824f0f66c8a814f52",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/education_by_county_age_sex_2025.csv",
+      "bytes": 2351165,
+      "sha256": "b7cb88168c8a607d827824330b6b4ad290677d2192ee2ead71b8037855b1abf1",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/given_names_2020.csv",
+      "bytes": 830789,
+      "sha256": "0aa35d477eaca8ef17d0a434152b6d85bc3557bf3cf5caab256d7d03aa812698",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/given_names_mean_age_2020.csv",
+      "bytes": 874148,
+      "sha256": "7614293f564dc26846721469dd27a890bd96a5cdb5506a2b7e21350ff0468dd5",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/given_names_top100_by_birth_year.csv",
+      "bytes": 436709,
+      "sha256": "fa39bf7dd508dd9be83201206c253259988b151c4a899c32d4d83187d553fe54",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/occupation4_by_education_age_sex_2024.csv",
+      "bytes": 5781013,
+      "sha256": "fcc6fafaf3e7b7b4efb45e004b8f6e42d15ad613b898b83450117bdd979373cb",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/occupation4_by_industry_2024.csv",
+      "bytes": 8489390,
+      "sha256": "a5749fe16fbd5d222da6d23bd35d6c556156250b4c8c6f74630a66f031535aa2",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/source.json",
+      "bytes": 2350,
+      "sha256": "a8d3aba3060b2e9f662eb203dbe76da7c3439c90dfd7429349008f8f412081b1",
+      "bundled": false
+    },
+    {
+      "path": "data/scb/surnames_2020.csv",
+      "bytes": 2991806,
+      "sha256": "28377a9f7b03e08cce8faf896b31a3e79bf7f0c912e848dd47ae813e152412b1",
+      "bundled": false
+    },
+    {
+      "path": "data/scb_county_age_sex_marital_2025.csv",
+      "bytes": 537345,
+      "sha256": "b79588d6ab6a7e9366f7a99bb328db81922a2ab4705c4ccab6645cc16e643f2d",
+      "bundled": false
+    },
+    {
+      "path": "data/scb_municipality_2025.csv",
+      "bytes": 6953,
+      "sha256": "22019eb7bd419e550face85e00de8e9fd84d88d81341d267b772359e83e05b1a",
+      "bundled": false
+    },
+    {
+      "path": "data/source.json",
+      "bytes": 454,
+      "sha256": "c615f1de82a07caed2c326550466217f9f0e889d3e29181856a2a4e7210959fd",
+      "bundled": false
+    },
+    {
+      "path": "data/taxonomy/ssyk4.json",
+      "bytes": 745312,
+      "sha256": "60366d191e524f4115e4bf7134bbec1024b4cb5c8176bdc42aefd7e6399db42a",
+      "bundled": false
+    },
+    {
+      "path": "data/taxonomy/task_catalogue_v3.parquet",
+      "bytes": 424993,
+      "sha256": "0e5b405cb134e42a24f0f37e0e3b6c617a5652f29ec2af777a7cb2cc04a63c47",
+      "bundled": true
+    },
+    {
+      "path": "data/taxonomy/task_catalogue_v3.source.json",
+      "bytes": 673,
+      "sha256": "808682a36f6e817c313936d239bea74ad8d09c954e6600ad6a6c98a223ce6a66",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/everyday/components.json",
+      "bytes": 293325,
+      "sha256": "e4182853e2f834341a1abc954f313e91741741068f91fc01f75b9c7e37ee6277",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/everyday/dependency_evidence.json",
+      "bytes": 54818,
+      "sha256": "2e1e01a011c42369c679b400cab2f0209ff4ef95f039affe53d6d7f26398aabe",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/boating_2025.json",
+      "bytes": 226051,
+      "sha256": "fd4cc3c72d247489b95acc95c2157aad896b650b18bf756bd4f92ecef65cf970",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/boating_2025.pdf",
+      "bytes": 4825082,
+      "sha256": "e07959699e3265ac28f0f47359a31e870eda2cfb6037c8848715936e1cefb4fe",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_economy_expanded.json",
+      "bytes": 267000,
+      "sha256": "34be74a7cab7ee6fca6757af756f5bb75af10e65aed1ab05722db0a627c7a731",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_leisure_expanded.json",
+      "bytes": 198638,
+      "sha256": "1605813c9bb24ef4607a50e6d09fe0cc9c0a7c0b7e552e76ae394b271f9d233f",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/everyday/sources.json",
+      "bytes": 18927,
+      "sha256": "920c9f8134c14ae321581a9b7bbf2357b0abc3f58d7e94f1146b92dabfdc9af6",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_data.json",
+      "bytes": 28984,
+      "sha256": "a6af193cfb13d3c889996a46439ce27f4ca2d819bdc4c4c2001594fd672c8133",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_metadata.json",
+      "bytes": 1875,
+      "sha256": "ba84d7a093e23a6d37bf7587ba1d77b9fa1ddd4f3dc18fa2a603495e9c87a1b5",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_query.json",
+      "bytes": 1634,
+      "sha256": "833a62c0b094187b99787280b0b538d0ec549c8bc6717105763dc7e98e634294",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_receipt.json",
+      "bytes": 592,
+      "sha256": "4942d5513033b71f7e2b2bf017a193d536f678c7fcd226aaf831e84ba414bc75",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/child_background_definition.html",
+      "bytes": 51914,
+      "sha256": "83ad158ea8060009b085cef99bfdbe4ace513cfe1eb7198966e540057c1d24c9",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/documents_receipt.json",
+      "bytes": 1639,
+      "sha256": "00763792090e7593e65bbd617a5419e1bdfe9ccc6ecd495eaec7a4c4cc944b38",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/family_definitions_2017.pdf",
+      "bytes": 897213,
+      "sha256": "a04c89a6544f946fb0dba7438c3868e078a9cf24fca36c5b8a7338d87d7a06ac",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/family_production_2025.pdf",
+      "bytes": 151370,
+      "sha256": "ea5e6dd70cafdd53f7b218825ba37be4a69d50dbcd60794219b75c72ffbc5839",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/family_quality_2025.pdf",
+      "bytes": 215432,
+      "sha256": "2893e1d5fb466ae96e9c4adc10cd723f6a2d2a629ea4d51cdc735e4bf1748b84",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/household_definitions_2025.html",
+      "bytes": 153282,
+      "sha256": "6857e0498a6253577402fb45d0b7478b319772a7fd1effc639aa4580773499af",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/health_crime/child_health_candidate_2026-11-29.json",
+      "bytes": 9881,
+      "sha256": "d60e2ae77ede7a27ac11bab5fbe546860010db895ad6bd32eb40965e0714ed8f",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/health_crime/child_health_evidence.json",
+      "bytes": 14027,
+      "sha256": "8f924e9ff219d2642ea92ddf8f247f8971296736de4ba22f7a4451b042a766a7",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/health_crime/crime_history_evidence.json",
+      "bytes": 2570930,
+      "sha256": "793192f98f676e8c73fff16b1606024dcd7ba61439ede8ecf62f857a372a2bad",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/health_crime/findings.json",
+      "bytes": 600883,
+      "sha256": "c18bdb1bf02fdd37c81c16795bd4b3b44951dadc419937d8f880bc2dbc5f93a7",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/health_crime/raw/fhm_hbsc_2021_22_national_results.pdf",
+      "bytes": 8277352,
+      "sha256": "2e6b07331fdca39947eca3ffc90cf72110ae0e3e144f9bad1bc08c3652794417",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/health_crime/raw/fhm_health_report_2024_child_source_2026-11-29.html",
+      "bytes": 167069,
+      "sha256": "46673068f4920a43470287f56c5fda57520a0374301242cc72a9c1e1ac93d56e",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_data.json",
+      "bytes": 71959,
+      "sha256": "e609881b14fb5e2b20d5c7309218b19a01b0c3cacbcdb03382b7ee19fd0ab57d",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_metadata.json",
+      "bytes": 7345,
+      "sha256": "4260b79987f5413a83362624f057f00fa7c4ae67b4284baba6a43a2788f0864c",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_query.json",
+      "bytes": 1833,
+      "sha256": "4a46476a206821c37ed28d17c1d69aabdc901bf60a42cf60916e97eb653cb3ee",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/activation_evidence.json",
+      "bytes": 16255,
+      "sha256": "a6bc85432eec8c4bcc93d92dd5e988c89429610e2a23caf6200a128fae2b9fa5",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/findings.json",
+      "bytes": 33794,
+      "sha256": "a39add07a46930d4b357dc5df0d0fa918d7751ac88b7a092dd9ba346813c5be9",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/country_crosswalk.json",
+      "bytes": 26495,
+      "sha256": "7cca5e7168d8ee691c34d266d24ad118299ca0ddc36def91e9f2f9c6149d01a4",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/data.json",
+      "bytes": 195076,
+      "sha256": "bf288bf2e276297207d84b0904893789165888b1a00f29657f0c071e7c2aa9eb",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/data_receipt.json",
+      "bytes": 423,
+      "sha256": "5211bcd2c27d7ab71083b3c2dd4418897451502eb45cec57fe925b0ae3bba0bc",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/metadata.json",
+      "bytes": 2327,
+      "sha256": "4846feb1a6dfe71bc2756136781e7ba60684a28e0e9b9575975f9ca1e983754f",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/query.json",
+      "bytes": 890,
+      "sha256": "854f6b27118b754915c12256cc16138d4c63392a0880da949f9b5538d8de2368",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/un_m49.html",
+      "bytes": 1721575,
+      "sha256": "b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/un_m49_countries.json",
+      "bytes": 29206,
+      "sha256": "b31f7c2f58681eca29edf31cb50ec033d8670820a549dbb0aced53ee4bc50a16",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/un_m49_receipt.json",
+      "bytes": 221,
+      "sha256": "368e0c0f6e4c04602c09172f9be5af09767bec9535d0acdd3702d457527f883b",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_data.json",
+      "bytes": 3271,
+      "sha256": "c261097fe3053f0c90d0f3c20a6ae9c2959d50b5e7bd50ed555e6046446ab219",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_metadata.json",
+      "bytes": 1032,
+      "sha256": "b54525a699855d53a9b7f25f6d5db3990507b26836d0f2a1160159df794a2c45",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_query.json",
+      "bytes": 508,
+      "sha256": "57332b7f83bfdafde110328d8d1d6c52e79a072fa57715dc949be74f87acaaa1",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_receipt.json",
+      "bytes": 318,
+      "sha256": "782cab2dde8fb62b0467110065e5696d5e36d681cd77af151fba4248069a939f",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/download_receipts.json",
+      "bytes": 2058,
+      "sha256": "d7403ca93ed6f8d6b25e69060cec60f5b6cd08304d2ae6217f29ea314d524586",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/pew_affiliation_2024_topline.pdf",
+      "bytes": 524201,
+      "sha256": "a84076136120fd71846756e949875c04b1f1ac54ce7a233dd6fdd027dfbf6d30",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/pew_religion_2024_topline.pdf",
+      "bytes": 714543,
+      "sha256": "9799732c96f0cf35523b3006ccccdc761728409ef6c86aaa9a7a103b7158bc96",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/pew_sweden_2024_methodology.pdf",
+      "bytes": 147073,
+      "sha256": "440df44f2617e6767b217910f06ab34dd6e2f08f8f2267bf9dbe74ce2958570b",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/scb_childlessness_2025.html",
+      "bytes": 1625302,
+      "sha256": "4b95eab20c8529a9f53a2bac6227814aa8338578f0636a4c2b62737328255344",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/scb_childlessness_2025.receipt.json",
+      "bytes": 436,
+      "sha256": "dee36fb14685cf15ee3a882b0b7a25ed0fc7e42f02ccabe4721f80cf84868c0e",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/scb_parity_2020.pdf",
+      "bytes": 1854926,
+      "sha256": "0b9e199cc7b0390717ebb58bff6fd24ba73a6580c6a3f6b25cc6932dad1282f2",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/som_religious_practice_2025.pdf",
+      "bytes": 379999,
+      "sha256": "4ef7e956229e22bd18142e055f3eee178a65a101683b2198ea49caa1a9c61074",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_four_cohorts_2025.pdf",
+      "bytes": 645790,
+      "sha256": "8351422ece5bef7f88a3f9194f2e70db45a79b64f959c75bae59c286647538fd",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_children_data.json",
+      "bytes": 95278,
+      "sha256": "e044daee0173c3214141671cf0dd6e81c1114dcf2a330b8eebb6f44c35703250",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_children_metadata.json",
+      "bytes": 9096,
+      "sha256": "1e463886412b3e2dda398c1bc8420cab957a16e26c90f2901883346cf6dc7f2b",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_children_query.json",
+      "bytes": 1586,
+      "sha256": "14f5092397ea7c6a23f16898d4d51c4e43f092108960c3842b8aebbc49eda9e0",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_position_data.json",
+      "bytes": 119692,
+      "sha256": "a179655c96ba6ec07f7f12659c392fd60bbfce21f9f1f07af523f65b86685cf6",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_position_metadata.json",
+      "bytes": 3572,
+      "sha256": "6a3a51943d495f7fca3afa9a2aa8660e046766cf9ba921887bd4d485217a2935",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_position_query.json",
+      "bytes": 1583,
+      "sha256": "bc6978976b24d83fcf773b03b6e7a7f36f0b4a11e7a3cd4088573019ff40412a",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_integration_data.json",
+      "bytes": 56511,
+      "sha256": "0d7150d9defd4aba8f991ee8281f95f4122d46f18f8c22f4edd808252458dfb0",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_integration_metadata.json",
+      "bytes": 2763,
+      "sha256": "85a8982c9d8859410494287d9ddb6f33eb0d6f584c6c24af4044bfeb97327195",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_integration_query.json",
+      "bytes": 901,
+      "sha256": "8eeb203c4959b96a8d1dd8cc96d1b46403a78086da30ceabed936592fb948fd5",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/identity/religious_attendance_2025.json",
+      "bytes": 3030,
+      "sha256": "0a1ca46b2f43a41db153beaafad7571643028afb00a1eb36b1bd66f991be260e",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/calibration.json",
+      "bytes": 11069,
+      "sha256": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja",
+      "bytes": 18683,
+      "sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/receipt.json",
+      "bytes": 923,
+      "sha256": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json",
+      "bytes": 32169626,
+      "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json",
+      "bytes": 3082,
+      "sha256": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/association_policy.json",
+      "bytes": 1708,
+      "sha256": "c31075304c5c2d3eb7b2e941c8e729eee178f156c8b2e4693360d6a508aedfba",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_data.json",
+      "bytes": 11300,
+      "sha256": "d2d18ed031cee7253af80a8d29d4c98a2b52d8369bc39d99d2f87d07e5f18b43",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_metadata.json",
+      "bytes": 8858,
+      "sha256": "25b6829c4b0d7bd8615604c6fd531219526d2bde59797f861a9be386524e0cac",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_query.json",
+      "bytes": 1420,
+      "sha256": "fc5640ca259ceaaa547532095d7e7d6d32f42a5e2d0a4a331cd3b606ad609e3a",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_receipt.json",
+      "bytes": 324,
+      "sha256": "fcaaedf888249748a49203de4cf8ac36a5b4f94fd9bf62a894e68c468069f459",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_data.json",
+      "bytes": 18531,
+      "sha256": "e1f9c93d13f802277259915edfd0f817715554df89527ca4ec00d33b95d8b2b9",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_metadata.json",
+      "bytes": 9071,
+      "sha256": "75467f53bc464ea87c46e645307d055321aa4b8a80441ae8a2aaa484242c703a",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_query.json",
+      "bytes": 1715,
+      "sha256": "8e6fe9e47df358fd6d7a65a714682330e9c27b01e765bfa5eedd719b1e8330c2",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_receipt.json",
+      "bytes": 326,
+      "sha256": "995c3204a04cdeae21514fe35abf0cc7359baa28a6b8f5ec7e6d4f8c03b58546",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/pair-panel.json",
+      "bytes": 24044,
+      "sha256": "8e3a349c970ad1d7ec74a8a6c5c8397b2b11f81dd90452d36e6dc6a11a7ca040",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/refined-clusters-24.npz",
+      "bytes": 1582753,
+      "sha256": "a3c014b7a40d96fc4329553386628877c5b4d3dccc5861ccc114df9f52e2d229",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/refined-pair-link-model.json",
+      "bytes": 435848,
+      "sha256": "533fbc6c48356deaa26a8770086ebb0f13391899628292b2c2213be0636ab5b0",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/embedding-ids.json",
+      "bytes": 3686283,
+      "sha256": "2587fd871b1164a7d08fa80431458a41a0723487a22ce5f7486ecc5d45e7e1ee",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/naming/model.json",
+      "bytes": 8950,
+      "sha256": "7bd64a4a9e89fe35612927c60738faed06aa76ce27a260c140c1ce452b8218f2",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/crime_relationship_extraction_2026-11-29.json",
+      "bytes": 7734,
+      "sha256": "a2228c4f18b99fa11816491072defb90a047b471a602c5f888369ef45127a49d",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/education_crosswalk_audit_2026-11-29.json",
+      "bytes": 14677,
+      "sha256": "824ebdb06f8787e206d0c29193c55eed0a3975ab880bea171377f334e18c0da4",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/history_measurement_mappings_2026-11-29.json",
+      "bytes": 105313,
+      "sha256": "3bf3d3b550e40d6f9d7593dd050ee1a617cdace563e1f51096f30622a0b7b48f",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/piaac_big_five_moments.json",
+      "bytes": 10934,
+      "sha256": "fd0fe1b92475b88af06c2363d3d9d82db26171441f3ff7b65f21825130040afb",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/piaac_common_education_fit_2026-11-29.json",
+      "bytes": 388282,
+      "sha256": "62722dcd2b9adefbb1867e8ac1ec55af219fb07943f39b7a41442f7c214bec33",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/raw/sun2020_isced2011_isced97.xlsx",
+      "bytes": 16239,
+      "sha256": "abe9b7f9f44d93a40c7cf09747e3eb17d5138b75a2f0705cb4c247dbfc5cfe8f",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/personality/raw/sun2020_niva_old.xlsx",
+      "bytes": 21269,
+      "sha256": "492d5c6440f6c76d66c34a9d6726c2ae5e57039ed40fe8b35045d6a53c9c182f",
+      "bundled": true
+    },
+    {
+      "path": "research/rich_personas/personality/ssyk_piaac_crosswalk_audit_2026-11-29.json",
+      "bytes": 113291,
+      "sha256": "3ee1fa93b325d2d11f71aabd1b6c72b2b84fbac04ce49fca94a97f1875ad24c3",
+      "bundled": false
+    },
+    {
+      "path": "research/rich_personas/personality/swiss_bfas_aspect_model.json",
+      "bytes": 1895,
+      "sha256": "13e71bbccb5ea65119cfc5e58200ecd69c24aad709f7a4f4c34e603ba13c433e",
+      "bundled": false
+    }
+  ]
+}

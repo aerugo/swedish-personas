@@ -1,0 +1,18 @@
+[project]
+name = "swedish-personas"
+version = "4.0.0.dev1"
+description = "Reproducible Swedish statistical personas and population exploration"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = "MIT"
+dependencies = [
+  "duckdb==1.5.6",
+  "huggingface-hub==0.36.2",
+  "jinja2==3.1.6",
+  "numpy==2.4.6",
+  "pyarrow==22.0.0",
+  "tokenizers==0.22.2",
+]
+
+[tool.uv]
+package = false

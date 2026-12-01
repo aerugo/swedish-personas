@@ -1,0 +1,40 @@
+name: Fresh setup
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  names-and-statistics:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONPATH: src:tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          version: "0.12.10"
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - run: uv sync --locked
+      - run: uv run --locked python scripts/setup_data.py
+      - name: Bootstrap, names and statistical unit checks
+        run: >-
+          uv run --locked python -m unittest
+          test_setup_data test_grounded_population test_rich_components
+          test_rich_name_dependencies test_rich_name_birthplaces
+          test_rich_health_crime test_population_store test_population_projection
+      - name: Real sampling, frozen CLI and queryable population
+        run: uv run --locked python scripts/check_fresh_setup.py

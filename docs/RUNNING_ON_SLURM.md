@@ -20,8 +20,14 @@ inference or a model server on the compute node's loopback interface. The Slurm
 templates do not install or launch a GPU model server; configure that as part of
 the allocation if using local inference. No GPUs are needed for remote API use.
 
+Prepare the checkout and its locked environment once on the login/setup node
+with network access (or use the [offline asset procedure](SETUP.md)):
+
 ```bash
-export PERSONAS_PYTHON=/shared/venvs/personas/bin/python
+uv sync --locked
+uv run --locked python scripts/setup_data.py
+uv run --locked python scripts/setup_data.py --check
+export PERSONAS_PYTHON="$PWD/.venv/bin/python"
 export CAMPAIGN=/shared/personas/campaign-100k
 export PERSONAS_KEY_FILE=/private/path/to/provider-key.txt
 
