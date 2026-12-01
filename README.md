@@ -1,52 +1,85 @@
 # Swedish Personas
 
-**Sverige, en person i taget.** Fictional Swedish people, with statistical
-assignments and generated biographies kept distinct.
+**Generate fictional people grounded in Swedish population statistics, then give them biographies in Swedish.**
 
-This repository contains the **current pipeline** and local population explorer:
-10,000,000 statistical records, 100 accepted Kimi K3.1 biographies drawn from it,
-and 231 populated statistical properties. Older product implementations are
-available only through the [verified historical archive](docs/EVIDENCE.md#retired-release-implementations).
-The [field cleanup](docs/FIELD_CLEANUP_V4.md) removes unused output fields while
-preserving original generation evidence. The [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md)
-separates data/content checks from the exact formal release evidence. v4 has
-not been published to a hosted site or dataset service.
+Swedish Personas combines a reproducible statistical sampler with a language-model
+pipeline. The sampler creates people with names, demographic attributes, family
+backgrounds, work, health and everyday interests. The language model develops
+selected people into detailed biographies while keeping their sampled facts fixed.
+The resulting records can provide starting points for synthetic conversations,
+AI evaluation and user simulations in a Swedish context.
 
-This fork tracks the implementation, small reference inputs and release
-documentation. Large local datasets, generated runs, model assets and the atlas
-data bundle are Git-ignored. The fresh-install commands below automatically
-restore the exact runtime inputs for name generation and statistical sampling.
-The original 10M population and biographies remain separate run artifacts. See
-[Git and local data](docs/GIT_AND_DATA.md), the [property evidence index](evidence/README.md),
-and [verified source/model archives](docs/EVIDENCE.md).
+The reference run contains **10 million statistical records**, **231 statistical
+properties** and **100 biographies generated with Kimi K3.1**. Population size and
+biography count are configured independently: you can explore a large statistical
+population and generate text only for the people you need.
 
-## Start here
+## What the pipeline produces
 
-| Need | Document |
+| Output | Contents |
 | --- | --- |
-| Frozen population, biography and model settings | [Release configuration](config/release-v4.json) |
-| Scope, execution and definition of done | [v4 Plan of Record](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_POR.md) |
-| How the revised pipeline works | [Pipeline report](docs/PIPELINE_REPORT_V4.md) |
-| Changes from released v3 and methodology | [Release notes](docs/RELEASE_NOTES_V4.md) |
-| Review the inherited work and campaign changes separately | [v3-to-v4 review guide](docs/REVIEWING_V4.md) |
-| Entry points, shared contracts and retired experiments | [Code structure](docs/CODE_STRUCTURE.md) |
-| Public-content checks and final acceptance binding | [Release finalization](docs/RELEASE_FINALIZATION.md) |
-| Automatic 100,000+ biography campaigns without per-person review | [Slurm operations](docs/RUNNING_ON_SLURM.md) |
-| Latest name/family-country model and evidence limits | [Family birthplaces](docs/NAME_FAMILY_BIRTHPLACES.md) |
-| Disposition of all 75 earlier review findings | [Historical findings register](docs/HISTORICAL_FINDINGS_V4.md) |
-| Failed experiments, earlier decisions and working notes | [Historical evidence index](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/history/README.md) |
+| Statistical population | One record per synthetic person: a stable ID, name, demographic and geographic attributes, eligible statistical properties, and source/model information. Stored in Parquet shards with a name and ID search index. |
+| Biographies | Eleven Swedish text fields covering personality, cultural background, professional life, skills, interests, ambitions, sports, arts, travel, food and healthcare, plus two lists of skills and interests. Each biography links to its original statistical record. |
+| Generation records | Structured work and life records, prompts, model responses, validation results and review outcomes, so a biography can be traced back to its inputs. |
+| Population explorer | A local web application for browsing distributions, filtering the population, looking up people by name or ID, and reading attached biographies alongside their statistical records. |
 
-## Open the report
+The repository contains the pipeline, explorer, source catalogs and small reference
+inputs. Setup downloads the fitted models and remaining runtime inputs. Generated
+populations and biographies are separate, Git-ignored outputs; cloning the
+repository does not download the reference run's 10 million people.
 
-On macOS, double-click **Open Population Report.command**. It starts the local
-server on an available local port and prints its URL; Ctrl-C stops it. Starting the report
-does not regenerate records or call a model. Keep the companion population
-files available: opening HTML alone cannot query all 10M records. See the
-[report environment and controls](docs/REPORT_UX.md).
+## How it works
 
-## Local development
+```mermaid
+flowchart TD
+    S[Published statistics and fitted models] --> P[Sample people, names and attributes]
+    P --> D[Statistical population]
+    D --> X[Population explorer and search]
+    D --> B[Select people for biographies]
+    B --> W[Build structured work records]
+    W --> L[Build structured life records]
+    L --> T[Write Swedish biographies]
+    T --> Q[Validate, review and repair]
+    Q --> O[Collect biographies and generation records]
+    O --> A[Attach biographies to the explorer]
+    X --> A
+```
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run:
+1. **Draw a statistical person.** The sampler draws county, age, registered sex
+   and marital status from joint Statistics Sweden (SCB) tables, then draws
+   municipality, education, employment-related attributes and other properties
+   using the available conditional distributions. Source definitions and age
+   limits determine which properties apply to each person.
+2. **Generate names and family background.** A fitted name model jointly draws
+   names and the person's and parents' countries of birth. Additional modules
+   model household circumstances, resources, health, leisure and personality.
+   Source-derived values and modelling assumptions are recorded separately.
+   This entire statistical stage runs on CPUs without language-model calls.
+3. **Choose who receives a biography.** A fixed-seed selection records population
+   indices before text generation starts. The seed, index, recipe and frozen
+   inputs reproduce each selected statistical record. Generating a biography
+   does not change that person's statistical assignments.
+4. **Establish work and life details.** For people with an applicable occupation,
+   the model builds a structured work record using an occupation-linked task
+   catalogue. It then builds a structured life record with relationships,
+   chronology and concrete everyday details, constrained by the statistical
+   inputs and work record.
+5. **Write and check the biography.** The model turns the life record into eleven
+   Swedish text fields. Structural checks validate the records; model review
+   checks consistency and prose quality. The automatic campaign runner allows
+   bounded repairs, saves completed stages for restart, and collects accepted,
+   quarantined and pending records separately.
+6. **Explore the results.** The population explorer calculates distributions from
+   the full statistical dataset. Attached biographies add individual portraits;
+   the number of biographies does not determine the population charts.
+
+See the [pipeline documentation](docs/PIPELINE_REPORT_V4.md) for the sampling
+mechanisms, stage contracts and modelling details.
+
+## Quick start
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run
+these commands from a terminal:
 
 ```sh
 git clone https://github.com/aerugo/swedish-personas.git
@@ -56,128 +89,138 @@ uv run --locked python scripts/setup_data.py
 uv run --locked python scripts/check_fresh_setup.py
 ```
 
-uv installs the pinned Python 3.11.16 and locked dependencies into `.venv`.
-The data installer downloads a versioned **26.6 MB runtime archive**, checks its
-SHA-256 and every member, and verifies all 124 required input files. This includes
-the fitted name-cluster model, statistical evidence, education crosswalks, work
-catalogue and writer-budget tokenizer. No API key, encoder-model download,
-name-model training or biography inference is required. Repeating setup verifies
-the installed files without downloading again. See [setup details](docs/SETUP.md)
-for offline installation, repair and the boundary around historical fixtures.
+uv installs the pinned Python version and dependencies. The data installer
+retrieves a checksum-verified runtime bundle of approximately 27 MB, including
+**already fitted name models**, statistical inputs and the work catalogue.
+Setup does not train a model or require an API key or GPU. The final command
+checks name generation, repeatable statistical sampling and population lookup.
+See [setup](docs/SETUP.md) for offline installation and shared-cluster setup.
 
-Generate a small **statistical-only development sample**, without model calls:
+### Build and explore a population
 
-```sh
-OPENBLAS_NUM_THREADS=1 uv run --locked python src/rich_generate.py \
-  --output artifacts/rich/v4_smoke --size 12 --seed 20261201 \
-  --religious-practice --name-model family-birthplaces --sample-only
-```
-
-Use a new output directory when changing configuration. Sampling preserves
-source scope, assumptions and unresolved states. The family-country mechanism
-is experimental; passing numerical checks does not calibrate its conditional
-probabilities against real people.
-
-The biography CLI is `src/rich_generate.py`; run `--help` for explicit stage,
-model and budget options. The campaign uses the discovered service identifier
-`nvidia/moonshotai/kimi-k3.1-pro`, with model receipts required for acceptance.
-Follow the [Plan of Record](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_POR.md) for the frozen 100-person
-selection and [canonical run configuration](config/release-v4.json). The campaign
-sets `editor=off` to retain every sampled statistical assignment; biographies add
-fiction without changing the statistical draw. Development defaults are not
-release approval.
-
-The campaign entry point uses that configuration for the full population and
-fixed biography subset. `population` builds 10M records; `bios` dispatches model
-requests using the configured service credentials. These are release operations,
-not smoke tests:
+Create a 1,000-person population and reserve a reproducible selection of ten
+people for possible biography generation:
 
 ```sh
-uv run --locked python src/release_campaign.py population
-uv run --locked python src/release_campaign.py supplement
-uv run --locked python src/release_campaign.py validate-population
-uv run --locked python src/release_campaign.py prepare-bios
-uv run --locked python src/release_campaign.py bios
-uv run --locked python src/release_campaign.py export-bios
-uv run --locked python src/release_campaign.py attach-report
-uv run --locked python src/release_campaign.py serve --port 0
+uv run --locked python src/population_build.py \
+  --output artifacts/dev/population --size 1000 --sample-count 10 \
+  --seed 2026120101 --sample-seed 2026120102 \
+  --workers 2 --shard-size 250 --recipe rich-swedish-development-0.30 \
+  --name-model family-birthplaces
+
+uv run --locked python src/population_store.py \
+  --data artifacts/dev/population --frontend report_v4 --port 0
 ```
 
-Open the loopback URL printed by the server; population lookup needs
-its companion database and local server. Opening the HTML file alone does not
-load the full population. Use `--help` for output directory, concurrency and
-credential options. The POR acceptance register binds the completed delivery.
+Open the local URL printed by the server. You can browse property distributions,
+compare counts and percentages, combine filters, download distributions as CSV,
+and search the entire population by name or ID. This example creates statistical
+records only; selecting ten people does not generate their biographies.
 
-`supplement` preserves every original shard and exposes the exact original
-foundational outcomes that previously lived only in receipts: unknown source
-codes, employee-register membership and the selected health observation. It
-does not generate new people or change a draw. `validate-population` checks
-identities, all-property coverage, original-column equality, source margins and
-100 exact replays before delivery. The optional shared-fit cache and its parity
-receipts are documented in the [pipeline report](docs/PIPELINE_REPORT_V4.md).
+The output directory contains:
 
-The fixed 100 showcase uses complete Codex editorial readings. For future
-100,000+ runs, use the [automatic campaign runner](docs/RUNNING_ON_SLURM.md):
-deterministic shards, bounded model quality/repair, durable stage checkpoints
-and accepted/quarantined/pending collection require no Codex session or per-person
-approval. Machine acceptance is not equivalent to the showcase audit.
+```text
+artifacts/dev/population/
+  shards/                 Statistical records in Parquet files
+  identity.sqlite         Name and ID search index
+  properties.json         Property definitions used by the explorer
+  summary.json            Full-population distributions
+  biography-sample.json   Selected population indices and identities
+  manifest.json           Seeds, configuration and input hashes
+  replay/                 Frozen code and inputs for reproducing the draw
+```
 
-For the showcase, after generation complete the per-person editorial readings and any separately
-recorded Kimi correction layers before `attach-report`. The merge helper rejects
-changed source profiles, duplicate ownership and incomplete reading scope;
-delivery separately requires accepted revision chains and every confirmed
-finding resolved. Original requests, original life-record limitations and
-accepted corrections remain inspectable in the report.
+Increase `--size` to build a larger population and adjust `--workers` and
+`--shard-size` for your machine. Use a new output directory when changing the
+configuration. The explorer needs its local server and companion data files;
+opening the HTML file alone does not load the population. See the
+[explorer guide](docs/REPORT_UX.md) for its controls and data requirements.
 
-After restoring the additional historical fixtures, run the complete offline
-regression suite, including archived research tests. For a fresh clone, use
-`scripts/check_fresh_setup.py` and the core checks in the `Fresh setup` workflow:
+### Generate biographies
+
+Biography generation requires access to a model endpoint. The automatic campaign
+runner defaults to Kimi K3.1 (`nvidia/moonshotai/kimi-k3.1-pro`) through NVIDIA
+inference. It also supports a configured local OpenAI-compatible model server.
+
+Prepare a ten-person campaign using the same seeds and population size as the
+example above:
 
 ```sh
-PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 \
-  uv run --locked python -m unittest discover -s tests -v
+uv run --locked python src/rich_campaign.py prepare \
+  --campaign artifacts/dev/biographies --count 10 --population-size 1000 \
+  --seed 2026120101 --sample-seed 2026120102 --shard-size 10 --workers 1
 ```
 
-The [archived experiment guide](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/README.md) provides separate
-test and driver commands inside the restored archive. The maintained Slurm jobs
-run only the current campaign and collector.
+Preparation selects the people and freezes the code, configuration and inputs.
+It makes no inference requests. Workers reproduce the selected statistical
+records from those inputs, so they do not need to load the full population.
 
-## Data and interpretation
+Store your provider key in a file outside the repository and set its path.
+**The worker command below sends model requests and incurs inference usage.**
 
-Statistical records retain demographics, eligible component assignments,
-source identifiers and unavailable states. Biographies retain eleven narrative
-fields and two auxiliary lists. Shared storage contracts live in
-[`dataset_schema.py`](src/dataset_schema.py); work-profile contracts live in
-[`work_contracts.py`](src/work_contracts.py).
+```sh
+export PERSONAS_KEY_FILE=/absolute/path/to/provider-key.txt
 
-These are synthetic records, not recovered personal microdata. The chosen 10M
-population size differs from the SCB source population count. Registered sex,
-gender identity, employee-register inclusion, household membership, own children,
-health observations and diagnoses have distinct meanings. Unavailable data is
-not a negative observation. Name associations and transported relationships
-remain labeled modeling assumptions. Fictional life details are not measured
-statistical facts.
+uv run --locked python artifacts/dev/biographies/runtime/src/rich_campaign.py worker \
+  --campaign artifacts/dev/biographies --task 0
 
-Population charts must count the complete statistical draw. The hundred
-biographies illustrate people selected from that draw and do not determine its
-population statistics. Current completeness and unresolved quality gates belong
-in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).
+uv run --locked python artifacts/dev/biographies/runtime/src/rich_campaign.py collect \
+  --campaign artifacts/dev/biographies
+```
 
-## Archived history
+Results are written under `artifacts/dev/biographies/collection/`:
+`accepted.jsonl`, `quarantined.jsonl`, `pending.jsonl` and `summary.json`.
+The run directories retain each person's statistical inputs, work and life
+records, prose and generation trace. Rerunning the worker resumes from durable
+checkpoints. Failed records retain their IDs and diagnostics rather than being
+replaced with different people.
 
-Earlier generators, exporters, websites, dataset cards and release jobs are
-preserved in a [complete repository snapshot](docs/EVIDENCE.md#retired-release-implementations).
-They are no longer installed or exposed as commands by this source tree.
-Current schemas, statistical evidence, task-catalogue revision names and frozen
-comparison examples retain their identities for reproducibility. Existing run
-snapshots remain unchanged and use the implementation frozen with each run.
+For **100,000 or more biographies**, the same runner partitions the selected IDs
+into Slurm array tasks and collects their outcomes automatically. See
+[Slurm operations](docs/RUNNING_ON_SLURM.md) for endpoint configuration, submission,
+concurrency, recovery and collection. Cluster throughput depends on the model,
+endpoint and allocation; the repository does not include a model-serving deployment.
 
-## Licenses
+## Data and methodology
 
-Code: [MIT](LICENSE-CODE). Synthetic data: [CC BY 4.0](LICENSE-DATA), with
-attribution to the project and the applicable statistical sources. Source
-registries retain publisher, measurement and reference-period information.
-This campaign prepares a local candidate; publication is a separate action.
+The statistical layer covers children and adults. Its properties include
+geography and demographics, education and work, household and family
+circumstances, migration background, health, resources, leisure and personality.
+Coverage varies by property: a survey of a particular age group does not assign
+values to everyone, and an unavailable observation is not a negative answer.
 
-The [evidence-preserving PR cleanup](docs/PR_CLEANUP.md) documents archive contents,
-directory reductions and fresh-checkout verification.
+Published statistics constrain the draws, but do not establish every relationship
+between attributes. Municipality within county, fitted name associations and
+several household, history and personality dependencies involve explicit
+modelling assumptions. A reproducible draw is not evidence that every synthetic
+joint distribution matches Sweden. The chosen population size is configurable
+and is not the source population count.
+
+Biographies add fictional detail. These are synthetic people, not recovered
+personal microdata, and their stories are not observations about real people.
+Population analysis should use the statistical records and their source scopes.
+
+The [property evidence index](evidence/README.md) connects properties to extracted
+values, transformation code, source tables and archived originals. It includes
+source references and modelling assumptions so users can inspect how a value
+was produced.
+
+## Documentation
+
+| Topic | Guide |
+| --- | --- |
+| Installation, runtime assets and offline setup | [Setup](docs/SETUP.md) |
+| Statistical sampling and biography stages | [Pipeline](docs/PIPELINE_REPORT_V4.md) |
+| Names and family-country modelling | [Name model](docs/NAME_FAMILY_BIRTHPLACES.md) |
+| Population charts, filters and person lookup | [Explorer](docs/REPORT_UX.md) |
+| Automatic generation on a cluster | [Slurm](docs/RUNNING_ON_SLURM.md) |
+| Parquet export and field contracts | [Export](docs/RICH_EXPORT.md) |
+| Modules and development entry points | [Code structure](docs/CODE_STRUCTURE.md) |
+| Statistical sources and model evidence | [Evidence](evidence/README.md) |
+
+## License
+
+Code is available under the [MIT License](LICENSE-CODE). Synthetic data is
+available under [CC BY 4.0](LICENSE-DATA), with attribution to the project and
+applicable statistical sources. Original source materials retain their own
+licenses, recorded with the source evidence.
