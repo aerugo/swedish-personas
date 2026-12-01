@@ -1,7 +1,0 @@
-{
-  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0105/LE0105C/LE0105Demogr05",
-  "retrieved_at_utc": "2026-11-28T21:34:24.687818+00:00",
-  "query_sha256": "8eeb203c4959b96a8d1dd8cc96d1b46403a78086da30ceabed936592fb948fd5",
-  "response_sha256": "0d7150d9defd4aba8f991ee8281f95f4122d46f18f8c22f4edd808252458dfb0",
-  "cells": 6930
-}

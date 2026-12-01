@@ -1,6 +1,0 @@
-{
-  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0102/LE0102Q/LE0102T36",
-  "query_sha256": "d8e0b90e4dc91db8b54c8cae5c9a1d8ec4a0571ecad0ba72da65997c1301a6b1",
-  "response_sha256": "b639fbc25cbd3106ac7dd586d3255debff3ac225c8d7dad7122b6a5f70ef329b",
-  "retrieved_at_utc": "2026-11-28T22:15:52.815489+00:00"
-}

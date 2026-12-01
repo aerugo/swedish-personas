@@ -74,7 +74,7 @@ family. These are substantive coverage limits, not hidden validation passes.
 Method references: [Nemotron UK](https://huggingface.co/datasets/nvidia/Nemotron-Personas-UK#names),
 [Nemotron Belgium](https://huggingface.co/datasets/nvidia/Nemotron-Personas-Belgium).
 Swedish evidence and source-access limits are in
-[the naming evidence note](../research/rich_personas/identity/NAME_DEPENDENCY_EVIDENCE_2026-11-30.md).
+[the naming evidence note](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/identity/NAME_DEPENDENCY_EVIDENCE_2026-11-30.md).
 
 ## Reproduce the checks
 
@@ -90,7 +90,7 @@ inputs/outputs for one draw, and the source/assumption inventory. Test names are
 engineering challenge cases, not a measured cultural-accuracy benchmark.
 
 The live integration selection and scope are declared in
-[LIVE_CHECK_PLAN.md](../research/rich_personas/naming/LIVE_CHECK_PLAN.md).
+[LIVE_CHECK_PLAN.md](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/naming/LIVE_CHECK_PLAN.md).
 
 The final validation ran 154 targeted tests, 10,000 deterministic naming draws,
 132 analytic contexts and 64 matched full sampling records. All three

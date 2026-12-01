@@ -11,7 +11,7 @@ with its exact public generation and correction traces.
 
 The campaign also adds an automatic runner for future 100,000+ biography runs
 on Slurm. Its machine acceptance is distinct from the complete Codex editorial
-audit of the 100-person showcase. The [acceptance register](RELEASE_V4_STATUS.md)
+audit of the 100-person showcase. The [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md)
 links source, browser, operations and production-runtime evidence;
 local delivery does not imply publication or a completed Slurm inference run.
 
@@ -163,11 +163,11 @@ The completed statistical draw at `artifacts/releases/v4/population` has
 10,000,000 unique records in 1,000 shards. The supplemental projection finished
 at 04:56 UTC on 1 December 2026, bringing the then-current catalog to 295 entries and the
 saved non-identifier distributions to 291. Every distribution totals 10M and
-conserves assigned plus missing records. All five [population validation gates](../reports/release-v4/population-acceptance.json)
+conserves assigned plus missing records. All five [population validation gates](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-acceptance.json)
 passed, including 100 exact frozen replays with no mismatches. The independent
 canonical API check also passed after the reader-link update. The complete 100
 biographies are now attached with exact fixed-record joins; final report
-verification is tracked in the [acceptance register](RELEASE_V4_STATUS.md).
+verification is tracked in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).
 
 The following realized counts come from the completed `population/summary.json`
 (SHA256 `ebaf8791663590894235795084876e0d6e434c82aec1ac53dca5816905993fad`).
@@ -265,7 +265,7 @@ with independent queries over the complete store.
 
 All 100 original portraits and their delivered versions received complete Codex
 readings of eleven text fields, both lists, life material, work and fixed facts.
-The [review register](../reports/release-v4/biography-review.json) records 355
+The [review register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/biography-review.json) records 355
 confirmed findings: 64 major and 291 minor. All are resolved. Ninety-seven
 portraits use revised text, three were accepted unchanged, and 109 revision
 layers passed separate complete acceptance readings. These are editorial
@@ -291,13 +291,13 @@ and final aggregate
 The exact 100-person join is recorded in
 `artifacts/releases/v4/biography-join-acceptance.json`; all statistical values
 remain unchanged. Original life-ledger limitations are separately disclosed.
-The earlier [34-person](../reports/release-v4/biography-checkpoint-34.json) and
-[55-person](../reports/release-v4/biography-checkpoint-55.json) checkpoints retain
+The earlier [34-person](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/biography-checkpoint-34.json) and
+[55-person](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/biography-checkpoint-55.json) checkpoints retain
 their original scope, hashes and review snapshots as historical evidence.
 
 ### Actual inference use
 
-The [usage ledger](../reports/release-v4/inference-usage.json) records 605 durable
+The [usage ledger](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/inference-usage.json) records 605 durable
 invocations across original generation, recovery, one life-reference repair and
 narrative correction: 457 responses, 144 explicit HTTP429 rejections and four
 HTTP500 outcomes with unknown generation/usage. Recovered copies are not counted
@@ -348,7 +348,7 @@ and derived-text reviews are separate cohort evidence.
 ## Code and working-note cleanup completed in this campaign
 
 The [structure guide](CODE_STRUCTURE.md) and
-[archive migration ledger](../experiments/archive/migration.json) describe
+[archive migration ledger](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json) describe
 19 inactive implementations moved out of `src`, 18 tests grouped with their
 historical experiments, and 28 research drivers updated to explicit archive
 imports. No active `src` module imports the archive. One exact manifest-hashed
@@ -363,7 +363,7 @@ register holds current gates and blockers. The four repository-only indexes
 and records are `docs/history/README.md`, `docs/history/README_BEFORE_V4.md`,
 `research/README.md` and `experiments/archive/README.md`; their local research
 and run-artifact references are not report-server links. The
-[cleanup audit](../reports/release-v4/cleanup-audit.json) verifies 65 original-file
+[cleanup audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/cleanup-audit.json) verifies 65 original-file
 hashes against the campaign snapshot and audits 495 Python files for
 syntax/import structure.
 
@@ -377,7 +377,7 @@ historical audit. These commands do not themselves establish release completion.
 
 The final immutable campaign snapshot passed **1,154 actual test cases**,
 including 21 nested historical cases, with no failures, errors or skips.
-The [coverage receipt](../reports/release-v4/final-snapshot-test-suite-coverage.json)
+The [coverage receipt](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/final-snapshot-test-suite-coverage.json)
 records 1,137 outer cases (four are historical wrappers) and source manifest
 `ec1126f4f092560a0a9e9960f98193e345d74924bbea940cfccaa6684a616352`.
 The receipt also binds later Python changes to focused tests or bounded
@@ -389,21 +389,21 @@ biography reading or full-population acceptance.
 
 Future runs now reject circular life-detail support inside `validate_life`,
 before passage selection, allowing the ordinary bounded stage retry to handle
-the error. A [separate scoped receipt](../reports/release-v4/life-cycle-validation-tests.json)
+the error. A [separate scoped receipt](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/life-cycle-validation-tests.json)
 records 115 passing checks: seven new cycle/valid-graph/retry cases and 108
 related existing cases. These are not added to the 1,154-case historical suite
 or overlapping campaign runs. The frozen 108-file release runtime and Anton's
 saved cyclic response remain unchanged; his isolated repair and full editorial
-acceptance have their own receipts. The [repair boundary](../reports/release-v4/life-reference-repair-tests.json),
-[finalizer](../reports/release-v4/finalizer-focused-tests.json) and
-[public scanner](../reports/release-v4/public-trace-compatibility-71.json)
+acceptance have their own receipts. The [repair boundary](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/life-reference-repair-tests.json),
+[finalizer](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/finalizer-focused-tests.json) and
+[public scanner](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/public-trace-compatibility-71.json)
 have their own source-bound verification. Those focused fixtures alone do not
 establish final release acceptance.
 
-The independent [canonical API verification](../reports/release-v4/population-api-acceptance.json)
+The independent [canonical API verification](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-api-acceptance.json)
 passed 146 assertions across 58 HTTP requests on all ten million records after the
 reader-link update. The [UX contract](REPORT_UX.md) records measured request
-latency and its sequential, local scope. The earlier [2,000-record API fixture](../reports/release-v4/population-api-fixture-acceptance.json)
+latency and its sequential, local scope. The earlier [2,000-record API fixture](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-api-fixture-acceptance.json)
 remains preserved. Final biography content is accepted separately; delivered
 browser, public-content and operational checks bind the report itself.
 
@@ -431,7 +431,7 @@ The supported delivery is the streamed campaign collection:
 Machine acceptance is fallible; removing failed people changes the accepted
 subset and can introduce selection bias. The legacy strict rich exporter has a
 different assessment/life-audit contract and is not this collector's acceptance
-path. The [260-case runtime verification](../reports/release-v4/automatic-production-runtime-tests.json)
+path. The [260-case runtime verification](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/automatic-production-runtime-tests.json)
 uses provider doubles and fixtures; separate finalizer/delivery checks are bound
 in the coverage register. R11 verifies offline partition/restart/quality and
 scheduler-wrapper behavior. No completed 100k inference run, real Slurm
@@ -440,7 +440,7 @@ access and scheduler policy need a deployment pilot.
 
 ## Known limitations and bounded content audits
 
-A [53-original audit](../reports/release-v4/own-child-flag-audit.json) confirms five
+A [53-original audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/own-child-flag-audit.json) confirms five
 adult relatives incorrectly flagged as the focal child's own children in Indra's
 and Selina's life ledgers. Their readable portraits describe the relationships
 correctly. The count check skips the absent own-child statistical component and
@@ -456,7 +456,7 @@ and employer details were removed from delivered prose; the original life
 record and unresolved work result remain visible. These later findings do not
 change the scope or bytes of the earlier 53-person audit.
 
-The [55-original grouped-health audit](../reports/release-v4/grouped-child-health-scope-audit.json)
+The [55-original grouped-health audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/grouped-child-health-scope-audit.json)
 found two child-health descriptions that selected an exact response within an
 assigned two-response group. Corrections preserve only the direction of the
 self-assessment. Both are resolved in the 55-person checkpoint. One was found
@@ -465,7 +465,7 @@ correction layer and separate complete reading; its earlier receipt and the
 historical 34-person checkpoint remain unchanged. This demonstrates why a
 review checkpoint is bounded evidence, not proof that no later issue exists.
 
-A [bounded activity audit](../reports/release-v4/fixed100-activity-overlap-audit.json)
+A [bounded activity audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/fixed100-activity-overlap-audit.json)
 checks five declared comparisons across the fixed 100 statistical records,
 with 81 assigned adult pairs and 19 unavailable under-16 pairs per comparison.
 There are 28 pair warnings across 27 distinct people: four
@@ -483,9 +483,9 @@ Table 2, PDF page 7. The broad “Läst någon bok” item has no self-only qual
 reading to a child can concern any child, not necessarily an own or resident
 child. The two published rows have different respondent bases (1,761 and
 1,729) and provide separate marginals, not joint microdata. The
-[integration receipt](../reports/release-v4/reading-overlap-integration-receipt.json)
+[integration receipt](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/reading-overlap-integration-receipt.json)
 verifies projection onto all 100 fixed IDs and unchanged inputs. The
-[earlier four-comparison audit](../reports/release-v4/fixed100-activity-overlap-audit-four-comparisons-historical.json)
+[earlier four-comparison audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/fixed100-activity-overlap-audit-four-comparisons-historical.json)
 remains byte-identical historical evidence.
 
 These separately labelled statistical-assignment warnings add no confirmed
@@ -504,7 +504,7 @@ version rather than a silent change to this draw.
 | Statistical population | 10M unique records, 235 current catalog entries, 231 distributions; all five population gates, 21 declared source/model controls and 100 exact frozen replays passed. |
 | Population API | 146 assertions across 58 requests passed against the full store; sequential local latency and limits are in the [UX contract](REPORT_UX.md). |
 | Kimi showcase | 100 fixed IDs generated, accepted and attached; 97 revised, three unchanged, 109 accepted layers and 355 resolved findings. Model and fixed-record equality verified. |
-| Interactive report | Full population and 100 biographies/traces are attached. Final delivered-source browser, public-content and restart verification is tracked in the [acceptance register](RELEASE_V4_STATUS.md). |
+| Interactive report | Full population and 100 biographies/traces are attached. Final delivered-source browser, public-content and restart verification is tracked in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md). |
 | Automatic production | Deterministic campaign shards, bounded validation/model repair, durable restart and accepted/quarantined/pending collection; local offline acceptance is separate from a real cluster pilot. |
 | Release packaging | R01–R11 acceptance uses exact source/evidence binding. A seal is written only after every gate passes. Final outputs are `reports/release-v4/release-manifest.json` and `reports/release-v4/acceptance-register.json`; publication is outside this campaign. |
 

@@ -8,12 +8,21 @@ as newly authored cleanup would obscure that history.
 Read [the release notes](RELEASE_NOTES_V4.md) for the resulting behavior, then
 [the pipeline report](PIPELINE_REPORT_V4.md) for methodology and
 [the code map](CODE_STRUCTURE.md) for module ownership. The POR and
-[acceptance register](RELEASE_V4_STATUS.md) distinguish intended outcomes from
+[acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md) distinguish intended outcomes from
 measured completion.
+
+## Source/evidence cleanup
+
+The current PR omits archived original publications, experiments, historical
+notes and generated reports. [Archive recovery](EVIDENCE.md) preserves the
+original paths and checksums; [the property index](../evidence/README.md) connects
+active measurements to their evidence. This uses ordinary cleanup commits;
+published history is unchanged.
 
 ## Three comparison layers
 
-Run `python3 scripts/release_change_ledger.py` to refresh
+After restoring the historical evidence tree, run
+`python3 scripts/release_change_ledger.py` to refresh
 `reports/release-v4/source-diff/` after the final edits. It reads Git and the
 preserved inherited archive; it does not stage files or rewrite history.
 
@@ -29,7 +38,7 @@ provider receipts have separate manifests; embedding them in a code review
 would hide the actual changes. The full inherited source archive and original
 tracked patch remain in `reports/release-v4/baseline/`. Text patches intentionally
 show moved files as removals/additions; the
-[explicit migration map](../experiments/archive/migration.json) gives their
+[explicit migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json) gives their
 old/new paths and preservation hashes.
 
 ## Suggested review order

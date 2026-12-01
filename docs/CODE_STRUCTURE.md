@@ -57,6 +57,11 @@ historical frozen receipts and snapshots are never rewritten to match new code.
 
 ## Deprecation and research ledger
 
+The former `experiments/archive/`, research drivers and their tests now live in
+[versioned evidence archives](EVIDENCE.md), at their original paths. The table
+below records the historical migration; those directories are not maintained
+checkout code. Current source evidence is indexed in `evidence/`.
+
 | Code | Status and disposition |
 | --- | --- |
 | `generate.py`, `structure.py`, `prose_generate.py`, `prose_seeds.py`, `prose_merge.py` | Historical v1–v3 and grounded CLI compatibility. Retained while callers and replay contracts exist; current rich generation has its own entry point. |
@@ -68,7 +73,7 @@ historical frozen receipts and snapshots are never rewritten to match new code.
 | `rich_writer_dossier.py`, `rich_writer_fiction_scope.py`, `rich_writer_focus.py`, `rich_writer_stages.py`, `rich_priority_view.py`, `rich_timeline_view.py`, `rich_prose_assembly.py` | Moved to `experiments/archive/`. Failed and successful research results remain available; these writers are not implicitly enabled. |
 | `rich_measurement_contracts.py`, `rich_personality_context.py`, `rich_personality_items.py` | Moved to `experiments/archive/`. Their tests do not establish production acceptance or literary improvement. |
 | `rich_selection.py` | Moved to `experiments/archive/`; inactive candidate selection with tests and no current production caller. Distinct from narrative emphasis in `rich_salience.py`. |
-| `research/rich_personas/` | Mix of runtime model inputs, source evidence, experiment code and working notes. Never archive or delete the directory wholesale. Hash-traced runtime inputs must remain available. |
+| `research/rich_personas/` | Maintained statistical parameters, source catalogs and transformations. Original publications and historical experiments are archived; runtime inputs are restored at unchanged paths by setup. |
 | `artifacts/`, generated `reports/`, frozen snapshots | Historical and current run evidence. Keep outside ordinary source review, with manifests and concise indexes. No deletion is implied by deprecation. |
 
 The archive contains nineteen implementations removed from the current source
@@ -76,7 +81,7 @@ tree; eighteen test modules now live under `tests/experimental/` and remain in
 ordinary unittest discovery. One additional frozen v0.3 narrative selector is
 preserved for the old continuous-life experiment; it is not a current selector.
 Research drivers keep their established paths and
-import the archive explicitly. The [migration map](../experiments/archive/migration.json)
+import the archive explicitly. The [migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json)
 records every move and hash. The repository-only archive guide, `experiments/archive/README.md`,
 explains execution and frozen-run compatibility. There are no import shims in
 `src/` and no package initialization that runs experiments or changes import paths.
@@ -101,7 +106,7 @@ modules still use `parents[1]`.
 The initial extraction is checked with `tests/test_shared_contracts.py`, which
 compares pre-extraction schema/field and exact work-request fingerprints, verifies
 legacy aliases, and checks the existing share normalization. The
-[definition migration map](../reports/release-v4/shared-contracts-migration.json)
+[definition migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/shared-contracts-migration.json)
 records all sixteen extracted definitions and their exact released-v3 AST hashes. Existing rich work,
 export and grounded CLI integration tests exercise actual receipt and output
 paths. Model calls are unnecessary for these mechanical checks.
@@ -119,5 +124,5 @@ request-byte contracts remain strict. Current statistical integration fixtures
 refresh only explicitly named implementation/runtime metadata and the checksums
 derived from it; all values, probabilities and draws remain exact comparisons.
 See the repository-only `experiments/archive/README.md` for snapshot mappings
-and the [field-level parity audit](../reports/release-v4/frozen-population-differences.json)
+and the [field-level parity audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/frozen-population-differences.json)
 for the checked provenance-only differences.

@@ -27,19 +27,21 @@ intentional lock update:
 uv export --locked --no-dev --no-hashes --no-emit-project --output-file requirements.txt
 ```
 
-`setup_data.py` downloads a **22,292,009-byte archive** from the fork's versioned
-[runtime-inputs-v1 asset](https://github.com/aerugo/swedish-personas/releases/tag/runtime-inputs-v1).
+`setup_data.py` downloads a **26,620,899-byte archive** from the fork's versioned
+[evidence-v1 runtime asset](https://github.com/aerugo/swedish-personas/releases/tag/evidence-v1).
 Its checksum, member paths, sizes and checksums are pinned in
-`config/runtime-inputs.json`. The archive provides twelve ignored files:
+`config/runtime-inputs.json`. The archive provides 38 ignored files:
 
 - fitted name-cluster arrays and vocabulary IDs;
 - compiled crime-history statistics and supporting source evidence;
 - boating, child-health and family-source evidence used by provenance checks;
 - the education crosswalk workbooks;
 - the regional migration source crosswalk;
-- the work-task catalogue and writer-budget tokenizer.
+- the work-task catalogue and writer-budget tokenizer;
+- frozen editorial reference examples used by automatic quality review;
+- original publications and full response tables formerly tracked in Git.
 
-The installer checks these and the version-controlled inputs: **121 files** in
+The installer checks these and the version-controlled inputs: **124 files** in
 total. It does not retrain the name model, change source statistics, replace
 modified tracked inputs, obtain an inference key or generate biographies.
 All archive members are verified before installation. It rejects unexpected
@@ -92,7 +94,7 @@ access. Copy the source checkout and archive to shared storage, then:
 
 ```sh
 uv sync --locked
-uv run --locked python scripts/setup_data.py --archive /shared/runtime-inputs-v1.tar.gz
+uv run --locked python scripts/setup_data.py --archive /shared/runtime-inputs-v2.tar.gz
 uv run --locked python scripts/setup_data.py --check
 export PERSONAS_PYTHON="$PWD/.venv/bin/python"
 ```
@@ -144,5 +146,8 @@ are installed:
 
 ```sh
 uv run --locked python scripts/build_runtime_inputs.py \
-  --output artifacts/runtime-inputs/runtime-inputs-v1.tar.gz
+  --output artifacts/runtime-inputs/runtime-inputs-v2.tar.gz
 ```
+
+Original source material, model training evidence and historical experiments are
+available through the [evidence index and verified archives](EVIDENCE.md).

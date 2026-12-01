@@ -14,11 +14,12 @@ release inventories and worked-example data local. Existing upstream tracked
 reference data remains versioned. Adding an ignore rule does not remove a file
 already present in Git history.
 
-The files remain on the original workstation. This source push does not upload
-the 10M population, the 100 biographies, model weights, private credentials or
-the local evidence archive. A GitHub source push also does not publish the v4
-atlas as a hosted dataset service. The upstream `docs/` site is the earlier v3
-site; `report_v4/` is the new interface and requires its companion data.
+Versioned [evidence archives](EVIDENCE.md) preserve original publications, name
+training inputs and model weights, historical experiments, working notes and
+generated reports. Their manifests retain original paths and individual checksums.
+The 10M population and 100 biographies remain separate run artifacts. This cleanup
+does not publish the v4 atlas as a hosted dataset service. The upstream `docs/`
+site is the earlier v3 site; `report_v4/` requires its companion data.
 The inherited Pages workflow deploys automatically only in the upstream
 repository. A fork can run it explicitly after configuring its own Pages site.
 
@@ -32,9 +33,9 @@ uv run --locked python scripts/setup_data.py
 uv run --locked python scripts/check_fresh_setup.py
 ```
 
-The 22.3 MB versioned runtime archive restores the twelve ignored assets needed
+The 26.6 MB versioned runtime archive restores the 38 ignored assets needed
 by the current name generator, statistical sampler and generation CLI. Its exact
-checksums and the complete 121-file input set are in `config/runtime-inputs.json`.
+checksums and the complete 124-file input set are in `config/runtime-inputs.json`.
 These downloads remain ignored; fitted name parameters do not require the large
 research encoder weights. The broader `config/local-data-files.json` inventories
 older optional local assets and is not the fresh-install dependency list.

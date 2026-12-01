@@ -2,7 +2,7 @@
 
 All **75 findings** from the twenty-person review are preserved and mapped below. The historical review and pipeline-anatomy report contain exactly the same finding records. **None is marked fixed by this reconciliation.** A new mechanism, successful export or model change is not an accepted retest of an old content finding.
 
-The [machine register](../reports/release-v4/historical-findings.json) contains the original interpretation, person ID, evidence paths, exact quote hashes, historical anchors, current assessment and a specific remaining acceptance question for every entry. The old portraits and receipts remain unchanged.
+The [machine register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/historical-findings.json) contains the original interpretation, person ID, evidence paths, exact quote hashes, historical anchors, current assessment and a specific remaining acceptance question for every entry. The old portraits and receipts remain unchanged.
 
 ## What has changed, and what remains open
 
@@ -11,7 +11,7 @@ The [machine register](../reports/release-v4/historical-findings.json) contains 
 - Work precedes life where an occupation is established, and birth-age arithmetic is checked. These mechanisms do not certify every activity status, shared-family arrangement or final-text chronology.
 - The current Swedish guide and structural validators remain useful constraints. They do not establish natural language quality, varied character, source-faithful wording or observable personality effects.
 
-At this assessment the current editorial review had read **13 of 100** biographies and was **cohort review in progress**. The [frozen review snapshot](../reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json) records language, chronology, family-scope and source-meaning concerns. This is a separate new cohort, not a retest of the original twenty people. Later delivery status belongs in the [acceptance register](RELEASE_V4_STATUS.md) and current [biography review](../reports/release-v4/biography-review.json).
+At this assessment the current editorial review had read **13 of 100** biographies and was **cohort review in progress**. The [frozen review snapshot](../reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json) records language, chronology, family-scope and source-meaning concerns. This is a separate new cohort, not a retest of the original twenty people. Later delivery status belongs in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md) and current [biography review](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/biography-review.json).
 
 ## Method and evidence
 

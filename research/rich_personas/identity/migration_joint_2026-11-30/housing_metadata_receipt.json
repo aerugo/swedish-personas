@@ -1,6 +1,0 @@
-{
-  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/START/LE/LE0105/LE0105X/LE0105Boende04N",
-  "sha256": "ed84ebdf932d13e27968f5508a4e71de0a72c1d3ad4a408c2cec0082b41056b2",
-  "retrieved_date": "2026-11-30",
-  "discovery": "Table is under LE0105X in API, despite stale LE0105B frontend URL"
-}

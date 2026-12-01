@@ -302,7 +302,7 @@ records occupational coherence and remaining semantic/style problems. This is a
 
 `rich_generate.py --personality-history` opts into the research history link,
 including the occupation link and ten BFAS aspects. Production defaults remain
-unchanged. The [declared pilot](../research/rich_personas/personality/HISTORY_INTEGRATION_PLAN_2026-11-29.md)
+unchanged. The [declared pilot](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/personality/HISTORY_INTEGRATION_PLAN_2026-11-29.md)
 records scope, source-reference strength, selection and acceptance conditions.
 The Danish effect and German measurement mapping are transported assumptions;
 calibrating Swedish history totals does not make the association Swedish evidence.
@@ -333,7 +333,7 @@ undeclared metadata, code drift or a different Python runtime. Existing runs
 without this option remain supported. Restoration across runtimes needs an
 explicit migration; it must not silently resample the person.
 
-The [persistence verification](../research/rich_personas/personality/JOINT_STATE_PERSISTENCE_RESULTS_2026-11-29.md)
+The [persistence verification](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/personality/JOINT_STATE_PERSISTENCE_RESULTS_2026-11-29.md)
 includes 79 focused tests and four exact-response generation/export replays.
 The replays preserve all 44 fields and eight lists and are not fresh inference
 or accepted writing samples. Forward history sampling remains a research API.
@@ -350,7 +350,7 @@ in `religious_practice_receipt`. The discrepancy is unresolved.
 Frozen inputs include the evidence file and primary PDF. Export reconstructs
 the new draw from its seed, validates the dependent threshold and carries the
 full receipt in the rich profile. Under-16s receive no adult assignment. Existing
-recipes/defaults remain unchanged. The [completed development pilot](../research/rich_personas/identity/RELIGIOUS_PRACTICE_RESULTS_2026-11-29.md)
+recipes/defaults remain unchanged. The [completed development pilot](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/identity/RELIGIOUS_PRACTICE_RESULTS_2026-11-29.md)
 verifies two full portraits/export but does not establish prose acceptance or
 representative joint religious distributions. Use `--allow-development`.
 
@@ -367,7 +367,7 @@ Saved 0.2/0.3 plans retain their original decisions and writer partition when
 read/exported; they are not recomputed under 0.4. New passage selection requires
 the current version. The source-scoped exception does not convert arbitrary
 unknown or missing values into narrative facts. See the [declared development
-check](../research/rich_personas/identity/IDENTITY_SELECTION04_PLAN_2026-11-29.md).
+check](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/identity/IDENTITY_SELECTION04_PLAN_2026-11-29.md).
 
 ## Accepted local exports
 
@@ -378,7 +378,7 @@ It rejects changed scores, selected assignments or link/fallback receipts. The
 five legacy trait columns retain their original meanings; all ten aspect scores
 and their derivation remain in the rich profile/component sidecars. The numeric
 link does not establish literary acceptance or population validity. See the
-[integration evidence](../research/rich_personas/personality/GENERATOR_JOINT_RESULTS_2026-11-29.md).
+[integration evidence](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/personality/GENERATOR_JOINT_RESULTS_2026-11-29.md).
 
 Omit `--allow-development` and provide `--acceptance PATH` only after the complete
 cohort has passing life and portrait reviews, all required work profiles and
@@ -457,7 +457,7 @@ receipts, reconstructs the transaction and selected components, and checks the
 downstream inputs. Altered or undeclared transactions, stale post-edit scores
 and forbidden cross-run replays fail. Generation/export mechanics do not certify
 an edit policy's distributional effects or the resulting prose. The
-[integration protocol](../research/rich_personas/personality/RECONDITION_INTEGRATION_PLAN_2026-11-29.md)
+[integration protocol](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/personality/RECONDITION_INTEGRATION_PLAN_2026-11-29.md)
 separates offline fixture evidence from live model outcomes.
 
 ## Opt-in birth chronology derivation
@@ -472,7 +472,7 @@ numeric before/after change remain in the stage receipts. Export independently
 reconstructs the derivation and rejects altered results or change logs.
 
 The option is absent from older contracts; historical exports retain their
-original normalization policy. See the [declared recovery experiment](../research/rich_personas/identity/IDENTITY_SELECTION04_RECOVERY_PLAN_2026-11-29.md).
+original normalization policy. See the [declared recovery experiment](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/identity/IDENTITY_SELECTION04_RECOVERY_PLAN_2026-11-29.md).
 This is arithmetic within provisional fiction, not an added fertility source or
 a claim that arbitrary chronological contradictions have been resolved.
 
@@ -494,7 +494,7 @@ and the registry retain the full evidence; the public Parquet schema is unchange
 The optional country/history pair remains fixed in the component editor pending
 its own dependency-reconditioning implementation. Other permitted lowest-score
 edits are unchanged. The adapter does not establish production population or
-literary acceptance. See [results and source limitations](../research/rich_personas/identity/MIGRATION_GENERATOR_INTEGRATION_2026-11-30.md).
+literary acceptance. See [results and source limitations](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/identity/MIGRATION_GENERATOR_INTEGRATION_2026-11-30.md).
 
 
 ## Fresh twenty-person recovery, 2026-11-29
@@ -506,4 +506,4 @@ age arithmetic only with an unambiguous explicit person link and a complete,
 distinct-age own-child register. Both retain raw responses and exact changes.
 The health rule reconstructs identically from the full base and frozen request
 projection. Negative, missing, paraphrased or ambiguous cases remain unchanged.
-See [the complete result and limits](../research/rich_personas/methods/CURRENT30_FRESH20_RESULTS_2026-11-29.md).
+See [the complete result and limits](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/research/rich_personas/methods/CURRENT30_FRESH20_RESULTS_2026-11-29.md).

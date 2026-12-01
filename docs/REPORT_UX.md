@@ -183,7 +183,7 @@ original-generation and correction traces. Each delivered portrait exposes
 all eleven texts and both lists, while the other 9,999,900 people retain their
 statistical record without an invented biography. The final delivered-source
 desktop/mobile, public-content and restart evidence is tracked in the
-[acceptance register](RELEASE_V4_STATUS.md).
+[acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).
 
 The original [28-check fixture](../reports/release-v4/ui-fixture/checks.json)
 used 120 development records. A later 28-check 10M development run had no exported
@@ -193,7 +193,7 @@ not full-cohort acceptance. Repository-only history is
 `reports/release-v4/ui-population-development/binding-receipt.json` and
 `reports/release-v4/ui-population-development/checks.json`.
 
-The independent [canonical API verification](../reports/release-v4/population-api-acceptance.json)
+The independent [canonical API verification](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-api-acceptance.json)
 passed 146 assertions across 58 HTTP requests on the complete 10M population.
 The linked receipt records measured median, p95 and maximum local HTTP latency
 against the declared 10 s maximum bound.

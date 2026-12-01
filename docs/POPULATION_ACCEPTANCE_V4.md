@@ -5,7 +5,7 @@ The current assigned-field projection has 235 catalog entries and 231 statistica
 
 The release target is ten million actual, deterministic statistical draws.
 Full-population acceptance is pending while the canonical build runs; the
-[execution register](RELEASE_V4_STATUS.md) distinguishes completed checks.
+[execution register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md) distinguishes completed checks.
 Only the fixed uniform sample of one hundred receives model-written text.
 Every biography keeps its original global index and UUID; population charts
 count the stored statistical rows, including people without biographies.
@@ -44,7 +44,7 @@ is read back and all original Arrow columns are compared exactly before commit.
 Matching ranges, source hashes and implementation hashes make resume explicit.
 
 The complete source-branch and receipt audit is recorded in
-[population-property-coverage.json](../reports/release-v4/population-property-coverage.json).
+[population-property-coverage.json](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-property-coverage.json).
 It checked all ten foundational assignment branches and 10,093 final component
 assignments in the canonical hundred rows. Their union has 295 property
 descriptors; the final population catalog is determined from all shards, rather
@@ -158,7 +158,7 @@ named documentation/source links, historical report snapshots, release evidence
 and exact cited historical delivery files. It rejects traversal and symlinks.
 Historical transport envelopes expose only public requests and final answers.
 Live HTTP checks are recorded in
-[population-http-links.json](../reports/release-v4/population-http-links.json).
+[population-http-links.json](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-http-links.json).
 
 ## Independent HTTP acceptance
 
@@ -196,7 +196,7 @@ The [evidence schema](../config/population-api-evidence.schema.json) separates
 fixture success from canonical acceptance. The completed 2,000-person fixture
 passed 143 assertions across 57 HTTP requests, covering 295 catalog entries
 and 291 aggregate properties, in 3.42 seconds. Its
-[receipt](../reports/release-v4/population-api-fixture-acceptance.json) explicitly
+[receipt](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-api-fixture-acceptance.json) explicitly
 leaves the canonical 10M run pending; fixture timing does not establish 10M
 query latency. An external server's data contract is verified, but local source
 hashes are not presented as attestation of an external server's running code.
@@ -233,6 +233,6 @@ contract and source hashes, current status, event log and separate stage logs.
 Frozen statistical inputs are hashed at launch and before each stage, not on
 every minute poll. The launched supervisor uses `caffeinate -i` only for its
 own lifetime and changes no global power setting. Its
-[guard evidence](../reports/release-v4/population-supervisor-guards.json) records
+[guard evidence](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/population-supervisor-guards.json) records
 seven passing tests and the read-only 2,000-record readiness fixture; it does
 not claim the still-pending canonical stages have passed.

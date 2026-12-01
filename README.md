@@ -8,7 +8,7 @@ profiles. The **v4 local delivery** contains a reproducible population of
 10,000,000 statistical records, 100 accepted Kimi K3.1 biographies drawn from it,
 and an interactive population explorer with 231 populated statistical properties.
 The [field cleanup](docs/FIELD_CLEANUP_V4.md) removes unused output fields while
-preserving original generation evidence. The [acceptance register](docs/RELEASE_V4_STATUS.md)
+preserving original generation evidence. The [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md)
 separates data/content checks from the exact formal release evidence. v4 has
 not been published to a hosted site or dataset service.
 
@@ -17,8 +17,8 @@ documentation. Large local datasets, generated runs, model assets and the atlas
 data bundle are Git-ignored. The fresh-install commands below automatically
 restore the exact runtime inputs for name generation and statistical sampling.
 The original 10M population and biographies remain separate run artifacts. See
-[Git and local data](docs/GIT_AND_DATA.md) and the
-[local asset inventory](config/local-data-files.json).
+[Git and local data](docs/GIT_AND_DATA.md), the [property evidence index](evidence/README.md),
+and [verified source/model archives](docs/EVIDENCE.md).
 
 [Published v3 dataset](https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3)
 · [v3 dataset card](hub_v3/README.md)
@@ -29,7 +29,7 @@ The original 10M population and biographies remain separate run artifacts. See
 | Need | Document |
 | --- | --- |
 | Frozen population, biography and model settings | [Release configuration](config/release-v4.json) |
-| Scope, execution and definition of done | [v4 Plan of Record](docs/RELEASE_V4_POR.md) |
+| Scope, execution and definition of done | [v4 Plan of Record](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_POR.md) |
 | How the revised pipeline works | [Pipeline report](docs/PIPELINE_REPORT_V4.md) |
 | Changes from released v3 and methodology | [Release notes](docs/RELEASE_NOTES_V4.md) |
 | Review the inherited work and campaign changes separately | [v3-to-v4 review guide](docs/REVIEWING_V4.md) |
@@ -38,7 +38,7 @@ The original 10M population and biographies remain separate run artifacts. See
 | Automatic 100,000+ biography campaigns without per-person review | [Slurm operations](docs/RUNNING_ON_SLURM.md) |
 | Latest name/family-country model and evidence limits | [Family birthplaces](docs/NAME_FAMILY_BIRTHPLACES.md) |
 | Disposition of all 75 earlier review findings | [Historical findings register](docs/HISTORICAL_FINDINGS_V4.md) |
-| Failed experiments, earlier decisions and working notes | [Historical evidence index](docs/history/README.md) |
+| Failed experiments, earlier decisions and working notes | [Historical evidence index](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/history/README.md) |
 
 ## Open the report
 
@@ -61,8 +61,8 @@ uv run --locked python scripts/check_fresh_setup.py
 ```
 
 uv installs the pinned Python 3.11.16 and locked dependencies into `.venv`.
-The data installer downloads a versioned **22.3 MB runtime archive**, checks its
-SHA-256 and every member, and verifies all 121 required input files. This includes
+The data installer downloads a versioned **26.6 MB runtime archive**, checks its
+SHA-256 and every member, and verifies all 124 required input files. This includes
 the fitted name-cluster model, statistical evidence, education crosswalks, work
 catalogue and writer-budget tokenizer. No API key, encoder-model download,
 name-model training or biography inference is required. Repeating setup verifies
@@ -85,7 +85,7 @@ probabilities against real people.
 The biography CLI is `src/rich_generate.py`; run `--help` for explicit stage,
 model and budget options. The campaign uses the discovered service identifier
 `nvidia/moonshotai/kimi-k3.1-pro`, with model receipts required for acceptance.
-Follow the [Plan of Record](docs/RELEASE_V4_POR.md) for the frozen 100-person
+Follow the [Plan of Record](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_POR.md) for the frozen 100-person
 selection and [canonical run configuration](config/release-v4.json). The campaign
 sets `editor=off` to retain every sampled statistical assignment; biographies add
 fiction without changing the statistical draw. Development defaults are not
@@ -142,7 +142,7 @@ PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 \
   uv run --locked python -m unittest discover -s tests -v
 ```
 
-The [archived experiment guide](experiments/archive/README.md) provides separate
+The [archived experiment guide](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/README.md) provides separate
 test and driver commands. Historical standalone Slurm jobs must stage
 `work_contracts.py` alongside `prose_generate.py`.
 
@@ -165,16 +165,16 @@ statistical facts.
 Population charts must count the complete statistical draw. The hundred
 biographies illustrate people selected from that draw and do not determine its
 population statistics. Current completeness and unresolved quality gates belong
-in the [acceptance register](docs/RELEASE_V4_STATUS.md).
+in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).
 
 ## Released-v3 compatibility and history
 
 The comparison baseline is `52f3388b0eeee1bb0c420664d9e55b48bec1b870`.
 Historical generators/exporters retain compatible public imports; the new rich
 pipeline uses shared contracts directly. Inactive alternatives are separated
-under `experiments/archive/`, with a [file migration map](experiments/archive/migration.json).
+in the versioned evidence archive at their original paths, with a [file migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json).
 Historical results, including unsuccessful trials and incomplete runs, remain
-available through the [evidence index](docs/history/README.md).
+available through the [evidence index](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/history/README.md).
 
 ## Licenses
 
