@@ -141,3 +141,9 @@ its pinned runtime inputs; historical inference outputs remain separate run
 artifacts. The maintained repository no longer runs old generators, post-life
 work generation, old web applications or the old Pages deployment workflow.
 See [retirement verification](../evidence/current-only-verification.json).
+
+The retirement removes 78 files and the obsolete adapters inside shared modules.
+The maintained tree has 439 files, down from 514. A clean checkout passed 315
+selected tests and end-to-end name/statistical sampling. The 12 fixed-seed
+family-birthplace records are identical to the pre-cleanup baseline, including
+values, names, probabilities and receipts. See the verification receipt above.

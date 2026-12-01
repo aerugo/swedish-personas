@@ -111,7 +111,7 @@
     "complete_record_sha256": "0cb2943b21a341b40ee4e67744dded12738a04c277f41a503725bce36effb383",
     "scope": "Complete record equality, including names, probabilities, values, draws and receipts"
   },
-  "scope": "Published archive verified before pruning; local pipeline and complete-record parity checks passed. Fresh checkout results follow in this receipt.",
+  "scope": "Published archive verified before pruning. Current-only source checked in a clean checkout, with exact family-birthplace record parity against the pre-cleanup baseline.",
   "current_pipeline": {
     "local_regression_tests_passed": 313,
     "retirement_tests_passed": 2,
@@ -129,6 +129,31 @@
       "scope": "Fresh-install runtime check; no historical large-run fixtures required."
     },
     "provider_calls": 0,
-    "archive_restore_command": "uv run --locked python scripts/evidence_archive.py current-only-baseline-v1 --restore /path/to/old-repository"
-  }
+    "archive_restore_command": "uv run --locked python scripts/evidence_archive.py current-only-baseline-v1 --restore /path/to/old-repository",
+    "fresh_checkout": {
+      "source_commit": "48d50a9167009d69dbcc508c0348ab727570ca0f",
+      "uv_sync_locked": "passed",
+      "anonymous_runtime_download": "passed",
+      "runtime_inputs_verified": 124,
+      "runtime_inputs_installed": 38,
+      "regression_tests_passed": 315,
+      "end_to_end": {
+        "status": "passed",
+        "sampled_people": 12,
+        "repeatable_prefix": 4,
+        "full_writer_cli_sampled_people": 4,
+        "materialized_population": 32,
+        "name_model": "family-birthplaces",
+        "recipe": "rich-swedish-development-0.30",
+        "name_and_family_provenance": true,
+        "provider_calls": 0,
+        "regional_migration_inputs": true,
+        "scope": "Fresh-install runtime check; no historical large-run fixtures required."
+      },
+      "source_tree": "ca07159caa80e08e28b3ac266c4327fcf5f52059",
+      "published_tree_matches_tested_checkout": true
+    }
+  },
+  "tracked_files_before": 514,
+  "tracked_files_after": 439
 }
