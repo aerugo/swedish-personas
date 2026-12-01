@@ -23,8 +23,7 @@ from report_delivery import (verify_population_acceptance, statistical_assignmen
                              trace_for, report_profile, verify_life_reference_repairs, enrich_revision_evidence)
 from biography_polish import load_reviewed_profiles, accepted_trace
 from report_assets import (read_public_asset, resolve_public_asset, DOCUMENTS, SOURCE_FILES,
-                           HISTORICAL_SOURCE_ALIASES, HISTORICAL_REPORTS, NESTED_RELEASE_EVIDENCE, EVIDENCE_FILES,
-                           archive_links)
+                           NESTED_RELEASE_EVIDENCE, EVIDENCE_FILES)
 from summarize_inference_usage import summarize as summarize_inference_usage
 from life_reference_repair import CONTRACT_DIRECTORY
 from rich_pipeline import digest
@@ -114,20 +113,17 @@ def public_asset_inventory(root):
     """
     root = Path(root)
     frontend = root / "report_v4"
-    candidates = {"hub_v3/README.md"} | set(HISTORICAL_SOURCE_ALIASES) | set(NESTED_RELEASE_EVIDENCE) | set(archive_links(root))
+    candidates = set(NESTED_RELEASE_EVIDENCE)
     candidates.update(EVIDENCE_FILES)
     candidates.update("docs/" + name for name in DOCUMENTS)
     candidates.update("src/" + name for name in SOURCE_FILES | {"rich_migration_integration.py", "rich_practices.py", "rich_relationships.py"})
     candidates.update(str(p.relative_to(frontend)) for p in frontend.rglob("*") if p.is_file())
-    for folder in HISTORICAL_REPORTS:
-        candidates.update(str(p.relative_to(root)) for p in (root / "reports" / folder).rglob("*") if p.is_file())
     candidates.update(str(p.relative_to(root)) for p in (root / REPORT).glob("*") if p.is_file())
     assets = {}
     for name in sorted(candidates - AUDIT_EXCLUSIONS):
         path = resolve_public_asset("/" + name, frontend, root)
         if path is not None:
             assets["/" + name] = str(path.relative_to(root))
-    assets["/reports/pipeline-anatomy-2026-11-30/exact-requests"] = None
     return assets
 
 

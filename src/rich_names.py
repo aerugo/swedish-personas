@@ -1,4 +1,4 @@
-"""Reuse v3's Swedish naming evidence without turning names into identities.
+"""Reuse published Swedish naming evidence without turning names into identities.
 
 The output is a fictional identifier sampled from historical name data plus
 explicit modeling. Municipal newborn patterns are not all-age municipal stocks.
@@ -67,7 +67,7 @@ class RichNameSampler:
     def __init__(self, root=ROOT, surname_mode="measured_only", local_names=True, age_sd=13.0):
         self.root = Path(root).resolve()
         if self.root != ROOT.resolve():
-            raise ValueError("v3 naming modules read this repository's data; root must be the module repository")
+            raise ValueError("Naming modules read this repository's data; root must be the module repository")
         if surname_mode not in {"measured_only", "v3_lookalike", "national"}:
             raise ValueError("surname_mode must be measured_only, v3_lookalike or national")
         if not math.isfinite(age_sd) or age_sd <= 0:
@@ -122,7 +122,7 @@ class RichNameSampler:
                 self._surname_tables[region] = _NameTable({name: count * self._surname_factors.get(name, {}).get(region, residual)
                                                           for name, count in self.surname_counts.items()})
         self.sources = self._sources()
-        paths = ["src/name_kommun.py", "src/surname_tilt.py", "src/structure.py",
+        paths = ["src/name_kommun.py", "src/surname_tilt.py",
                  "data/scb_municipality_2025.csv", "data/scb_county_age_sex_marital_2025.csv",
                  "data/scb/newborn_names_kommun_2020_2022.csv", "data/scb/surname_landsdel_2021.csv",
                  "data/scb/given_names_2020.csv", "data/scb/surnames_2020.csv",

@@ -20,8 +20,6 @@ NEW_READER_ROUTES = (
     'docs/REVIEWING_V4.md',
     'config/release-v4.json',
     'config/population-api-evidence.schema.json',
-    'experiments/archive/migration.json',
-    'reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json',
     'research/rich_personas/methods/writer_styleguide_sv_v1.txt',
     'scripts/render_pipeline_report.py',
     'src/rich_birth_chronology.py',
@@ -105,20 +103,6 @@ class PopulationAssetTests(unittest.TestCase):
         (self.root / "research").symlink_to(self.root / "private-research", target_is_directory=True)
         self.assertIsNone(resolve_public_asset("/research/rich_personas/methods/writer_styleguide_sv_v1.txt", self.frontend, self.root))
 
-    def test_historical_transport_envelope_exposes_public_fields_only(self):
-        relative = "artifacts/rich/gemma_current30_fresh20_verified/stages/person/prose.attempt1.json"
-        path = self.root / relative
-        path.parent.mkdir(parents=True)
-        path.write_text(json.dumps({"receipt": {"text": "Final answer", "authorization": "secret",
-            "request": {"messages": [], "private_transport_secret": "hidden"},
-            "response": {"reasoning_content": "private reasoning"}}}))
-        report = self.root / "reports/pipeline-anatomy-2026-11-30/report-data.json"
-        report.parent.mkdir(parents=True)
-        report.write_text(json.dumps({"documents": {"source": {"source": relative}}}))
-        content, _ = read_public_asset("/" + relative, self.frontend, self.root)
-        self.assertIn(b"Final answer", content)
-        for secret in (b"secret", b"hidden", b"private reasoning"):
-            self.assertNotIn(secret, content)
 
     def test_uncited_historical_replay_and_unrendered_template_stay_local(self):
         excluded = ["reports/pipeline-anatomy-2026-11-30/report-template.html"]
@@ -136,80 +120,18 @@ class PopulationAssetTests(unittest.TestCase):
                     self.assertIsNone(read_public_asset(route, self.frontend, self.root))
                 self.assertEqual(path.read_text(), "Retained local reconstruction input")
 
-    def test_only_cited_non_tokenizer_replay_files_are_public(self):
-        directory = self.root / "reports/pipeline-anatomy-2026-11-30"
-        directory.mkdir(parents=True)
-        source = "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_pipeline.py"
-        data = "frozen-replay/research/statistics.json"
-        tokenizer = "frozen-replay/research/tokenizer/gemma4/tokenizer.json"
-        (directory / "report-data.json").write_text(json.dumps({
-            "documents": {"code/pipeline": {"source": source}},
-            "source_files": [{"href": data}], "extra_input_files": [{"href": tokenizer}]}))
-        for relative in (source, str(directory.relative_to(self.root)) + "/" + data,
-                         str(directory.relative_to(self.root)) + "/" + tokenizer):
-            path = self.root / relative
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text("Historical fixture")
-        for relative in (source, str(directory.relative_to(self.root)) + "/" + data):
-            self.assertEqual(read_public_asset("/" + relative, self.frontend, self.root)[0], b"Historical fixture")
-        self.assertIsNone(resolve_public_asset("/reports/pipeline-anatomy-2026-11-30/" + tokenizer, self.frontend, self.root))
-        (self.root / source).unlink()
-        (self.root / source).symlink_to(self.root / "private.txt")
-        self.assertIsNone(resolve_public_asset("/" + source, self.frontend, self.root))
 
-    def test_historical_rendered_reports_and_exact_requests_remain_public(self):
-        routes = ("reports/pipeline-anatomy-2026-11-30/report.html",
-            "reports/pipeline-anatomy-2026-11-30/report-data.json",
-            "reports/pipeline-anatomy-2026-11-30/frozen-input-verification.json",
-            "reports/pipeline-anatomy-2026-11-30/exact-requests/life/request.json",
-            "reports/pipeline-anatomy-2026-11-30/exact-requests/life/raw-response.txt",
-            "reports/name-family-birthplaces-2026-12-01/report.html",
-            "reports/review-2026-11-30/report.html")
-        for name in routes:
+    def test_archived_release_routes_are_not_served_even_when_restored_locally(self):
+        for name in ("hub_v3/README.md", "experiments/archive/migration.json",
+                     "reports/pipeline-anatomy-2026-11-30/report.html",
+                     "reports/name-family-birthplaces-2026-12-01/report.html",
+                     "reports/pipeline-anatomy-2026-11-30/exact-requests/life/request.json"):
             with self.subTest(name=name):
                 path = self.root / name
                 path.parent.mkdir(parents=True, exist_ok=True)
-                content = ("Public historical fixture: " + name).encode()
-                path.write_bytes(content)
-                if name.endswith("pipeline-anatomy-2026-11-30/report.html"):
-                    self.assertEqual(resolve_public_asset("/" + name, self.frontend, self.root), path)
-                elif name.endswith("pipeline-anatomy-2026-11-30/report-data.json"):
-                    path.write_text('{"documents": {}}')
-                    self.assertEqual(json.loads(read_public_asset("/" + name, self.frontend, self.root)[0]), {"documents": {}})
-                else:
-                    self.assertEqual(read_public_asset("/" + name, self.frontend, self.root)[0], content)
-
-    def test_historical_tokenizer_rows_are_explicit_local_only_in_both_served_copies(self):
-        directory = self.root / "reports/pipeline-anatomy-2026-11-30"
-        directory.mkdir(parents=True)
-        public_item = {"path": "src/rich_pipeline.py", "href": "frozen-replay/src/rich_pipeline.py"}
-        private_items = [{"path": "tokenizer/" + name, "href": "frozen-replay/research/tokenizer/gemma4/" + name}
-                         for name in ("tokenizer.json", "tokenizer_config.json", "chat_template.jinja", "receipt.json", "calibration.json")]
-        data = {"documents": {"example": {"value": "Historical content"}}, "extra_input_files": [public_item] + private_items}
-        data_path = directory / "report-data.json"
-        data_path.write_text(json.dumps(data))
-        html_path = directory / "report.html"
-        html_path.write_text('<script id="report-data" type="application/json">' + json.dumps(data) + '</script>'
-            "<script>a=E('a',f.path);a.href=f.href;td.append(a);</script>")
-        original_data, original_html = data_path.read_bytes(), html_path.read_bytes()
-        served_data = json.loads(read_public_asset("/reports/pipeline-anatomy-2026-11-30/report-data.json", self.frontend, self.root)[0])
-        served_html = read_public_asset("/reports/pipeline-anatomy-2026-11-30/report.html", self.frontend, self.root)[0]
-        inline = json.loads(re.search(rb'<script id="report-data" type="application/json">(.*?)</script>', served_html)[1])
-        self.assertEqual(inline, served_data)
-        self.assertEqual(served_data["documents"], data["documents"])
-        self.assertEqual(served_data["extra_input_files"][0], public_item)
-        for original, projected in zip(private_items, served_data["extra_input_files"][1:]):
-            self.assertIsNone(projected["href"])
-            self.assertEqual(projected["availability"], "repository_only")
-            self.assertEqual(projected["repository_path"], "reports/pipeline-anatomy-2026-11-30/" + original["href"])
-            self.assertIn("repository only", projected["availability_label"])
-        self.assertIn(b"E(f.href?'a':'span'", served_html)
-        self.assertIn(b"if(f.href){a.href=f.href}else", served_html)
-        self.assertEqual(data_path.read_bytes(), original_data)
-        self.assertEqual(html_path.read_bytes(), original_html)
-        html_path.write_text("Changed template")
-        with self.assertRaisesRegex(ValueError, "projection no longer matches"):
-            read_public_asset("/reports/pipeline-anatomy-2026-11-30/report.html", self.frontend, self.root)
+                path.write_text("Archived historical content")
+                self.assertIsNone(resolve_public_asset("/" + name, self.frontend, self.root))
+                self.assertIsNone(read_public_asset("/" + name, self.frontend, self.root))
 
 
 if __name__ == "__main__":

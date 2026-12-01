@@ -13,7 +13,7 @@ response, and an accepted portrait are separate results.
 
 | Evidence | What it establishes |
 | --- | --- |
-| [Published v3 card](../hub_v3/README.md) | The previous release: 100,000 personas with eleven text fields and linked work profiles. |
+| [Published v3 card](https://github.com/aerugo/swedish-personas/blob/bd9dff83f6c4fbcd367f3a183c3314a2781dfb04/hub_v3/README.md) | The previous release: 100,000 personas with eleven text fields and linked work profiles. |
 | [Frozen pipeline anatomy](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/report.html") | A reconstruction of Eva Toukabri through recipe 0.30, with exact inputs, prompts, outputs, and export lineage. |
 | [Historical verification](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/verification.json") | 36 recorded reconstruction checks, with no inference calls. The scope is fidelity and lineage, not prose or population acceptance. |
 | [All 75 historical findings](HISTORICAL_FINDINGS_V4.md) | Every original finding, its unchanged evidence, the current mechanism, and its remaining acceptance question. No historical content finding is declared fixed merely because the implementation changed. |

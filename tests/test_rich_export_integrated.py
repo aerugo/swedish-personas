@@ -228,8 +228,7 @@ class IntegratedExportTests(unittest.TestCase):
         self.assertEqual(hub["work_tasks"], profile["established_work"]["work"]["tasks"])
         self.assertTrue((self.root / "personas_rich_run/prelife_work_inputs/catalogue.parquet").is_file())
         self.assertEqual(ex.load_run(self.root / "personas_rich_run")["profiles"], [profile])
-        with self.assertRaisesRegex(ValueError, "immutable work before life"):
-            ex.generate_work(self.run, self.client)
+        self.assertFalse(hasattr(ex, "generate_work"))
         self.assertEqual(len(self.client.calls), 4)
 
     def test_work_schema_retry_preserves_raw_response_and_replays_compact_draft(self):
@@ -324,7 +323,7 @@ class IntegratedExportTests(unittest.TestCase):
 
     def test_downstream_override_and_frozen_asset_tampering_are_rejected(self):
         self.make_run()
-        with self.assertRaisesRegex(ValueError, "downstream work ledger"):
+        with self.assertRaises(TypeError):
             ex.export_run(self.run, self.root / "out.parquet", allow_development=True,
                           work_path=self.root / "unrelated.jsonl")
         path = self.run / "prelife_work_inputs/taxonomy.json"

@@ -1,5 +1,9 @@
 # PR cleanup and evidence preservation
 
+This records the first cleanup at `bd9dff8`. The later
+[current-only retirement](EVIDENCE.md#retired-release-implementations) removes
+additional legacy release files; the counts below describe that earlier checkpoint.
+
 The source comparison is against upstream v3 `52f3388`, using fork baseline
 `0dfe5a2` before cleanup. The measured starting diff was **1,566 files**
 (833,646 additions and 282 deletions), slightly newer than the earlier

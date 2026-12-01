@@ -33,7 +33,7 @@ jobs:
       - name: Bootstrap, names and statistical unit checks
         run: >-
           uv run --locked python -m unittest
-          test_setup_data test_grounded_population test_rich_components
+          test_setup_data test_current_version test_shared_contracts test_grounded_population test_rich_components
           test_rich_name_dependencies test_rich_name_birthplaces
           test_rich_health_crime test_population_store test_population_projection
       - name: Real sampling, frozen CLI and queryable population

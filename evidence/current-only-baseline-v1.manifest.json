@@ -1,0 +1,3104 @@
+{
+  "schema_version": 1,
+  "id": "current-only-baseline-v1",
+  "baseline_commit": "bd9dff83f6c4fbcd367f3a183c3314a2781dfb04",
+  "description": "Complete tracked repository before retiring parallel release implementations. Original paths and bytes are unchanged. External run datasets remain separately preserved.",
+  "source_url": "https://github.com/aerugo/swedish-personas/tree/bd9dff83f6c4fbcd367f3a183c3314a2781dfb04",
+  "archived_at_utc": "2026-12-01T21:44:45.119503+00:00",
+  "licenses": [
+    "LICENSE-CODE",
+    "LICENSE-DATA"
+  ],
+  "source_metadata": "evidence/source-metadata.json inside this snapshot preserves original publisher metadata; repository licenses do not relicense third-party originals.",
+  "files": [
+    {
+      "path": ".github/workflows/fresh-setup.yml",
+      "bytes": 1192,
+      "sha256": "c6e72ed148f938a17d2ad5b9bc67710fdea963db4d926d7d2d25e0bced13c3ec",
+      "mode": 420
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 669,
+      "sha256": "0bf020e49556725f517efbea37d1fe8c35e25dd663416c9738af0bf4f25c4905",
+      "mode": 420
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 5061,
+      "sha256": "0870144e8d84757ace79716a7ef7d96cec2fc6d196f9cad99fc56c41785a7ba2",
+      "mode": 420
+    },
+    {
+      "path": ".python-version",
+      "bytes": 8,
+      "sha256": "03520ee77719f14d31fd23cdbe29ea0e6dc6e7f181f8d8f99ef053500c192223",
+      "mode": 420
+    },
+    {
+      "path": "LICENSE-CODE",
+      "bytes": 1069,
+      "sha256": "5a23e43ba5027538a75bfe2913db3a28aabe11f6d536c83c2ddbdae99d7e083a",
+      "mode": 420
+    },
+    {
+      "path": "LICENSE-DATA",
+      "bytes": 575,
+      "sha256": "20a77399ccaa47d8ac15ded5a7e00cfd3158e8b656a186a112dd42b3830f96b1",
+      "mode": 420
+    },
+    {
+      "path": "Open Population Report.command",
+      "bytes": 653,
+      "sha256": "2905b5b38da7f4025d190109cf9332551ed249d0ed3b23e383f2548ea1473cc2",
+      "mode": 493
+    },
+    {
+      "path": "README.md",
+      "bytes": 11009,
+      "sha256": "746e4f21c439b3e1a6edfcd55f874d6024bf841e8ea4862f5a2fef844627609a",
+      "mode": 420
+    },
+    {
+      "path": "config/local-data-files.json",
+      "bytes": 17872,
+      "sha256": "9ce6cc94fe94681ae01124ca457321f836b7bc2ae525be831eeb7f53280a6f21",
+      "mode": 420
+    },
+    {
+      "path": "config/population-api-evidence.schema.json",
+      "bytes": 3300,
+      "sha256": "5afb600898505e19d360e1b0110da4def505de76568f25b5f7a244361fa34de1",
+      "mode": 420
+    },
+    {
+      "path": "config/release-v4.json",
+      "bytes": 1165,
+      "sha256": "8f36d5382fd701159facc69101e07edb281572893b3d4f84c9479770875d5bb3",
+      "mode": 420
+    },
+    {
+      "path": "config/runtime-inputs.json",
+      "bytes": 27996,
+      "sha256": "df8beac50e0c2dd7446c029c0f34c7a0465712b07997f1f172fb4eee6c8e31eb",
+      "mode": 420
+    },
+    {
+      "path": "data/generation_report.json",
+      "bytes": 1225,
+      "sha256": "1fb962def0c9b1a002913b8adc75cf7aeba0f0277694d43453227676d88f6009",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/README.md",
+      "bytes": 6005,
+      "sha256": "1fe0feb3a5420b141cb6ec926cccb4e987ac75f10f7b99fd8414e28d5578c83f",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/education_metadata.json",
+      "bytes": 16035,
+      "sha256": "ce96d97d71786dcbfaa02ae71eeaea5b5f69c955313b5b29458e7d19dde2fa5a",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/education_national_2024_query.json",
+      "bytes": 894,
+      "sha256": "fbec5ad0d515573d4b8c3a096447b8b2f55c8a70e267060abe619ed110513a87",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/education_national_2024_raw.json",
+      "bytes": 68510,
+      "sha256": "3697431a5e53dd3b7e103df6ef4cc9bd6b0569e8588f072d0a279fed4003287e",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_0_metadata.json",
+      "bytes": 1608,
+      "sha256": "22d07963bf96c4a1774fab3b1498ec3bc311eb3203ec64107a52ced27dfc3a1c",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_0_query.json",
+      "bytes": 1053,
+      "sha256": "a18f1ae7f346300aac7d07bca7eb211cd75aa21925861083de8f1591272785af",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_0_raw.json",
+      "bytes": 22782,
+      "sha256": "e8eee56b5dd52037981248a4cb057e53b1bd72d07889b4a8fb46e48f73f6b162",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_1_metadata.json",
+      "bytes": 1203,
+      "sha256": "d859435ee8a1757eaf9ed3989c82d4f4558893bec4e10bb1da52916a62847ffc",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_1_query.json",
+      "bytes": 909,
+      "sha256": "05e9bfad868f2161b16b9c326a0aa8717ae9d8b4d2654af792c91aad9cb9e238",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_1_raw.json",
+      "bytes": 5086,
+      "sha256": "0c86d8275f3216b8afab59bcf8b31a7e6b40751fe64b01c65ef302b8736a8f04",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_2_metadata.json",
+      "bytes": 1357,
+      "sha256": "aaf66c183a100d8e2dec990931d82b06582573fd7bff3d8a298f653376b75a8e",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_2_query.json",
+      "bytes": 904,
+      "sha256": "8917e610fb89477463a32679526189b63de83c803e7f38d4f011dfc8aaf84cc9",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_2_raw.json",
+      "bytes": 2891,
+      "sha256": "f91b5d633848a384e2c8506e9624244b130f3111757da0a3a73edf84e212c24e",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_3_metadata.json",
+      "bytes": 1686,
+      "sha256": "5aaffca9f20338f248d919b59bca14841da135748d8331e628839c718def8d29",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_3_query.json",
+      "bytes": 934,
+      "sha256": "d79e7df44de218e0c0aada8feb260770046d879ad2165496250a1cd59440430c",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_3_raw.json",
+      "bytes": 7180,
+      "sha256": "3c5890d077eb9c00f964ae1f2b73847f2a27e9bd872cf292ff90ee3e63f319f3",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/fhm_mental_metadata.json",
+      "bytes": 1686,
+      "sha256": "5aaffca9f20338f248d919b59bca14841da135748d8331e628839c718def8d29",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_sources/manifest.json",
+      "bytes": 20977,
+      "sha256": "10d5c09561c947c6437fa3e3f2c5effc6197cf4431334452cf7f532c9e84adf0",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/economy_2025.json",
+      "bytes": 2763,
+      "sha256": "fa06dffc270a04a53ca179c13ac0175ee858340333e5cfc07d98242f8e7c82a6",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/economy_metadata.json",
+      "bytes": 4841,
+      "sha256": "05028bc9ec5c65e1ebe23dd83e10dc07dc2bc37c9cb88c3de508bc3be8c05e5d",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/economy_query.json",
+      "bytes": 968,
+      "sha256": "050c7e64dd2dad29ad581f857e98cda42a5249768a2f4b811f4ff1e3c194cfca",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/leisure_2025.json",
+      "bytes": 4857,
+      "sha256": "5794d4b8f648aa441666bf97695099008a1c70311aebc369a758e7ec2ebebf9e",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/leisure_metadata.json",
+      "bytes": 6613,
+      "sha256": "a63fe08b0772dc11baa59a765df04594abbd99ccb3e92fa22475d119cc122fe0",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/leisure_query.json",
+      "bytes": 1004,
+      "sha256": "675dc2270847c3ce72b15fd9678f9aadf4dc7ed069671e891e6daa5a8d1da14e",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/manifest.json",
+      "bytes": 2965,
+      "sha256": "3a84fb42d9c86f4fba18e7d3025b633ed18facc6db591862568b45e538671377",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/wellbeing_2025.json",
+      "bytes": 4510,
+      "sha256": "2ec0ba4f998bec03282d8f756d393838d38180955e018d6c7e7eb23ff85a41f0",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/wellbeing_metadata.json",
+      "bytes": 3814,
+      "sha256": "f7ec3912d31000a9cde42f676cdbbadd30b60d76a79a0e4e3e8c567670dcecb7",
+      "mode": 420
+    },
+    {
+      "path": "data/grounded_ulf/wellbeing_query.json",
+      "bytes": 999,
+      "sha256": "b73e05e5f2180d60c2a443ba388e8c3340b49ed7805b84f9017df150c117bff1",
+      "mode": 420
+    },
+    {
+      "path": "data/health_folkhalsomyndigheten.csv",
+      "bytes": 4681,
+      "sha256": "5ed983d807d765282d6bc6e74ffef7f501ec2add61c910c07eb93c83f77277e1",
+      "mode": 420
+    },
+    {
+      "path": "data/health_socialstyrelsen.csv",
+      "bytes": 76371,
+      "sha256": "5a814aad23d435523e0607f90832de6f275539ad8e654fdfdc79dc439fa16628",
+      "mode": 420
+    },
+    {
+      "path": "data/health_source.json",
+      "bytes": 798,
+      "sha256": "34158b317430b4c2b340e1cd8d74224dd20c9e136a0b1628ee592c4f1ec82822",
+      "mode": 420
+    },
+    {
+      "path": "data/heritage/name_heritage.csv",
+      "bytes": 167703,
+      "sha256": "1504e6c643b28ca122db1c0cd50e95f348ee933be60d11bd47c666b33edb5512",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/background_by_county_age_sex_2025.csv",
+      "bytes": 1566248,
+      "sha256": "ec5ed7f7f6247f7bb03ac32d06e98d8f879e00b12c959f894e127d059d46928e",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/birth_country_by_age_2025.csv",
+      "bytes": 341134,
+      "sha256": "74c82abf74d16e2577341532cb1e440ed30e7e36f3e18a6824f0f66c8a814f52",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/birth_country_by_county_2025.csv",
+      "bytes": 319435,
+      "sha256": "a4c7b2509deb9325df53740037e6a2b1ac92e4bec956608c77555a02702ff95a",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/education_by_county_age_sex_2025.csv",
+      "bytes": 2351165,
+      "sha256": "b7cb88168c8a607d827824330b6b4ad290677d2192ee2ead71b8037855b1abf1",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/given_names_2020.csv",
+      "bytes": 830789,
+      "sha256": "0aa35d477eaca8ef17d0a434152b6d85bc3557bf3cf5caab256d7d03aa812698",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/given_names_mean_age_2020.csv",
+      "bytes": 874148,
+      "sha256": "7614293f564dc26846721469dd27a890bd96a5cdb5506a2b7e21350ff0468dd5",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/given_names_top100_by_birth_year.csv",
+      "bytes": 436709,
+      "sha256": "fa39bf7dd508dd9be83201206c253259988b151c4a899c32d4d83187d553fe54",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/newborn_names_1998_2022.csv",
+      "bytes": 3059141,
+      "sha256": "85fe9fc98060f31a16d889a96f8468f7b79582f816442331155ae56f33e8fde0",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/newborn_names_kommun_2020_2022.csv",
+      "bytes": 1527897,
+      "sha256": "284a94efa3afd1736c0d11a2f93126ab34f1196ef0e4697d0a50435784c711cd",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/occupation3_by_county_age_sex_2024.csv",
+      "bytes": 5760032,
+      "sha256": "58684e58f80350e1c7c3d49bb2f9343ed9c5cd114c98839c36025733c5f69de7",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/occupation4_by_birth_region_2024.csv",
+      "bytes": 506228,
+      "sha256": "74b5abfcc4c81dc0de82254149ae95795d6eb4a749b9006292b2b1c893cbe8a8",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/occupation4_by_education_age_sex_2024.csv",
+      "bytes": 5781013,
+      "sha256": "fcc6fafaf3e7b7b4efb45e004b8f6e42d15ad613b898b83450117bdd979373cb",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/occupation4_by_industry_2024.csv",
+      "bytes": 8489390,
+      "sha256": "a5749fe16fbd5d222da6d23bd35d6c556156250b4c8c6f74630a66f031535aa2",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/source.json",
+      "bytes": 2350,
+      "sha256": "a8d3aba3060b2e9f662eb203dbe76da7c3439c90dfd7429349008f8f412081b1",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/surname_landsdel_2021.csv",
+      "bytes": 872,
+      "sha256": "41a60d1d66aa83ae50e57a3f7aa4fc08ed9741ba980153107c5bf48b0a6aeaee",
+      "mode": 420
+    },
+    {
+      "path": "data/scb/surnames_2020.csv",
+      "bytes": 2991806,
+      "sha256": "28377a9f7b03e08cce8faf896b31a3e79bf7f0c912e848dd47ae813e152412b1",
+      "mode": 420
+    },
+    {
+      "path": "data/scb_county_age_sex_marital_2025.csv",
+      "bytes": 537345,
+      "sha256": "b79588d6ab6a7e9366f7a99bb328db81922a2ab4705c4ccab6645cc16e643f2d",
+      "mode": 420
+    },
+    {
+      "path": "data/scb_municipality_2025.csv",
+      "bytes": 6953,
+      "sha256": "22019eb7bd419e550face85e00de8e9fd84d88d81341d267b772359e83e05b1a",
+      "mode": 420
+    },
+    {
+      "path": "data/scb_names_kommun/be0001namntab50-2020.xlsx",
+      "bytes": 1470428,
+      "sha256": "fadff377b4b77914d034188052361f7d677eed13411aa30124731ed6038f8fc5",
+      "mode": 420
+    },
+    {
+      "path": "data/scb_names_kommun/be0001namntab50-2021.xlsx",
+      "bytes": 1503764,
+      "sha256": "8e5e490de76cc6ee7e7be089a0177d6a23dd33d5b79f52e17c8477915cd7ab74",
+      "mode": 420
+    },
+    {
+      "path": "data/scb_names_kommun/be0001namntab50-2022.xlsx",
+      "bytes": 1452896,
+      "sha256": "1b939c98d86f3c8fa8f4a9ddec7abca99e1245de3b6e5d1b35efd77ec65300ce",
+      "mode": 420
+    },
+    {
+      "path": "data/source.json",
+      "bytes": 454,
+      "sha256": "c615f1de82a07caed2c326550466217f9f0e889d3e29181856a2a4e7210959fd",
+      "mode": 420
+    },
+    {
+      "path": "data/taxonomy/source.json",
+      "bytes": 115,
+      "sha256": "bb6851fdf16eec24d57b8847e0a703ad15d2a705b40427098f397e090195e364",
+      "mode": 420
+    },
+    {
+      "path": "data/taxonomy/ssyk4.json",
+      "bytes": 745312,
+      "sha256": "60366d191e524f4115e4bf7134bbec1024b4cb5c8176bdc42aefd7e6399db42a",
+      "mode": 420
+    },
+    {
+      "path": "data/taxonomy/task_catalogue_v3.source.json",
+      "bytes": 673,
+      "sha256": "808682a36f6e817c313936d239bea74ad8d09c954e6600ad6a6c98a223ce6a66",
+      "mode": 420
+    },
+    {
+      "path": "docs/.nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "mode": 420
+    },
+    {
+      "path": "docs/CODE_STRUCTURE.md",
+      "bytes": 13855,
+      "sha256": "d732331e52dbd96f9132a81baa9dd0c42fdb596b73a9fb3040ffe17d583d72de",
+      "mode": 420
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "bytes": 6924,
+      "sha256": "b7290e9fec122bb0a161d655a1a230b78b7f2b52d3b780eebba0ba15ea5eeb42",
+      "mode": 420
+    },
+    {
+      "path": "docs/FIELD_CLEANUP_V4.md",
+      "bytes": 6210,
+      "sha256": "abd62ef7093541597db10da03b5aa9bfb27f4460c02131e1044b0bfd7c5c66ae",
+      "mode": 420
+    },
+    {
+      "path": "docs/GIT_AND_DATA.md",
+      "bytes": 3141,
+      "sha256": "edca8dcd7064f5ad8e60db6ab95d0ce278ca87ac9aa84367875e2047b01c069a",
+      "mode": 420
+    },
+    {
+      "path": "docs/GROUNDED_PIPELINE.md",
+      "bytes": 31541,
+      "sha256": "55c4f0841baee6fc24b7371d3777ec3d1f15b328396402f122dcf3471ba94471",
+      "mode": 420
+    },
+    {
+      "path": "docs/HISTORICAL_FINDINGS_V4.md",
+      "bytes": 30276,
+      "sha256": "34d57a9137c768d77c6fe6020e742f841c169755bf6215465321fa97a4634e66",
+      "mode": 420
+    },
+    {
+      "path": "docs/NAME_EVIDENCE_HIERARCHY.md",
+      "bytes": 11132,
+      "sha256": "f504d45f73482d3306450a83142681c916ebd14de7427ef587ca848417ab6208",
+      "mode": 420
+    },
+    {
+      "path": "docs/NAME_FAMILY_BIRTHPLACES.md",
+      "bytes": 8358,
+      "sha256": "ce1805cf9df31020a400e1ed94895de9a135507869e4a19d908d0f05a716be36",
+      "mode": 420
+    },
+    {
+      "path": "docs/NAMING_DEPENDENCIES.md",
+      "bytes": 7951,
+      "sha256": "831781c63f2847446ebb56032c30205e05fd1d657a31e99820abc1dfc2e66487",
+      "mode": 420
+    },
+    {
+      "path": "docs/PIPELINE_REPORT_V4.md",
+      "bytes": 48047,
+      "sha256": "284b2d6e5845f1b42d51e12eaaabae89180135a396b339cbf2df44127451a650",
+      "mode": 420
+    },
+    {
+      "path": "docs/POPULATION_ACCEPTANCE_V4.md",
+      "bytes": 15083,
+      "sha256": "3fc027533f0f37113811f018fa883f8baa5da26e705a79ea6515b30e84630cd5",
+      "mode": 420
+    },
+    {
+      "path": "docs/PR_CLEANUP.md",
+      "bytes": 5840,
+      "sha256": "cced3e6231ee3fc9476def6a3bf0c74221e298c6961cec575393eecce09196f0",
+      "mode": 420
+    },
+    {
+      "path": "docs/RELEASE_FINALIZATION.md",
+      "bytes": 20027,
+      "sha256": "204d98cf04c41c625d6eefcb884ce672624ad7b09a4e18e0dabd82a86177780e",
+      "mode": 420
+    },
+    {
+      "path": "docs/RELEASE_NOTES_V4.md",
+      "bytes": 37142,
+      "sha256": "f3559bb0da883e59af78846860b2e34910cf60bdff379f2a24c05e502aae7a4a",
+      "mode": 420
+    },
+    {
+      "path": "docs/REPORT_UX.md",
+      "bytes": 14006,
+      "sha256": "fc54292af75f9e33e93cf4509a5c560e8507eeed73f92139e7a10b261a521be9",
+      "mode": 420
+    },
+    {
+      "path": "docs/REVIEWING_V4.md",
+      "bytes": 5658,
+      "sha256": "5181909eb2dbf08677b260d48a1b20ac44344f066528d6ec3eea69707cce8708",
+      "mode": 420
+    },
+    {
+      "path": "docs/RICH_EXPORT.md",
+      "bytes": 33378,
+      "sha256": "2ad7a01a64d7a205c4bd7f30002e22eacd3bed1cd5d67c8632a53b6285172f03",
+      "mode": 420
+    },
+    {
+      "path": "docs/RUNNING_ON_SLURM.md",
+      "bytes": 7675,
+      "sha256": "56ce32f70740c90b083961ca01a36686ca0128195c9a7657eaceb31cd0c07cdb",
+      "mode": 420
+    },
+    {
+      "path": "docs/SETUP.md",
+      "bytes": 7011,
+      "sha256": "f817c961fb6e2f9881aa8e2b0fff4b5c256808d8666e935877da8612bbf04b77",
+      "mode": 420
+    },
+    {
+      "path": "docs/browse.json",
+      "bytes": 5127107,
+      "sha256": "92e90d7ceb507dc86ada944200cf84186792f1c64d32b71b619b7cadd74915df",
+      "mode": 420
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 62818,
+      "sha256": "6b108cc136c244ad782d4471ac290346d0b0dccebfa182c22c60ae7fe2841f10",
+      "mode": 420
+    },
+    {
+      "path": "docs/og.png",
+      "bytes": 375901,
+      "sha256": "27702e4529c1e1f1ab4f897117ff8c25bb6b3fc68264c725fc219c24461b2300",
+      "mode": 420
+    },
+    {
+      "path": "docs/people.json",
+      "bytes": 3494598,
+      "sha256": "43b53b0e44e6dc0d700533119cae84c9321ab3e717e374784ce52ba8df97d503",
+      "mode": 420
+    },
+    {
+      "path": "docs/stats.json",
+      "bytes": 3121,
+      "sha256": "a049e9bbf73af0f96dea869ff1365e951f67ffd03dc64f8d3bd6887d2f3a7891",
+      "mode": 420
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 59165,
+      "sha256": "01f6d6c8c3f00bdbcb9a59dbc34ce2f25bc03bb7e6d240dd82aaeb0844cab0b9",
+      "mode": 420
+    },
+    {
+      "path": "evidence/archive-verification.json",
+      "bytes": 2081,
+      "sha256": "4dab5f36ed271f70fa91a74dc58678151fc2b6194e272f4131be4082099fed24",
+      "mode": 420
+    },
+    {
+      "path": "evidence/archives.json",
+      "bytes": 1693,
+      "sha256": "97918cd8c0f06a4e2bebe6b4830e8e87fb6e9c9c4489d608b8e84b42363e03b9",
+      "mode": 420
+    },
+    {
+      "path": "evidence/cleanup-verification.json",
+      "bytes": 3057,
+      "sha256": "9fca44001e38beae7b803d32d473bf58c9c957919952c7c30bfce1b7a950cecf",
+      "mode": 420
+    },
+    {
+      "path": "evidence/development-history-v1.manifest.json",
+      "bytes": 682310,
+      "sha256": "1e86ba1d17ae0af626554639b5ef9c85a98f2f15428dc1dedca0d6be4af89bed",
+      "mode": 420
+    },
+    {
+      "path": "evidence/index.html",
+      "bytes": 4767,
+      "sha256": "aaa705396fb5b4acf79d6f1cfad219128aa889b19c2d2a811b7774bb0cf2d660",
+      "mode": 420
+    },
+    {
+      "path": "evidence/name-model-evidence-v1.manifest.json",
+      "bytes": 56127,
+      "sha256": "d033d725083884d46502002336c587bc4f2a698745cc3815788b5a4213d59bd7",
+      "mode": 420
+    },
+    {
+      "path": "evidence/properties.json",
+      "bytes": 819815,
+      "sha256": "9f11eb701a5bd445700d004e250045145be5fbdef3057cd0f1760ef18d86f7c9",
+      "mode": 420
+    },
+    {
+      "path": "evidence/source-metadata.json",
+      "bytes": 1326918,
+      "sha256": "5f9b12aa8a86ef694b8eadee063bc243548ae5149003e992c1e8903daab20535",
+      "mode": 420
+    },
+    {
+      "path": "evidence/statistical-evidence-v1.manifest.json",
+      "bytes": 540469,
+      "sha256": "3ce0e887ff25411e209be0140408c45079f605f62e91459bc49a9478465d6c96",
+      "mode": 420
+    },
+    {
+      "path": "hub/README.md",
+      "bytes": 9551,
+      "sha256": "6862bc228bb75aacbb7c717528521c7e4b8765f0e12eddaf8f62b309fc73f125",
+      "mode": 420
+    },
+    {
+      "path": "hub_v2/README.md",
+      "bytes": 17659,
+      "sha256": "e4a8e45d839096143bec7ec88b8079697a457576399528cededfbec4c51bd5de",
+      "mode": 420
+    },
+    {
+      "path": "hub_v2/reports/metrics_pilot2_gemma_1000.json",
+      "bytes": 4368,
+      "sha256": "4b7b4fca01a10312640a2b489d4fdf5f9ebe743c45fb462c4e8614f401cd4e60",
+      "mode": 420
+    },
+    {
+      "path": "hub_v2/reports/metrics_pilot_gemma_1000.json",
+      "bytes": 4018,
+      "sha256": "09afa7cf7da0480ecfa5e48a72c1567d95cbcaad6b1e50673173d4e201a6abb2",
+      "mode": 420
+    },
+    {
+      "path": "hub_v2/reports/metrics_v1.json",
+      "bytes": 4263,
+      "sha256": "e8cd433528ffbe5e1e4bc9b12b2ae88e752a9ffdd5938d04249849dce528b00a",
+      "mode": 420
+    },
+    {
+      "path": "hub_v2/reports/metrics_v2_structured.json",
+      "bytes": 4308,
+      "sha256": "3c2c122f6df7f92e5e235bcf123678d853b091dc283dc059c1b241cf605d68f3",
+      "mode": 420
+    },
+    {
+      "path": "hub_v3/LICENSE",
+      "bytes": 575,
+      "sha256": "20a77399ccaa47d8ac15ded5a7e00cfd3158e8b656a186a112dd42b3830f96b1",
+      "mode": 420
+    },
+    {
+      "path": "hub_v3/README.md",
+      "bytes": 11776,
+      "sha256": "8461911bfcf8e540f89edfcf6348140f45b67466715b78de5734e63cea33e77c",
+      "mode": 420
+    },
+    {
+      "path": "hub_v3/reports/metrics_v1.json",
+      "bytes": 4263,
+      "sha256": "e8cd433528ffbe5e1e4bc9b12b2ae88e752a9ffdd5938d04249849dce528b00a",
+      "mode": 420
+    },
+    {
+      "path": "hub_v3/reports/metrics_v2_structured.json",
+      "bytes": 4308,
+      "sha256": "3c2c122f6df7f92e5e235bcf123678d853b091dc283dc059c1b241cf605d68f3",
+      "mode": 420
+    },
+    {
+      "path": "hub_v3/reports/metrics_v3_gemma_100k.json",
+      "bytes": 4165,
+      "sha256": "dc11ec3f37130a281e191c8e0d58d47b9837d8136e05077ea34ab510de63fef7",
+      "mode": 420
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 390,
+      "sha256": "78b4adc54e34f245b370085412ec6b3683919c3d4755e9a0144310acaa5ce582",
+      "mode": 420
+    },
+    {
+      "path": "report_v4/app.js",
+      "bytes": 63528,
+      "sha256": "39bc166401a1858db2e0727617760dba825c9bca123df401428ce395e812ccbe",
+      "mode": 420
+    },
+    {
+      "path": "report_v4/index.html",
+      "bytes": 18720,
+      "sha256": "da723b04f64d5f7b8ce19966cf8b52d81fc6ac15fcc1f88a81af3c489473676d",
+      "mode": 420
+    },
+    {
+      "path": "report_v4/pipeline.html",
+      "bytes": 59462,
+      "sha256": "1049e125d6f87d0e05a92b08a3d69c7053a48bbf8eb327e6e4b26c7695049f99",
+      "mode": 420
+    },
+    {
+      "path": "report_v4/styles.css",
+      "bytes": 37653,
+      "sha256": "5d90b9b56c689966781bd491b1e4cab4171cacea2953cda42e6a0beb83ea212d",
+      "mode": 420
+    },
+    {
+      "path": "reports/metrics_pilot2_gemma_1000.json",
+      "bytes": 4368,
+      "sha256": "4b7b4fca01a10312640a2b489d4fdf5f9ebe743c45fb462c4e8614f401cd4e60",
+      "mode": 420
+    },
+    {
+      "path": "reports/metrics_pilot_gemma_1000.json",
+      "bytes": 4018,
+      "sha256": "09afa7cf7da0480ecfa5e48a72c1567d95cbcaad6b1e50673173d4e201a6abb2",
+      "mode": 420
+    },
+    {
+      "path": "reports/metrics_pilot_template_1000.json",
+      "bytes": 4218,
+      "sha256": "acb0f9021b7649a53ed0e32a53e46b980663cd6301c295a96e0589084ce6b18c",
+      "mode": 420
+    },
+    {
+      "path": "reports/metrics_v1.json",
+      "bytes": 4263,
+      "sha256": "e8cd433528ffbe5e1e4bc9b12b2ae88e752a9ffdd5938d04249849dce528b00a",
+      "mode": 420
+    },
+    {
+      "path": "reports/metrics_v2_structured.json",
+      "bytes": 4308,
+      "sha256": "3c2c122f6df7f92e5e235bcf123678d853b091dc283dc059c1b241cf605d68f3",
+      "mode": 420
+    },
+    {
+      "path": "reports/metrics_v3_gemma_100k.json",
+      "bytes": 4165,
+      "sha256": "48d26b54b06510ed2b34c99c7955add41267444fd1f27dc587bb3e3ee3828df0",
+      "mode": 420
+    },
+    {
+      "path": "reports/release-v4/acceptance-register.json",
+      "bytes": 895,
+      "sha256": "9825f4e6484354bf26e485ba10fdcbb7d58c7297ec2350187dadbb63e79b756b",
+      "mode": 420
+    },
+    {
+      "path": "reports/release-v4/current-revision.json",
+      "bytes": 18162,
+      "sha256": "13dc6bea8acad0e6308a9332a03c7061068fb83cb6b505886efae902e5e197cb",
+      "mode": 420
+    },
+    {
+      "path": "reports/release-v4/fresh-setup-acceptance.json",
+      "bytes": 3270,
+      "sha256": "bbc62b912c6a23dcec5496411628efee6ee8cf01efcdb021d2a72d4c7831c6d9",
+      "mode": 420
+    },
+    {
+      "path": "requirements-names.txt",
+      "bytes": 163,
+      "sha256": "7b7bbb1a2ee7da63adfa2073ad2a810bd7a85a5a829fbad1b43373db021eaea4",
+      "mode": 420
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 1153,
+      "sha256": "636ae863f6ee21e4beca9b3b3bcbdca1acf9329178062bf2de6899547e0c82f8",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/COVERAGE_STATUS.json",
+      "bytes": 41484,
+      "sha256": "5c854b5fc39a69c215b2f7955ac41d8087eb0c79cea9b17047f8d8b3fe00a325",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/downstream/lund_meroppet_2026-11-30/receipt.json",
+      "bytes": 277,
+      "sha256": "1c553cb1bdf7c95e29b052ea7f9f5310e403532971eafbe65baf386a784be580",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/SCOUTING_CANDIDATES_2026-11-29.json",
+      "bytes": 3500,
+      "sha256": "b0f8f1a12b81fc444cdc5b7049e370f06a7066229d1ac8630b4a984758d8cc17",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/components.json",
+      "bytes": 293325,
+      "sha256": "e4182853e2f834341a1abc954f313e91741741068f91fc01f75b9c7e37ee6277",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/dependency_evidence.json",
+      "bytes": 54818,
+      "sha256": "2e1e01a011c42369c679b400cab2f0209ff4ef95f039affe53d6d7f26398aabe",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/practice_library_pilot.json",
+      "bytes": 19240,
+      "sha256": "5e9e34740bd2c90bb65f500b2aad321c199603bea177ff596a8de252ed38a1f1",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/agria_pets_2026_receipt.json",
+      "bytes": 328,
+      "sha256": "eed2f8bd01fc22f73f404fa3db2014eb98e9acd7d92226c00be8ad50ba3fa147",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/kronofogden_residents_2025_receipt.json",
+      "bytes": 333,
+      "sha256": "a95b48c3ca5d793dc02389cb0f30c16919f8aa7d9ce93835c4ccdb3faeee566f",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_cash_margin_2025_receipt.json",
+      "bytes": 292,
+      "sha256": "2a253b423c0e636971d415d6c09da41cb5e89244a9abbb1b935e9b4223d53303",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_child_leisure_2023_receipt.json",
+      "bytes": 307,
+      "sha256": "a7db7bd99b851efb78543f49550c324ebb5a9a96827b8011a156f8879d52cf6d",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_economy_expanded_metadata.json",
+      "bytes": 7319,
+      "sha256": "a43268f9f3750271482af951e794cee29ab81b4eee4a3d9a6391ff70d4613299",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_economy_expanded_query.json",
+      "bytes": 2641,
+      "sha256": "6f7ac7fe176905f27864b75ee37189bc50a67088d5594c007f2d7c9de7ff86e7",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_economy_expanded_receipt.json",
+      "bytes": 294,
+      "sha256": "b7c1f9fb120ab4a2323e1799f95e02d19681ef60e37c8419754592d30dd3add4",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_housing_2024_receipt.json",
+      "bytes": 361,
+      "sha256": "c22eb728c2e50aa28b51be94ecb0eb88c77cbc12429dd207ed01c6ac8b292137",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_leisure_expanded_metadata.json",
+      "bytes": 9415,
+      "sha256": "70fb0e725ebfd7ca94c73a3ba9c962946e83f2a1e2a48427bc98aad2f7044b25",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_leisure_expanded_query.json",
+      "bytes": 2504,
+      "sha256": "bcd770b2f193a5404d6ca7e92ca994f3ed60cddc9fff16cc1041d5515e3d4bc3",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scb_leisure_expanded_receipt.json",
+      "bytes": 379,
+      "sha256": "89b31bf6c77bd491e652d0157395646ef86a96be36616b3a033489ed647a9742",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scouts_2025_receipt.json",
+      "bytes": 301,
+      "sha256": "6a7bc4894a9b207c77d36ebcc882c8173128a762842ab815729bbfe1bb3c3462",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/raw/scouts_strategy_2024_receipt.json",
+      "bytes": 272,
+      "sha256": "201ffc258674d674fa3c5548564fe447942038946ad9d747b2829743d70a92c9",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/sources.json",
+      "bytes": 18927,
+      "sha256": "920c9f8134c14ae321581a9b7bbf2357b0abc3f58d7e94f1146b92dabfdc9af6",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/everyday/validate_catalogue.py",
+      "bytes": 5950,
+      "sha256": "3a47a37900093da33e848f9a02249a649631017dcc17b62cd6b6996d3c59315e",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/family_followup/definitions_evidence.json",
+      "bytes": 4870,
+      "sha256": "f37128c1523363330290c41cda1c885d2f6d066f82ae75318cdcc831b8d1e75b",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_metadata.json",
+      "bytes": 1875,
+      "sha256": "ba84d7a093e23a6d37bf7587ba1d77b9fa1ddd4f3dc18fa2a603495e9c87a1b5",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_query.json",
+      "bytes": 1634,
+      "sha256": "833a62c0b094187b99787280b0b538d0ec549c8bc6717105763dc7e98e634294",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/LE0102T17_receipt.json",
+      "bytes": 592,
+      "sha256": "4942d5513033b71f7e2b2bf017a193d536f678c7fcd226aaf831e84ba414bc75",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/family_followup/raw/documents_receipt.json",
+      "bytes": 1639,
+      "sha256": "00763792090e7593e65bbd617a5419e1bdfe9ccc6ecd495eaec7a4c4cc944b38",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/child_health_candidate_2026-11-29.json",
+      "bytes": 9881,
+      "sha256": "d60e2ae77ede7a27ac11bab5fbe546860010db895ad6bd32eb40965e0714ed8f",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/child_health_evidence.json",
+      "bytes": 14027,
+      "sha256": "8f924e9ff219d2642ea92ddf8f247f8971296736de4ba22f7a4451b042a766a7",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/crime_history_sources/receipts.json",
+      "bytes": 8997,
+      "sha256": "29d9a17c439a359d93340cd8124afd4f38e195863ed8c397268ddc3f2257da25",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/crime_history_sources/skatteverket_tax_gap_2022_selected_pages.json",
+      "bytes": 4292,
+      "sha256": "58e2c8a0c03abda725ebea31f031bd215380eda8a2df07d698a805b3c2a01610",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/crime_history_sources/sou_2020_52_rut_older_people_selected_pages.json",
+      "bytes": 4977,
+      "sha256": "5e22852c881d4c9ce4be46da5b5080f94ec223522adc3b34e6c128d1f2a63383",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/extract_crime_history.py",
+      "bytes": 6292,
+      "sha256": "8b6b3b5e28ac5ee15d612cb3852a96407c799ea4037c6317f17b2c8ecada7652",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/findings.json",
+      "bytes": 600883,
+      "sha256": "c18bdb1bf02fdd37c81c16795bd4b3b44951dadc419937d8f880bc2dbc5f93a7",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/health_crime/validate_findings.py",
+      "bytes": 3090,
+      "sha256": "884a28ffd019d5eaea9941a3705222d3f24252d4a95b32122b82ebdc0c4534f4",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_metadata.json",
+      "bytes": 7345,
+      "sha256": "4260b79987f5413a83362624f057f00fa7c4ae67b4284baba6a43a2788f0864c",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_query.json",
+      "bytes": 1833,
+      "sha256": "4a46476a206821c37ed28d17c1d69aabdc901bf60a42cf60916e97eb653cb3ee",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/activation_evidence.json",
+      "bytes": 16255,
+      "sha256": "a6bc85432eec8c4bcc93d92dd5e988c89429610e2a23caf6200a128fae2b9fa5",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/fetch_tables.py",
+      "bytes": 2362,
+      "sha256": "b4ca32e08104995ca1a7dcedac46b75a35f07f8d9489eee1795b86e6194b8028",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/findings.json",
+      "bytes": 33794,
+      "sha256": "a39add07a46930d4b357dc5df0d0fa918d7751ac88b7a092dd9ba346813c5be9",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_country_crosswalk.py",
+      "bytes": 3184,
+      "sha256": "31cce0443181266b483e23d3b678e9e5577621f07d4570ead45336231c522b74",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/audit.json",
+      "bytes": 4630,
+      "sha256": "7f60f931c35b66f67acdcc6477150a6975714389c4b3e326dd91218f7ed884b0",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/country_crosswalk.json",
+      "bytes": 26495,
+      "sha256": "7cca5e7168d8ee691c34d266d24ad118299ca0ddc36def91e9f2f9c6149d01a4",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/data_receipt.json",
+      "bytes": 423,
+      "sha256": "5211bcd2c27d7ab71083b3c2dd4418897451502eb45cec57fe925b0ae3bba0bc",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/metadata.json",
+      "bytes": 2327,
+      "sha256": "4846feb1a6dfe71bc2756136781e7ba60684a28e0e9b9575975f9ca1e983754f",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/query.json",
+      "bytes": 890,
+      "sha256": "854f6b27118b754915c12256cc16138d4c63392a0880da949f9b5538d8de2368",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/un_m49_countries.json",
+      "bytes": 29206,
+      "sha256": "b31f7c2f58681eca29edf31cb50ec033d8670820a549dbb0aced53ee4bc50a16",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/migration_joint_2026-11-30/un_m49_receipt.json",
+      "bytes": 221,
+      "sha256": "368e0c0f6e4c04602c09172f9be5af09767bec9535d0acdd3702d457527f883b",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_metadata.json",
+      "bytes": 1032,
+      "sha256": "b54525a699855d53a9b7f25f6d5db3990507b26836d0f2a1160159df794a2c45",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_query.json",
+      "bytes": 508,
+      "sha256": "57332b7f83bfdafde110328d8d1d6c52e79a072fa57715dc949be74f87acaaa1",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/LE0102T37_receipt.json",
+      "bytes": 318,
+      "sha256": "782cab2dde8fb62b0467110065e5696d5e36d681cd77af151fba4248069a939f",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/download_receipts.json",
+      "bytes": 2058,
+      "sha256": "d7403ca93ed6f8d6b25e69060cec60f5b6cd08304d2ae6217f29ea314d524586",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/activation/scb_childlessness_2025.receipt.json",
+      "bytes": 436,
+      "sha256": "dee36fb14685cf15ee3a882b0b7a25ed0fc7e42f02ccabe4721f80cf84868c0e",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_children_metadata.json",
+      "bytes": 9096,
+      "sha256": "1e463886412b3e2dda398c1bc8420cab957a16e26c90f2901883346cf6dc7f2b",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_children_query.json",
+      "bytes": 1586,
+      "sha256": "14f5092397ea7c6a23f16898d4d51c4e43f092108960c3842b8aebbc49eda9e0",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_position_metadata.json",
+      "bytes": 3572,
+      "sha256": "6a3a51943d495f7fca3afa9a2aa8660e046766cf9ba921887bd4d485217a2935",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_household_position_query.json",
+      "bytes": 1583,
+      "sha256": "bc6978976b24d83fcf773b03b6e7a7f36f0b4a11e7a3cd4088573019ff40412a",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_integration_metadata.json",
+      "bytes": 2763,
+      "sha256": "85a8982c9d8859410494287d9ddb6f33eb0d6f584c6c24af4044bfeb97327195",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/raw/scb_integration_query.json",
+      "bytes": 901,
+      "sha256": "8eeb203c4959b96a8d1dd8cc96d1b46403a78086da30ceabed936592fb948fd5",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/identity/religious_attendance_2025.json",
+      "bytes": 3030,
+      "sha256": "0a1ca46b2f43a41db153beaafad7571643028afb00a1eb36b1bd66f991be260e",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/fixtures/nested_family_event_broad48.json",
+      "bytes": 15004,
+      "sha256": "9067a3e83dcdc0c56128e325839f8e123a2fc193f7abe408a2248bda30d3acdf",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/calibration.json",
+      "bytes": 11069,
+      "sha256": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja",
+      "bytes": 18683,
+      "sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/receipt.json",
+      "bytes": 923,
+      "sha256": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json",
+      "bytes": 3082,
+      "sha256": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/writer_styleguide_sv_v1.txt",
+      "bytes": 4848,
+      "sha256": "ac8e769ad1c722feaccce3d85155a5f6ea3127e5889bc73906dff6a09ce2b7b5",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/methods/writer_styleguide_sv_v3.txt",
+      "bytes": 5601,
+      "sha256": "2198d3942c828f42908a855bff4ffb4a2caf7e2af578fe325e6924ca66760514",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/association_policy.json",
+      "bytes": 1708,
+      "sha256": "c31075304c5c2d3eb7b2e941c8e729eee178f156c8b2e4693360d6a508aedfba",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_metadata.json",
+      "bytes": 8858,
+      "sha256": "25b6829c4b0d7bd8615604c6fd531219526d2bde59797f861a9be386524e0cac",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_query.json",
+      "bytes": 1420,
+      "sha256": "fc5640ca259ceaaa547532095d7e7d6d32f42a5e2d0a4a331cd3b606ad609e3a",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/background_receipt.json",
+      "bytes": 324,
+      "sha256": "fcaaedf888249748a49203de4cf8ac36a5b4f94fd9bf62a894e68c468069f459",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_metadata.json",
+      "bytes": 9071,
+      "sha256": "75467f53bc464ea87c46e645307d055321aa4b8a80441ae8a2aaa484242c703a",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_query.json",
+      "bytes": 1715,
+      "sha256": "8e6fe9e47df358fd6d7a65a714682330e9c27b01e765bfa5eedd719b1e8330c2",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/parent_origin_receipt.json",
+      "bytes": 326,
+      "sha256": "995c3204a04cdeae21514fe35abf0cc7359baa28a6b8f5ec7e6d4f8c03b58546",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/birth_country_plan_2026-12-01/statistical_summary.json",
+      "bytes": 6149,
+      "sha256": "bc21f7e709605cd0d086fe32831f368453532ee0b8c46d9428095f41c34d99f0",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/build.py",
+      "bytes": 9032,
+      "sha256": "291b8e940fadcf9b60342adcbf82f5ad142d924745d8fcc4af84f7982fd3b960",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/pair-panel.json",
+      "bytes": 24044,
+      "sha256": "8e3a349c970ad1d7ec74a8a6c5c8397b2b11f81dd90452d36e6dc6a11a7ca040",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/refined-pair-link-model.json",
+      "bytes": 435848,
+      "sha256": "533fbc6c48356deaa26a8770086ebb0f13391899628292b2c2213be0636ab5b0",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/sources/LICENSE.txt",
+      "bytes": 1060,
+      "sha256": "cd5a5fbc8bacca52b88158ca562ac5f7c2e9adb27371cead51aaf4e61a657928",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/sources/upstream.json",
+      "bytes": 251,
+      "sha256": "0a940e729e09654463ea9251a76a3a5b4a1369e713ee821a353ccb0c07ae5dcc",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/train_refined.py",
+      "bytes": 4362,
+      "sha256": "f40b7b016aaf0753b25c2da6f822dbfecc9b34ec692e89d3856288f7bdb32187",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/cluster_matching/training.json",
+      "bytes": 5123,
+      "sha256": "31053f4e2bbfc826b3dde88c8af9673404fc5816a1c4e7ac1acc480756813e2d",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/encoder.py",
+      "bytes": 2441,
+      "sha256": "d842730b1762403aa2c2a4b713dd5b2ec51e056b3a9df62b0f05a4a67126903f",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/independent_eval.py",
+      "bytes": 2186,
+      "sha256": "f62f088309d1351014fca62a5fce098762a885d29c128ccc22260bb4368a5558",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/model-receipt.json",
+      "bytes": 3512,
+      "sha256": "d5b9c2e46beb07ffbfc9a3ad6f1333054f80e0b79d621ab8059e0d73bdaa559b",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/policy.json",
+      "bytes": 737,
+      "sha256": "bdb3423d17aee05801e51e6330d04fe0338fa36f80a19ec7db2cbddc6d6b2523",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/pretrained-receipt.json",
+      "bytes": 367,
+      "sha256": "f9e6df49c08ad94ca1e44a0acc11e323851232b9c91dd85c7bf6a8c997aabcc7",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/requirements.lock",
+      "bytes": 570,
+      "sha256": "6c6bae3980c8e46c719919389612df7cb26d38b2d9a5555b52a1f46bbd8df27a",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/reviewed_evidence.json",
+      "bytes": 2508,
+      "sha256": "402e411fc69084160c610b8f8b7d6d1f88c952397a6cdf45cd2dfeb3c3c11dba",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/evidence_v2/train.py",
+      "bytes": 14675,
+      "sha256": "8ad87b3e7843effa1e36b0c4c150e6bcbed95435ca2a846ad44792e9d46e672d",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/naming/model.json",
+      "bytes": 8950,
+      "sha256": "7bd64a4a9e89fe35612927c60738faed06aa76ce27a260c140c1ce452b8218f2",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/audit_education_crosswalk.py",
+      "bytes": 4771,
+      "sha256": "3e1028b9791f456d383d490ad25cba9f9bbd885ad9496c24aa016bf5aadbcc06",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/audit_occupation_crosswalk.py",
+      "bytes": 5873,
+      "sha256": "66cc4767084cedb60b8f43466c49b4a083a58e621fba133c37fbc146f85b1108",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/build_history_measurement_mappings.py",
+      "bytes": 4850,
+      "sha256": "0ce1ac3fa3d39a67932f61cf82f538aab41c74f480a1c94e581a59e5733f6c40",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/build_piaac_model.py",
+      "bytes": 3619,
+      "sha256": "81f72fdbd4ec85e41c673cf60e7724c37b576c691a5d8bee29f43e4c9e370a88",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/crime_relationship_extraction_2026-11-29.json",
+      "bytes": 7734,
+      "sha256": "a2228c4f18b99fa11816491072defb90a047b471a602c5f888369ef45127a49d",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/education_crosswalk_audit_2026-11-29.json",
+      "bytes": 14677,
+      "sha256": "824ebdb06f8787e206d0c29193c55eed0a3975ab880bea171377f334e18c0da4",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/extract_crime_relationship_evidence.py",
+      "bytes": 11798,
+      "sha256": "faac511ee2b5cacc95a39a49a78eb0fa3180b627e1ee455ea756266920c21e37",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/fit_common_education.py",
+      "bytes": 6475,
+      "sha256": "899bfb4acbea6424acc89dd9f550c65fd8e8e242c1ad86cb4549aaa07644ae42",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/fit_occupation_personality.py",
+      "bytes": 11019,
+      "sha256": "c23048f4c740c83f91e0e55d32f39ee39901f8459234edc1b746d2d1199bc6b4",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/history_measurement_mappings_2026-11-29.json",
+      "bytes": 105313,
+      "sha256": "3bf3d3b550e40d6f9d7593dd050ee1a617cdace563e1f51096f30622a0b7b48f",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/piaac_big_five_moments.json",
+      "bytes": 10934,
+      "sha256": "fd0fe1b92475b88af06c2363d3d9d82db26171441f3ff7b65f21825130040afb",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/piaac_common_education_fit_2026-11-29.json",
+      "bytes": 388282,
+      "sha256": "62722dcd2b9adefbb1867e8ac1ec55af219fb07943f39b7a41442f7c214bec33",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/relationship_evidence.json",
+      "bytes": 15949,
+      "sha256": "1e035124bafc63e44f640d407f442b8f5945f4b0bac2c97a207aed519620cfd0",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/ssyk_piaac_crosswalk_audit_2026-11-29.json",
+      "bytes": 113291,
+      "sha256": "3ee1fa93b325d2d11f71aabd1b6c72b2b84fbac04ce49fca94a97f1875ad24c3",
+      "mode": 420
+    },
+    {
+      "path": "research/rich_personas/personality/swiss_bfas_aspect_model.json",
+      "bytes": 1895,
+      "sha256": "13e71bbccb5ea65119cfc5e58200ecd69c24aad709f7a4f4c34e603ba13c433e",
+      "mode": 420
+    },
+    {
+      "path": "scripts/audit_public_delivery.py",
+      "bytes": 16987,
+      "sha256": "d7f4a23093426bad613c53356c2996d2097e75dfc64a8017db60e3d4173887fe",
+      "mode": 420
+    },
+    {
+      "path": "scripts/build_runtime_inputs.py",
+      "bytes": 1577,
+      "sha256": "fc7dd65b56eb80afb4a1495603883735d89cdb6207ec992fb469c6bc1c8748e5",
+      "mode": 420
+    },
+    {
+      "path": "scripts/check_fresh_setup.py",
+      "bytes": 4657,
+      "sha256": "999003b5330b25159ee2dccd3ebc49a58cef9b2c18c6f378121f47406567b454",
+      "mode": 420
+    },
+    {
+      "path": "scripts/check_population_api.py",
+      "bytes": 32579,
+      "sha256": "f0fa0dfbe88df49b6bcc2363dd9aeb90e32ec3ff360b6e6037ca1338a575abbb",
+      "mode": 420
+    },
+    {
+      "path": "scripts/check_property_navigation.mjs",
+      "bytes": 10175,
+      "sha256": "fe6b95d0326715cda33b76392d58e378ac26eed81ec93433192a66a63a754cef",
+      "mode": 420
+    },
+    {
+      "path": "scripts/check_report_browser.mjs",
+      "bytes": 27074,
+      "sha256": "08c3a0f9baaadcc8f0ca34191246456a83f388a6e4325a2064c27fc5f02d1079",
+      "mode": 420
+    },
+    {
+      "path": "scripts/evidence_archive.py",
+      "bytes": 6095,
+      "sha256": "6206f1552f6974d04ac7b2e1717c581a2d230c4014e079b0dd9af807b7711118",
+      "mode": 420
+    },
+    {
+      "path": "scripts/finalize_release.py",
+      "bytes": 41970,
+      "sha256": "7f13e9502c7727bcdf991c883c702b6ed0db2c7d4059a50e647763355ebcbba7",
+      "mode": 420
+    },
+    {
+      "path": "scripts/freeze_review_runtime.py",
+      "bytes": 2735,
+      "sha256": "c85bedd36f088a1549296add9e8a1b79fecf71dc315f2fb37835af8b0316e74b",
+      "mode": 420
+    },
+    {
+      "path": "scripts/merge_editorial_reviews.py",
+      "bytes": 5528,
+      "sha256": "e255edd88ce4f2595b5015e49aa4a19849ec4c6e92501c20b67dbd3ea9d124f7",
+      "mode": 420
+    },
+    {
+      "path": "scripts/recover_rejected_batch.py",
+      "bytes": 3692,
+      "sha256": "f1bc40f3eac978e8990b68699693cdd3152214c35b97f1e260a4821a57512d61",
+      "mode": 420
+    },
+    {
+      "path": "scripts/release_change_ledger.py",
+      "bytes": 5773,
+      "sha256": "790bd311d3659369cb6b8c697b2e29724e3b0256f1c7700bc021a96267139695",
+      "mode": 420
+    },
+    {
+      "path": "scripts/render_pipeline_report.py",
+      "bytes": 9124,
+      "sha256": "9b25ec069424a54cbe75d427feddc677a962fd66775eb243946fcfe1f64e4d85",
+      "mode": 420
+    },
+    {
+      "path": "scripts/run_editorial_queue.py",
+      "bytes": 5592,
+      "sha256": "a575a1266f5b85032d5dff6ee2ca6c068bae8b02d51fbfba47c52d1cbf7c1bf3",
+      "mode": 420
+    },
+    {
+      "path": "scripts/setup_data.py",
+      "bytes": 8221,
+      "sha256": "aa0bc6efab9b56f419bbc9f794bfd8d4d43be04ce7c17cd99c6487568578804a",
+      "mode": 420
+    },
+    {
+      "path": "scripts/summarize_inference_usage.py",
+      "bytes": 7560,
+      "sha256": "3e8a6aa3ed683539b359d79ea4560bf2580d0ad32c606bb8cacc0c1ae267f557",
+      "mode": 420
+    },
+    {
+      "path": "scripts/supervise_population_acceptance.py",
+      "bytes": 20128,
+      "sha256": "9c43f2654dff830d345e012576c0f731aa22eaf6a9c583177dc402319217939e",
+      "mode": 420
+    },
+    {
+      "path": "slurm/health_rewrite.sbatch",
+      "bytes": 1463,
+      "sha256": "8248fdd4270b4b788542553ad11222c64a9172c9d5742bec70c02f5a7e6d4e23",
+      "mode": 420
+    },
+    {
+      "path": "slurm/prose_full.sbatch",
+      "bytes": 1989,
+      "sha256": "dc90252a6f2748db2a887469cc896d21c4634e73183d3a7fa5cefef4bafee013",
+      "mode": 420
+    },
+    {
+      "path": "slurm/prose_pilot.sbatch",
+      "bytes": 1600,
+      "sha256": "88e671a61f64424cb3ffc7d039a0fa44265a28b3d6b3176fd0f2c24028486d5f",
+      "mode": 420
+    },
+    {
+      "path": "slurm/rich_campaign.sbatch",
+      "bytes": 1699,
+      "sha256": "39ce7aef0781c17d785f7391cfc1aacc10fe4eb3c27b9d97b51d15b976f1d619",
+      "mode": 420
+    },
+    {
+      "path": "slurm/rich_collect.sbatch",
+      "bytes": 399,
+      "sha256": "cf303d6c3a078329929a04f39ec23ff22f3912c79e41642d9ed14ece430fbd92",
+      "mode": 420
+    },
+    {
+      "path": "space/Dockerfile",
+      "bytes": 348,
+      "sha256": "72a719fd9f348381d341bcb652d55f0d66ca95d889686428307118cd02432f4c",
+      "mode": 420
+    },
+    {
+      "path": "space/README.md",
+      "bytes": 1014,
+      "sha256": "a544ba9a09cfc23057614fc7913d2d4b83f7f9fc8c08a58ebbf6d6d1400797df",
+      "mode": 420
+    },
+    {
+      "path": "space/app.py",
+      "bytes": 6495,
+      "sha256": "5ea241de37024dd019584e2d9a62f8885b845e714aa2972bf9e0b40b5c69e01a",
+      "mode": 420
+    },
+    {
+      "path": "space/requirements.txt",
+      "bytes": 79,
+      "sha256": "4adead5e566edea9de808ebceadca7771c0ea870b67d794a067dde0ff35ece93",
+      "mode": 420
+    },
+    {
+      "path": "space/static/index.html",
+      "bytes": 40646,
+      "sha256": "db5c1debc63845aa32b0eb9463abfc55eb7765c36e6de1b40f3b2dcfb97827d3",
+      "mode": 420
+    },
+    {
+      "path": "space/static/map.json",
+      "bytes": 401434,
+      "sha256": "4ea2c4c91fcde8f05ff271095fae9eddd3c8cb8265a00a5b2084a60cda1eaae2",
+      "mode": 420
+    },
+    {
+      "path": "src/audit_grounded.py",
+      "bytes": 2350,
+      "sha256": "fa0e9d834d53c73658ce75c3ced525d8bae07daf06e2fdab593b9c2757c764f9",
+      "mode": 420
+    },
+    {
+      "path": "src/audit_rich.py",
+      "bytes": 5992,
+      "sha256": "5b6d04b6562c598ae1f025cdaa143ab7b999482f859293c3377bd5c98274f8c4",
+      "mode": 420
+    },
+    {
+      "path": "src/audit_rich_narratives.py",
+      "bytes": 12425,
+      "sha256": "bcdb4e50ae7164fe9fb2a3974fd6f64994ea2fba2b5b6d8f7778b464f2d935bc",
+      "mode": 420
+    },
+    {
+      "path": "src/audit_rich_population.py",
+      "bytes": 28143,
+      "sha256": "23e6f9e549075f7db1d5032ca16b47649402d7cac6f7a45f4ce8d105407b2ed6",
+      "mode": 420
+    },
+    {
+      "path": "src/biography_polish.py",
+      "bytes": 19881,
+      "sha256": "f243c7fef91d4af7d70e0782f46766e2debc422dcfab3b721f98501e6e12ccc2",
+      "mode": 420
+    },
+    {
+      "path": "src/dataset_schema.py",
+      "bytes": 2849,
+      "sha256": "5684cbe34dc25a24f5be68d9d9bbcbfe2d54ee7f6466a4aa94c32c748279a0b8",
+      "mode": 420
+    },
+    {
+      "path": "src/evaluate_grounded.py",
+      "bytes": 40005,
+      "sha256": "86409493e7b6674dccb52086b21f17e404323c1e210d3e451e7a17a594f4106a",
+      "mode": 420
+    },
+    {
+      "path": "src/evaluate_rich_believability.py",
+      "bytes": 4291,
+      "sha256": "71ecf9fad6c882394198156ee0f6b63a07afd747150e294a68fb50c3a3417582",
+      "mode": 420
+    },
+    {
+      "path": "src/evaluate_rich_choice.py",
+      "bytes": 4502,
+      "sha256": "0851b83f4f37b6bacedd1f341251fb229f0d4cf06042835d9e0c5b90908590bf",
+      "mode": 420
+    },
+    {
+      "path": "src/export_hub.py",
+      "bytes": 4440,
+      "sha256": "e273a3e87b4684569d916023b4a3e0dd5a7f98f2ece780cb3e818c7622b89d90",
+      "mode": 420
+    },
+    {
+      "path": "src/export_hub_v3.py",
+      "bytes": 4031,
+      "sha256": "a4658dd1870e60ea562aa610b42c7bdd16b4e7c52c360d3c66ffdc38f39206e7",
+      "mode": 420
+    },
+    {
+      "path": "src/fetch_grounded_ulf.py",
+      "bytes": 4044,
+      "sha256": "d43318ff6df75fcf943dd51313fd532a290c0f0c5366542b985f4840d9429ae0",
+      "mode": 420
+    },
+    {
+      "path": "src/fetch_health.py",
+      "bytes": 6115,
+      "sha256": "bca67f880691e744d414f3ca5b6cc6851332138fcdb2ab536702d3200bf78aca",
+      "mode": 420
+    },
+    {
+      "path": "src/fetch_jobtech.py",
+      "bytes": 1810,
+      "sha256": "00496b4bccc120f2e997d289561232b67178909fac78bb51fbeeaf95f37f47cf",
+      "mode": 420
+    },
+    {
+      "path": "src/fetch_scb.py",
+      "bytes": 3747,
+      "sha256": "5cc9c1f1aee069cf8bc292ab8e724030c6d248b6a2dd707ac62b43d8037740e6",
+      "mode": 420
+    },
+    {
+      "path": "src/fetch_scb_v2.py",
+      "bytes": 7085,
+      "sha256": "965a40e5dd56b7bf3c97ce3292726e0212ebaace86b53a72c59523f0b3046f1e",
+      "mode": 420
+    },
+    {
+      "path": "src/generate.py",
+      "bytes": 34787,
+      "sha256": "6d8f1e3b5429a0d1edbb3deec6c48c1f1431205f6911375f4bc97330d9776655",
+      "mode": 420
+    },
+    {
+      "path": "src/grounded_io.py",
+      "bytes": 8648,
+      "sha256": "b95d51de33edd11e7dcdaacb47554128b28cb1d82aa21417265f7c16cd73f658",
+      "mode": 420
+    },
+    {
+      "path": "src/grounded_population.py",
+      "bytes": 31812,
+      "sha256": "8165f6e4f5f6c6bc3a50e48f21fba348004c0f2d894ff45399ec382ff3b6f442",
+      "mode": 420
+    },
+    {
+      "path": "src/grounded_prose.py",
+      "bytes": 46708,
+      "sha256": "d2ef59c120ad336d086ab2f552a757f884bf3f3b6343f998627d5b3031e3d4d0",
+      "mode": 420
+    },
+    {
+      "path": "src/grounded_ulf.py",
+      "bytes": 8847,
+      "sha256": "d39f96708e89639bfe0313ed3ea0baca714b51a87db6a9a744f49b57e45f11dc",
+      "mode": 420
+    },
+    {
+      "path": "src/health_rewrite.py",
+      "bytes": 9642,
+      "sha256": "027d1bc21f580de4ec3c486e5960ebd2367e2cda041f6460540f38a3b94032e2",
+      "mode": 420
+    },
+    {
+      "path": "src/inference_client.py",
+      "bytes": 10907,
+      "sha256": "50ebf0d1f756e1507b965b20b0dda9d10e330628152e84a081f5065f3f1fe791",
+      "mode": 420
+    },
+    {
+      "path": "src/life_reference_repair.py",
+      "bytes": 12168,
+      "sha256": "a76ab79d0da3e005021a3be11848a7cc1ce3c66111bc4f09dfd1cd095e311109",
+      "mode": 420
+    },
+    {
+      "path": "src/make_map_data.py",
+      "bytes": 5462,
+      "sha256": "070d7664dcb5798423b42ede0ca6786d6458d0e4edf7e9fd61705051dd92e610",
+      "mode": 420
+    },
+    {
+      "path": "src/make_og_image.py",
+      "bytes": 6505,
+      "sha256": "a5dd2f1f3cf0ba67518e189219ff6ab54a492642cf367e312c5805695a612ffc",
+      "mode": 420
+    },
+    {
+      "path": "src/make_site_data.py",
+      "bytes": 2479,
+      "sha256": "0e6c280500f843a7afbac3578a799bce332c2445e023f10da69f3eb7ec023cfb",
+      "mode": 420
+    },
+    {
+      "path": "src/make_site_v3.py",
+      "bytes": 3319,
+      "sha256": "020900538d6bc135588eb959b78d8b5d3a81c9c69e447558cb29131bd8e79cf4",
+      "mode": 420
+    },
+    {
+      "path": "src/make_space_map.py",
+      "bytes": 1937,
+      "sha256": "6d4b95d66fe359c66662d53421e64efe850754ed8d66786809a28152a0d20758",
+      "mode": 420
+    },
+    {
+      "path": "src/metrics.py",
+      "bytes": 15179,
+      "sha256": "4aa11e70388279800b473c592332aacd10fdf1d6fb1542053f0d316962256fa8",
+      "mode": 420
+    },
+    {
+      "path": "src/name_kommun.py",
+      "bytes": 4640,
+      "sha256": "56c7c61abd647c6586eb83584caf180a9ff957ad13caf756a8a5e59344738e30",
+      "mode": 420
+    },
+    {
+      "path": "src/name_swap.py",
+      "bytes": 5359,
+      "sha256": "d45edf8847861fa12b81203144691e32ec75df94476109091f86e816d1b1aae1",
+      "mode": 420
+    },
+    {
+      "path": "src/parse_names_kommun.py",
+      "bytes": 2139,
+      "sha256": "1960282ec2e08e2b8a5f019787e8dd3d1f00f9c6a9d9f0113f688662efcdd764",
+      "mode": 420
+    },
+    {
+      "path": "src/population_build.py",
+      "bytes": 15826,
+      "sha256": "51ff62144b928342195a7ac82a8a35793ffd3ba463bb9a3fb5dba702833fb4d8",
+      "mode": 420
+    },
+    {
+      "path": "src/population_fit_cache.py",
+      "bytes": 16599,
+      "sha256": "01141d50d726ad5881c9a427e4968104dd69f41f1c9cb563e4576a1a5506c5ca",
+      "mode": 420
+    },
+    {
+      "path": "src/population_projection.py",
+      "bytes": 8311,
+      "sha256": "f15e90a1a7c65f315009100c4dc668121180975e7402279d44ad5a3b19e6cb07",
+      "mode": 420
+    },
+    {
+      "path": "src/population_store.py",
+      "bytes": 31991,
+      "sha256": "a290ac91f373088b46f641ddb8463cd52044339bb0330f41e24087e8adcaa159",
+      "mode": 420
+    },
+    {
+      "path": "src/population_supplement.py",
+      "bytes": 16543,
+      "sha256": "b85aeb9236201e07026ee1a4850b915e48101d51f12207677f20bb48a6892e1e",
+      "mode": 420
+    },
+    {
+      "path": "src/population_validate.py",
+      "bytes": 27612,
+      "sha256": "7e12d2843dcae481cebfabbd53fe3472a613f0637123a691b9c78d3bdfc3cdf5",
+      "mode": 420
+    },
+    {
+      "path": "src/prose_generate.py",
+      "bytes": 19071,
+      "sha256": "0fa9b5422fb337738fe65ccc93ba25039fe10dc47eb36d54c837aedc4829208a",
+      "mode": 420
+    },
+    {
+      "path": "src/prose_merge.py",
+      "bytes": 9266,
+      "sha256": "34a9373efa6045ab8b2352701c41045203d747a0eff2787183563dd515d4802c",
+      "mode": 420
+    },
+    {
+      "path": "src/prose_seeds.py",
+      "bytes": 10364,
+      "sha256": "7ca3e336a2a7c74b6161fa876f72c306fe5947c3d6459522d6d4723559bfd3c4",
+      "mode": 420
+    },
+    {
+      "path": "src/publish_hf.py",
+      "bytes": 1703,
+      "sha256": "f1df7169e3b9d3db1546ad7eabbd258ee7f790282b17c3d5d0214fa435ef93ee",
+      "mode": 420
+    },
+    {
+      "path": "src/recover_rate_limit.py",
+      "bytes": 8070,
+      "sha256": "ecde4bae43c80061de5e7c5382b39fee663b7eae78eeb207a6ea91dfb34e58e8",
+      "mode": 420
+    },
+    {
+      "path": "src/recovery_contract.py",
+      "bytes": 7262,
+      "sha256": "2d06ea1932dd374cc2125653684a431a7ecf4a13eeb4b9aae2094c23b0bee983",
+      "mode": 420
+    },
+    {
+      "path": "src/release_campaign.py",
+      "bytes": 4907,
+      "sha256": "7dda80eb8daf4f4037625a9570ede45bf6241aa36724da7599596e2acb50d82c",
+      "mode": 420
+    },
+    {
+      "path": "src/report_assets.py",
+      "bytes": 9724,
+      "sha256": "40f579f39090ac99a41f75ea34a824a80b5430604c907fc3204e958e8d1fd744",
+      "mode": 420
+    },
+    {
+      "path": "src/report_delivery.py",
+      "bytes": 25746,
+      "sha256": "49193da6ce4db96a7b3243b71c19feacd1c4cafe0675d995cf88626009571772",
+      "mode": 420
+    },
+    {
+      "path": "src/review_grounded_targets.py",
+      "bytes": 4717,
+      "sha256": "1fe9d7c4a5e479f537e7f6d2d4701961ff5b37f77dc3a7b90100e0f1e83e772b",
+      "mode": 420
+    },
+    {
+      "path": "src/review_tool.html",
+      "bytes": 16853,
+      "sha256": "99ceeab0da4d0ee8df49732c2dc1ede3d209c1c649cc8a5179bc7fce2f31d7cb",
+      "mode": 420
+    },
+    {
+      "path": "src/review_tool.py",
+      "bytes": 5392,
+      "sha256": "d12433e582ca3dbb7474d004e9e45931d56f07a5a87c60121a63ac6c1049a81d",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_assessment.py",
+      "bytes": 14618,
+      "sha256": "6928a510c930d7eeb97959f5a2d41b38ca0eec146d2f8d70cfa9f7a7fcc63016",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_batch.py",
+      "bytes": 2391,
+      "sha256": "4cebe5f529ab06372e91ebff3bf42b5fb117bdd8e74fc4a3203fee676353bd30",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_believability.py",
+      "bytes": 3498,
+      "sha256": "626e921805bc08f0fa4cb4284e8fdda11efda285df99e8a5e92fddaad06685b0",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_birth_chronology.py",
+      "bytes": 5121,
+      "sha256": "cf10d80e42864b4172c980e58d11027c3e9044d96fe3e906d8403757820d4263",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_campaign.py",
+      "bytes": 21063,
+      "sha256": "31fe93046fe9a0d22f84855ffcd4128414adee864cd854ad5587a4118ccd5ba9",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_child_family.py",
+      "bytes": 14646,
+      "sha256": "5bb79f9d174fba08ddadf55559405be18e23f2da14437575ddf5f4219f0c942f",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_child_health.py",
+      "bytes": 14123,
+      "sha256": "c556cbe87c89038b0a86f628fcbd2119c9a0283bb9207e747ac9933443ad725c",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_choice.py",
+      "bytes": 8097,
+      "sha256": "7720e03c7d48e88484720e7ef2062c5387da076351bb91978f7c455185b966b0",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_components.py",
+      "bytes": 33032,
+      "sha256": "b023c6d09c5b081237001b3aeed6339ece86a55c91b3d38b5389ac57eb7cc745",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_context.py",
+      "bytes": 56808,
+      "sha256": "d806bb4d3d5aae039744e50a86a8c6586ce4b187b3a60b61453041682d66f084",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_crime_history.py",
+      "bytes": 17133,
+      "sha256": "621fd191319c65ae8c138fa533a84236caa9317fab52475e44de617026065353",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_export.py",
+      "bytes": 115931,
+      "sha256": "6960c3385f5594e1a1cf65f0220ec6ad27c9b822b1a17b9dcf48b5adb2e549d8",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_family.py",
+      "bytes": 16325,
+      "sha256": "9a0d630ee0fa18d9a83cd36b66fcbf8e3336e378702387304b6804de9be97f43",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_generate.py",
+      "bytes": 27561,
+      "sha256": "3e36035b06d32094c982c01353d3aee81a03caf96d35bfb1047be4d4c74c8669",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_health_crime.py",
+      "bytes": 24945,
+      "sha256": "4ac5c79f5f5deea2f6b07b8ee6b07a192293c6702d69d02e34cef5fd7a931808",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_household_assets.py",
+      "bytes": 34202,
+      "sha256": "477288cac4b8384ff19f006a4a1d4bdc9016fa4b2084b007932089bd9b9772f0",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_households.py",
+      "bytes": 17041,
+      "sha256": "84d0f312504548968102879dd94ae3343d23c9ab329bd5bb4c20367fba7a1e0d",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_housing.py",
+      "bytes": 13685,
+      "sha256": "dd3df5994f765ef717b5e634b54e64ed878e562e1d2d320d41a684a412682cd4",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_identity.py",
+      "bytes": 3234,
+      "sha256": "d1fb338dff6a0e72ab6558cfb6964aa41ef9f1bb2b684df5a3bdfbb386a5e6ec",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_life_history.py",
+      "bytes": 27061,
+      "sha256": "a762a78a32fbaf9c7cddb94ce37259828aa07584769ad8cf347c3fdf86fd7efd",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_material.py",
+      "bytes": 10605,
+      "sha256": "40e71134107083238e49e9ed96301be0bcde17930a010dfe1857cc925464875f",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_material_references.py",
+      "bytes": 8228,
+      "sha256": "f08553912138cfd551ee6d93c6aa3be3fe2560fe5244279b5bdeff8763acd80c",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_migration_integration.py",
+      "bytes": 6491,
+      "sha256": "e2d32cded3f8b108dccd716a8929ffcbba697c075cf581e1a7576838111c0708",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_migration_joint.py",
+      "bytes": 13397,
+      "sha256": "c8cf7e081f6ec199195e3cd7923f1855f425d823ffc1ac19f4808bc6a30533e4",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_model_policy.py",
+      "bytes": 1043,
+      "sha256": "f1854ff56464431c64799f0fa7ef00b8c2da4b617625d58dbb17ca279ed4cd8d",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_name_birthplaces.py",
+      "bytes": 37430,
+      "sha256": "b10acc5f8d1aff63d996fc679078f0869e01f15e5a300a00fe1ec36fa7b6cf1d",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_name_clusters.py",
+      "bytes": 6048,
+      "sha256": "f8aa363b03a0165ec2e9a9a8069f77e86066c731d869198a11599f27148b73fe",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_name_dependencies.py",
+      "bytes": 19519,
+      "sha256": "e18faaf5716a943344ba5c3099f826830db6b138387d09de88e09bc259f59e5f",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_name_evidence.py",
+      "bytes": 12652,
+      "sha256": "e68a705a7a266d44c549ed52baa975a58f95ff42264ea5e96af2cfd258d3ba16",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_name_evidence_sampler.py",
+      "bytes": 13472,
+      "sha256": "558c9b8119b53c0869e661528da9bbeeecb48c792642bf9242fcf5f48df3e241",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_names.py",
+      "bytes": 20600,
+      "sha256": "c893c6fe77efb54fd9cfcf43ec5301ed216d2ced3dd6c1463f493962e195fa80",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_origin_repair.py",
+      "bytes": 6011,
+      "sha256": "a2b01d7ca919878c5131ce0c1520d77adfe8319da4cac68cfa371818436baf4d",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality.py",
+      "bytes": 6247,
+      "sha256": "b09a3700f877f7541379ffc5f8a47975d6c5efd46b37bf45f258e5afbaa8e282",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_aspects.py",
+      "bytes": 9875,
+      "sha256": "1817950d46f3c5b90589c4881e14123a3ca44fec1f5afa23c805a074b255b0ce",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_history.py",
+      "bytes": 12390,
+      "sha256": "75ff65c13e89fdaa2721050ab9eef723045b858c351e7884bb70e6b416abc0ea",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_history_integration.py",
+      "bytes": 7923,
+      "sha256": "6dbb275c5f80aef07815637f4f151a12bfd0147c47ceacbefcafc36d0e77b4fc",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_integration.py",
+      "bytes": 6941,
+      "sha256": "c9e59eb798f53369fed2e45cf044f0d2352fec5758bc3cd40f84ef129cd8e5ed",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_joint.py",
+      "bytes": 10373,
+      "sha256": "16ed4864e3242ef603e2143da9a5ea6bbba31954b0a4c8cbcd5463e84c2515ab",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_joint_state.py",
+      "bytes": 15205,
+      "sha256": "e4bc223422bb9b007c45662f2f79d909b0967762c757035152bf386a8e3417f6",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_recondition.py",
+      "bytes": 9333,
+      "sha256": "c63b63c4a9bb5cb2f9a33ac5a083ff14ea59ccaea40e45b8512b41165c698c0f",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_state_integration.py",
+      "bytes": 3224,
+      "sha256": "b9677949da6bf5e71ebfb5f513b695d770494f872ef7ef02d800d2e30ea487b2",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_personality_target.py",
+      "bytes": 5612,
+      "sha256": "12df58c783cef5cebc65f5253ca6a8aef788f8f405cefa0e4fb4161d80c5cfc2",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_perspective_eval.py",
+      "bytes": 3430,
+      "sha256": "05ef10322e4792dd697acc61baa26adfe1a9ea8c1cb1d11b03636ea736532b88",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_pipeline.py",
+      "bytes": 104499,
+      "sha256": "52555cf89be3e849006cbc42176339d365cc1fc9bdd6ce2a6539e23ea4d35d46",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_practices.py",
+      "bytes": 18003,
+      "sha256": "fe033cef26ebad01327e5cade160577186894ae78377b68cf982620548ee1088",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_quality.py",
+      "bytes": 16313,
+      "sha256": "3fe2eed6ce398b58afa335693b20575df2c305ed59e631c3c9675278f837aeea",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_recondition_integration.py",
+      "bytes": 7070,
+      "sha256": "7d76867c4c4fabe46f62e418de8a0e9d51d4ea53d9c4f0494e5cbb71c8dc2039",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_refine.py",
+      "bytes": 12824,
+      "sha256": "0da54ac886593d0571fce31442cdea821b7fc3b904311401b1b3015c348a5ef4",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_relationships.py",
+      "bytes": 11017,
+      "sha256": "e9b5f30c9fb351977976bd38edb85450ef2551686ff0000e835769af251db78e",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_reliability.py",
+      "bytes": 7165,
+      "sha256": "7908ff6baf95b0c1137807c7819db249e58dfe179f6026470c606fdd9deb151b",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_religious_practice.py",
+      "bytes": 9074,
+      "sha256": "3f43639cd7819c214d621cc2d70e4717c28d1fd8d3dd497ca4b58035783176f0",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_report.py",
+      "bytes": 84850,
+      "sha256": "1583056da32663fd2a9f5946d66b5bad56fde3b0478d5fdd913b3ece8e1c5497",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_request_budget.py",
+      "bytes": 7626,
+      "sha256": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_request_representation.py",
+      "bytes": 3528,
+      "sha256": "ab9b8329874437e1bfdc0a2d84017ee89b464bf2c84efb10a930ba1eed86f22a",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_resources.py",
+      "bytes": 19223,
+      "sha256": "dedd3fe501f9835453dea9b0e99793e6544b7e06a8c1f92ca36c82d6384ad2e1",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_run_inputs.py",
+      "bytes": 5901,
+      "sha256": "5c363dbd4e08c3f458e393f0cbd992e702e4c6e95a73cb6407c96ae4f1bd9624",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_salience.py",
+      "bytes": 39760,
+      "sha256": "f25ff29e4e3ba1aa16b5b5a4e80da9b7a71757bccff2d2f1a53b757aab113a61",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_sampling.py",
+      "bytes": 20016,
+      "sha256": "53d29d2ba7ced680d1f3527419f7284b72a39f322a34663397a1452102968ef4",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_statistical_brief.py",
+      "bytes": 7873,
+      "sha256": "761d03ae7b6b508e9c5ffb8b0003aa39cf0d4a741dde009d79b023389affe72d",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_styleguide.py",
+      "bytes": 15809,
+      "sha256": "3a8a99e18899eb76c19d9eb5aa80a918f4d8b018a3029d655041faa8554aeb6b",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_temperament.py",
+      "bytes": 2425,
+      "sha256": "cd12cb1182a1519f46c2ed34f38262dad6cb941b3a6d93e1e4cce54dccb47ff0",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_temperament_aspects.py",
+      "bytes": 2824,
+      "sha256": "167257b7d5c8375229e6a65e64048f29826f46e0833e28f5d149af2177fa8f83",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_work.py",
+      "bytes": 18154,
+      "sha256": "3f7a242f2ed41f5d07e78bc5ed9cd7fde0a89ae475687e3adec95393a929ef93",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_writer_brief.py",
+      "bytes": 12117,
+      "sha256": "bf3da0a81c370ef37a9582cadd85713bc4d0e4a31edb528273a564ce367359b3",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_writer_budget.py",
+      "bytes": 2009,
+      "sha256": "7384c0a8d8957759509b28f810306acff5c06d306db66e5a52d34c8b9a771e22",
+      "mode": 420
+    },
+    {
+      "path": "src/rich_writer_interface.py",
+      "bytes": 2526,
+      "sha256": "ef40d41dbb1dc69c0aefd90d9bf7f78340bb4656408dd4c226339d44594294eb",
+      "mode": 420
+    },
+    {
+      "path": "src/structure.py",
+      "bytes": 23485,
+      "sha256": "58e6383e46a603fea870e26a4c64897b9b30fe3c4ba8908a1f7d7f93f6d8f241",
+      "mode": 420
+    },
+    {
+      "path": "src/surname_tilt.py",
+      "bytes": 4763,
+      "sha256": "f3f67419e9bab87b9e2bcf278abfc456006bb3bc009c15567ac60a9a70e1af32",
+      "mode": 420
+    },
+    {
+      "path": "src/test_surname_tilt.py",
+      "bytes": 1939,
+      "sha256": "f75a53ad5c8d7d08d2355e0e125fa792c35aeec7f1e35bb3eb183d343782239e",
+      "mode": 420
+    },
+    {
+      "path": "src/validate.py",
+      "bytes": 14536,
+      "sha256": "63ca9150d63d19dca847dc54a1ad20ef777f2821c7fb4b77b13c0f68476b87b2",
+      "mode": 420
+    },
+    {
+      "path": "src/work_contracts.py",
+      "bytes": 4840,
+      "sha256": "7bf16e9f7bd2782e3e5300b7c869c562a046d252d1d9bd1d29a74fa65524d482",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/grounded_style_targets.json",
+      "bytes": 44110,
+      "sha256": "582672cee39c29c97f7ce6dabd8ecfa31b18737056a3b564b9ed5e7b58ceda17",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/name-matcher-parity.json",
+      "bytes": 33514,
+      "sha256": "8ea372aa7e324cab98aaf57f588de72fc98a4f1ebaab998fb9f50a07be169e47",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/rich_believability_cases.json",
+      "bytes": 2968,
+      "sha256": "f90e2f7ae7ef7d68afa62665fcab1d51157e2373309dc39cb7b2758c7e0b4ed8",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/rich_believability_challenge_v2.json",
+      "bytes": 12499,
+      "sha256": "3b5ee12ba2012a6a8eeef2a28a96f43e64cecdb301e2530a66b33b92be882d6c",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/rich_choice_cases.json",
+      "bytes": 5546,
+      "sha256": "66ab6a94e399d4cf126677efff3bda22b125f4f0e52c48ebd599a384179bb4de",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/rich_salience/asha_mixed_absence_passage.json",
+      "bytes": 86589,
+      "sha256": "4d5fc6fa056486197183b33de198d6bc1586bff5891717f4f31f6249d955cf57",
+      "mode": 420
+    },
+    {
+      "path": "tests/fixtures/rich_salience/claes_identity_response_v03.json",
+      "bytes": 274975,
+      "sha256": "d7ea215dfb197e272fc37ddf49d5022b2db010c3fe7a2fbb40fc37425f409dad",
+      "mode": 420
+    },
+    {
+      "path": "tests/provenance_parity.py",
+      "bytes": 7087,
+      "sha256": "2c25dd30f6f1f2103ffca82d57fd97621ff6ce8072734cc1a9f492e1779caa1d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_audit_public_delivery.py",
+      "bytes": 5777,
+      "sha256": "2cbd0603602ea27db0b4af324b1addaf94118e1a728ba1e58ecfcbbcd089dc4d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_audit_rich_population.py",
+      "bytes": 3730,
+      "sha256": "1809997627f2eee6b9cc18fd1a87b593c74cd227d0a6b6a60375b20e268ca7a5",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_biography_polish.py",
+      "bytes": 11841,
+      "sha256": "fe5c763eb237fa48f2d80769efb26eef669ee83f657b909280e646d9e54d6596",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_editorial_queue.py",
+      "bytes": 8969,
+      "sha256": "5d471209560cb3b1c1a384bea9b55044bc699785d37ded58f706b6a4ce7eb751",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_editorial_register.py",
+      "bytes": 3270,
+      "sha256": "f8f3d3b19caeedb5ae392de3710542c78d4b09ddaa49279f98007b515c954751",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_evaluate_grounded.py",
+      "bytes": 7786,
+      "sha256": "c9950b645f5037401abcd0c07b57c0424e06f733e0522055800bfb9fed51df35",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_evidence_archive.py",
+      "bytes": 4921,
+      "sha256": "90737261d4428a6886d30a340a31ad4c445ba0203d105f696ea7a88c476e3301",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_finalize_release.py",
+      "bytes": 53962,
+      "sha256": "69f933789df3bc7a3da9ce5c5a40a3f52df2bc2b4ae537fdb6fd940f1eb830c7",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_grounded_integration.py",
+      "bytes": 13709,
+      "sha256": "5466e24daf88a21e04e5d4a931762e0fe148a47090050d3fe464b054781042a5",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_grounded_legacy_tools.py",
+      "bytes": 6355,
+      "sha256": "85316f5fc9f44789bb46849d518ffee66ea9752f7bfc71fbca6de3a605f4814d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_grounded_population.py",
+      "bytes": 7567,
+      "sha256": "1839ba2b60b3a43956f4d75d7a66d960dcc188c0351b5c84bc1ac39dcb3dcff8",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_grounded_prose.py",
+      "bytes": 27160,
+      "sha256": "e43545bc7811145d6679c0bf78fa47da861913b046d16149a162db477c46660d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_grounded_ulf.py",
+      "bytes": 6281,
+      "sha256": "2403fd769d84977efb44541a4c42a310b33f2996e3188176dbc7052002af34b6",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_inference_client.py",
+      "bytes": 20989,
+      "sha256": "4f8a89098f8db58a9e1e1b7a106cea92ba50240bf7a9785a0da5d9b2620aec75",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_inference_safe_retries.py",
+      "bytes": 3995,
+      "sha256": "fcaf19e38e459d3b04cda16b02b82549c15855994f3e4eb7713ae3ffab24cdb8",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_inference_usage.py",
+      "bytes": 3689,
+      "sha256": "fd08178dadf09461ced6c1f6664b8411c8939352269b1903d293924e63ad8fed",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_life_reference_repair.py",
+      "bytes": 13010,
+      "sha256": "b1c9b4a6f2e07a6a9a3a5cadb79ad03cdf4012eb1c53f39d7e774f7b8e0b88f9",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_assets.py",
+      "bytes": 13242,
+      "sha256": "44a9a53fb2d6543ab8718edf6cbbf38ed1bed29bc9043d903bf6e435086f19c7",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_fit_cache.py",
+      "bytes": 2325,
+      "sha256": "2dfa75c71621951376d4ef7d1dd88ebea4cf98a4a3e77ac385df63bee2e1bf46",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_projection.py",
+      "bytes": 4628,
+      "sha256": "84de9440aeb39618d074ca2e487e65ff0a571f5192fa2541d4e97fdbe288fb2f",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_store.py",
+      "bytes": 7582,
+      "sha256": "78af3aa8c2671af3c2cde1db2b64180de8d2dc3a87e36f9f398c588f95ae00eb",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_supervisor.py",
+      "bytes": 5698,
+      "sha256": "71630a01d087af3611f8f785d5d30c356d4ce8054af7f0c94cde350e75af7c0f",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_supplement.py",
+      "bytes": 2303,
+      "sha256": "cc34381cca3a5ae76a6742be828cbd318cd739752fe34ae8b41e0e305ee83243",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_population_validate.py",
+      "bytes": 1578,
+      "sha256": "7d1e3b58081cfa53e68984426b97db9cc8e4bad235609a57e10667d731b7a33c",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rate_limit_recovery.py",
+      "bytes": 12157,
+      "sha256": "06c92d3fffb9eb64e90767e3e627359d8f43670728e8a8bf7d84eee6da67ec48",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_recover_rejected_batch.py",
+      "bytes": 2713,
+      "sha256": "1ae50830b158629d38d9614b58718bd0def48688aac048d79591b32f53d69b1e",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_release_change_ledger.py",
+      "bytes": 2507,
+      "sha256": "949aacad58613a5ee06b63ce54f6963b0990321cf79a66e749add5d6b3a77561",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_report_delivery.py",
+      "bytes": 24440,
+      "sha256": "d998f48a29da151e1befea38df30b37b47ebae688ce0aeec1a6617b639514361",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_assessment.py",
+      "bytes": 4057,
+      "sha256": "b4afb1abe499ff1519144a3a0ce81f4aef372a5bf1201cd73972242f2f8a553c",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_automatic_runtime.py",
+      "bytes": 11143,
+      "sha256": "756df0a17c54b19203c5eef649b4814d46dfb3f8d37380ac1dfb3acf01eccf66",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_base_reference_recovery.py",
+      "bytes": 6660,
+      "sha256": "566564e60586acba66b34717f26d9a50d37d09a805cc4ea4a16a8c255c9c1bc2",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_batch.py",
+      "bytes": 4065,
+      "sha256": "f5318023cb203be5a3fd8f94ff2311d0ff4bfc657ecf90265555b7a6929a21f8",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_believability.py",
+      "bytes": 2178,
+      "sha256": "f1255ae22a24f228661f94fbb406d0e13c0e6e3f857ecacf31ab1320b4c15446",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_birth_chronology.py",
+      "bytes": 6234,
+      "sha256": "1a95a8d79e952e49d047766da44a09f5718fe67d94540a5657ca4ba090fc4171",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_campaign.py",
+      "bytes": 11416,
+      "sha256": "4d86b98368c6f9e829e629b671d0d1eb7806a5b83e629f34765816dfcbf47e6c",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_child_family.py",
+      "bytes": 14989,
+      "sha256": "2e938886a35d2d2e34323edb3e6f7e0d71a0fa89597d7002c291d8142a723d1d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_child_family_integration.py",
+      "bytes": 4917,
+      "sha256": "d2b60b0715d7a5e759073841433529dfe93282690724dcc965c3d9b99909434f",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_child_health.py",
+      "bytes": 12958,
+      "sha256": "f8b8f58b2677ea9a35c8fb8375f18d910aa137435726bde0f635256dcc7c7662",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_child_health_integration.py",
+      "bytes": 5774,
+      "sha256": "89776efe3e6dbdcf44ba60f118ee83d20c177ddbcfd99b396ee398e232f4de2f",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_choice.py",
+      "bytes": 3432,
+      "sha256": "6249f8d20744c72b7a207317b299c9dceb4dc631d6ea889c8f6fb6c12901a612",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_classifier_routing.py",
+      "bytes": 13522,
+      "sha256": "f93d5805b7c6acf60356ae25bb6ba0aa16ff8522d5483227d88bc8bb8b5e9e92",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_components.py",
+      "bytes": 13722,
+      "sha256": "5d3e5e70ffb9e7b2421014966f0c8bd59eb57b4096dc1ae102d9a58791242247",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_context.py",
+      "bytes": 29366,
+      "sha256": "d882dcc167c7ece47aa78377fe7264260cdde39f91cb8ffbaf0bcd780c35bbeb",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_context_scope.py",
+      "bytes": 8769,
+      "sha256": "ab29628d371472b10eec69389e5984018d6f76eaa82144c34254a6dd6fe69333",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_crime_history.py",
+      "bytes": 8450,
+      "sha256": "9276eedc0fd1d65b8640b53301c89e5b1cfd9c547fcf3d5ecb103ed8bcd5a287",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_development_selection.py",
+      "bytes": 1686,
+      "sha256": "5dbdfbf708a03dd18a976eeb6634bb57e092e408d3d119fa88488b1286b73cba",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_export.py",
+      "bytes": 88767,
+      "sha256": "9b6db6542f1e7dcf6c62b97a0383ce552fd195ea946303cc3756e3e8ee9e5d15",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_export_integrated.py",
+      "bytes": 22476,
+      "sha256": "1884cffff0e25f5e883a3e16cf7f19dde4cff228e5c79e7255ab3f656eaaad21",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_export_practices.py",
+      "bytes": 13715,
+      "sha256": "c8271c58c4f56cd6d052eae52762ae46385e71216e8a3921487c960bfb4fa871",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_export_relationships.py",
+      "bytes": 11561,
+      "sha256": "fe54372eaafc21843f6065af6d9a52fd7b48287007da7996d1c9481c65f0e145",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_export_representation.py",
+      "bytes": 7526,
+      "sha256": "15864c77cbe249ed7beaae9e175e3dc82bffd4e04809ffccec229d17dfa9370d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_family.py",
+      "bytes": 28943,
+      "sha256": "f86714a359cbc4ea07910568a85c7f173a5fc9aaa009ac9af01fa5c9a9007c72",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_fresh20_recovery.py",
+      "bytes": 5261,
+      "sha256": "ac243fe3169f2b82f20a28f0c66b3e2ef7e67a57bca16200e4c2660bb8f82c71",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_generate.py",
+      "bytes": 10738,
+      "sha256": "8a0f6fa6860e4f9cefaa3afb5eeea971766aff3269a1707051bba26cc7a63f68",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_health_crime.py",
+      "bytes": 7875,
+      "sha256": "cbfe4aa0e21950b2d939c7a1cb1535ebc3fa5324055e2754a65b86b0830e6b22",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_history_integration.py",
+      "bytes": 10822,
+      "sha256": "cdcd2d3d200175755257602098f1066b206b24f03cf0df451959a7c61d078fb2",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_household_assets.py",
+      "bytes": 10400,
+      "sha256": "b2d2f2f0136fd7c7868fe3d63b90a38b605e11c029213cac6899e7d84629c8e8",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_housing.py",
+      "bytes": 11420,
+      "sha256": "0309e751ac8714e1ee65a60f2a3c8c157324749227da2923fca6aa41932d21c1",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_housing_context.py",
+      "bytes": 6601,
+      "sha256": "aa6eb14c23a5288ee0d602a5ae760d72550a5ce0d257e1df94a023d98a51730c",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_housing_integration.py",
+      "bytes": 6792,
+      "sha256": "8ff47d6a727426d5cad130b22305fb5f379df646c7dff2cb1e3adb5817cdaad0",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_identity_selection.py",
+      "bytes": 7726,
+      "sha256": "2858dacacb3eb83520de4ae7c225d45d33e21d9972aa314badc5ec4f9e78b727",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_integrated_pipeline.py",
+      "bytes": 14068,
+      "sha256": "6b92e2cd99ff1ca57cd323f46dd6f68c6478601ba9aae812c19a765611491f59",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_life_context_refs.py",
+      "bytes": 3706,
+      "sha256": "db7950b4be81dbf7ce297c4f461de7967878245fce9eac38601808681a507a54",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_life_cycles.py",
+      "bytes": 6079,
+      "sha256": "6f7b8edcf12348877a5976c3d7c8b22d078e0a8af0de0929e63cd12249c1c149",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_life_history.py",
+      "bytes": 11120,
+      "sha256": "d2954d8a46c72b57d062524cef0bcfd7a6d48df700e457ef3620a90e2c262510",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_material.py",
+      "bytes": 9265,
+      "sha256": "27cb9606698a51d125fe4796aeffce5724ff62e2fc0a79ab38d3eaff63e27ae7",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_migration_integration.py",
+      "bytes": 12241,
+      "sha256": "6a07dd78b34e7ef5b6b7b9e2eb0294a3fd88b6b5f11a8c07c3b57518649d5887",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_migration_joint.py",
+      "bytes": 6148,
+      "sha256": "c8246ee381fc4d1682ca70550e27f3de45da3c018bcd583229a81db6e59cff20",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_name_birthplaces.py",
+      "bytes": 13117,
+      "sha256": "b72f1bd636c032f73f22ba505982d720e02357667593b4f4aa4d7ff053193bbe",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_name_dependencies.py",
+      "bytes": 10601,
+      "sha256": "782174e6635684560c008bb850ecb952bfb8e2e99f19520ac4427052a33b0228",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_name_evidence.py",
+      "bytes": 9147,
+      "sha256": "4dcc00648981bebc7555cdcc6b15d6f985d7e0a422bbedcae7161ab35e831f2a",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_names.py",
+      "bytes": 9741,
+      "sha256": "47270dec7f0426bdf9d8da829aaeb73152839dad13388c47007a1d8e5a34b7aa",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_occupation_fit.py",
+      "bytes": 1799,
+      "sha256": "fbe7602816a7f8f30dfaf6335c9767ef9ad18b667202b7994b061aeb752b1f64",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_origin_repair.py",
+      "bytes": 6406,
+      "sha256": "6fbd71762f75248a0e4acc5b773ace40c16aa28d50eda3a105298df7e3fec196",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality.py",
+      "bytes": 2786,
+      "sha256": "27dcbdbbf3b942eeec234b0d4c0353527571377ed8971a114c7e593458086dc1",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_aspects.py",
+      "bytes": 5889,
+      "sha256": "6f476288be0e34d8d152b97a8710f1bde3a7bf30ca400cac1af1936f6a5a2ea0",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_history.py",
+      "bytes": 7071,
+      "sha256": "5429fe5271f2fb9f74268a64eca543ae5d83ebac81f859b38d2824141a09d0bb",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_history_integration.py",
+      "bytes": 5760,
+      "sha256": "6923939fd27f2d25d538fd961dd45e85e4c350c4a574ea7b600eca4a7e396e87",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_joint.py",
+      "bytes": 7122,
+      "sha256": "26fc2379693aaad6aedfc07ab3bd48a56b10f45477b40e5253c6f2e90f507d94",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_joint_state.py",
+      "bytes": 8588,
+      "sha256": "1281a5c0eff0f220921fe3462255b18ee7cec297e4d656022b0e185bbcea9da2",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_recondition.py",
+      "bytes": 8537,
+      "sha256": "4228f009424db874024c70552b72b6c53098a84b81b9f28722850670ec4444d5",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_state_integration.py",
+      "bytes": 7565,
+      "sha256": "833f9a9dcd09d9ef64e89f16db5b7fed7648f4f2d4299ba60c7dda861cc49bba",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_personality_target.py",
+      "bytes": 4427,
+      "sha256": "97b164d56267e78aec6528620da11cd5e150934efe71e6d395c39fd21809870b",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_perspective_eval.py",
+      "bytes": 1794,
+      "sha256": "1d714f2562828674bd281447a487b165c96e523ff12eebbda99f5b72edb9a174",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_pgsi_scope.py",
+      "bytes": 9228,
+      "sha256": "d53be6a5c3eca41985dbc96c999a7a2f25c03e9a451f4a46a9995fc577a68a77",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_pipeline.py",
+      "bytes": 18912,
+      "sha256": "f105c45b9544d2bba3c61c7667cad3b2bff6767f947d0b968ead4673727d59a4",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_practice_pipeline.py",
+      "bytes": 8139,
+      "sha256": "696d37f284c99858af0b273a34ab6cb82dbe8f34fb4dce3b5783a7cd2a83b695",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_practices.py",
+      "bytes": 22298,
+      "sha256": "5da59d83c6740fc048b4df0545df4152606d58f3cbfa9ec5f8182ce1215eac1e",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_quality.py",
+      "bytes": 18450,
+      "sha256": "be0aa090d847a7376aa2cd7820489cdd77fbbe5bd7bfa312fb3677f6169f76cc",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_recondition_integration.py",
+      "bytes": 10010,
+      "sha256": "180162cce6b3569bc148d0fa828fbc147c76f187ce9839e26511574359ed996e",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_refine.py",
+      "bytes": 10372,
+      "sha256": "935a2f0dd6aa706a63a841dbd375e6ea29442bd82d120cb7e484f7d67d02886f",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_relationship_pipeline.py",
+      "bytes": 6390,
+      "sha256": "06e218091c08f8a36a496baca25d25618882c507f5ebfcb706c5cdd2e359bbc3",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_relationship_writer.py",
+      "bytes": 7764,
+      "sha256": "e7a0744cbe41c97598e9821306a3024419fa895e25d1d005320c1ee2c6567bc8",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_relationships.py",
+      "bytes": 11883,
+      "sha256": "2cf2c30edd262ec0280ff65ed67c90a89f2991f1df7cc9cebc65e39be781222e",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_reliability.py",
+      "bytes": 15987,
+      "sha256": "305ac2613432d648cf65c23fa6b6a1196e39ae2a6ba290ef5ed49b67cde2d2c0",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_reliability_export.py",
+      "bytes": 15860,
+      "sha256": "6cb5cdea634b16557fdd72b1974f2302b47efc4d8143b9e67ffd5e98258150ed",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_religious_practice.py",
+      "bytes": 5563,
+      "sha256": "0c06f128fb3c63a3b2cf6a0d9309ddb4bae7296fdd13964b643ce5c305830c05",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_report.py",
+      "bytes": 20781,
+      "sha256": "5cd220da0297e8dbdaf768a81850cf24e05990206f276f25ec530222827942ef",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_report_adjacent.py",
+      "bytes": 2037,
+      "sha256": "c6dd5fbed9e5ad5867acc47d63662e8162aecbc96f18da277abe07c55630c1d9",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_report_operational.py",
+      "bytes": 3004,
+      "sha256": "2e5435bb0c1e874a65efa6ed76468e4519f8977b5db0c3b2e80e242cab63cecf",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_request_budget.py",
+      "bytes": 10376,
+      "sha256": "7de6d5c6cead67d3127dbf7b612f46d5bd09e933a74c0fe2a08461f425fe1b4e",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_request_representation.py",
+      "bytes": 8752,
+      "sha256": "bcfe65a1d3dc1e05f0444a4a00985975fa245910a41a21c24825960f9cc3e863",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_resources.py",
+      "bytes": 8314,
+      "sha256": "ea41eda6eacd01e24e6955efaf4a443f994ec5fde4d7885f1bc171c93c562be7",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_run_inputs.py",
+      "bytes": 4952,
+      "sha256": "a9cce02fe1a572e3080e73502d7c24c874f9f8971c2eae655cf23ff888f7bfe3",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_salience.py",
+      "bytes": 30342,
+      "sha256": "1bdc5d17ad2c292d463a21ae8f0bcba23ef658147e20bab3d864b7d5ae720e10",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_sampling_release.py",
+      "bytes": 3570,
+      "sha256": "c445e4695246d04162a5d5c27ba76b5cf22e440bf4ab8125268e09b627faca10",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_scouting.py",
+      "bytes": 7082,
+      "sha256": "de30f355cbde3d435b7f0c432015cf0c19ec0a92024bcacdeac52031189c01cc",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_stage_dispatch.py",
+      "bytes": 18739,
+      "sha256": "426c1d3b4c5d23a6befa0464b2f753ef8f7d1f61c220b2bcc6dba608d3095ca3",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_statistical_brief.py",
+      "bytes": 17228,
+      "sha256": "aeb9b4603289c364702b752e284216831819bbdf4cfbb63e6d1e7cef5d8b494d",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_styleguide.py",
+      "bytes": 19113,
+      "sha256": "3d6e6c322dec1105a6c48d176ee1ab28e31a955fc725f478b6ee552be0ed7502",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_transport_budget.py",
+      "bytes": 5149,
+      "sha256": "0a3d6064eac02c4e6f44be95863d856c8ab587dce09c28cf3a9def2f11071992",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_work.py",
+      "bytes": 9825,
+      "sha256": "1adea698830d1a10156a97de87f8ac954ce0c1c13027b16be26624265f00e238",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_writer_brief.py",
+      "bytes": 9490,
+      "sha256": "46e1adcab11ac5f6699efeaa481c2344aac59b37428ee65f15c757a123d27e7b",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_writer_brief_integration.py",
+      "bytes": 13494,
+      "sha256": "e15d5cd0c5cd841045f764ab55c80adcfead7907537df37306feea8d24d0663e",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_writer_budget.py",
+      "bytes": 3828,
+      "sha256": "61362adff99059dc4796149cec6e1ce4df3388d3b8a7ab1b43dd3c89cdfc049a",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_rich_writer_interface.py",
+      "bytes": 4236,
+      "sha256": "4824e5bc73cf2caad9e3dbdce9b33da5c5834041b9724801d7179aa9a36dba88",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_setup_data.py",
+      "bytes": 5927,
+      "sha256": "2d7cbfb43ce8c01575d39a10fbd1e6872c900478db26fbffbc86735344b9df73",
+      "mode": 420
+    },
+    {
+      "path": "tests/test_shared_contracts.py",
+      "bytes": 4974,
+      "sha256": "ae097d32fce3fb2e443a618cb25ae604830bbc800be9aef803d7b6dd475a895a",
+      "mode": 420
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 49360,
+      "sha256": "7dfe9be1edc901d9fd812065a6281f4fbef8b77f644e3b41eb9eb77600fe9b9f",
+      "mode": 420
+    }
+  ],
+  "archive": {
+    "bytes": 10156193,
+    "sha256": "e09838d551b7d47ca2cfe8a5a229f7355c75d38f224e09e405e1a0b8f7a95fb0",
+    "url": "https://github.com/aerugo/swedish-personas/releases/download/current-only-baseline-v1/current-only-baseline-v1.tar.gz"
+  }
+}

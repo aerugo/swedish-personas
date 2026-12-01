@@ -121,3 +121,23 @@ Replaying source-dependent experiments also requires the other two archives and
 any original run artifacts explicitly named in their manifests. Existing links
 to `artifacts/` in export/grounded-pipeline documentation refer to those separate
 local runs, not files claimed to exist in a fresh source checkout.
+
+## Retired release implementations
+
+The `current-only-baseline-v1` snapshot preserves all **514 tracked files** at
+commit `bd9dff83f6c4fbcd367f3a183c3314a2781dfb04`, before removal of the parallel
+release implementations. Its archive and published file manifest were downloaded
+anonymously and fully verified before pruning. This snapshot includes complete
+original code, tests, websites, Slurm jobs, licenses and evidence indexes.
+It overlaps the earlier evidence archives and is listed separately under
+`snapshots` in [archives.json](../evidence/archives.json).
+
+```sh
+uv run --locked python scripts/evidence_archive.py current-only-baseline-v1 --restore /path/to/old-repository
+```
+
+Use a separate destination. The snapshot's original setup instructions retrieve
+its pinned runtime inputs; historical inference outputs remain separate run
+artifacts. The maintained repository no longer runs old generators, post-life
+work generation, old web applications or the old Pages deployment workflow.
+See [retirement verification](../evidence/current-only-verification.json).

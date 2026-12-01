@@ -19,7 +19,6 @@ import pyarrow.parquet as pq
 
 from dataset_schema import SCHEMA, SEED_SCHEMA, CONDITION_SCHEMA, STRUCTURED, SEED, TEXT, INTS
 from grounded_population import FIELDS
-from work_contracts import COMPUTER, SENIORITY, profile_schema, work_profile
 from rich_writer_interface import VERSION as WRITER_INTERFACE_VERSION, normalize_prose
 from rich_work import load_catalogue, established_occupation, validate_work
 import rich_work as prelife_work
@@ -29,29 +28,6 @@ from rich_model_policy import stage_tokens
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = "rich-export-0.6.0"
 SUPPORTED_LIFE_SCHEMAS = frozenset(("connected-life-1.0", "connected-life-1.1"))
-WORK_PROMPT_VERSION = "life-tethered-work-1.0"
-WORK_TETHER_SYSTEM = """Beskriv den redan etablerade personens arbete på saklig svenska.
-Yrkesgruppen och uppgiftskatalogen är gränser, inte en meny av nya yrkesroller.
-Behåll personens nuvarande roll, arbetsplats, bransch och inriktning såsom de
-framgår av etablerat_arbete och livsunderlag. Byt inte verksamhet för att få fler
-uppgifter att passa. Om underlaget är brett får du precisera förenliga detaljer;
-uppfinn inte en annan specialisering eller ett annat slags arbetsgivare.
-
-Välj 4–7 uppgifter ur katalogen som passar just det arbetet. Behåll varje uppgifts
-betydelse: ett befintligt task_id får inte ges en annan arbetsuppgift i detail.
-Andelarna ska summera till 100. job_title ska benämna den redan beskrivna rollen;
-en bred korrekt titel går före en annan konkret titel. workplace ska behålla
-angiven verksamhet och ort. Fyll bara i förenlig arbetsplatsinformation som
-saknas. Hitta inte på verkliga företag. Skriv konkreta arbetsmoment utan att
-tillskriva personen särskild empati, fallenhet eller moral.
-
-Om färre än 4 kataloguppgifter går att förena med det etablerade arbetet ska du
-svara med catalogue_role_mismatch enligt det alternativa schemat. Ange ett
-ordagrant role_quote från current_activity eller professional_persona och de
-0–3 kompatibla task_id som faktiskt finns. Behåll personen och katalogen; byt
-inte yrke och tänj inte på uppgifternas betydelse för att undvika detta utfall.
-Svara endast med JSON enligt något av de två schemaalternativen."""
-# Keep the historical English-contract alias for archived clients and fixtures.
 CLASSIFIER_RECIPE = "rich-swedish-development-0.9"
 SWEDISH_WRITER_RECIPE = "rich-swedish-development-0.10"
 SWEDISH_WRITER_RECIPES = {SWEDISH_WRITER_RECIPE, "rich-swedish-development-0.11", "rich-swedish-development-0.12",
@@ -99,7 +75,6 @@ CLASSIFIER_RECIPES = {"rich-swedish-development-0.5", "rich-swedish-development-
                       "rich-swedish-development-0.7", "rich-swedish-development-0.8",
                       CLASSIFIER_RECIPE} | SWEDISH_WRITER_RECIPES
 DEFAULT_CATALOGUE = ROOT / "data/taxonomy/task_catalogue_v3.parquet"
-DEFAULT_TAXONOMY = ROOT / "data/taxonomy/ssyk4.json"
 LISTS = ("skills_and_expertise_list", "hobbies_and_interests_list")
 REVIEW_ADDITIONS = {"assessment_type", "model", "provisional_pass", "references_sha256", "limit"}
 
@@ -855,7 +830,7 @@ def _prelife_work_lineage(profile, folder, manifest, assets, life_payload, prose
     from rich_request_representation import payload_text, assistant_text
     representation = _request_representation(manifest)
     ident = profile["id"]
-    required_code = {"src/rich_work.py", "src/prose_generate.py", "src/rich_pipeline.py", "src/rich_context.py"}
+    required_code = {"src/rich_work.py", "src/work_contracts.py", "src/rich_pipeline.py", "src/rich_context.py"}
     if not required_code <= set(manifest.get("source_code_hashes", {})):
         raise ValueError(ident + ": pre-life work lacks its frozen implementation")
     factual = {"base": base_context(profile["base"], precise=True),
@@ -1202,81 +1177,6 @@ def hub_schema():
                         ("work_tools", pa.list_(pa.string())), ("work_tasks", task_type)])
 
 
-def validate_work_records(bundle, records, catalogue):
-    people = {p["id"]: p for p in bundle["profiles"]}
-    work = unique_by_id(records, "uuid", "work-profile cohort")
-    if set(work) != set(people):
-        raise ValueError("Work records require the complete cohort, including explicit unknown-occupation rows")
-    marker = read_json(bundle["run"] / "work_manifest.json")
-    if marker.get("profiles_sha256") != digest(bundle["profiles"]) or marker.get("catalogue_sha256") != catalogue["sha256"]:
-        raise ValueError("Work manifest differs from the cohort or task catalogue")
-    for relative, expected in marker.get("source_code_hashes", {}).items():
-        source = (bundle["run"] / "work_code_snapshot" / relative).resolve()
-        if not source.is_relative_to((bundle["run"] / "work_code_snapshot").resolve()) or file_hash(source) != expected:
-            raise ValueError("Work code snapshot hash mismatch")
-    if not marker.get("source_code_hashes"):
-        raise ValueError("Work generation lacks its code snapshot")
-    tether = marker.get("work_prompt_contract")
-    if marker.get("version") in {"rich-export-0.5.0", "rich-export-0.6.0"} and tether is None:
-        raise ValueError("Work generation lacks its required prompt contract")
-    if tether is not None and tether != work_prompt_contract():
-        raise ValueError("Unsupported work prompt contract")
-    for name, expected in marker.get("input_sha256", {}).items():
-        if Path(name).name != name or file_hash(bundle["run"] / "work_inputs" / name) != expected:
-            raise ValueError("Work input snapshot hash mismatch")
-    if set(marker.get("input_sha256", {})) != {"taxonomy.json", "catalogue" + Path(catalogue["path"]).suffix}:
-        raise ValueError("Work generation lacks its taxonomy/catalogue snapshot")
-    for ident, record in work.items():
-        profile = people[ident]
-        code = established_occupation(profile)
-        if record.get("profile_sha256") != digest(profile) or record.get("occupation_code") != code:
-            raise ValueError(ident + ": work belongs to a different biography or occupation")
-        if code:
-            mismatch = record.get("status") == "catalogue_role_mismatch"
-            expected_origin = "model_catalogue_fit_assessment" if mismatch else "model_prior_assignment"
-            if ((record.get("status") != "validated" and not (mismatch and tether)) or
-                    record.get("catalogue_sha256") != catalogue["sha256"] or record.get("origin") != expected_origin or
-                    tether is not None and record.get("work_prompt_contract") != tether):
-                raise ValueError(ident + ": missing work provenance or successful validation")
-            if mismatch:
-                if record.get("work") is not None:
-                    raise ValueError(ident + ": catalogue mismatch cannot invent a work profile")
-                validate_work_mismatch(record.get("mismatch"), profile, catalogue)
-            else:
-                validate_work(record.get("work"), code, catalogue)
-            folder = bundle["run"] / "work_stages" / ident
-            if read_json(folder / "result.json") != record:
-                raise ValueError(ident + ": work differs from its saved result")
-            attempts = sorted(folder.glob("attempt*.json"), key=lambda p: int(re.search(r"attempt(\d+)", p.name).group(1)))
-            receipts = [read_json(path) for path in attempts]
-            if not receipts or digest(receipts) != record.get("receipts_sha256"):
-                raise ValueError(ident + ": work inference receipts changed")
-            for receipt in receipts:
-                request = receipt["request"]
-                if request.get("model") != marker.get("model") or receipt.get("request_sha256") != hashlib.sha256(
-                        json.dumps(request, ensure_ascii=False).encode()).hexdigest():
-                    raise ValueError(ident + ": invalid work request receipt")
-                if tether and (request.get("messages", [])[:2] != work_request_messages(profile, catalogue) or
-                               request.get("max_tokens") != tether["max_tokens"] or
-                               request.get("temperature") != tether["temperature"]):
-                    raise ValueError(ident + ": work request lost its exact established-role or catalogue input")
-            generated = parse_result(receipts[-1]["text"])
-            if mismatch:
-                if generated != record["mismatch"] or read_json(folder / "failure.json") != {
-                        "uuid": ident, "mismatch": generated, "profile_sha256": digest(profile)}:
-                    raise ValueError(ident + ": work mismatch differs from its response or failure record")
-                continue
-            # Match the original writer's explicit rounding/normalisation exactly.
-            total = sum(t["share_percent"] for t in generated["tasks"])
-            for task in generated["tasks"]:
-                task["share_percent"] = round(100 * task["share_percent"] / total)
-            generated["tasks"].sort(key=lambda t: -t["share_percent"])
-            generated["tasks"][0]["share_percent"] += 100 - sum(t["share_percent"] for t in generated["tasks"])
-            if generated != record["work"]:
-                raise ValueError(ident + ": work differs from model response and original share normalization")
-        elif record.get("work") is not None or record.get("status") != "occupation_not_established":
-            raise ValueError(ident + ": work was invented without an established occupation")
-    return work
 
 
 def _acceptance(bundle, acceptance, work_required):
@@ -1311,20 +1211,21 @@ def _acceptance(bundle, acceptance, work_required):
     return record, evidence_files
 
 
-def export_run(run, output, *, allow_development=False, acceptance=None, work_path=None, catalogue_path=DEFAULT_CATALOGUE):
+def export_run(run, output, *, allow_development=False, acceptance=None, catalogue_path=DEFAULT_CATALOGUE):
     bundle = load_run(run)
     people = bundle["profiles"]
     output = Path(output)
     catalogue = load_catalogue(catalogue_path)
     if bundle["prelife_assets"] is not None:
-        if work_path is not None or (Path(run) / "work_profiles.jsonl").exists():
+        if (Path(run) / "work_profiles.jsonl").exists():
             raise ValueError("Pre-life work cannot be replaced by a downstream work ledger")
         if catalogue["sha256"] != bundle["prelife_assets"]["catalogue"]["sha256"]:
             raise ValueError("Export catalogue differs from the frozen pre-life catalogue")
         work = {p["id"]: {**p["work_record"], "profile_sha256": digest(p)} for p in people}
     else:
-        work_path = Path(work_path) if work_path else Path(run) / "work_profiles.jsonl"
-        work = validate_work_records(bundle, read_jsonl(work_path), catalogue) if work_path.exists() else {}
+        if (Path(run) / "work_profiles.jsonl").exists():
+            raise ValueError("Post-life work ledgers are archived; use the current pre-life work pipeline")
+        work = {}
     eligible = [p["id"] for p in people if established_occupation(p)]
     issues = list(bundle["acceptance_issues"])
     if eligible and not work:
@@ -1429,212 +1330,16 @@ def export_run(run, output, *, allow_development=False, acceptance=None, work_pa
     return manifest
 
 
-def extract_rich_seeds(data, output, n=None):
-    """Recover original rich sampled records, without invoking legacy enrichment."""
-    data = Path(data)
-    provenance = read_json(data.with_name(data.stem + "_provenance.json"))
-    ledger_path = data.with_name(data.stem + "_rich_profiles.jsonl")
-    for path in (data, ledger_path):
-        if provenance.get("output_sha256", {}).get(path.name) != file_hash(path):
-            raise ValueError("Rich export changed since its provenance was written")
-    rows = read_jsonl(ledger_path)
-    by_id = unique_by_id(rows, "uuid", "rich export ledger")
-    ids = pq.read_table(data, columns=["uuid"])["uuid"].to_pylist()
-    if len(ids) != len(by_id) or set(ids) != set(by_id) or ids != provenance.get("ids"):
-        raise ValueError("Rich export and source ledger identities differ")
-    if n is not None and (type(n) is not int or not 1 <= n <= len(ids)):
-        raise ValueError("--n must be between 1 and the exported cohort size")
-    sampled = [by_id[i]["sample"] for i in ids[:n]]
-    output = Path(output)
-    if output.exists():
-        raise ValueError("Refusing to overwrite an existing seed extract")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in sampled), encoding="utf-8")
-    return sampled
 
 
-def work_prompt_contract():
-    return {"version": WORK_PROMPT_VERSION, "system_sha256": hashlib.sha256(WORK_TETHER_SYSTEM.encode()).hexdigest(),
-            "max_tokens": 3000, "temperature": 0.7}
 
 
-def work_request_messages(profile, catalogue):
-    """A fixed-job prompt, without the legacy menu of alternative job titles."""
-    code = established_occupation(profile)
-    entry = catalogue["groups"][code]
-    schema = profile_schema([t["task_id"] for t in entry["tasks"]], [])
-    mismatch = {"type": "object", "additionalProperties": False,
-                "required": ["status", "reason", "role_quote", "compatible_task_ids"],
-                "properties": {"status": {"const": "catalogue_role_mismatch"},
-                               "reason": {"type": "string"}, "role_quote": {"type": "string"},
-                               "compatible_task_ids": {"type": "array", "maxItems": 3, "uniqueItems": True,
-                                   "items": {"type": "string", "enum": [t["task_id"] for t in entry["tasks"]]}}}}
-    base = profile["base"]
-    payload = {
-        "etablerat_arbete": {"current_activity": profile["life_record"].get("current_activity"),
-                            "professional_persona": profile["texts"]["professional_persona"],
-                            "skills_and_expertise": profile["texts"]["skills_and_expertise"],
-                            "occupation_code": code, "occupation": base["occupation"],
-                            "industry": base.get("industry"), "kommun": base.get("kommun")},
-        "person": {k: base.get(k) for k in ("name", "age", "education_level", "employment_status")},
-        "livsunderlag": profile["life_record"],
-        "uppgiftskatalog": [{"task_id": t["task_id"], "task": t["task"]} for t in entry["tasks"]],
-        "utdataschema": {"oneOf": [schema, mismatch]}}
-    return [{"role": "system", "content": WORK_TETHER_SYSTEM},
-            {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]
 
 
-def validate_work_mismatch(value, profile, catalogue):
-    """Validate a reported coverage gap, not the model's semantic judgment."""
-    if (not isinstance(value, dict) or set(value) != {"status", "reason", "role_quote", "compatible_task_ids"} or
-            value.get("status") != "catalogue_role_mismatch" or
-            not isinstance(value.get("reason"), str) or len(value["reason"].strip()) < 20 or
-            not isinstance(value.get("role_quote"), str) or len(value["role_quote"].strip()) < 8):
-        raise ValueError("Malformed work catalogue mismatch")
-    role_sources = (profile["life_record"].get("current_activity", ""), profile["texts"]["professional_persona"])
-    if not any(value["role_quote"] in text for text in role_sources if isinstance(text, str)):
-        raise ValueError("Work mismatch role quote is not from the established work")
-    ids = value["compatible_task_ids"]
-    allowed = {t["task_id"] for t in catalogue["groups"][established_occupation(profile)]["tasks"]}
-    if (not isinstance(ids, list) or len(ids) > 3 or any(not isinstance(i, str) for i in ids) or
-            len(set(ids)) != len(ids) or not set(ids) <= allowed):
-        raise ValueError("Work mismatch must list zero to three unique original catalogue IDs")
 
 
-class WorkClientAdapter:
-    """Use the existing work_profile routine with authenticated, receipted inference."""
-    def __init__(self, client, profile, folder, catalogue):
-        self.client, self.profile, self.folder = client, profile, Path(folder)
-        self.catalogue = catalogue
-        self.receipts = []
-        self.mismatch = None
-
-    def attempt(self, system, user, schema, seed, check, attempts=4, temperature=None):
-        messages = work_request_messages(self.profile, self.catalogue)
-        total, errors = 0, []
-        self.folder.mkdir(parents=True, exist_ok=True)
-        for n in range(attempts):
-            attempt_path = self.folder / ("attempt" + str(n + 1) + ".json")
-            if attempt_path.exists():
-                receipt = read_json(attempt_path)
-                expected = {"model": self.client.model, "messages": messages,
-                            "temperature": 0.7 if temperature is None else temperature,
-                            "max_tokens": 3000, "stream": False}
-                if receipt.get("request") != expected:
-                    raise ValueError("Existing work attempt has different inputs; preserve this run")
-            else:
-                receipt = self.client.chat(messages, temperature=0.7 if temperature is None else temperature, max_tokens=3000)
-                write_json(attempt_path, receipt)
-            self.receipts.append(receipt)
-            total += receipt.get("usage", {}).get("completion_tokens", 0)
-            try:
-                result = parse_result(receipt["text"])
-                if isinstance(result, dict) and result.get("status") == "catalogue_role_mismatch":
-                    validate_work_mismatch(result, self.profile, self.catalogue)
-                    self.mismatch = result
-                    return None, total, n, ["catalogue_role_mismatch"]
-                errors = check(result)
-                # The original routine will subsequently normalize shares to exactly 100.
-                if not isinstance(result.get("tasks"), list) or not 4 <= len(result["tasks"]) <= 7:
-                    errors.append("Expected 4–7 weekly tasks")
-                if not errors:
-                    candidate = json.loads(json.dumps(result))
-                    total_share = sum(t["share_percent"] for t in candidate["tasks"])
-                    for task in candidate["tasks"]:
-                        if type(task["share_percent"]) is not int or not 5 <= task["share_percent"] <= 70:
-                            raise ValueError("Generated shares must follow the original integer 5–70 schema")
-                        task["share_percent"] = round(100 * task["share_percent"] / total_share)
-                    candidate["tasks"].sort(key=lambda t: -t["share_percent"])
-                    candidate["tasks"][0]["share_percent"] += 100 - sum(t["share_percent"] for t in candidate["tasks"])
-                    validate_work(candidate, established_occupation(self.profile), self.catalogue)
-                if not errors:
-                    return result, total, n, []
-            except (ValueError, KeyError, TypeError) as error:
-                errors = [str(error)]
-            messages = messages[:2] + [{"role": "assistant", "content": receipt["text"]},
-                                       {"role": "user", "content": "Rätta dessa fel: " + json.dumps(errors, ensure_ascii=False)}]
-        return None, total, attempts, errors
 
 
-def generate_work(run, client, *, catalogue_path=DEFAULT_CATALOGUE, taxonomy_path=DEFAULT_TAXONOMY):
-    """Explicit inference stage; never called implicitly by export_run."""
-    bundle, catalogue = load_run(run), load_catalogue(catalogue_path)
-    if bundle["prelife_assets"] is not None:
-        raise ValueError("This cohort already constructed immutable work before life; export it directly")
-    taxonomy = read_json(taxonomy_path)
-    output = Path(run) / "work_profiles.jsonl"
-    signature = {"version": VERSION, "profiles_sha256": digest(bundle["profiles"]), "model": client.model,
-                 "work_prompt_contract": work_prompt_contract(),
-                 "catalogue_sha256": catalogue["sha256"], "taxonomy_sha256": file_hash(taxonomy_path),
-                 "export_code_sha256": file_hash(__file__), "legacy_work_code_sha256": file_hash(ROOT / "src/prose_generate.py"),
-                 "source_code_hashes": {relative: file_hash(ROOT / relative) for relative in
-                                        ("src/rich_export.py", "src/prose_generate.py", "src/work_contracts.py",
-                                         "src/dataset_schema.py", "src/inference_client.py")},
-                 "input_sha256": {"taxonomy.json": file_hash(taxonomy_path),
-                                  "catalogue" + Path(catalogue_path).suffix: catalogue["sha256"]}}
-    marker = Path(run) / "work_manifest.json"
-    if marker.exists():
-        if read_json(marker) != signature:
-            raise ValueError("Work inputs changed; preserve this run and use a new directory")
-    elif output.exists():
-        raise ValueError("Work records have no matching manifest")
-    else:
-        write_json(marker, signature)
-        for relative, expected in signature["source_code_hashes"].items():
-            source = ROOT / relative
-            if file_hash(source) != expected:
-                raise ValueError("Work code changed while freezing the run")
-            snapshot = Path(run) / "work_code_snapshot" / relative
-            snapshot.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(source, snapshot)
-        inputs = Path(run) / "work_inputs"
-        inputs.mkdir(exist_ok=True)
-        shutil.copy2(taxonomy_path, inputs / "taxonomy.json")
-        shutil.copy2(catalogue_path, inputs / ("catalogue" + Path(catalogue_path).suffix))
-    previous = read_jsonl(output) if output.exists() else []
-    done = unique_by_id(previous, "uuid", "existing work") if previous else {}
-    expected = {p["id"] for p in bundle["profiles"]}
-    if not set(done) <= expected:
-        raise ValueError("Foreign work-profile IDs")
-    records = []
-    for profile in bundle["profiles"]:
-        ident = profile["id"]
-        code = established_occupation(profile)
-        if ident in done:
-            record = done[ident]
-        else:
-            record = {"uuid": ident, "occupation_code": code, "work": None,
-                      "status": "occupation_not_established", "origin": "not_established", **signature}
-            # Singular per-person binding must not be confused with cohort hash.
-            record["profile_sha256"] = digest(profile)
-            if code:
-                if code not in catalogue["groups"]:
-                    raise ValueError("Original catalogue lacks occupation " + code)
-                folder = Path(run) / "work_stages" / ident
-                adapter = WorkClientAdapter(client, profile, folder, catalogue)
-                seed = {**profile["base"], "uuid": ident}
-                work, tokens, retries, problems = work_profile(adapter, seed, catalogue["groups"], taxonomy, int(digest(ident)[:8], 16))
-                if problems and adapter.mismatch is None:
-                    write_json(folder / "failure.json", {"uuid": ident, "problems": problems, "profile_sha256": digest(profile)})
-                    raise ValueError(ident + ": work generation failed: " + str(problems))
-                if adapter.mismatch is not None:
-                    record.update(status="catalogue_role_mismatch", origin="model_catalogue_fit_assessment",
-                                  mismatch=adapter.mismatch, completion_tokens=tokens, retries=retries,
-                                  receipts_sha256=digest(adapter.receipts),
-                                  note="Model reported insufficient compatible catalogue tasks; no replacement role or work schedule was invented.")
-                    write_json(folder / "failure.json", {"uuid": ident, "mismatch": adapter.mismatch,
-                                                          "profile_sha256": digest(profile)})
-                else:
-                    validate_work(work, code, catalogue)
-                    record.update(work=work, status="validated", origin="model_prior_assignment", completion_tokens=tokens, retries=retries,
-                                  receipts_sha256=digest(adapter.receipts),
-                                  note="Fictional weekly work allocation from the original v3 model-written JobTech catalogue; not a measured schedule.")
-                write_json(folder / "result.json", record)
-            with output.open("a", encoding="utf-8") as handle:
-                handle.write(json.dumps(record, ensure_ascii=False) + "\n")
-        records.append(record)
-    validate_work_records(bundle, records, catalogue)
-    return records
 
 
 def main():
@@ -1645,24 +1350,12 @@ def main():
     export.add_argument("--out", type=Path, required=True)
     export.add_argument("--allow-development", action="store_true")
     export.add_argument("--acceptance", type=Path)
-    export.add_argument("--work", type=Path)
     export.add_argument("--catalogue", type=Path, default=DEFAULT_CATALOGUE)
-    work = commands.add_parser("work", help="Explicit inference for established occupations only")
-    work.add_argument("--run", type=Path, required=True)
-    work.add_argument("--model", required=True)
-    work.add_argument("--key-file")
-    work.add_argument("--catalogue", type=Path, default=DEFAULT_CATALOGUE)
-    work.add_argument("--taxonomy", type=Path, default=DEFAULT_TAXONOMY)
     args = parser.parse_args()
     if args.command == "export":
         result = export_run(args.run, args.out, allow_development=args.allow_development,
-                            acceptance=args.acceptance, work_path=args.work, catalogue_path=args.catalogue)
+                            acceptance=args.acceptance, catalogue_path=args.catalogue)
         print(json.dumps({k: result[k] for k in ("rows", "work_profile_count", "export_status", "dropped_records")}))
-    else:
-        from inference_client import GroundedClient
-        rows = generate_work(args.run, GroundedClient(args.model, key_file=args.key_file, timeout=240),
-                             catalogue_path=args.catalogue, taxonomy_path=args.taxonomy)
-        print(json.dumps({"people": len(rows), "work_profiles": sum(r["work"] is not None for r in rows)}))
 
 
 if __name__ == "__main__":

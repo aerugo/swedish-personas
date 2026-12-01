@@ -13,7 +13,6 @@ import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from evaluate_grounded import repeated_ngrams
 from grounded_population import FIELDS
 
 PHRASES = {
@@ -24,6 +23,44 @@ PHRASES = {
     "competence_praise": r"\b(?:besitter|utmärker sig|inspiration för|enastående)\b",
     "enough_ending": r"\b(?:det räcker för|och det räcker)\b",
 }
+
+
+def texts_of(row):
+    for key in ("texts", "fields", "final_output", "output"):
+        value = row.get(key)
+        if isinstance(value, dict) and any(field in value for field in FIELDS):
+            return value
+    return row
+
+
+def row_id(row):
+    return str(row.get("uuid", row.get("id", row.get("case_id", ""))))
+
+
+def words(text):
+    return re.findall(r"[^\W_]+(?:[-’'][^\W_]+)*", text.casefold(), re.UNICODE)
+
+
+def repeated_ngrams(rows, size=5):
+    """Count n-gram windows also present in another person; within-person reuse excluded."""
+    occurrences, owners = [], defaultdict(set)
+    for row in rows:
+        rid = row_id(row)
+        for field in FIELDS:
+            tokens = words(texts_of(row).get(field, ""))
+            for i in range(len(tokens) - size + 1):
+                gram = tuple(tokens[i:i + size])
+                owners[gram].add(rid)
+                occurrences.append((rid, field, gram))
+    repeated = [entry for entry in occurrences if len(owners[entry[2]]) > 1]
+    counts = Counter(entry[2] for entry in repeated)
+    return {"definition": f"Fraction of all {size}-word windows occurring in at least two different people; includes supported factual wording.",
+            "window_count": len(occurrences), "repeated_window_count": len(repeated),
+            "repeated_window_fraction": len(repeated) / len(occurrences) if occurrences else None,
+            "common": [{"phrase": " ".join(gram), "occurrences": count, "people": len(owners[gram])}
+                       for gram, count in counts.most_common(20)],
+            "interpretation": "Diagnostic only. A small sample and shared official categories differ from a 100,000-person corpus; no direct release-rate comparison."}
+
 
 
 def read(path):

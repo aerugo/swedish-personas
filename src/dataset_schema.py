@@ -1,8 +1,6 @@
-"""Stable dataset schemas shared by current and historical generators.
+"""Stable storage schemas for current persona exports.
 
-These contracts preserve released-v3 field ordering, Arrow integer widths, list
-representations and nullability. They describe storage, not evidence strength.
-Legacy generation and export modules re-export these names for existing callers.
+Field order, Arrow types and nullability are part of the export contract.
 """
 
 import pyarrow as pa
@@ -48,7 +46,7 @@ SEED_SCHEMA = pa.schema([
     ("agreeableness", pa.int64()), ("neuroticism", pa.int64()),
 ])
 
-# Released-v3 combined export field groups; TEXT includes the two list fields.
+# Combined export field groups; TEXT includes the two list fields.
 STRUCTURED = ("sex", "age", "marital_status", "household_type", "education_level", "occupation", "occupation_code", "industry",
               "employment_status", "country_of_birth", "background", "kommun", "lan", "country")
 

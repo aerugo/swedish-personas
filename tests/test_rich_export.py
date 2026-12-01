@@ -1,4 +1,4 @@
-"""Complete-cohort export, traceability, and authentic v3 work-catalogue tests."""
+"""Complete-cohort export, traceability, and current work-catalogue tests."""
 import ast
 import copy
 import hashlib
@@ -22,15 +22,6 @@ def receipt(result, model, messages, temperature=.7, max_tokens=5000):
             "usage": {"completion_tokens": 20}}
 
 
-class FakeWorkClient:
-    model = "offline-test-writer"
-
-    def __init__(self, work):
-        self.work, self.calls = work, 0
-
-    def chat(self, messages, *, temperature, max_tokens):
-        self.calls += 1
-        return receipt(self.work, self.model, messages, temperature, max_tokens)
 
 
 class RichExportTest(unittest.TestCase):
@@ -197,20 +188,6 @@ class RichExportTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "inconsistent structured occupation"):
             ex.structured_row(profile)
 
-    def test_real_work_path_reused_without_live_inference_and_resumable(self):
-        client = FakeWorkClient(self.work())
-        records = ex.generate_work(self.run, client)
-        self.assertEqual(client.calls, 1)
-        self.assertEqual(records[0]["status"], "validated")
-        self.assertEqual(records[1]["status"], "occupation_not_established")
-        self.assertIsNone(records[1]["work"])
-        self.assertEqual(ex.generate_work(self.run, client), records)
-        self.assertEqual(client.calls, 1)
-        out = self.root / "work.parquet"
-        ex.export_run(self.run, out, allow_development=True)
-        work = pq.read_table(out.with_name("work_hub.parquet")).to_pylist()[0]["work_tasks"]
-        self.assertEqual(sum(t["share_percent"] for t in work), 100)
-        self.assertEqual(work[0]["task"], self.catalogue["groups"]["2273"]["tasks"][0]["task"])
 
     def test_invalid_task_occupation_duplicates_and_shares(self):
         for mutate in (lambda w: w["tasks"][0].update(task_id="7611-01"),
@@ -222,18 +199,6 @@ class RichExportTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ex.validate_work(work, "2273", self.catalogue)
 
-    def test_accepted_export_requires_actual_stages_and_bound_audit_evidence(self):
-        with self.assertRaisesRegex(ValueError, "missing or failed stages"):
-            ex.export_run(self.run, self.root / "notaccepted.parquet")
-        ex.generate_work(self.run, FakeWorkClient(self.work()))
-        with self.assertRaisesRegex(ValueError, "acceptance record"):
-            ex.export_run(self.run, self.root / "notaccepted.parquet")
-        acceptance = self.acceptance()
-        result = ex.export_run(self.run, self.root / "accepted.parquet", acceptance=acceptance)
-        self.assertEqual(result["export_status"], "accepted_local_export")
-        (self.root / "offline-test-audit-work_coherence.json").write_text("changed")
-        with self.assertRaisesRegex(ValueError, "acceptance evidence"):
-            ex.export_run(self.run, self.root / "stale.parquet", acceptance=acceptance)
 
     def test_failed_review_allowed_only_in_explicit_development(self):
         profile = self.profiles[0]
@@ -252,18 +217,6 @@ class RichExportTest(unittest.TestCase):
         with self.assertRaises(FileNotFoundError):
             ex.export_run(self.run, self.root / "bad.parquet", allow_development=True)
 
-    def test_seed_extraction_and_existing_cli_guard(self):
-        out = self.root / "personas.parquet"
-        ex.export_run(self.run, out, allow_development=True)
-        self.assertEqual(ex.extract_rich_seeds(out, self.root / "seeds.jsonl"), self.samples)
-        command = [sys.executable, str(ex.ROOT / "src/prose_seeds.py"), "--data", str(out), "--out", str(self.root / "wrong.jsonl")]
-        process = subprocess.run(command, capture_output=True, text=True)
-        self.assertNotEqual(process.returncode, 0)
-        self.assertIn("require --mode rich", process.stderr)
-        process = subprocess.run([sys.executable, str(ex.ROOT / "src/prose_merge.py"), str(self.run / "profiles.jsonl"),
-                                  str(self.root / "wrong.parquet")], capture_output=True, text=True)
-        self.assertNotEqual(process.returncode, 0)
-        self.assertIn("require --rich-run", process.stderr)
 
     def test_existing_exports_are_not_overwritten(self):
         out = self.root / "personas.parquet"
@@ -272,100 +225,16 @@ class RichExportTest(unittest.TestCase):
             ex.export_run(self.run, out, allow_development=True)
         self.assertEqual(out.read_bytes(), b"existing user file")
 
-    def test_work_receipts_and_frozen_inputs_cannot_be_altered(self):
-        ex.generate_work(self.run, FakeWorkClient(self.work()))
-        path = self.run / "work_stages/aaa111/attempt1.json"
-        record = ex.read_json(path)
-        record["text"] = record["text"].replace("Arbetsterapeut", "Annan yrkestitel")
-        ex.write_json(path, record)
-        with self.assertRaisesRegex(ValueError, "receipts changed"):
-            ex.export_run(self.run, self.root / "bad.parquet", allow_development=True)
 
-    def test_work_tether_prioritizes_established_role_without_alternative_title_menu(self):
-        profile = copy.deepcopy(self.profiles[0])
-        profile["base"].update(occupation_code="3339", occupation="Övriga förmedlare",
-                               industry="information och kommunikation", kommun="Karlstad")
-        profile["life_record"]["current_activity"] = "Arbetar som förmedlare inom IT-sektorn."
-        profile["texts"]["professional_persona"] = "Som förmedlare inom IT-branschen samordnar Sam digitala projekt."
-        messages = ex.work_request_messages(profile, self.catalogue)
-        data = json.loads(messages[1]["content"])
-        self.assertEqual(data["etablerat_arbete"]["current_activity"], profile["life_record"]["current_activity"])
-        self.assertEqual(data["etablerat_arbete"]["professional_persona"], profile["texts"]["professional_persona"])
-        self.assertEqual(data["etablerat_arbete"]["industry"], "information och kommunikation")
-        self.assertEqual(data["livsunderlag"], profile["life_record"])
-        self.assertEqual(data["uppgiftskatalog"], [{"task_id": t["task_id"], "task": t["task"]}
-                                                    for t in self.catalogue["groups"]["3339"]["tasks"]])
-        # The unrelated advertising task stays in the authentic catalogue, but
-        # alternative job titles and the legacy instruction to pick a specialty do not.
-        self.assertIn("3339-03", json.dumps(data))
-        self.assertNotIn("Yrkestitlar i gruppen", messages[1]["content"])
-        self.assertNotIn("Mediasäljare", messages[1]["content"])
-        self.assertNotIn("välj en tydlig inriktning", messages[1]["content"])
-        self.assertEqual(data["utdataschema"]["oneOf"][1]["properties"]["status"]["const"], "catalogue_role_mismatch")
 
     def mismatch_response(self):
         return {"status": "catalogue_role_mismatch", "reason": "Den etablerade rollen saknar fyra förenliga uppgifter i denna katalog.",
                 "role_quote": self.profiles[0]["texts"]["professional_persona"],
                 "compatible_task_ids": [t["task_id"] for t in self.catalogue["groups"]["2273"]["tasks"][:3]]}
 
-    def test_work_catalogue_mismatch_is_terminal_preserved_and_never_accepted(self):
-        client = FakeWorkClient(self.mismatch_response())
-        records = ex.generate_work(self.run, client)
-        self.assertEqual(client.calls, 1)
-        self.assertEqual(len(records), 2)
-        self.assertEqual(records[0]["status"], "catalogue_role_mismatch")
-        self.assertIsNone(records[0]["work"])
-        self.assertEqual(records[0]["mismatch"], self.mismatch_response())
-        self.assertEqual(records[1]["status"], "occupation_not_established")
-        failure = ex.read_json(self.run / "work_stages/aaa111/failure.json")
-        self.assertEqual(failure["mismatch"], self.mismatch_response())
-        self.assertEqual(ex.generate_work(self.run, client), records)
-        self.assertEqual(client.calls, 1)  # A valid refusal is not a reason to regenerate.
-        out = self.root / "mismatch.parquet"
-        result = ex.export_run(self.run, out, allow_development=True)
-        self.assertEqual(result["dropped_records"], 0)
-        self.assertEqual(result["work_profile_count"], 0)
-        self.assertTrue(any("four compatible catalogue tasks" in i for i in result["acceptance_issues"]))
-        self.assertIsNone(pq.read_table(out.with_name("mismatch_hub.parquet")).to_pylist()[0]["work_tasks"])
-        with self.assertRaisesRegex(ValueError, "four compatible catalogue tasks"):
-            ex.export_run(self.run, self.root / "cannot_accept.parquet", acceptance=self.acceptance())
 
-    def test_work_mismatch_requires_verbatim_role_and_exact_group_task_ids(self):
-        for change in ("quote", "foreign_task", "duplicate", "four_tasks"):
-            response = self.mismatch_response()
-            if change == "quote":
-                response["role_quote"] = "A different role never established in the biography"
-            elif change == "foreign_task":
-                response["compatible_task_ids"][0] = "3339-03"
-            elif change == "duplicate":
-                response["compatible_task_ids"].append(response["compatible_task_ids"][0])
-            else:
-                response["compatible_task_ids"].append(self.catalogue["groups"]["2273"]["tasks"][3]["task_id"])
-            with self.subTest(change=change), self.assertRaises(ValueError):
-                ex.validate_work_mismatch(response, self.profiles[0], self.catalogue)
 
-    def test_work_valid_receipt_hash_cannot_substitute_a_different_established_role(self):
-        records = ex.generate_work(self.run, FakeWorkClient(self.work()))
-        path = self.run / "work_stages/aaa111/attempt1.json"
-        receipt = ex.read_json(path)
-        data = json.loads(receipt["request"]["messages"][1]["content"])
-        data["etablerat_arbete"]["professional_persona"] = "A different role chosen just to fit the task catalogue."
-        receipt["request"]["messages"][1]["content"] = json.dumps(data, ensure_ascii=False)
-        receipt["request_sha256"] = hashlib.sha256(json.dumps(receipt["request"], ensure_ascii=False).encode()).hexdigest()
-        ex.write_json(path, receipt)
-        records[0]["receipts_sha256"] = ex.digest([receipt])
-        ex.write_json(self.run / "work_stages/aaa111/result.json", records[0])
-        (self.run / "work_profiles.jsonl").write_text("".join(json.dumps(r) + "\n" for r in records))
-        with self.assertRaisesRegex(ValueError, "exact established-role"):
-            ex.load_run(self.run)  # Work validation is deliberately separate.
-            ex.validate_work_records(ex.load_run(self.run), records, self.catalogue)
 
-    def test_legacy_merge_hook_exports_the_complete_rich_cohort(self):
-        out = self.root / "hook.parquet"
-        process = subprocess.run([sys.executable, str(ex.ROOT / "src/prose_merge.py"), str(self.run / "profiles.jsonl"),
-                                  str(out), "--rich-run", str(self.run), "--allow-development"], capture_output=True, text=True)
-        self.assertEqual(process.returncode, 0, process.stderr)
-        self.assertEqual(pq.read_table(out)["uuid"].to_pylist(), [p["id"] for p in self.profiles])
 
     def test_replayed_requests_remain_development(self):
         self.manifest.update(reuse_run="/prior/development", fresh_inference=False)
@@ -1103,19 +972,6 @@ class RichExportTest(unittest.TestCase):
                     self.assertEqual((self.run / relative).read_bytes(), content)
                     self.assertEqual((self.root / (style + "_rich_run") / relative).read_bytes(), content)
 
-    def test_role_separated_full_run_supports_existing_work_generation(self):
-        self.enable_guide_writer_recipe()
-        client = FakeWorkClient(self.work())
-        records = ex.generate_work(self.run, client)
-        self.assertEqual(client.calls, 1)
-        self.assertEqual([r["status"] for r in records], ["validated", "occupation_not_established"])
-        out = self.root / "guide_work.parquet"
-        ex.export_run(self.run, out, allow_development=True)
-        rows = pq.read_table(out.with_name("guide_work_hub.parquet")).to_pylist()
-        self.assertEqual(sum(t["share_percent"] for t in rows[0]["work_tasks"]), 100)
-        self.assertIsNone(rows[1]["job_title"])
-        self.assertEqual(ex.generate_work(self.run, client), records)
-        self.assertEqual(client.calls, 1)
 
     def test_family_validation_is_required_only_for_declared_schema_1_1(self):
         from types import SimpleNamespace
@@ -1374,24 +1230,6 @@ class ScopedRecipeExportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "role-separated prose differs"):
             ex._swedish_generation_lineage(profile, folder, manifest, old_life, old_prose)
 
-    def test_all_six_saved_targeted17_profiles_keep_archived_prompt_and_scope_lineage(self):
-        import rich_work
-        run = Path(__file__).resolve().parents[1] / "artifacts/rich/gemma_v1_targeted17_check"
-        manifest = ex.read_json(run / "manifest.json")
-        profiles = ex.read_jsonl(run / "profiles.jsonl")
-        self.assertEqual(len(profiles), 6)
-        self.assertNotIn("life_prompt", manifest["generation_contract"])
-        assets = rich_work.load_frozen_assets(run, manifest["prelife_work"])
-        for profile in profiles:
-            with self.subTest(id=profile["id"]):
-                folder = run / "stages" / profile["id"]
-                _, life_payload = ex._stage(run, profile["id"], "life", manifest)
-                _, prose_payload = ex._stage(run, profile["id"], "prose", manifest)
-                ex._swedish_generation_lineage(profile, folder, manifest, life_payload, prose_payload)
-                ex._prelife_work_lineage(profile, folder, manifest, assets, life_payload, prose_payload)
-        # Receipt compatibility does not waive the two failed selected people.
-        with self.assertRaisesRegex(ValueError, "complete sampled cohort"):
-            ex.load_run(run)
 
 
 if __name__ == "__main__":

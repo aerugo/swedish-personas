@@ -19,7 +19,8 @@ training inputs and model weights, historical experiments, working notes and
 generated reports. Their manifests retain original paths and individual checksums.
 The 10M population and 100 biographies remain separate run artifacts. This cleanup
 does not publish the v4 atlas as a hosted dataset service. The upstream `docs/`
-site is the earlier v3 site; `report_v4/` requires its companion data.
+site remains an external historical release. Its implementation is archived;
+`report_v4/` is the only maintained frontend and requires its companion data.
 The inherited Pages workflow deploys automatically only in the upstream
 repository. A fork can run it explicitly after configuring its own Pages site.
 

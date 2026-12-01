@@ -25,7 +25,7 @@ v3: rewritten healthcare texts (vårdcentral 51% to 17%), site data rebuilt
 ```
 
 The full hash and commit subject were verified locally. The [v3 dataset
-card](../hub_v3/README.md) describes 100,000 people with eleven model-written
+card](https://github.com/aerugo/swedish-personas/blob/bd9dff83f6c4fbcd367f3a183c3314a2781dfb04/hub_v3/README.md) describes 100,000 people with eleven model-written
 Swedish text fields, linked work profiles, and a 4,348-task catalogue covering
 428 occupation groups. The baseline remains the comparison point for the major
 diff; it is not replaced by an intermediate development experiment.
@@ -518,3 +518,13 @@ The current report uses a physically pruned Parquet projection with 235 catalog 
 Original publications, training inputs, experiments and generated research reports
 now live in checksum-pinned release archives. See the [cleanup results](PR_CLEANUP.md)
 for directory reductions, preservation guarantees and fresh-install verification.
+
+## Current-only maintained tree
+
+Earlier product generators, exporters, legacy websites/applications, release
+jobs and their dedicated tests now reside in the verified `current-only-baseline-v1`
+archive. The old post-life work adapter and legacy CLI hooks are removed.
+Current work generation, export storage schemas and source evidence remain.
+The current report server exposes current artifacts and documentation; archived
+report-serving adapters are retired. See [current structure](CODE_STRUCTURE.md)
+and [archive restoration](EVIDENCE.md#retired-release-implementations).

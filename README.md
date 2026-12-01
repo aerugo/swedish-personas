@@ -3,10 +3,10 @@
 **Sverige, en person i taget.** Fictional Swedish people, with statistical
 assignments and generated biographies kept distinct.
 
-The published **v3** contains 100,000 personas with Swedish text and work
-profiles. The **v4 local delivery** contains a reproducible population of
+This repository contains the **current pipeline** and local population explorer:
 10,000,000 statistical records, 100 accepted Kimi K3.1 biographies drawn from it,
-and an interactive population explorer with 231 populated statistical properties.
+and 231 populated statistical properties. Older product implementations are
+available only through the [verified historical archive](docs/EVIDENCE.md#retired-release-implementations).
 The [field cleanup](docs/FIELD_CLEANUP_V4.md) removes unused output fields while
 preserving original generation evidence. The [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md)
 separates data/content checks from the exact formal release evidence. v4 has
@@ -19,10 +19,6 @@ restore the exact runtime inputs for name generation and statistical sampling.
 The original 10M population and biographies remain separate run artifacts. See
 [Git and local data](docs/GIT_AND_DATA.md), the [property evidence index](evidence/README.md),
 and [verified source/model archives](docs/EVIDENCE.md).
-
-[Published v3 dataset](https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3)
-· [v3 dataset card](hub_v3/README.md)
-· [Existing public site](https://birgermoell.github.io/swedish-personas/)
 
 ## Start here
 
@@ -143,8 +139,8 @@ PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 \
 ```
 
 The [archived experiment guide](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/README.md) provides separate
-test and driver commands. Historical standalone Slurm jobs must stage
-`work_contracts.py` alongside `prose_generate.py`.
+test and driver commands inside the restored archive. The maintained Slurm jobs
+run only the current campaign and collector.
 
 ## Data and interpretation
 
@@ -167,14 +163,14 @@ biographies illustrate people selected from that draw and do not determine its
 population statistics. Current completeness and unresolved quality gates belong
 in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).
 
-## Released-v3 compatibility and history
+## Archived history
 
-The comparison baseline is `52f3388b0eeee1bb0c420664d9e55b48bec1b870`.
-Historical generators/exporters retain compatible public imports; the new rich
-pipeline uses shared contracts directly. Inactive alternatives are separated
-in the versioned evidence archive at their original paths, with a [file migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json).
-Historical results, including unsuccessful trials and incomplete runs, remain
-available through the [evidence index](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/history/README.md).
+Earlier generators, exporters, websites, dataset cards and release jobs are
+preserved in a [complete repository snapshot](docs/EVIDENCE.md#retired-release-implementations).
+They are no longer installed or exposed as commands by this source tree.
+Current schemas, statistical evidence, task-catalogue revision names and frozen
+comparison examples retain their identities for reproducibility. Existing run
+snapshots remain unchanged and use the implementation frozen with each run.
 
 ## Licenses
 

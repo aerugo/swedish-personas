@@ -31,5 +31,17 @@
   "source_metadata": {
     "path": "evidence/source-metadata.json",
     "sha256": "5f9b12aa8a86ef694b8eadee063bc243548ae5149003e992c1e8903daab20535"
+  },
+  "snapshots": {
+    "current-only-baseline-v1": {
+      "bytes": 10156193,
+      "sha256": "e09838d551b7d47ca2cfe8a5a229f7355c75d38f224e09e405e1a0b8f7a95fb0",
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/current-only-baseline-v1/current-only-baseline-v1.tar.gz",
+      "manifest": "evidence/current-only-baseline-v1.manifest.json",
+      "manifest_sha256": "30d68f42f9e623b1b367e25536358c56637f5fecfd0456bc6b5c535109972a72",
+      "files": 514,
+      "baseline_commit": "bd9dff83f6c4fbcd367f3a183c3314a2781dfb04",
+      "description": "Complete tracked repository before retiring parallel versions; overlaps the partitioned source-evidence archives."
+    }
   }
 }

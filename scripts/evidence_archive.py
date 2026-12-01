@@ -114,7 +114,7 @@ def main():
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
     index = json.loads((ROOT / "evidence/archives.json").read_text())
-    record = index["archives"][args.archive]
+    record = {**index["archives"], **index.get("snapshots", {})}[args.archive]
     path = ROOT / record["manifest"]
     if sha256(path) != record["manifest_sha256"]:
         raise ValueError("Evidence manifest checksum mismatch")

@@ -504,9 +504,9 @@ class FinalizeReleaseTests(unittest.TestCase):
     def test_inventory_enumerates_exact_miscellaneous_reader_files_only(self):
         before = public_asset_inventory(self.root)
         names = ("config/release-v4.json", "config/population-api-evidence.schema.json",
-                 "experiments/archive/migration.json", "research/rich_personas/methods/writer_styleguide_sv_v1.txt",
+                 "evidence/index.html", "research/rich_personas/methods/writer_styleguide_sv_v1.txt",
                  "scripts/render_pipeline_report.py",
-                 "reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json")
+                 "evidence/properties.json")
         for name in names:
             self.fixture.write(name, {"fixture": "Reader evidence"})
             path = Path(name)
@@ -517,9 +517,9 @@ class FinalizeReleaseTests(unittest.TestCase):
         linked.symlink_to(self.root / "README.md")
         self.assertNotIn("/" + names[1], public_asset_inventory(self.root))
 
-    def test_new_named_historical_witness_invalidates_prior_public_audit(self):
-        name = "reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json"
-        self.fixture.write(name, {"fixture": "Historical assessment witness"})
+    def test_new_evidence_index_invalidates_prior_public_audit(self):
+        name = "evidence/properties.json"
+        self.fixture.write(name, {"fixture": "Current property evidence"})
         gate = Finalizer(self.root).check()["requirements"]["R10"]
         self.assertEqual(gate["status"], "not_ready")
         self.assertIn("Current public asset inventory", gate["reason"])
