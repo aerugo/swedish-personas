@@ -10,7 +10,8 @@ Steps
      chosen from the catalogue by id.
   3. Attributes (background, skills, interests, goals) and 4. persona portraits, as in Nemotron-Personas.
 
-Standard library only, so it runs inside any serving container. Resumable: finished work is skipped.
+Standard library only; copy work_contracts.py alongside this file when staging a
+serving container. Resumable: finished work is skipped.
 """
 
 import argparse
@@ -20,6 +21,10 @@ import threading
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+
+# Public aliases preserve the original CLI/import API.
+from work_contracts import (WORK_SYSTEM, COMPUTER, SENIORITY, TEXT, strings, obj,
+                            profile_schema, group, work_profile)
 
 SYSTEM = """Du skriver personporträtt till en syntetisk datamängd över Sveriges befolkning. Varje porträtt ska läsas som en verklig, enskild människa och inte som ett genomsnitt.
 
@@ -37,7 +42,6 @@ Regler:
 - Hälsa: nämn bara de besvär som anges. Finns inga angivna, hitta inte på diagnoser. Alla går inte till vårdcentralen: variera hur kontakten med vården ser ut.
 - Svara endast med JSON enligt schemat."""
 
-WORK_SYSTEM = """Du beskriver arbetsuppgifter i svenska yrken till en datamängd som ska användas för att bygga realistiska övningsuppgifter för AI-system. Var saklig, konkret och korrekt. Skriv på svenska. Svara endast med JSON enligt schemat."""
 
 ATTRIBUTES = {
     "cultural_background": "3-5 meningar om uppväxt, familj, språk, traditioner och hur orten och ursprunget har format personen.",
@@ -58,17 +62,6 @@ PERSONAS = {
 }
 LISTS = ("skills_and_expertise_list", "hobbies_and_interests_list")
 BANNED = ("yrkesgrupp", "expert på", "skicklig på att", "spenderar", "när det kommer till", "består främst av", "husmanskost")
-COMPUTER = ("helt", "delvis", "nej")
-SENIORITY = ("ny i yrket", "några års erfarenhet", "erfaren", "mycket erfaren", "arbetsledande")
-TEXT = {"type": "string"}
-
-
-def strings(low, high):
-    return {"type": "array", "items": TEXT, "minItems": low, "maxItems": high}
-
-
-def obj(props):
-    return {"type": "object", "properties": props, "required": list(props), "additionalProperties": False}
 
 
 def prose_schema(fields):
@@ -77,15 +70,6 @@ def prose_schema(fields):
 
 CATALOGUE_SCHEMA = obj({"tasks": {"type": "array", "minItems": 8, "maxItems": 12, "items": obj({
     "task": TEXT, "computer_based": {"type": "string", "enum": list(COMPUTER)}, "tools": strings(1, 5), "output": TEXT})}})
-
-
-def profile_schema(task_ids, titles):
-    return obj({
-        "job_title": TEXT, "workplace": TEXT, "seniority": {"type": "string", "enum": list(SENIORITY)},
-        "tasks": {"type": "array", "minItems": 4, "maxItems": 7, "items": obj({
-            "task_id": {"type": "string", "enum": task_ids}, "share_percent": {"type": "integer", "minimum": 5, "maximum": 70}, "detail": TEXT})},
-        "tools": strings(2, 8),
-    })
 
 
 class Client:
@@ -125,16 +109,6 @@ class Client:
             if not last:
                 return result, tokens, n, []
         return None, tokens, attempts, last
-
-
-def group(taxonomy, code):
-    """Official text for an occupation group. SCB splits manager groups by level (1211, 1212) where the
-    taxonomy has one group (1210), and a few groups differ in the last digit."""
-    for key in (code, code[:3] + "0"):
-        if key in taxonomy:
-            return taxonomy[key]
-    near = sorted(k for k in taxonomy if k[:3] == code[:3])
-    return taxonomy[near[0]] if near else {"label": "", "definition": "", "titles": [], "skills": []}
 
 
 def build_catalogue(client, seeds, taxonomy, path, workers):
@@ -244,47 +218,6 @@ def prose_problems(result, fields, seed):
     return found
 
 
-def work_profile(client, seed, catalogue, taxonomy, base):
-    entry = catalogue.get(seed["occupation_code"])
-    if not entry:
-        return None, 0, 0, ["no catalogue for occupation"]
-    ids = [t["task_id"] for t in entry["tasks"]]
-    titles = group(taxonomy, seed["occupation_code"])["titles"]
-    user = (f"Person: {seed['first_name']} {seed['last_name']}, {seed['sex'].lower()}, {seed['age']} år, bor i {seed['kommun']} kommun ({seed['lan']}).\n"
-            f"Utbildning: {seed['education_level']}\nSysselsättning: {seed['employment_status']}\n"
-            f"Yrkesgrupp (SSYK {seed['occupation_code']}): {seed['occupation']}\nBransch: {seed['industry']}\n"
-            f"Yrkestitlar i gruppen: {', '.join(titles[:40]) or 'saknas'}\n\nUppgifter i yrkesgruppen:\n"
-            + "\n".join(f"{t['task_id']}: {t['task']}" for t in entry["tasks"])
-            + "\n\nBeskriv den här personens arbete:\n"
-            "- job_title: en konkret yrkestitel, helst en av titlarna ovan, som passar ålder, utbildning och bransch.\n"
-            "- workplace: typ av arbetsplats och ungefärlig storlek, rimlig för kommunen. Använd inte verkliga företagsnamn; offentliga arbetsgivare som en region eller kommun får nämnas.\n"
-            "- seniority: rimlig för åldern.\n"
-            "- tasks: de 4-7 uppgifter ur listan som personen faktiskt gör en vanlig vecka. share_percent är andelen av arbetstiden och ska summera till 100. detail är en mening om hur just den här personen gör uppgiften på sin arbetsplats.\n"
-            "- tools: de system, verktyg eller maskiner personen använder mest.\n"
-            "Olika personer i samma yrkesgrupp har olika tyngdpunkt: välj en tydlig inriktning.")
-
-    def check(result):
-        picked = [t["task_id"] for t in result.get("tasks", [])]
-        found = []
-        if len(set(picked)) != len(picked) or not set(picked) <= set(ids):
-            found.append("bad task ids")
-        if not 60 <= sum(t["share_percent"] for t in result.get("tasks", [])) <= 140:
-            found.append("shares do not sum to about 100")
-        if len(result.get("job_title", "").strip()) < 3 or "yrkesgrupp" in result.get("job_title", "").lower():
-            found.append("bad job title")
-        return found
-
-    result, tokens, retries, problems = client.attempt(WORK_SYSTEM, user, profile_schema(ids, titles), base + 100, check)
-    if problems:
-        return None, tokens, retries, problems
-    total = sum(t["share_percent"] for t in result["tasks"])
-    for t in result["tasks"]:  # rescale so that the shares sum to exactly 100
-        t["share_percent"] = round(100 * t["share_percent"] / total)
-    result["tasks"].sort(key=lambda t: -t["share_percent"])
-    result["tasks"][0]["share_percent"] += 100 - sum(t["share_percent"] for t in result["tasks"])
-    return result, tokens, retries, []
-
-
 def write_one(client, seed, catalogue, taxonomy):
     base = int(seed["uuid"][:8], 16)
     out = {"uuid": seed["uuid"]}
@@ -320,16 +253,38 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("seeds")
     ap.add_argument("out")
-    ap.add_argument("--taxonomy", required=True)
-    ap.add_argument("--catalogue", required=True)
-    ap.add_argument("--url", default="http://127.0.0.1:8000/v1")
-    ap.add_argument("--workers", type=int, default=48)
-    ap.add_argument("--temperature", type=float, default=0.9)
+    ap.add_argument("--taxonomy")
+    ap.add_argument("--catalogue")
+    ap.add_argument("--url")
+    ap.add_argument("--recipe", choices=("legacy", "grounded"), default="legacy")
+    ap.add_argument("--model", help="Explicit model ID for grounded mode")
+    ap.add_argument("--judge-model", help="Optional separate factual/style reviewer; not statistical validation")
+    ap.add_argument("--key-file", help="Local credential file; never included in receipts")
+    ap.add_argument("--http-timeout", type=int, default=180)
+    ap.add_argument("--max-repairs", type=int, default=2)
+    ap.add_argument("--workers", type=int, help="Concurrent people: default 3 grounded, 48 legacy")
+    ap.add_argument("--temperature", type=float, default=0.9, help="Legacy writer temperature; grounded uses its versioned recipe settings")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--shard", help="K/N: write only every N-th persona, starting at K (0-based), so N jobs can split the data")
     ap.add_argument("--catalogue-only", action="store_true", help="write the task catalogue and stop")
     args = ap.parse_args()
+    if args.workers is None:
+        args.workers = 3 if args.recipe == "grounded" else 48
+    if args.workers < 1 or args.http_timeout < 1 or args.max_repairs < 0 or (args.limit is not None and args.limit < 1):
+        ap.error("Workers, timeout and limit must be positive; max-repairs must be nonnegative")
+    if args.recipe == "grounded":
+        if args.catalogue_only or args.taxonomy or args.catalogue:
+            ap.error("Grounded mode writes sourced prose; taxonomy/catalogue work-profile generation belongs to the legacy workflow and is not silently inferred")
+        from grounded_io import run_grounded_prose
+        raise SystemExit(run_grounded_prose(args))
+    if not args.taxonomy or not args.catalogue:
+        ap.error("Legacy generation requires --taxonomy and --catalogue")
+    args.url = args.url or "http://127.0.0.1:8000/v1"
     seeds = [json.loads(line) for line in open(args.seeds, encoding="utf-8")]
+    if any("registry_sha256" in s or "selected_components" in s for s in seeds):
+        ap.error("Rich seeds use rich_generate.py; add original-catalogue work profiles with rich_export.py work")
+    if any("grounded_dossier" in s for s in seeds):
+        ap.error("Grounded seeds require --recipe grounded")
     catalogue_seeds = seeds  # the catalogue always covers every group, whatever the shard
     if args.shard:
         k, n = map(int, args.shard.split("/"))

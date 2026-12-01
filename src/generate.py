@@ -17,54 +17,13 @@ from statistics import NormalDist
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from dataset_schema import SCHEMA, CONDITION_SCHEMA, SEED_SCHEMA
 from structure import BACKGROUND, EDUCATION, Structure, birth_region
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
-# Column order follows Nemotron-Personas-France; municipality/county replace commune/departement.
-SCHEMA = pa.schema([
-    ("uuid", pa.string()),
-    ("professional_persona", pa.string()),
-    ("healthcare_persona", pa.string()),
-    ("sports_persona", pa.string()),
-    ("arts_persona", pa.string()),
-    ("travel_persona", pa.string()),
-    ("culinary_persona", pa.string()),
-    ("persona", pa.string()),
-    ("cultural_background", pa.string()),
-    ("skills_and_expertise", pa.string()),
-    ("skills_and_expertise_list", pa.string()),
-    ("hobbies_and_interests", pa.string()),
-    ("hobbies_and_interests_list", pa.string()),
-    ("career_goals_and_ambitions", pa.string()),
-    ("sex", pa.string()),
-    ("age", pa.int64()),
-    ("marital_status", pa.string()),
-    ("household_type", pa.string()),
-    ("education_level", pa.string()),
-    ("occupation", pa.string()),
-    ("occupation_code", pa.string()),
-    ("industry", pa.string()),
-    ("employment_status", pa.string()),
-    ("country_of_birth", pa.string()),
-    ("background", pa.string()),
-    ("kommun", pa.string()),
-    ("lan", pa.string()),
-    ("country", pa.string()),
-])
 
-# Optional companion table: one row per sampled condition, keyed by persona uuid.
-CONDITION_SCHEMA = pa.schema([("uuid", pa.string()), ("source", pa.string()), ("code", pa.string()), ("condition", pa.string())])
-
-# Companion table with the latent attributes behind each persona (not part of the Nemotron schema).
-# The Big Five T-scores (mean 50, sd 10, clipped to 20-80) follow the Nemotron-Personas design.
-SEED_SCHEMA = pa.schema([
-    ("uuid", pa.string()), ("first_name", pa.string()), ("last_name", pa.string()), ("name_heritage", pa.string()),
-    ("parents_country_of_birth", pa.string()), ("birth_year", pa.int64()),
-    ("openness", pa.int64()), ("conscientiousness", pa.int64()), ("extraversion", pa.int64()),
-    ("agreeableness", pa.int64()), ("neuroticism", pa.int64()),
-])
 # Typical age at the end of each education level, used for years of work experience.
 WORK_START = {"1": 16, "2": 16, "3": 18, "4": 19, "5": 21, "6": 23, "7": 28, "US": 19}
 
@@ -582,5 +541,10 @@ if __name__ == "__main__":
     parser.add_argument("--size", type=int, default=100_000)
     parser.add_argument("--seed", type=int, default=20251005)
     parser.add_argument("--output", type=Path, default=DATA / "swedish_personas_100k.parquet")
+    parser.add_argument("--mode", choices=("legacy", "grounded"), default="legacy")
     args = parser.parse_args()
-    generate(args.size, args.seed, args.output)
+    if args.mode == "grounded":
+        from grounded_io import generate_grounded
+        generate_grounded(args.size, args.seed, args.output)
+    else:
+        generate(args.size, args.seed, args.output)

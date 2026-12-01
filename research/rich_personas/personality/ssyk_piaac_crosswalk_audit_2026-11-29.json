@@ -1,0 +1,5651 @@
+{
+  "version": "ssyk-piaac-crosswalk-audit-0.1",
+  "active": false,
+  "source_url": "https://www.scb.se/contentassets/0c0089cc085a45d49c1dc83923ad933a/webb_nyckel_ssyk2012_isco-08_20160905.xlsx",
+  "source_sha256": "3f5d8959a544dab44216a04b56d1f407b2896773610a97bf780619a9746d2136",
+  "code_sha256": "66cc4767084cedb60b8f43466c49b4a083a58e621fba133c37fbc146f85b1108",
+  "group_definition_source": "https://www.oecd.org/en/publications/do-adults-have-the-skills-they-need-to-thrive-in-a-changing-world_b263dc5d-en/full-report/outcomes-of-investment-in-skills_44d6c788.html",
+  "group_definition_locator": "Note 8",
+  "mapping": {
+    "0110": {
+      "isco08": [
+        "0110"
+      ],
+      "possible_piaac_groups": [],
+      "status": "out_of_four_group_scope",
+      "sheet": "Nyckel",
+      "row": 5,
+      "first_digit_shortcut_agrees": false
+    },
+    "0210": {
+      "isco08": [
+        "0110",
+        "0210"
+      ],
+      "possible_piaac_groups": [],
+      "status": "out_of_four_group_scope",
+      "sheet": "Nyckel",
+      "row": 6,
+      "first_digit_shortcut_agrees": false
+    },
+    "0310": {
+      "isco08": [
+        "0310"
+      ],
+      "possible_piaac_groups": [],
+      "status": "out_of_four_group_scope",
+      "sheet": "Nyckel",
+      "row": 7,
+      "first_digit_shortcut_agrees": false
+    },
+    "1111": {
+      "isco08": [
+        "1111"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 8,
+      "first_digit_shortcut_agrees": true
+    },
+    "1112": {
+      "isco08": [
+        "1112"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 9,
+      "first_digit_shortcut_agrees": true
+    },
+    "1113": {
+      "isco08": [
+        "1114"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 10,
+      "first_digit_shortcut_agrees": true
+    },
+    "1120": {
+      "isco08": [
+        "1120",
+        "1420"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 11,
+      "first_digit_shortcut_agrees": true
+    },
+    "1211": {
+      "isco08": [
+        "1211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 12,
+      "first_digit_shortcut_agrees": true
+    },
+    "1212": {
+      "isco08": [
+        "1211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 13,
+      "first_digit_shortcut_agrees": true
+    },
+    "1221": {
+      "isco08": [
+        "1212"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 14,
+      "first_digit_shortcut_agrees": true
+    },
+    "1222": {
+      "isco08": [
+        "1212"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 15,
+      "first_digit_shortcut_agrees": true
+    },
+    "1230": {
+      "isco08": [
+        "1213",
+        "1219",
+        "3343"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 16,
+      "first_digit_shortcut_agrees": true
+    },
+    "1241": {
+      "isco08": [
+        "1222"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 17,
+      "first_digit_shortcut_agrees": true
+    },
+    "1242": {
+      "isco08": [
+        "1222",
+        "2431",
+        "2432"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 18,
+      "first_digit_shortcut_agrees": true
+    },
+    "1251": {
+      "isco08": [
+        "1221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 19,
+      "first_digit_shortcut_agrees": true
+    },
+    "1252": {
+      "isco08": [
+        "1221",
+        "2431"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 20,
+      "first_digit_shortcut_agrees": true
+    },
+    "1291": {
+      "isco08": [
+        "1213",
+        "1219",
+        "1223"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 21,
+      "first_digit_shortcut_agrees": true
+    },
+    "1292": {
+      "isco08": [
+        "1213",
+        "1219",
+        "1223",
+        "5151"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 22,
+      "first_digit_shortcut_agrees": false
+    },
+    "1311": {
+      "isco08": [
+        "1330"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 23,
+      "first_digit_shortcut_agrees": true
+    },
+    "1312": {
+      "isco08": [
+        "1330",
+        "2519"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 24,
+      "first_digit_shortcut_agrees": true
+    },
+    "1321": {
+      "isco08": [
+        "1324",
+        "1330"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 25,
+      "first_digit_shortcut_agrees": true
+    },
+    "1322": {
+      "isco08": [
+        "1324",
+        "1330",
+        "1439",
+        "3323",
+        "3341",
+        "4321",
+        "4322"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 26,
+      "first_digit_shortcut_agrees": false
+    },
+    "1331": {
+      "isco08": [
+        "1223"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 27,
+      "first_digit_shortcut_agrees": true
+    },
+    "1332": {
+      "isco08": [
+        "1223"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 28,
+      "first_digit_shortcut_agrees": true
+    },
+    "1341": {
+      "isco08": [
+        "1213"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 29,
+      "first_digit_shortcut_agrees": true
+    },
+    "1342": {
+      "isco08": [
+        "1213"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 30,
+      "first_digit_shortcut_agrees": true
+    },
+    "1351": {
+      "isco08": [
+        "1219"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 31,
+      "first_digit_shortcut_agrees": true
+    },
+    "1352": {
+      "isco08": [
+        "1219"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 32,
+      "first_digit_shortcut_agrees": true
+    },
+    "1361": {
+      "isco08": [
+        "1323",
+        "3123"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 33,
+      "first_digit_shortcut_agrees": true
+    },
+    "1362": {
+      "isco08": [
+        "1322",
+        "1323",
+        "3123"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 34,
+      "first_digit_shortcut_agrees": true
+    },
+    "1371": {
+      "isco08": [
+        "1321"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 35,
+      "first_digit_shortcut_agrees": true
+    },
+    "1372": {
+      "isco08": [
+        "1321"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 36,
+      "first_digit_shortcut_agrees": true
+    },
+    "1380": {
+      "isco08": [
+        "1311",
+        "6112",
+        "6113",
+        "6114",
+        "6121",
+        "6122",
+        "6123",
+        "6129",
+        "6130"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 37,
+      "first_digit_shortcut_agrees": false
+    },
+    "1411": {
+      "isco08": [
+        "1345"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 38,
+      "first_digit_shortcut_agrees": true
+    },
+    "1412": {
+      "isco08": [
+        "1345"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 39,
+      "first_digit_shortcut_agrees": true
+    },
+    "1421": {
+      "isco08": [
+        "1341"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 40,
+      "first_digit_shortcut_agrees": true
+    },
+    "1422": {
+      "isco08": [
+        "1341"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 41,
+      "first_digit_shortcut_agrees": true
+    },
+    "1491": {
+      "isco08": [
+        "1345",
+        "5165"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 42,
+      "first_digit_shortcut_agrees": false
+    },
+    "1492": {
+      "isco08": [
+        "1345",
+        "5165"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 43,
+      "first_digit_shortcut_agrees": false
+    },
+    "1511": {
+      "isco08": [
+        "1342"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 44,
+      "first_digit_shortcut_agrees": true
+    },
+    "1512": {
+      "isco08": [
+        "1342"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 45,
+      "first_digit_shortcut_agrees": true
+    },
+    "1521": {
+      "isco08": [
+        "1342",
+        "1344"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 46,
+      "first_digit_shortcut_agrees": true
+    },
+    "1522": {
+      "isco08": [
+        "1342",
+        "1344"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 47,
+      "first_digit_shortcut_agrees": true
+    },
+    "1531": {
+      "isco08": [
+        "1343"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 48,
+      "first_digit_shortcut_agrees": true
+    },
+    "1532": {
+      "isco08": [
+        "1343"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 49,
+      "first_digit_shortcut_agrees": true
+    },
+    "1540": {
+      "isco08": [
+        "2636"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 50,
+      "first_digit_shortcut_agrees": true
+    },
+    "1591": {
+      "isco08": [
+        "1213",
+        "1349"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 51,
+      "first_digit_shortcut_agrees": true
+    },
+    "1592": {
+      "isco08": [
+        "1213",
+        "1349"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 52,
+      "first_digit_shortcut_agrees": true
+    },
+    "1611": {
+      "isco08": [
+        "1346"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 53,
+      "first_digit_shortcut_agrees": true
+    },
+    "1612": {
+      "isco08": [
+        "1211",
+        "1346"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 54,
+      "first_digit_shortcut_agrees": true
+    },
+    "1711": {
+      "isco08": [
+        "1411"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 55,
+      "first_digit_shortcut_agrees": true
+    },
+    "1712": {
+      "isco08": [
+        "1411"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 56,
+      "first_digit_shortcut_agrees": true
+    },
+    "1721": {
+      "isco08": [
+        "1412"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 57,
+      "first_digit_shortcut_agrees": true
+    },
+    "1722": {
+      "isco08": [
+        "1412"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 58,
+      "first_digit_shortcut_agrees": true
+    },
+    "1731": {
+      "isco08": [
+        "1420"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 59,
+      "first_digit_shortcut_agrees": true
+    },
+    "1732": {
+      "isco08": [
+        "1420",
+        "5221",
+        "5222"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 60,
+      "first_digit_shortcut_agrees": false
+    },
+    "1741": {
+      "isco08": [
+        "1213",
+        "1431"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 61,
+      "first_digit_shortcut_agrees": true
+    },
+    "1742": {
+      "isco08": [
+        "1213",
+        "1431"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 62,
+      "first_digit_shortcut_agrees": true
+    },
+    "1791": {
+      "isco08": [
+        "1439"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 63,
+      "first_digit_shortcut_agrees": true
+    },
+    "1792": {
+      "isco08": [
+        "1120",
+        "1439"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 64,
+      "first_digit_shortcut_agrees": true
+    },
+    "2111": {
+      "isco08": [
+        "2111"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 65,
+      "first_digit_shortcut_agrees": true
+    },
+    "2112": {
+      "isco08": [
+        "2112"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 66,
+      "first_digit_shortcut_agrees": true
+    },
+    "2113": {
+      "isco08": [
+        "2113"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 67,
+      "first_digit_shortcut_agrees": true
+    },
+    "2114": {
+      "isco08": [
+        "2114"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 68,
+      "first_digit_shortcut_agrees": true
+    },
+    "2121": {
+      "isco08": [
+        "2120"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 69,
+      "first_digit_shortcut_agrees": true
+    },
+    "2122": {
+      "isco08": [
+        "2120"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 70,
+      "first_digit_shortcut_agrees": true
+    },
+    "2131": {
+      "isco08": [
+        "2131",
+        "2265"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 71,
+      "first_digit_shortcut_agrees": true
+    },
+    "2132": {
+      "isco08": [
+        "2131"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 72,
+      "first_digit_shortcut_agrees": true
+    },
+    "2133": {
+      "isco08": [
+        "2131"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 73,
+      "first_digit_shortcut_agrees": true
+    },
+    "2134": {
+      "isco08": [
+        "2132",
+        "3142"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 74,
+      "first_digit_shortcut_agrees": true
+    },
+    "2135": {
+      "isco08": [
+        "2132",
+        "3143",
+        "6224"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 75,
+      "first_digit_shortcut_agrees": false
+    },
+    "2141": {
+      "isco08": [
+        "2141"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 76,
+      "first_digit_shortcut_agrees": true
+    },
+    "2142": {
+      "isco08": [
+        "2142"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 77,
+      "first_digit_shortcut_agrees": true
+    },
+    "2143": {
+      "isco08": [
+        "2151",
+        "2152",
+        "2153"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 78,
+      "first_digit_shortcut_agrees": true
+    },
+    "2144": {
+      "isco08": [
+        "2144"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 79,
+      "first_digit_shortcut_agrees": true
+    },
+    "2145": {
+      "isco08": [
+        "2145"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 80,
+      "first_digit_shortcut_agrees": true
+    },
+    "2146": {
+      "isco08": [
+        "2146"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 81,
+      "first_digit_shortcut_agrees": true
+    },
+    "2149": {
+      "isco08": [
+        "2149"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 82,
+      "first_digit_shortcut_agrees": true
+    },
+    "2161": {
+      "isco08": [
+        "2161"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 83,
+      "first_digit_shortcut_agrees": true
+    },
+    "2162": {
+      "isco08": [
+        "2162"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 84,
+      "first_digit_shortcut_agrees": true
+    },
+    "2163": {
+      "isco08": [
+        "2164"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 85,
+      "first_digit_shortcut_agrees": true
+    },
+    "2164": {
+      "isco08": [
+        "2165"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 86,
+      "first_digit_shortcut_agrees": true
+    },
+    "2171": {
+      "isco08": [
+        "2163"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 87,
+      "first_digit_shortcut_agrees": true
+    },
+    "2172": {
+      "isco08": [
+        "2166"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 88,
+      "first_digit_shortcut_agrees": true
+    },
+    "2173": {
+      "isco08": [
+        "2166",
+        "2651"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 89,
+      "first_digit_shortcut_agrees": true
+    },
+    "2179": {
+      "isco08": [
+        "2163",
+        "3435"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 90,
+      "first_digit_shortcut_agrees": true
+    },
+    "2181": {
+      "isco08": [
+        "2263"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 91,
+      "first_digit_shortcut_agrees": true
+    },
+    "2182": {
+      "isco08": [
+        "3257"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 92,
+      "first_digit_shortcut_agrees": true
+    },
+    "2183": {
+      "isco08": [
+        "2133",
+        "2143"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 93,
+      "first_digit_shortcut_agrees": true
+    },
+    "2211": {
+      "isco08": [
+        "2211",
+        "2212"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 94,
+      "first_digit_shortcut_agrees": true
+    },
+    "2212": {
+      "isco08": [
+        "2211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 95,
+      "first_digit_shortcut_agrees": true
+    },
+    "2213": {
+      "isco08": [
+        "2211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 96,
+      "first_digit_shortcut_agrees": true
+    },
+    "2219": {
+      "isco08": [
+        "2211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 97,
+      "first_digit_shortcut_agrees": true
+    },
+    "2221": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 98,
+      "first_digit_shortcut_agrees": true
+    },
+    "2222": {
+      "isco08": [
+        "2222"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 99,
+      "first_digit_shortcut_agrees": true
+    },
+    "2223": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 100,
+      "first_digit_shortcut_agrees": true
+    },
+    "2224": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 101,
+      "first_digit_shortcut_agrees": true
+    },
+    "2225": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 102,
+      "first_digit_shortcut_agrees": true
+    },
+    "2226": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 103,
+      "first_digit_shortcut_agrees": true
+    },
+    "2227": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 104,
+      "first_digit_shortcut_agrees": true
+    },
+    "2228": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 105,
+      "first_digit_shortcut_agrees": true
+    },
+    "2231": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 106,
+      "first_digit_shortcut_agrees": true
+    },
+    "2232": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 107,
+      "first_digit_shortcut_agrees": true
+    },
+    "2233": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 108,
+      "first_digit_shortcut_agrees": true
+    },
+    "2234": {
+      "isco08": [
+        "2221"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 109,
+      "first_digit_shortcut_agrees": true
+    },
+    "2235": {
+      "isco08": [
+        "3211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 110,
+      "first_digit_shortcut_agrees": true
+    },
+    "2239": {
+      "isco08": [
+        "2221",
+        "2267"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 111,
+      "first_digit_shortcut_agrees": true
+    },
+    "2241": {
+      "isco08": [
+        "2634"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 112,
+      "first_digit_shortcut_agrees": true
+    },
+    "2242": {
+      "isco08": [
+        "2634"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 113,
+      "first_digit_shortcut_agrees": true
+    },
+    "2250": {
+      "isco08": [
+        "2250"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 114,
+      "first_digit_shortcut_agrees": true
+    },
+    "2260": {
+      "isco08": [
+        "2261"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 115,
+      "first_digit_shortcut_agrees": true
+    },
+    "2271": {
+      "isco08": [
+        "2269"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 116,
+      "first_digit_shortcut_agrees": true
+    },
+    "2272": {
+      "isco08": [
+        "2264"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 117,
+      "first_digit_shortcut_agrees": true
+    },
+    "2273": {
+      "isco08": [
+        "2269"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 118,
+      "first_digit_shortcut_agrees": true
+    },
+    "2281": {
+      "isco08": [
+        "2262"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 119,
+      "first_digit_shortcut_agrees": true
+    },
+    "2282": {
+      "isco08": [
+        "2265"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 120,
+      "first_digit_shortcut_agrees": true
+    },
+    "2283": {
+      "isco08": [
+        "2266"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 121,
+      "first_digit_shortcut_agrees": true
+    },
+    "2284": {
+      "isco08": [
+        "2267"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 122,
+      "first_digit_shortcut_agrees": true
+    },
+    "2289": {
+      "isco08": [
+        "2269"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 123,
+      "first_digit_shortcut_agrees": true
+    },
+    "2311": {
+      "isco08": [
+        "2310"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 124,
+      "first_digit_shortcut_agrees": true
+    },
+    "2312": {
+      "isco08": [
+        "2310"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 125,
+      "first_digit_shortcut_agrees": true
+    },
+    "2313": {
+      "isco08": [
+        "2310"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 126,
+      "first_digit_shortcut_agrees": true
+    },
+    "2314": {
+      "isco08": [
+        "2310"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 127,
+      "first_digit_shortcut_agrees": true
+    },
+    "2319": {
+      "isco08": [
+        "2310"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 128,
+      "first_digit_shortcut_agrees": true
+    },
+    "2320": {
+      "isco08": [
+        "2320"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 129,
+      "first_digit_shortcut_agrees": true
+    },
+    "2330": {
+      "isco08": [
+        "2330"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 130,
+      "first_digit_shortcut_agrees": true
+    },
+    "2341": {
+      "isco08": [
+        "2341"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 131,
+      "first_digit_shortcut_agrees": true
+    },
+    "2342": {
+      "isco08": [
+        "2342"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 132,
+      "first_digit_shortcut_agrees": true
+    },
+    "2343": {
+      "isco08": [
+        "2342"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 133,
+      "first_digit_shortcut_agrees": true
+    },
+    "2351": {
+      "isco08": [
+        "2351",
+        "2352"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 134,
+      "first_digit_shortcut_agrees": true
+    },
+    "2352": {
+      "isco08": [
+        "2423"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 135,
+      "first_digit_shortcut_agrees": true
+    },
+    "2359": {
+      "isco08": [
+        "2330",
+        "2353",
+        "2354",
+        "2355",
+        "2359"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 136,
+      "first_digit_shortcut_agrees": true
+    },
+    "2411": {
+      "isco08": [
+        "2411"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 137,
+      "first_digit_shortcut_agrees": true
+    },
+    "2412": {
+      "isco08": [
+        "2411"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 138,
+      "first_digit_shortcut_agrees": true
+    },
+    "2413": {
+      "isco08": [
+        "2412",
+        "2413"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 139,
+      "first_digit_shortcut_agrees": true
+    },
+    "2414": {
+      "isco08": [
+        "2412"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 140,
+      "first_digit_shortcut_agrees": true
+    },
+    "2415": {
+      "isco08": [
+        "2631"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 141,
+      "first_digit_shortcut_agrees": true
+    },
+    "2419": {
+      "isco08": [
+        "2412",
+        "2413",
+        "2422"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 142,
+      "first_digit_shortcut_agrees": true
+    },
+    "2421": {
+      "isco08": [
+        "2421"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 143,
+      "first_digit_shortcut_agrees": true
+    },
+    "2422": {
+      "isco08": [
+        "2421",
+        "2422"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 144,
+      "first_digit_shortcut_agrees": true
+    },
+    "2423": {
+      "isco08": [
+        "2423",
+        "2424"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 145,
+      "first_digit_shortcut_agrees": true
+    },
+    "2431": {
+      "isco08": [
+        "2431",
+        "2433"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 146,
+      "first_digit_shortcut_agrees": true
+    },
+    "2432": {
+      "isco08": [
+        "2432"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 147,
+      "first_digit_shortcut_agrees": true
+    },
+    "2511": {
+      "isco08": [
+        "2511"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 148,
+      "first_digit_shortcut_agrees": true
+    },
+    "2512": {
+      "isco08": [
+        "2511",
+        "2512",
+        "2513",
+        "2514",
+        "2521"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 149,
+      "first_digit_shortcut_agrees": true
+    },
+    "2513": {
+      "isco08": [
+        "2513"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 150,
+      "first_digit_shortcut_agrees": true
+    },
+    "2514": {
+      "isco08": [
+        "2519"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 151,
+      "first_digit_shortcut_agrees": true
+    },
+    "2515": {
+      "isco08": [
+        "2522"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 152,
+      "first_digit_shortcut_agrees": true
+    },
+    "2516": {
+      "isco08": [
+        "2529"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 153,
+      "first_digit_shortcut_agrees": true
+    },
+    "2519": {
+      "isco08": [
+        "2519",
+        "2529"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 154,
+      "first_digit_shortcut_agrees": true
+    },
+    "2611": {
+      "isco08": [
+        "2611"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 155,
+      "first_digit_shortcut_agrees": true
+    },
+    "2612": {
+      "isco08": [
+        "2612"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 156,
+      "first_digit_shortcut_agrees": true
+    },
+    "2613": {
+      "isco08": [
+        "2611"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 157,
+      "first_digit_shortcut_agrees": true
+    },
+    "2614": {
+      "isco08": [
+        "2619"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 158,
+      "first_digit_shortcut_agrees": true
+    },
+    "2615": {
+      "isco08": [
+        "2619"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 159,
+      "first_digit_shortcut_agrees": true
+    },
+    "2619": {
+      "isco08": [
+        "2619"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 160,
+      "first_digit_shortcut_agrees": true
+    },
+    "2621": {
+      "isco08": [
+        "2621"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 161,
+      "first_digit_shortcut_agrees": true
+    },
+    "2622": {
+      "isco08": [
+        "2621",
+        "2622"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 162,
+      "first_digit_shortcut_agrees": true
+    },
+    "2623": {
+      "isco08": [
+        "2632",
+        "2633"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 163,
+      "first_digit_shortcut_agrees": true
+    },
+    "2641": {
+      "isco08": [
+        "2641"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 164,
+      "first_digit_shortcut_agrees": true
+    },
+    "2642": {
+      "isco08": [
+        "2642"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 165,
+      "first_digit_shortcut_agrees": true
+    },
+    "2643": {
+      "isco08": [
+        "2643"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 166,
+      "first_digit_shortcut_agrees": true
+    },
+    "2651": {
+      "isco08": [
+        "2651",
+        "3433",
+        "7318",
+        "7323",
+        "7522"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 167,
+      "first_digit_shortcut_agrees": false
+    },
+    "2652": {
+      "isco08": [
+        "2652"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 168,
+      "first_digit_shortcut_agrees": true
+    },
+    "2653": {
+      "isco08": [
+        "2653"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 169,
+      "first_digit_shortcut_agrees": true
+    },
+    "2654": {
+      "isco08": [
+        "2654"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 170,
+      "first_digit_shortcut_agrees": true
+    },
+    "2655": {
+      "isco08": [
+        "2655"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 171,
+      "first_digit_shortcut_agrees": true
+    },
+    "2661": {
+      "isco08": [
+        "2422",
+        "2635"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 172,
+      "first_digit_shortcut_agrees": true
+    },
+    "2662": {
+      "isco08": [
+        "2635"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 173,
+      "first_digit_shortcut_agrees": true
+    },
+    "2663": {
+      "isco08": [
+        "3412"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 174,
+      "first_digit_shortcut_agrees": true
+    },
+    "2669": {
+      "isco08": [
+        "2635"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 175,
+      "first_digit_shortcut_agrees": true
+    },
+    "2671": {
+      "isco08": [
+        "2636"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 176,
+      "first_digit_shortcut_agrees": true
+    },
+    "2672": {
+      "isco08": [
+        "2635"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 177,
+      "first_digit_shortcut_agrees": true
+    },
+    "3111": {
+      "isco08": [
+        "3115",
+        "3323",
+        "3339"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 178,
+      "first_digit_shortcut_agrees": true
+    },
+    "3112": {
+      "isco08": [
+        "3112"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 179,
+      "first_digit_shortcut_agrees": true
+    },
+    "3113": {
+      "isco08": [
+        "3113",
+        "3114",
+        "3522"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 180,
+      "first_digit_shortcut_agrees": true
+    },
+    "3114": {
+      "isco08": [
+        "3115"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 181,
+      "first_digit_shortcut_agrees": true
+    },
+    "3115": {
+      "isco08": [
+        "3116",
+        "3119"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 182,
+      "first_digit_shortcut_agrees": true
+    },
+    "3116": {
+      "isco08": [
+        "3117"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 183,
+      "first_digit_shortcut_agrees": true
+    },
+    "3117": {
+      "isco08": [
+        "3118"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 184,
+      "first_digit_shortcut_agrees": true
+    },
+    "3119": {
+      "isco08": [
+        "3119"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 185,
+      "first_digit_shortcut_agrees": true
+    },
+    "3121": {
+      "isco08": [
+        "3121",
+        "3123"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 186,
+      "first_digit_shortcut_agrees": true
+    },
+    "3122": {
+      "isco08": [
+        "3122"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 187,
+      "first_digit_shortcut_agrees": true
+    },
+    "3151": {
+      "isco08": [
+        "3151"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 188,
+      "first_digit_shortcut_agrees": true
+    },
+    "3152": {
+      "isco08": [
+        "3152"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 189,
+      "first_digit_shortcut_agrees": true
+    },
+    "3153": {
+      "isco08": [
+        "3153"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 190,
+      "first_digit_shortcut_agrees": true
+    },
+    "3154": {
+      "isco08": [
+        "3154"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 191,
+      "first_digit_shortcut_agrees": true
+    },
+    "3155": {
+      "isco08": [
+        "3155"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 192,
+      "first_digit_shortcut_agrees": true
+    },
+    "3211": {
+      "isco08": [
+        "3211"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 193,
+      "first_digit_shortcut_agrees": true
+    },
+    "3212": {
+      "isco08": [
+        "3212"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 194,
+      "first_digit_shortcut_agrees": true
+    },
+    "3213": {
+      "isco08": [
+        "3213"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 195,
+      "first_digit_shortcut_agrees": true
+    },
+    "3214": {
+      "isco08": [
+        "3214"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 196,
+      "first_digit_shortcut_agrees": true
+    },
+    "3215": {
+      "isco08": [
+        "3111",
+        "3142",
+        "3143"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 197,
+      "first_digit_shortcut_agrees": true
+    },
+    "3230": {
+      "isco08": [
+        "3230",
+        "3255",
+        "3259"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 198,
+      "first_digit_shortcut_agrees": true
+    },
+    "3240": {
+      "isco08": [
+        "3240"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 199,
+      "first_digit_shortcut_agrees": true
+    },
+    "3250": {
+      "isco08": [
+        "3251"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 200,
+      "first_digit_shortcut_agrees": true
+    },
+    "3311": {
+      "isco08": [
+        "2412",
+        "3311"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 201,
+      "first_digit_shortcut_agrees": true
+    },
+    "3312": {
+      "isco08": [
+        "3312",
+        "3339",
+        "4211"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 202,
+      "first_digit_shortcut_agrees": false
+    },
+    "3313": {
+      "isco08": [
+        "3313"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 203,
+      "first_digit_shortcut_agrees": true
+    },
+    "3314": {
+      "isco08": [
+        "3315"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 204,
+      "first_digit_shortcut_agrees": true
+    },
+    "3321": {
+      "isco08": [
+        "3321"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 205,
+      "first_digit_shortcut_agrees": true
+    },
+    "3322": {
+      "isco08": [
+        "2433",
+        "2434",
+        "3322"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 206,
+      "first_digit_shortcut_agrees": true
+    },
+    "3323": {
+      "isco08": [
+        "3323"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 207,
+      "first_digit_shortcut_agrees": true
+    },
+    "3324": {
+      "isco08": [
+        "3339"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 208,
+      "first_digit_shortcut_agrees": true
+    },
+    "3331": {
+      "isco08": [
+        "3324",
+        "3331"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 209,
+      "first_digit_shortcut_agrees": true
+    },
+    "3332": {
+      "isco08": [
+        "3332",
+        "3339"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 210,
+      "first_digit_shortcut_agrees": true
+    },
+    "3333": {
+      "isco08": [
+        "3333"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 211,
+      "first_digit_shortcut_agrees": true
+    },
+    "3334": {
+      "isco08": [
+        "3334"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 212,
+      "first_digit_shortcut_agrees": true
+    },
+    "3335": {
+      "isco08": [
+        "3334"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 213,
+      "first_digit_shortcut_agrees": true
+    },
+    "3339": {
+      "isco08": [
+        "3339"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 214,
+      "first_digit_shortcut_agrees": true
+    },
+    "3341": {
+      "isco08": [
+        "3341",
+        "3343"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 215,
+      "first_digit_shortcut_agrees": true
+    },
+    "3342": {
+      "isco08": [
+        "3342",
+        "3411"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 216,
+      "first_digit_shortcut_agrees": true
+    },
+    "3343": {
+      "isco08": [
+        "3343"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 217,
+      "first_digit_shortcut_agrees": true
+    },
+    "3351": {
+      "isco08": [
+        "3351"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 218,
+      "first_digit_shortcut_agrees": true
+    },
+    "3352": {
+      "isco08": [
+        "3352"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 219,
+      "first_digit_shortcut_agrees": true
+    },
+    "3353": {
+      "isco08": [
+        "3353"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 220,
+      "first_digit_shortcut_agrees": true
+    },
+    "3354": {
+      "isco08": [
+        "2263",
+        "3115",
+        "3257",
+        "3354"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 221,
+      "first_digit_shortcut_agrees": true
+    },
+    "3355": {
+      "isco08": [
+        "3112",
+        "3115",
+        "3354"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 222,
+      "first_digit_shortcut_agrees": true
+    },
+    "3359": {
+      "isco08": [
+        "3343",
+        "3354",
+        "3359"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 223,
+      "first_digit_shortcut_agrees": true
+    },
+    "3360": {
+      "isco08": [
+        "3355",
+        "5412",
+        "5414"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 224,
+      "first_digit_shortcut_agrees": false
+    },
+    "3411": {
+      "isco08": [
+        "3412"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 225,
+      "first_digit_shortcut_agrees": true
+    },
+    "3412": {
+      "isco08": [
+        "3413"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 226,
+      "first_digit_shortcut_agrees": true
+    },
+    "3421": {
+      "isco08": [
+        "3421"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 227,
+      "first_digit_shortcut_agrees": true
+    },
+    "3422": {
+      "isco08": [
+        "3422",
+        "3423"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 228,
+      "first_digit_shortcut_agrees": true
+    },
+    "3423": {
+      "isco08": [
+        "3412",
+        "3423"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 229,
+      "first_digit_shortcut_agrees": true
+    },
+    "3424": {
+      "isco08": [
+        "3423"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 230,
+      "first_digit_shortcut_agrees": true
+    },
+    "3431": {
+      "isco08": [
+        "3431",
+        "3521"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 231,
+      "first_digit_shortcut_agrees": true
+    },
+    "3432": {
+      "isco08": [
+        "3432",
+        "3435"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 232,
+      "first_digit_shortcut_agrees": true
+    },
+    "3433": {
+      "isco08": [
+        "3435"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 233,
+      "first_digit_shortcut_agrees": true
+    },
+    "3439": {
+      "isco08": [
+        "2656",
+        "2659",
+        "3435"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 234,
+      "first_digit_shortcut_agrees": true
+    },
+    "3441": {
+      "isco08": [
+        "5165"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 235,
+      "first_digit_shortcut_agrees": false
+    },
+    "3449": {
+      "isco08": [
+        "2353",
+        "2354",
+        "2355",
+        "2356",
+        "2359",
+        "2424"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 236,
+      "first_digit_shortcut_agrees": true
+    },
+    "3451": {
+      "isco08": [
+        "3434"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 237,
+      "first_digit_shortcut_agrees": true
+    },
+    "3452": {
+      "isco08": [
+        "3434"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 238,
+      "first_digit_shortcut_agrees": true
+    },
+    "3511": {
+      "isco08": [
+        "3511",
+        "3513"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 239,
+      "first_digit_shortcut_agrees": true
+    },
+    "3512": {
+      "isco08": [
+        "3512"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 240,
+      "first_digit_shortcut_agrees": true
+    },
+    "3513": {
+      "isco08": [
+        "2521",
+        "2522",
+        "3514"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 241,
+      "first_digit_shortcut_agrees": true
+    },
+    "3514": {
+      "isco08": [
+        "2523",
+        "3513"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 242,
+      "first_digit_shortcut_agrees": true
+    },
+    "3515": {
+      "isco08": [
+        "3514"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 243,
+      "first_digit_shortcut_agrees": true
+    },
+    "3521": {
+      "isco08": [
+        "3521"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 244,
+      "first_digit_shortcut_agrees": true
+    },
+    "3522": {
+      "isco08": [
+        "3435",
+        "3521",
+        "7115"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 245,
+      "first_digit_shortcut_agrees": false
+    },
+    "4111": {
+      "isco08": [
+        "4311"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 246,
+      "first_digit_shortcut_agrees": true
+    },
+    "4112": {
+      "isco08": [
+        "4313",
+        "4416"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 247,
+      "first_digit_shortcut_agrees": true
+    },
+    "4113": {
+      "isco08": [
+        "4312"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 248,
+      "first_digit_shortcut_agrees": true
+    },
+    "4114": {
+      "isco08": [
+        "4419"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 249,
+      "first_digit_shortcut_agrees": true
+    },
+    "4115": {
+      "isco08": [
+        "4322"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 250,
+      "first_digit_shortcut_agrees": true
+    },
+    "4116": {
+      "isco08": [
+        "4110"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 251,
+      "first_digit_shortcut_agrees": true
+    },
+    "4117": {
+      "isco08": [
+        "3341",
+        "3344"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 252,
+      "first_digit_shortcut_agrees": false
+    },
+    "4119": {
+      "isco08": [
+        "3314",
+        "3343",
+        "4110",
+        "4120",
+        "4131",
+        "4132",
+        "4312",
+        "4413",
+        "4419"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 253,
+      "first_digit_shortcut_agrees": false
+    },
+    "4211": {
+      "isco08": [
+        "4212"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 254,
+      "first_digit_shortcut_agrees": true
+    },
+    "4212": {
+      "isco08": [
+        "4213",
+        "4214"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 255,
+      "first_digit_shortcut_agrees": true
+    },
+    "4221": {
+      "isco08": [
+        "4221",
+        "4225"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 256,
+      "first_digit_shortcut_agrees": true
+    },
+    "4222": {
+      "isco08": [
+        "4222",
+        "4225"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 257,
+      "first_digit_shortcut_agrees": true
+    },
+    "4223": {
+      "isco08": [
+        "4223"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 258,
+      "first_digit_shortcut_agrees": true
+    },
+    "4224": {
+      "isco08": [
+        "4224"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 259,
+      "first_digit_shortcut_agrees": true
+    },
+    "4225": {
+      "isco08": [
+        "4226"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 260,
+      "first_digit_shortcut_agrees": true
+    },
+    "4226": {
+      "isco08": [
+        "4227"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 261,
+      "first_digit_shortcut_agrees": true
+    },
+    "4321": {
+      "isco08": [
+        "4321"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 262,
+      "first_digit_shortcut_agrees": true
+    },
+    "4322": {
+      "isco08": [
+        "4321",
+        "4322"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 263,
+      "first_digit_shortcut_agrees": true
+    },
+    "4323": {
+      "isco08": [
+        "3341",
+        "4323"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 264,
+      "first_digit_shortcut_agrees": false
+    },
+    "4410": {
+      "isco08": [
+        "4411",
+        "4415"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 265,
+      "first_digit_shortcut_agrees": true
+    },
+    "4420": {
+      "isco08": [
+        "4412"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 266,
+      "first_digit_shortcut_agrees": true
+    },
+    "4430": {
+      "isco08": [
+        "3257",
+        "3313",
+        "3343",
+        "3411",
+        "4110",
+        "5322",
+        "9629"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 267,
+      "first_digit_shortcut_agrees": false
+    },
+    "5111": {
+      "isco08": [
+        "5111"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 268,
+      "first_digit_shortcut_agrees": true
+    },
+    "5112": {
+      "isco08": [
+        "5112"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 269,
+      "first_digit_shortcut_agrees": true
+    },
+    "5113": {
+      "isco08": [
+        "5113"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 270,
+      "first_digit_shortcut_agrees": true
+    },
+    "5120": {
+      "isco08": [
+        "5120"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 271,
+      "first_digit_shortcut_agrees": true
+    },
+    "5131": {
+      "isco08": [
+        "5131"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 272,
+      "first_digit_shortcut_agrees": true
+    },
+    "5132": {
+      "isco08": [
+        "5132"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 273,
+      "first_digit_shortcut_agrees": true
+    },
+    "5141": {
+      "isco08": [
+        "5141"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 274,
+      "first_digit_shortcut_agrees": true
+    },
+    "5142": {
+      "isco08": [
+        "5142"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 275,
+      "first_digit_shortcut_agrees": true
+    },
+    "5143": {
+      "isco08": [
+        "3255"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 276,
+      "first_digit_shortcut_agrees": false
+    },
+    "5144": {
+      "isco08": [
+        "5142"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 277,
+      "first_digit_shortcut_agrees": true
+    },
+    "5149": {
+      "isco08": [
+        "5142"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 278,
+      "first_digit_shortcut_agrees": true
+    },
+    "5151": {
+      "isco08": [
+        "3343",
+        "5151",
+        "5152"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 279,
+      "first_digit_shortcut_agrees": false
+    },
+    "5152": {
+      "isco08": [
+        "5153"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 280,
+      "first_digit_shortcut_agrees": true
+    },
+    "5161": {
+      "isco08": [
+        "5163"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 281,
+      "first_digit_shortcut_agrees": true
+    },
+    "5169": {
+      "isco08": [
+        "5161",
+        "5162",
+        "5169"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 282,
+      "first_digit_shortcut_agrees": true
+    },
+    "5221": {
+      "isco08": [
+        "1420",
+        "5221",
+        "5222"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 283,
+      "first_digit_shortcut_agrees": false
+    },
+    "5222": {
+      "isco08": [
+        "5223"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 284,
+      "first_digit_shortcut_agrees": true
+    },
+    "5223": {
+      "isco08": [
+        "5223",
+        "7549"
+      ],
+      "possible_piaac_groups": [
+        2,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 285,
+      "first_digit_shortcut_agrees": false
+    },
+    "5224": {
+      "isco08": [
+        "3254"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 286,
+      "first_digit_shortcut_agrees": false
+    },
+    "5225": {
+      "isco08": [
+        "5245"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 287,
+      "first_digit_shortcut_agrees": true
+    },
+    "5226": {
+      "isco08": [
+        "5223",
+        "5249"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 288,
+      "first_digit_shortcut_agrees": true
+    },
+    "5227": {
+      "isco08": [
+        "5329"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 289,
+      "first_digit_shortcut_agrees": true
+    },
+    "5230": {
+      "isco08": [
+        "4211",
+        "5211",
+        "5230"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 290,
+      "first_digit_shortcut_agrees": true
+    },
+    "5241": {
+      "isco08": [
+        "5241",
+        "5242",
+        "5243"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 291,
+      "first_digit_shortcut_agrees": true
+    },
+    "5242": {
+      "isco08": [
+        "5244"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 292,
+      "first_digit_shortcut_agrees": true
+    },
+    "5311": {
+      "isco08": [
+        "5311"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 293,
+      "first_digit_shortcut_agrees": true
+    },
+    "5312": {
+      "isco08": [
+        "5312"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 294,
+      "first_digit_shortcut_agrees": true
+    },
+    "5321": {
+      "isco08": [
+        "5321",
+        "5322"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 295,
+      "first_digit_shortcut_agrees": true
+    },
+    "5322": {
+      "isco08": [
+        "5321"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 296,
+      "first_digit_shortcut_agrees": true
+    },
+    "5323": {
+      "isco08": [
+        "5321"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 297,
+      "first_digit_shortcut_agrees": true
+    },
+    "5324": {
+      "isco08": [
+        "5321"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 298,
+      "first_digit_shortcut_agrees": true
+    },
+    "5325": {
+      "isco08": [
+        "5321"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 299,
+      "first_digit_shortcut_agrees": true
+    },
+    "5326": {
+      "isco08": [
+        "3258"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 300,
+      "first_digit_shortcut_agrees": false
+    },
+    "5330": {
+      "isco08": [
+        "5321",
+        "5322"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 301,
+      "first_digit_shortcut_agrees": true
+    },
+    "5341": {
+      "isco08": [
+        "5321"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 302,
+      "first_digit_shortcut_agrees": true
+    },
+    "5342": {
+      "isco08": [
+        "5321",
+        "5322"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 303,
+      "first_digit_shortcut_agrees": true
+    },
+    "5343": {
+      "isco08": [
+        "5322"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 304,
+      "first_digit_shortcut_agrees": true
+    },
+    "5349": {
+      "isco08": [
+        "3259",
+        "5321",
+        "5322",
+        "5329"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 305,
+      "first_digit_shortcut_agrees": false
+    },
+    "5350": {
+      "isco08": [
+        "3251"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 306,
+      "first_digit_shortcut_agrees": false
+    },
+    "5411": {
+      "isco08": [
+        "5411"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 307,
+      "first_digit_shortcut_agrees": true
+    },
+    "5412": {
+      "isco08": [
+        "5413"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 308,
+      "first_digit_shortcut_agrees": true
+    },
+    "5413": {
+      "isco08": [
+        "3351",
+        "5414"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 309,
+      "first_digit_shortcut_agrees": false
+    },
+    "5414": {
+      "isco08": [
+        "3152",
+        "4223"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 310,
+      "first_digit_shortcut_agrees": false
+    },
+    "5419": {
+      "isco08": [
+        "3411",
+        "5419"
+      ],
+      "possible_piaac_groups": [
+        1,
+        2
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 311,
+      "first_digit_shortcut_agrees": false
+    },
+    "6111": {
+      "isco08": [
+        "6111",
+        "6112",
+        "6114"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 312,
+      "first_digit_shortcut_agrees": true
+    },
+    "6112": {
+      "isco08": [
+        "6113"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 313,
+      "first_digit_shortcut_agrees": true
+    },
+    "6113": {
+      "isco08": [
+        "3142",
+        "6113"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 314,
+      "first_digit_shortcut_agrees": false
+    },
+    "6121": {
+      "isco08": [
+        "5164",
+        "6121",
+        "6122"
+      ],
+      "possible_piaac_groups": [
+        2,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 315,
+      "first_digit_shortcut_agrees": false
+    },
+    "6122": {
+      "isco08": [
+        "5164",
+        "6121"
+      ],
+      "possible_piaac_groups": [
+        2,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 316,
+      "first_digit_shortcut_agrees": false
+    },
+    "6129": {
+      "isco08": [
+        "5164",
+        "6121",
+        "6123",
+        "6129"
+      ],
+      "possible_piaac_groups": [
+        2,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 317,
+      "first_digit_shortcut_agrees": false
+    },
+    "6130": {
+      "isco08": [
+        "6130"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 318,
+      "first_digit_shortcut_agrees": true
+    },
+    "6210": {
+      "isco08": [
+        "3141",
+        "6210"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 319,
+      "first_digit_shortcut_agrees": false
+    },
+    "6221": {
+      "isco08": [
+        "6221"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 320,
+      "first_digit_shortcut_agrees": true
+    },
+    "6222": {
+      "isco08": [
+        "6222",
+        "6223"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 321,
+      "first_digit_shortcut_agrees": true
+    },
+    "7111": {
+      "isco08": [
+        "7111",
+        "7115"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 322,
+      "first_digit_shortcut_agrees": true
+    },
+    "7112": {
+      "isco08": [
+        "7112",
+        "7122",
+        "7123"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 323,
+      "first_digit_shortcut_agrees": true
+    },
+    "7113": {
+      "isco08": [
+        "7114"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 324,
+      "first_digit_shortcut_agrees": true
+    },
+    "7114": {
+      "isco08": [
+        "7112",
+        "7119",
+        "7126",
+        "9312"
+      ],
+      "possible_piaac_groups": [
+        3,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 325,
+      "first_digit_shortcut_agrees": false
+    },
+    "7115": {
+      "isco08": [
+        "7541"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 326,
+      "first_digit_shortcut_agrees": true
+    },
+    "7116": {
+      "isco08": [
+        "7119"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 327,
+      "first_digit_shortcut_agrees": true
+    },
+    "7119": {
+      "isco08": [
+        "7111",
+        "7114",
+        "7119"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 328,
+      "first_digit_shortcut_agrees": true
+    },
+    "7121": {
+      "isco08": [
+        "7121"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 329,
+      "first_digit_shortcut_agrees": true
+    },
+    "7122": {
+      "isco08": [
+        "7122"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 330,
+      "first_digit_shortcut_agrees": true
+    },
+    "7123": {
+      "isco08": [
+        "7124"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 331,
+      "first_digit_shortcut_agrees": true
+    },
+    "7124": {
+      "isco08": [
+        "7125"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 332,
+      "first_digit_shortcut_agrees": true
+    },
+    "7125": {
+      "isco08": [
+        "7126"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 333,
+      "first_digit_shortcut_agrees": true
+    },
+    "7126": {
+      "isco08": [
+        "7127"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 334,
+      "first_digit_shortcut_agrees": true
+    },
+    "7131": {
+      "isco08": [
+        "7131"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 335,
+      "first_digit_shortcut_agrees": true
+    },
+    "7132": {
+      "isco08": [
+        "7132"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 336,
+      "first_digit_shortcut_agrees": true
+    },
+    "7133": {
+      "isco08": [
+        "7133"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 337,
+      "first_digit_shortcut_agrees": true
+    },
+    "7134": {
+      "isco08": [
+        "7133",
+        "7544",
+        "9129"
+      ],
+      "possible_piaac_groups": [
+        3,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 338,
+      "first_digit_shortcut_agrees": false
+    },
+    "7211": {
+      "isco08": [
+        "7211"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 339,
+      "first_digit_shortcut_agrees": true
+    },
+    "7212": {
+      "isco08": [
+        "7212"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 340,
+      "first_digit_shortcut_agrees": true
+    },
+    "7213": {
+      "isco08": [
+        "7213"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 341,
+      "first_digit_shortcut_agrees": true
+    },
+    "7214": {
+      "isco08": [
+        "7213"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 342,
+      "first_digit_shortcut_agrees": true
+    },
+    "7215": {
+      "isco08": [
+        "7214",
+        "7215"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 343,
+      "first_digit_shortcut_agrees": true
+    },
+    "7221": {
+      "isco08": [
+        "7221"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 344,
+      "first_digit_shortcut_agrees": true
+    },
+    "7222": {
+      "isco08": [
+        "7222"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 345,
+      "first_digit_shortcut_agrees": true
+    },
+    "7223": {
+      "isco08": [
+        "7223"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 346,
+      "first_digit_shortcut_agrees": true
+    },
+    "7224": {
+      "isco08": [
+        "7224"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 347,
+      "first_digit_shortcut_agrees": true
+    },
+    "7231": {
+      "isco08": [
+        "7231",
+        "7234"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 348,
+      "first_digit_shortcut_agrees": true
+    },
+    "7232": {
+      "isco08": [
+        "7232"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 349,
+      "first_digit_shortcut_agrees": true
+    },
+    "7233": {
+      "isco08": [
+        "7233"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 350,
+      "first_digit_shortcut_agrees": true
+    },
+    "7311": {
+      "isco08": [
+        "7222",
+        "7311"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 351,
+      "first_digit_shortcut_agrees": true
+    },
+    "7312": {
+      "isco08": [
+        "7313"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 352,
+      "first_digit_shortcut_agrees": true
+    },
+    "7319": {
+      "isco08": [
+        "7312",
+        "7314",
+        "7315",
+        "7316",
+        "7317",
+        "7318",
+        "7319"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 353,
+      "first_digit_shortcut_agrees": true
+    },
+    "7321": {
+      "isco08": [
+        "7321"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 354,
+      "first_digit_shortcut_agrees": true
+    },
+    "7322": {
+      "isco08": [
+        "7322"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 355,
+      "first_digit_shortcut_agrees": true
+    },
+    "7323": {
+      "isco08": [
+        "7323"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 356,
+      "first_digit_shortcut_agrees": true
+    },
+    "7411": {
+      "isco08": [
+        "7411"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 357,
+      "first_digit_shortcut_agrees": true
+    },
+    "7412": {
+      "isco08": [
+        "7412"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 358,
+      "first_digit_shortcut_agrees": true
+    },
+    "7413": {
+      "isco08": [
+        "7413"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 359,
+      "first_digit_shortcut_agrees": true
+    },
+    "7420": {
+      "isco08": [
+        "3123",
+        "7421",
+        "7422"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 360,
+      "first_digit_shortcut_agrees": false
+    },
+    "7521": {
+      "isco08": [
+        "7521"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 361,
+      "first_digit_shortcut_agrees": true
+    },
+    "7522": {
+      "isco08": [
+        "7115",
+        "7522"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 362,
+      "first_digit_shortcut_agrees": true
+    },
+    "7523": {
+      "isco08": [
+        "7523"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 363,
+      "first_digit_shortcut_agrees": true
+    },
+    "7531": {
+      "isco08": [
+        "7531",
+        "7532"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 364,
+      "first_digit_shortcut_agrees": true
+    },
+    "7532": {
+      "isco08": [
+        "7533",
+        "7534"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 365,
+      "first_digit_shortcut_agrees": true
+    },
+    "7533": {
+      "isco08": [
+        "7534"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 366,
+      "first_digit_shortcut_agrees": true
+    },
+    "7534": {
+      "isco08": [
+        "7535",
+        "7536"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 367,
+      "first_digit_shortcut_agrees": true
+    },
+    "7611": {
+      "isco08": [
+        "7511"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 368,
+      "first_digit_shortcut_agrees": true
+    },
+    "7612": {
+      "isco08": [
+        "7512"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 369,
+      "first_digit_shortcut_agrees": true
+    },
+    "7613": {
+      "isco08": [
+        "7515"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 370,
+      "first_digit_shortcut_agrees": true
+    },
+    "7619": {
+      "isco08": [
+        "7513",
+        "7514"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 371,
+      "first_digit_shortcut_agrees": true
+    },
+    "8111": {
+      "isco08": [
+        "8111"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 372,
+      "first_digit_shortcut_agrees": true
+    },
+    "8112": {
+      "isco08": [
+        "8112"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 373,
+      "first_digit_shortcut_agrees": true
+    },
+    "8113": {
+      "isco08": [
+        "8113"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 374,
+      "first_digit_shortcut_agrees": true
+    },
+    "8114": {
+      "isco08": [
+        "8114"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 375,
+      "first_digit_shortcut_agrees": true
+    },
+    "8115": {
+      "isco08": [
+        "7542"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 376,
+      "first_digit_shortcut_agrees": true
+    },
+    "8116": {
+      "isco08": [
+        "7113"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 377,
+      "first_digit_shortcut_agrees": true
+    },
+    "8121": {
+      "isco08": [
+        "8122"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 378,
+      "first_digit_shortcut_agrees": true
+    },
+    "8122": {
+      "isco08": [
+        "8121"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 379,
+      "first_digit_shortcut_agrees": true
+    },
+    "8129": {
+      "isco08": [
+        "8121"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 380,
+      "first_digit_shortcut_agrees": true
+    },
+    "8131": {
+      "isco08": [
+        "8131"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 381,
+      "first_digit_shortcut_agrees": true
+    },
+    "8132": {
+      "isco08": [
+        "8131",
+        "8132"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 382,
+      "first_digit_shortcut_agrees": true
+    },
+    "8141": {
+      "isco08": [
+        "8141"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 383,
+      "first_digit_shortcut_agrees": true
+    },
+    "8142": {
+      "isco08": [
+        "8142"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 384,
+      "first_digit_shortcut_agrees": true
+    },
+    "8143": {
+      "isco08": [
+        "8143"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 385,
+      "first_digit_shortcut_agrees": true
+    },
+    "8151": {
+      "isco08": [
+        "8154",
+        "8157",
+        "9129"
+      ],
+      "possible_piaac_groups": [
+        3,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 386,
+      "first_digit_shortcut_agrees": false
+    },
+    "8159": {
+      "isco08": [
+        "8151",
+        "8152",
+        "8153",
+        "8155",
+        "8156",
+        "8159"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 387,
+      "first_digit_shortcut_agrees": true
+    },
+    "8161": {
+      "isco08": [
+        "8160"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 388,
+      "first_digit_shortcut_agrees": true
+    },
+    "8162": {
+      "isco08": [
+        "8160"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 389,
+      "first_digit_shortcut_agrees": true
+    },
+    "8163": {
+      "isco08": [
+        "8160"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 390,
+      "first_digit_shortcut_agrees": true
+    },
+    "8169": {
+      "isco08": [
+        "8160"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 391,
+      "first_digit_shortcut_agrees": true
+    },
+    "8171": {
+      "isco08": [
+        "8171"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 392,
+      "first_digit_shortcut_agrees": true
+    },
+    "8172": {
+      "isco08": [
+        "8171"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 393,
+      "first_digit_shortcut_agrees": true
+    },
+    "8173": {
+      "isco08": [
+        "8172"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 394,
+      "first_digit_shortcut_agrees": true
+    },
+    "8174": {
+      "isco08": [
+        "7521"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 395,
+      "first_digit_shortcut_agrees": true
+    },
+    "8181": {
+      "isco08": [
+        "8183"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 396,
+      "first_digit_shortcut_agrees": true
+    },
+    "8189": {
+      "isco08": [
+        "7549",
+        "8181",
+        "8189"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 397,
+      "first_digit_shortcut_agrees": true
+    },
+    "8191": {
+      "isco08": [
+        "3131",
+        "3132",
+        "8182"
+      ],
+      "possible_piaac_groups": [
+        1,
+        3
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 398,
+      "first_digit_shortcut_agrees": false
+    },
+    "8192": {
+      "isco08": [
+        "3133",
+        "3134"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 399,
+      "first_digit_shortcut_agrees": false
+    },
+    "8193": {
+      "isco08": [
+        "3135"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 400,
+      "first_digit_shortcut_agrees": false
+    },
+    "8199": {
+      "isco08": [
+        "3139"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 401,
+      "first_digit_shortcut_agrees": false
+    },
+    "8211": {
+      "isco08": [
+        "8211"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 402,
+      "first_digit_shortcut_agrees": true
+    },
+    "8212": {
+      "isco08": [
+        "8212"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 403,
+      "first_digit_shortcut_agrees": true
+    },
+    "8213": {
+      "isco08": [
+        "8189",
+        "8219"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 404,
+      "first_digit_shortcut_agrees": true
+    },
+    "8214": {
+      "isco08": [
+        "8219"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 405,
+      "first_digit_shortcut_agrees": true
+    },
+    "8219": {
+      "isco08": [
+        "8219"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 406,
+      "first_digit_shortcut_agrees": true
+    },
+    "8311": {
+      "isco08": [
+        "8311"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 407,
+      "first_digit_shortcut_agrees": true
+    },
+    "8312": {
+      "isco08": [
+        "8312"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 408,
+      "first_digit_shortcut_agrees": true
+    },
+    "8321": {
+      "isco08": [
+        "8322"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 409,
+      "first_digit_shortcut_agrees": true
+    },
+    "8329": {
+      "isco08": [
+        "8321",
+        "8322",
+        "9331"
+      ],
+      "possible_piaac_groups": [
+        3,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 410,
+      "first_digit_shortcut_agrees": false
+    },
+    "8331": {
+      "isco08": [
+        "8331"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 411,
+      "first_digit_shortcut_agrees": true
+    },
+    "8332": {
+      "isco08": [
+        "8332"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 412,
+      "first_digit_shortcut_agrees": true
+    },
+    "8341": {
+      "isco08": [
+        "8341"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 413,
+      "first_digit_shortcut_agrees": true
+    },
+    "8342": {
+      "isco08": [
+        "8342"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 414,
+      "first_digit_shortcut_agrees": true
+    },
+    "8343": {
+      "isco08": [
+        "8343"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 415,
+      "first_digit_shortcut_agrees": true
+    },
+    "8344": {
+      "isco08": [
+        "8344"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 416,
+      "first_digit_shortcut_agrees": true
+    },
+    "8350": {
+      "isco08": [
+        "8350"
+      ],
+      "possible_piaac_groups": [
+        3
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 417,
+      "first_digit_shortcut_agrees": true
+    },
+    "9111": {
+      "isco08": [
+        "9111",
+        "9112"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 418,
+      "first_digit_shortcut_agrees": true
+    },
+    "9119": {
+      "isco08": [
+        "5311",
+        "9111"
+      ],
+      "possible_piaac_groups": [
+        2,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 419,
+      "first_digit_shortcut_agrees": false
+    },
+    "9120": {
+      "isco08": [
+        "9121",
+        "9122",
+        "9123",
+        "9510"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 420,
+      "first_digit_shortcut_agrees": true
+    },
+    "9210": {
+      "isco08": [
+        "9211",
+        "9212",
+        "9213",
+        "9214",
+        "9215",
+        "9216"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 421,
+      "first_digit_shortcut_agrees": true
+    },
+    "9310": {
+      "isco08": [
+        "9312",
+        "9313"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 422,
+      "first_digit_shortcut_agrees": true
+    },
+    "9320": {
+      "isco08": [
+        "9321",
+        "9329"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 423,
+      "first_digit_shortcut_agrees": true
+    },
+    "9331": {
+      "isco08": [
+        "9333"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 424,
+      "first_digit_shortcut_agrees": true
+    },
+    "9332": {
+      "isco08": [
+        "9332",
+        "9333",
+        "9334"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 425,
+      "first_digit_shortcut_agrees": true
+    },
+    "9411": {
+      "isco08": [
+        "9411"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 426,
+      "first_digit_shortcut_agrees": true
+    },
+    "9412": {
+      "isco08": [
+        "9412"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 427,
+      "first_digit_shortcut_agrees": true
+    },
+    "9413": {
+      "isco08": [
+        "5246"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 428,
+      "first_digit_shortcut_agrees": false
+    },
+    "9520": {
+      "isco08": [
+        "5211",
+        "5212",
+        "9520"
+      ],
+      "possible_piaac_groups": [
+        2,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 429,
+      "first_digit_shortcut_agrees": false
+    },
+    "9610": {
+      "isco08": [
+        "9611",
+        "9612",
+        "9613"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 430,
+      "first_digit_shortcut_agrees": true
+    },
+    "9621": {
+      "isco08": [
+        "9621"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 431,
+      "first_digit_shortcut_agrees": true
+    },
+    "9622": {
+      "isco08": [
+        "9621",
+        "9622",
+        "9629"
+      ],
+      "possible_piaac_groups": [
+        4
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 432,
+      "first_digit_shortcut_agrees": true
+    },
+    "9629": {
+      "isco08": [
+        "8189",
+        "9510",
+        "9621",
+        "9622",
+        "9623",
+        "9629"
+      ],
+      "possible_piaac_groups": [
+        3,
+        4
+      ],
+      "status": "ambiguous_coarse_groups",
+      "sheet": "Nyckel",
+      "row": 433,
+      "first_digit_shortcut_agrees": false
+    }
+  },
+  "counts_of_categories": {
+    "out_of_four_group_scope": 3,
+    "unique_coarse_group": 391,
+    "ambiguous_coarse_groups": 35
+  },
+  "employee_table_sha256": "fcc6fafaf3e7b7b4efb45e004b8f6e42d15ad613b898b83450117bdd979373cb",
+  "employee_input_ages": [
+    "065-69",
+    "16-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64"
+  ],
+  "employee_input_scope": "All rows of the frozen 2024 SCB occupation/education/age/sex extract; not a projected 16–65 target cohort.",
+  "employee_counts_by_mapping_status": {
+    "out_of_four_group_scope": 14190.0,
+    "unique_coarse_group": 4461311.0,
+    "ambiguous_coarse_groups": 509437.0,
+    "unmapped": 21704.0
+  },
+  "unmapped_source_codes": {
+    "0002": {
+      "count": 21704.0,
+      "label": "yrke okänt"
+    }
+  },
+  "education": {
+    "scb_labels": {
+      "1": "förgymnasial utbildning kortare än 9 år",
+      "2": "förgymnasial utbildning, 9 (10) år",
+      "3": "gymnasial utbildning, högst 2 år",
+      "4": "gymnasial utbildning, 3 år",
+      "5": "eftergymnasial utbildning, mindre än 3 år",
+      "6": "eftergymnasial utbildning, 3 år eller mer",
+      "7": "forskarutbildning",
+      "US": "uppgift om utbildningsnivå saknas"
+    },
+    "scb_source_sha256": "b7cb88168c8a607d827824330b6b4ad290677d2192ee2ead71b8037855b1abf1",
+    "piaac_source_sha256": "ef813901bbb79435e25b91e9eac852db3b12f27f566414a752149e11b52c439c",
+    "piaac_public_variable_frequencies": {
+      "B2_Q01": {
+        ".n": 3710
+      },
+      "B2_Q01_TC1": {
+        ".n": 3710
+      },
+      "B2_Q01c1_T": {
+        ".n": 3703,
+        ".v": 7
+      },
+      "EDCAT6_TC1": {
+        "6": 631,
+        ".n": 520,
+        "2": 1123,
+        "5": 515,
+        "1": 538,
+        "4": 194,
+        "3": 189
+      },
+      "EDCAT7_TC1": {
+        ".n": 3710
+      },
+      "EDCAT8_TC1": {
+        ".n": 3710
+      }
+    },
+    "status": "not_an_executable_crosswalk",
+    "gap": "SCB duration-based postsecondary categories do not directly distinguish the PIAAC ISCED97 professional/bachelor/master categories. More detailed public B2_Q01 and B2_Q01_TC1 fields are suppressed; do not silently assign one PIAAC category or a uniform mixture."
+  },
+  "unique_group_shortcut_disagreements": {
+    "3441": {
+      "isco08": [
+        "5165"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 235,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 1963.0,
+      "label": "Trafiklärare"
+    },
+    "4117": {
+      "isco08": [
+        "3341",
+        "3344"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 252,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 19384.0,
+      "label": "Medicinska sekreterare, vårdadministratörer m.fl."
+    },
+    "5143": {
+      "isco08": [
+        "3255"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 276,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 1504.0,
+      "label": "Massörer och massageterapeuter"
+    },
+    "5224": {
+      "isco08": [
+        "3254"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 286,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 1418.0,
+      "label": "Optikerassistenter"
+    },
+    "5326": {
+      "isco08": [
+        "3258"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 300,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 984.0,
+      "label": "Ambulanssjukvårdare"
+    },
+    "5350": {
+      "isco08": [
+        "3251"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 306,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 11850.0,
+      "label": "Tandsköterskor"
+    },
+    "8192": {
+      "isco08": [
+        "3133",
+        "3134"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 399,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 6623.0,
+      "label": "Processövervakare, kemisk industri"
+    },
+    "8193": {
+      "isco08": [
+        "3135"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 400,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 1840.0,
+      "label": "Processövervakare, metallproduktion"
+    },
+    "8199": {
+      "isco08": [
+        "3139"
+      ],
+      "possible_piaac_groups": [
+        1
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 401,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 2825.0,
+      "label": "Övriga drifttekniker och processövervakare"
+    },
+    "9413": {
+      "isco08": [
+        "5246"
+      ],
+      "possible_piaac_groups": [
+        2
+      ],
+      "status": "unique_coarse_group",
+      "sheet": "Nyckel",
+      "row": 428,
+      "first_digit_shortcut_agrees": false,
+      "employee_count": 11628.0,
+      "label": "Kafé- och konditoribiträden"
+    }
+  },
+  "policy": "Use the official key. Resolve only unique coarse-group mappings; split codes require evidence for mixture weights or an explicit no-link fallback. Counts of job titles or crosswalk alternatives are not workforce shares. No production link activated."
+}

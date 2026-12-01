@@ -1,0 +1,97 @@
+{
+  "status": "offline_prototype_checks_passed",
+  "version": "json-whitespace-only-retry-0.1",
+  "tests_run": 12,
+  "actual_blocked_conversations_checked": 2,
+  "inference_requests": 0,
+  "production_integration": false,
+  "cases": [
+    {
+      "person_id": "16f2f2bac8ac5c102fc2e8586b593e26",
+      "source_hashes": {
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.attempt1.json": "0dad95b7d7ac4cf31f88cb7c94e71a8ae04eda2f035e5ab078b0f250570a2b41",
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.budget1.json": "bf3d5e9145639b8eca655852a037536600df35d57fa853c40f07c5613219d261",
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.budget2.json": "4486e4a10b2f326e3f9862ed260dfe5d144d0fc9bc7a9c7a38bec40130e1f27f",
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.failure2.json": "7c30f18138cfadb40ab0321c64b56b42a44cf292b5d38e24b436a71476c73f11"
+      },
+      "representation": {
+        "version": "json-whitespace-only-retry-0.1",
+        "changed": true,
+        "reason": "only_json_whitespace_removed",
+        "wrapper": "json_fence",
+        "input_text_sha256": "4b4517ee3d3295a477805ad0ce42582b8a7716130f308c0b8dce858cad8946b1",
+        "output_text_sha256": "76ff260c3db1329a97e1a60e7f7bbb1d1e2083d48d608959e4b066843a823122",
+        "removed_characters": 2626,
+        "nonwhitespace_json_tokens_preserved": true,
+        "all_string_bytes_preserved": true,
+        "raw_receipt_changed": false,
+        "assistant_index": 2,
+        "original_request_sha256": "2901160e92138c23791c2b027da13eca8421d2b03f88b721a28c9671680f2cf1",
+        "represented_request_sha256": "ddbda459ac0918536b7c467bb8a3751bb08fe7b0bb82f46ac5e2f1d3a867efa2",
+        "other_messages_unchanged": true,
+        "request_settings_unchanged": true,
+        "output_allowance_reduced": false,
+        "message_or_value_dropped": false
+      },
+      "original_estimated_prompt_tokens": 24515,
+      "compact_estimated_prompt_tokens": 23316,
+      "estimated_prompt_token_saving": 1199,
+      "original_estimated_headroom": 61,
+      "compact_estimated_headroom": 1260,
+      "max_tokens": 8192,
+      "safety_reserve": 64,
+      "offline_budget_would_allow_dispatch": true,
+      "dispatch_performed": false,
+      "raw_artifacts_unchanged": true
+    },
+    {
+      "person_id": "9f0b631d7ac580aa1345b6fd0b5a0ee0",
+      "source_hashes": {
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.attempt1.json": "642f0b176825def0552429d3dd0849d8d7eb838df2d3ad5d96be94513394a92e",
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.budget1.json": "73b84818aa41d8e1c0a7077d3812f472caef47fffff8b31bc48d336d1061a7e5",
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.budget2.json": "aac836aa786d93ccb06819bcad968f0ce82b7cb26c8361a9f4aa7dbd6b3f0b49",
+        "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.failure2.json": "3015ec8031ef620b142a5d8b494aa44b16d9438e0f07e0758448d6ad6e3b8255"
+      },
+      "representation": {
+        "version": "json-whitespace-only-retry-0.1",
+        "changed": true,
+        "reason": "only_json_whitespace_removed",
+        "wrapper": "json_fence",
+        "input_text_sha256": "aaf4b431f25bf3b2bd1aee6fabbe3d05ae23b56028cad55f5455876bccbf3410",
+        "output_text_sha256": "21f22146b05584dd5b8324ff96cc2e74b7f891928c8c3822543d9e0c0fe86e77",
+        "removed_characters": 3341,
+        "nonwhitespace_json_tokens_preserved": true,
+        "all_string_bytes_preserved": true,
+        "raw_receipt_changed": false,
+        "assistant_index": 2,
+        "original_request_sha256": "1ec7b9ae5aac7fd00699cf4990c1d5ba807431253d0bcd1a3fb32356e80ffada",
+        "represented_request_sha256": "dd25d09a462009674795f1a944b5b47a3bac9173fe4bbf73e24ba1a280542c18",
+        "other_messages_unchanged": true,
+        "request_settings_unchanged": true,
+        "output_allowance_reduced": false,
+        "message_or_value_dropped": false
+      },
+      "original_estimated_prompt_tokens": 25490,
+      "compact_estimated_prompt_tokens": 23978,
+      "estimated_prompt_token_saving": 1512,
+      "original_estimated_headroom": -914,
+      "compact_estimated_headroom": 598,
+      "max_tokens": 8192,
+      "safety_reserve": 64,
+      "offline_budget_would_allow_dispatch": true,
+      "dispatch_performed": false,
+      "raw_artifacts_unchanged": true
+    }
+  ],
+  "code_hashes": {
+    "research/rich_personas/methods/proposed_patches/compact_retry_v1/compact_retry.py": "a7f3870774eed0cced3b5580456e4863eb631e517017c83f11d4fc801fdf293c",
+    "research/rich_personas/methods/proposed_patches/compact_retry_v1/test_compact_retry.py": "a93e50149d10de4accd1940498fdf8f19698b801ea72ec50755ab60e502e1ac7",
+    "src/rich_pipeline.py": "731b43b2f8c6683582e3cbc6269297a15d94f3ecc224b24793ae4a66f09681b3",
+    "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+  },
+  "limits": [
+    "Whitespace preservation does not guarantee identical model behaviour.",
+    "Offline retry template/provider offset is calibrated but not guaranteed.",
+    "No response has been corrected; original schema failures remain."
+  ]
+}

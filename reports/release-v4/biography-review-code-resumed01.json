@@ -1,0 +1,213 @@
+{
+  "schema_version": "biography-editorial-review-1",
+  "status": "assigned_batch_review_complete",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "human_review_claimed": false,
+    "method": "Full reading of base and assigned values, base-health measurement context, complete life/header/timeline/details, validated work, all eleven final texts and both lists; targeted source meaning and scope inspection for concerns. Independent assigned batch; statistical fit and all receipt distributions are not reaudited by close reading."
+  },
+  "reviewed_count": 2,
+  "target_count": 2,
+  "selection": "Disjoint resumed batch assigned by root: d7a38bd8e18220debf751171c10d9d7c (Jenny Olsson), eba03e2736455211e40e3253721ac262 (Celina Gonzalez). No persona replaced.",
+  "summary": {
+    "major_findings": 1,
+    "minor_findings": 5,
+    "automatic_validation_is_not_content_acceptance": true
+  },
+  "profiles": [
+    {
+      "id": "d7a38bd8e18220debf751171c10d9d7c",
+      "name": "Jenny Olsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/d7a38bd8e18220debf751171c10d9d7c.json",
+      "source_profile_sha256": "0d284b5916beadd3ce2073692a0ffdb14ac21b48c9bde89eb1422a2fae0cd73d",
+      "source_file_sha256": "d70e20442d666f03742ecc31a4a099ec3a3d05376679fc9f092d61866d68bd26",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "JENNY-OLSSON-01",
+          "severity": "minor",
+          "category": "internal_consistency",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "tre generationer",
+          "replacement": "två generationer",
+          "finding": "The described Sunday table contains Jenny/Mikael and their children. These are two generations; no grandparent is present in this scene.",
+          "evidence": [
+            "life_record.household.members",
+            "life_record.details[d01]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "JENNY-OLSSON-02",
+          "severity": "major",
+          "category": "source_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "ytterligare en oväntad räkning på 14 000 kronor samma månad skulle kräva avbetalning, lån eller hjälp.",
+          "replacement": "en oväntad utgift på 14 000 kronor kan de inte betala inom en månad utan att låna eller få hjälp.",
+          "finding": "The assigned E640=yes concerns current inability to meet an unexpected SEK 14,000 expense within one month without borrowing or help. Restricting this to an additional expense after a separate SEK 13,000 repair weakens that assigned condition.",
+          "evidence": [
+            "selected_components[id=ulf_E640].value",
+            "selected_components[id=ulf_E640].notes[0]",
+            "life_record.details[d17]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "JENNY-OLSSON-03",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "hobbies_and_interests",
+          "target": "texts.hobbies_and_interests",
+          "quote": "Med vännen Lena, som en gång satt i samma planeringsrum, träffas hon ungefär en gång i månaden",
+          "replacement": "Vännen Lena, som en gång satt i samma planeringsrum, träffar hon ungefär en gång i månaden",
+          "finding": "The original combines a fronted prepositional phrase with the reciprocal verb träffas and singular hon unnaturally. The replacement preserves the friend and monthly cadence in grammatical Swedish.",
+          "evidence": [
+            "life_record.details[d10]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "JENNY-OLSSON-04",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "Vardagsmiddagen behöver däremot vara enkel och börjas av den som kommer hem först.",
+          "replacement": "Den som kommer hem först börjar laga den enkla vardagsmiddagen.",
+          "finding": "Börjas av is unnatural Swedish here; the active construction preserves who starts the simple weekday dinner.",
+          "evidence": [
+            "texts.culinary_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "All eleven final texts, both lists, the complete life record and validated work record were read against base values, base-health context and assigned component values.",
+        "The production-engineering work, education and industry are coherent; linked children's ages match the birth timeline.",
+        "Two resident children are distinguished from the two named adult nonresident children. The four-or-more own-child group remains open because own_children_complete is false; the narrative does not explicitly claim these are the only children.",
+        "The past-year holiday week, current affordability constraint and advance budgeting can coexist; E640 must nevertheless retain its unconditional definition.",
+        "Christian identification, weekly prayer, no belief in God and no past-year service attendance are expressed distinctly rather than silently collapsed."
+      ],
+      "life_only_warnings": [
+        {
+          "field": "life_record.details[d17]",
+          "finding": "The immutable life detail also limits the SEK 14,000 affordability failure to an additional same-month expense following a SEK 13,000 car repair. The final-text correction restores E640 meaning, but does not rewrite this historical life-record wording.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes[0]"
+          ],
+          "status": "preserved_original_ledger_warning"
+        }
+      ]
+    },
+    {
+      "id": "eba03e2736455211e40e3253721ac262",
+      "name": "Celina Gonzalez",
+      "source_path": "artifacts/releases/v4/biographies/profiles/eba03e2736455211e40e3253721ac262.json",
+      "source_profile_sha256": "e5015b50a7513b1de422ff7cbbfb3cc408ca8b579141caeee5e5e3a1e0755993",
+      "source_file_sha256": "191203d67f5e0a7ee638940b9153d6301c68bafb094dba732741578bbea9285b",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "CELINA-01",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "registrerar ankomst och hem gång",
+          "replacement": "registrerar ankomst och hemgång",
+          "finding": "Hemgång is one Swedish compound word.",
+          "evidence": [
+            "work_record.work.tasks[task_id=2342-08]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "CELINA-02",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "skills_and_expertise",
+          "target": "texts.skills_and_expertise",
+          "quote": "uppsamling, ytterkläder och hem gång",
+          "replacement": "uppsamling, ytterkläder och hemgång",
+          "finding": "Hemgång is one Swedish compound word.",
+          "evidence": [
+            "life_record.details[d12]",
+            "work_record.work.tasks[task_id=2342-03]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete life record and validated work record against base values, base-health context and every assigned component value; inspected the household, migration, affordability and health definitions directly.",
+        "BBarn is correctly represented as a young adult living with her parents without a co-resident partner or child of her own; M1B refers to the resident child-position count, not the mother's lifetime fertility.",
+        "The illustrated move at age two is explicitly a fictional life-record assumption compatible with the 15-plus cumulative-years category; the final prose adds no unsupported residence-permit reason or parental birthplace.",
+        "The final sofa passage explicitly retains inability to afford replacement, while personal emergency savings and paid gym activity remain separate assigned constraints.",
+        "Mild sleep symptoms, good mental wellbeing and not selecting good general health remain distinct; the unobserved conditions are not turned into negatives, and no new diagnosis is introduced.",
+        "The short trips fit no past-year week-long holiday; activity frequencies and beginner work responsibilities remain consistent with the assigned anchors.",
+        "The low completed education and occupation pairing is inherited from the fixed base; the prose does not invent an academic qualification or claim professional certification."
+      ],
+      "life_only_warnings": [
+        {
+          "field": "life_record.details[d20]",
+          "finding": "The original sofa detail describes a decision to retain worn furniture without explicitly preserving inability to afford replacement. The final cultural text already states that inability and matches ulf_E219=yes; the immutable detail is retained.",
+          "evidence": [
+            "selected_components[id=ulf_E219].notes[0]",
+            "texts.cultural_background"
+          ],
+          "status": "preserved_original_ledger_warning"
+        },
+        {
+          "field": "life_record.details[d12]; work_record.work.tasks[task_id=2342-03|2342-08]",
+          "finding": "Original life/work text contains the split spelling hem gång. Only its two occurrences in final narratives are proposed for correction; the original evidence is retained.",
+          "evidence": [
+            "texts.professional_persona",
+            "texts.skills_and_expertise"
+          ],
+          "status": "preserved_original_ledger_warning"
+        }
+      ]
+    }
+  ]
+}

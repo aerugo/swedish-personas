@@ -1,0 +1,7 @@
+# Recipe 0.24 fresh writing check
+
+Declared after the Robin/Ellen targeted challenge was interrupted and before this new sample is drawn or inferred. The challenge remains intact: Ellen has an explicit fixed-base editor conflict; Robin's prose dispatch has no receipt and must not be redispatched. Neither is a completed portrait.
+
+Run the actual `rich_generate.py` CLI with seed 2026112941, pool size 3, all three records, Gemma 4 31B via NVIDIA inference, the preferred `swedish-guide-v1` writer at 8,192 output tokens, `concrete-notes`, `work-before-life`, narrative seed 0 and two workers. No `--reuse-run`, optional practice/interaction/relationship mode, writer revision, new judge or individual replacement. Check the three IDs against existing saved samples before inference; record any overlaps. Keep all three outcomes, including refusals and incomplete records. This is a small fresh writing check, not population or literary acceptance.
+
+Read all eleven fields and two lists for every completed person. Assess specificity, Swedish naturalness, relationships/actions, unsupported extrapolations, negative inventories and formulaic opening/repetition against the preferred guide report and Fredrik Sunell target. Record counts, exact evidence, failures, actual new inference usage and a real complete-cohort export attempt. Render an HTML report with complete received bios and production pipeline changes. Keep the 2024 BAS/YREG joint prototype inactive pending transport and integration.

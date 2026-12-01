@@ -1,0 +1,10 @@
+{
+  "id": "scb_economy_expanded",
+  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0101/LE0101E/LE01012021E01",
+  "sha256": "34be74a7cab7ee6fca6757af756f5bb75af10e65aed1ab05722db0a627c7a731",
+  "reference_years": [
+    "2025-2025"
+  ],
+  "retrieved": "2026-11-28",
+  "row_count": 4080
+}

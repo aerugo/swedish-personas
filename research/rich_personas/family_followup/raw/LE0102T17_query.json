@@ -1,0 +1,105 @@
+{
+  "query": [
+    {
+      "code": "Kon",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "5+6",
+          "5",
+          "6"
+        ]
+      }
+    },
+    {
+      "code": "Alder",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "0-17",
+          "0-21"
+        ]
+      }
+    },
+    {
+      "code": "Familjetyp",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "Sambo4",
+          "Sambo5",
+          "Sambo6",
+          "EnsamMor",
+          "EnsamFar",
+          "Annan"
+        ]
+      }
+    },
+    {
+      "code": "UtlBakgrund",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "1",
+          "2",
+          "TotalC"
+        ]
+      }
+    },
+    {
+      "code": "UtbNivaForalder",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "10",
+          "20",
+          "25",
+          "30"
+        ]
+      }
+    },
+    {
+      "code": "ContentsCode",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "000000UJ"
+        ]
+      }
+    },
+    {
+      "code": "Tid",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "2025"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "json-stat2"
+  }
+}

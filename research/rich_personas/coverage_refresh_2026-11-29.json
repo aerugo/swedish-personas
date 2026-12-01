@@ -1,0 +1,57 @@
+{
+  "scope": "Offline research inventory reconciliation; no inference, population draw, or semantic-biography acceptance",
+  "status": "passed",
+  "recipe": "rich-swedish-development-0.22",
+  "checks": {
+    "all_246_prior_component_records_exactly_preserved": true,
+    "only_two_added_operational_items": true,
+    "child_exact_age_cells_and_rounded_complements_preserved": true,
+    "inactive_candidate_preserved": true,
+    "source_year_target_year_and_assignment_origin_separate": true,
+    "household_unit_housing_remains_inactive": true,
+    "housing_person_adapter_in_existing_family": true,
+    "all_recorded_input_hashes_current_at_check": true,
+    "all_current_markdown_local_links_resolve": true
+  },
+  "counts": {
+    "main_registry_rows": 156,
+    "main_registry_enabled_rows": 116,
+    "inventory_items": 248,
+    "conservative_distinct_families": 132,
+    "family_status_counts": {
+      "numeric_not_activated": 10,
+      "active_with_scope": 110,
+      "gap": 9,
+      "scope_unresolved": 3
+    },
+    "partial_families": 14,
+    "base_available_health_endpoints": 11,
+    "source_records": 67
+  },
+  "change_from_recipe015": {
+    "inventory_items": 2,
+    "conservative_distinct_families": 1,
+    "active_families": 2,
+    "numeric_families_not_activated": -1,
+    "partial_families": 1,
+    "source_records": 2
+  },
+  "new_component_ids": [
+    "child_selfrated_general_health",
+    "person_registered_housing_form"
+  ],
+  "limits": [
+    "Current source hashes are inspection-time bindings; rerun the builder if production source changes before a later freeze.",
+    "Archived recipe015 Markdown is a byte-preserved copy; its relative links retain the original location semantics.",
+    "Child-health school, time and category transport and unmeasured joints remain assumptions.",
+    "Inventory presence is not live child-health generation, statistical population validation or portrait-quality acceptance."
+  ],
+  "source_sha256": {
+    "research/rich_personas/build_coverage_status.py": "ec9e4e2b8db96d02b174e6833958730e8936f68406eeefe5ebf390f7b11fc94e",
+    "research/rich_personas/COVERAGE_STATUS.json": "11735a792802ec6c812b3dd6ff6bb6bad463259a763c88f6eca9c437d1050480",
+    "research/rich_personas/COVERAGE_STATUS.md": "9bffdea4e7bd290742f31532f01eff12f4fa87773929386d2ac8c569c49bd880",
+    "research/rich_personas/coverage_history/recipe015/COVERAGE_STATUS.json": "5c7e0cb6d6212f892c2b163dee7c969df78508503ee35e9603fe360bdd8968ca",
+    "research/rich_personas/coverage_history/recipe015/COVERAGE_STATUS.md": "97b28f189478b460f0dbcef9cc37758a5f3982e5f295d76b401a3dde75afa94e",
+    "research/rich_personas/health_crime/child_health_candidate_2026-11-29.json": "d60e2ae77ede7a27ac11bab5fbe546860010db895ad6bd32eb40965e0714ed8f"
+  }
+}

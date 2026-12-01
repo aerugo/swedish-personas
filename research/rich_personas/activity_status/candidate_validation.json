@@ -1,0 +1,45 @@
+{
+  "status": "passed_bounded_offline_candidate_checks",
+  "activation_status": "INACTIVE_REQUIRES_YREG_RECONCILIATION",
+  "not_a_nonemployee_conditional_distribution": true,
+  "repeat_build_equal": true,
+  "candidate_sha256": "82de38afe666b78846fbe8632f150076e27fff27eb10222eede946feaef5cb95",
+  "builder_sha256": "e890a0ce238dda5027892c56fde56662ad06abdc6c69c31962c5f4da8f4afb19",
+  "source_inventory_sha256": "ba1bf2b57e7ae5f62da925bb3439d013451fb9d3084be541294de4bc2b516ac6",
+  "counts": {
+    "status_raw_cells": 12936,
+    "status_vectors": 1848,
+    "fully_observed_vectors": 1320,
+    "incomplete_vectors": 528,
+    "missing_values_by_age": {
+      "15-19": 132,
+      "65-69": 132,
+      "70-74": 132,
+      "15-74": 132
+    },
+    "fully_observed_ckm_sum_delta_range": [
+      -11,
+      13
+    ],
+    "worker_raw_cells": 2112,
+    "worker_vectors": 528,
+    "worker_ckm_sum_delta_range": [
+      -7,
+      9
+    ],
+    "jsonstat_coordinates": "Source dimension order and category indices, last dimension fastest; original flat indices retained."
+  },
+  "checks": [
+    "Declared JSON-stat dimension/index traversal and flat positions preserved by builder",
+    "All complete probability vectors sum to one within 1e-12",
+    "All incomplete vectors retain null probabilities and null normalization denominator",
+    "All cached source hashes match candidate bindings",
+    "Second offline build byte-identical"
+  ],
+  "limitations": [
+    "Not an independently implemented JSON-stat parser cross-check",
+    "No sampler, population calibration, inference or production activation",
+    "No BAS-minus-YREG complement calculation; source-universe reconciliation required",
+    "Age-boundary supplemental data retained but not used to derive missing cells"
+  ]
+}

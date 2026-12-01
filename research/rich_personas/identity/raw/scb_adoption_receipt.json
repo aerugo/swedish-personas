@@ -1,0 +1,21 @@
+{
+  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0102I/LE0102T26",
+  "retrieved_on": "2026-11-28",
+  "query_sha256": "0d4bd220915e966fd78eb8967c48d5446fb7d4cb5364e980224ab39531a5497b",
+  "response_sha256": "d62619506bceb710d67f448d2eea09483fb034db37a219f08aab16d5ae7b53f6",
+  "cells": 24,
+  "id": [
+    "Kon",
+    "Alder",
+    "TypAdoption",
+    "ContentsCode",
+    "Tid"
+  ],
+  "size": [
+    3,
+    2,
+    4,
+    1,
+    1
+  ]
+}

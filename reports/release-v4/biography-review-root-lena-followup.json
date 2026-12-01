@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "followup_findings_validated",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex /root",
+    "human_review_claimed": false
+  },
+  "reviewed_count": 1,
+  "source_chain_note": "Generation-only derived input. Original root register already includes this finding; do not aggregate this file twice.",
+  "profiles": [
+    {
+      "id": "9161a2977fa86ccd736f10dfdffb0d71",
+      "name": "Lena Yang",
+      "source_path": "artifacts/releases/v4/reviewed-biographies/9161a2977fa86ccd736f10dfdffb0d71/profile.json",
+      "source_profile_sha256": "5106cf803ff08403148fd676525ff57a586720422cde20a56de0a1ba57f84050",
+      "source_file_sha256": "812396c4ffeb8b389d58086e339f6560c165af812896d5bf2571593d1b751452",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "all_assigned_values_and_measurement_scopes_read": true,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "lena-potato-pronoun",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "bar med dem",
+          "replacement": "tog med den",
+          "finding": "The first correction changed plural nya potatisar to mass-noun färskpotatis; the following pronoun must agree. Discovered during the separate complete corrected reading. Apply together with the original potato correction when deriving the expected final text.",
+          "evidence": [
+            "texts.culinary_persona",
+            "first derived profile exact potato correction"
+          ],
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review /root",
+          "discovery_stage": "second_complete_read_after_mass_noun_correction"
+        }
+      ],
+      "positive_observations": [
+        "The first derived layer was completely read and its three exact findings accepted. This separately bound followup fixes the pronoun left by the mass-noun edit."
+      ],
+      "life_only_warnings": [
+        "Life d25 includes a museum visit despite the fixed negative museum measure; the final-text correction omits it.",
+        "Life d24 uses the same literal nya potatisar phrasing corrected in final prose.",
+        "The May Day 2024 demonstration and no-demonstration 2025 story reflects the pre-existing source-period reconciliation issue; the statistical warning remains visible and the final text retains the explicit 2024 date."
+      ],
+      "review_type": "separate_derived_reading_followup",
+      "original_source_path": "artifacts/releases/v4/biographies/profiles/9161a2977fa86ccd736f10dfdffb0d71.json",
+      "original_source_profile_sha256": "edede69c5c1ca3fd7eca1bff71ea2374246b13e7c0ac6aba7b8676a20781a8ee",
+      "output_directory": "artifacts/releases/v4/reviewed-biographies/9161a2977fa86ccd736f10dfdffb0d71/followups"
+    }
+  ]
+}

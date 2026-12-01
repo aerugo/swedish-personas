@@ -1,0 +1,2264 @@
+PAGE 1
+SUPPLEMENTAL MATERIALS 
+accompanying the manuscript “On the comparability of basic personality models: Meta-
+analytic correspondence, scope, and orthogonality of the Big Five and HEXACO dimensions” 
+ 
+ 
+Table S1. Overview of variables coded ..................................................................................... 3 
+Table S2. Inventories used to measure the Big5/FFM, with corresponding inventory class for 
+the moderator analyses and number of independent samples .................................................... 6 
+Table S3. Indices of publication bias for correlations between Big5/FFM and HEXACO 
+dimensions and corrected effect size estimates .......................................................................... 8 
+Table S4. Meta-regressions predicting correlations between Big5/FFM and HEXACO 
+dimensions .................................................................................................................................. 9 
+Table S5. Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a 
+function of Big5/FFM inventory .............................................................................................. 11 
+Table S6. Meta-regressions predicting correlations between Big5/FFM and HEXACO 
+dimensions by contrast variables representing hypothesized differences between Big5/FFM 
+inventories ................................................................................................................................ 14 
+Table S7. Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a 
+function of Big5/FFM inventory (NEO-based vs. IPIP-NEO-based) ...................................... 15 
+Table S8. Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a 
+function of HEXACO inventory .............................................................................................. 17 
+Table S9. Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a 
+function of rating source .......................................................................................................... 20 
+Table S10. Average proportion of explained variance (mean R²) in Big5/FFM dimensions by 
+HEXACO dimensions, separated for different HEXACO inventories .................................... 21 
+Table S11. Average proportion of explained variance (mean R²) in Big5/FFM dimensions by 
+HEXACO dimensions, separated for different Big5/FFM inventories .................................... 22 
+Table S12. Average proportion of explained variance (mean R²) in HEXACO dimensions by 
+the Big5/FFM dimensions, separated for different HEXACO inventories .............................. 23 
+Table S13. Results from meta-analytic regression predicting the HEXACO dimensions by the 
+Big5/FFM dimensions when both are measured with scales of similar length. ....................... 24 
+
+PAGE 2
+Table S14. Results from meta-analytic regression predicting the Big5/FFM dimensions by the 
+HEXACO dimensions when both are measured with scales of similar length. ....................... 25 
+Table S15. Meta-analysis of correlations among Big5/FFM dimensions for samples only for 
+which intercorrelations among Big5/FFM and HEXACO are available ................................. 26 
+Table S16. Meta-analysis of correlations among HEXACO dimensions for samples only for 
+which intercorrelations among Big5/FFM and HEXACO are available ................................. 27 
+Table S17. Meta-analytic, average correlations among Big5/FFM and HEXACO dimensions 
+as a function of inventory used to measure the respective dimensions .................................... 28 
+Table S18. Meta-analytic correlations among Big Five/FFM dimensions as a function of 
+Big5/FFM inventory ................................................................................................................. 29 
+References ............................................................................................................................... 31 
+ 
+
+PAGE 3
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO  3 
+ 
+Table S1 
+Overview of variables coded 
+Variable Coding options 
+Unique reference identifier   
+Authors  
+Year of publication  
+Reference type Journal; 
+Thesis; 
+Proceeding; 
+Other 
+Language of reference Abbreviation taken from https://countrycode.org/  
+Number of study 
+(if a document comprised multiple 
+studies; otherwise “0”) 
+ 
+Language in which the study was 
+conducted 
+Abbreviation taken from https://countrycode.org/  
+Country in which the study was 
+conducted 
+Abbreviation taken from https://countrycode.org/ 
+Sample overlap No; 
+Potential – check with potential overlap; 
+Yes – resolve with potential overlap 
+Sample size  
+Subgroup of the sample  
+(if the effect refers to a subgroup of the 
+sample) 
+ 
+Sample size of subgroup  
+Proportion of female participants  
+Mean age of sample participants  
+Standard deviation of age of sample 
+participants 
+ 
+HEXACO inventory HEXACO-60; 
+HEXACO-100; 
+HEXACO-200; 
+Brief HEXACO Inventory; 
+IPIP-HEXACO; 
+ad hoc 
+
+PAGE 4
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO  4 
+ 
+Variable Coding options 
+HEXACO dimensions assessed in the 
+sample 
+ 
+All;  
+Honesty-Humility; 
+Emotionality; 
+Extraversion; 
+Agreeableness; 
+Conscientiousness; 
+Openness to Experience 
+(or any subset of the above) 
+Big Five/FFM inventory (see Table S2 for a full list of inventories used) 
+Big Five/FFM dimensions assessed in 
+the sample 
+All;  
+Neuroticism; 
+Extraversion; 
+Agreeableness; 
+Conscientiousness; 
+Openness to Experience 
+(or any subset of the above) 
+HEXACO rating source Self-report; 
+Observer report; 
+Big Five/FFM rating source Self-report; 
+Observer report; 
+Predictor (i.e., Big5/FFM or HEXACO 
+dimension) 
+Honesty-Humility; 
+Emotionality; 
+Neuroticism; 
+Extraversion; 
+Agreeableness; 
+Conscientiousness; 
+Openness to Experience 
+Criterion (i.e., Big5/FFM or HEXACO 
+dimension) 
+Honesty-Humility; 
+Emotionality; 
+Neuroticism; 
+Extraversion; 
+Agreeableness; 
+Conscientiousness; 
+Openness to Experience 
+Effect size (i.e., r)  
+Cronbach’s alpha predictor  
+Cronbach’s alpha criterion  
+Coder Coder 1 (blind for review); 
+Coder 2 (blind for review) 
+
+PAGE 5
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO  5 
+ 
+Variable Coding options 
+Missing information  
+(i.e., was any information relevant for 
+the coding missing in the document) 
+No; 
+Yes (specify) 
+Comments  
+
+PAGE 6
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO  6 
+ 
+Table S2 
+Inventories used to measure the Big5/FFM, with corresponding inventory class for the 
+moderator analyses and number of independent samples (k) 
+Inventory  Inventory class 
+(moderator analyses) 
+k 
+Big Five Aspect Scales (BFAS; DeYoung, 
+Quilty, & Peterson, 2007) 
+BFAS 30 
+Big Five Inventory (BFI; John, Donahue, & 
+Kentle, 1991) 
+BFI 32 
+Big Five Inventory-2 (BFI-2; Soto & John, 
+2017) 
+BFI 17 
+Big Five Inventory-10 (BFI-10; Rammstedt & 
+John, 2007) 
+Ultrashort 7 
+Big Five Inventory-Short (BFI-K; Rammstedt & 
+John, 2005) 
+BFI 1 
+Big Five Inventory-SOEP (BFI-S; Schupp & 
+Gerlitz, 2008) 
+BFI 1 
+Big Five Marker Scales (Goldberg, 1992) Other 1 
+Big Five Plus Two Inventory (Čolović, 
+Smederevac, & Mitrović, 2014) 
+Other 1 
+Faceted Inventory of the Five-Factor Model (FI-
+FFM; Watson, Nus, & Wu, 2019) 
+Other 1 
+5-Dimensional Personality Test (5DPT; van 
+Kampen, 2012) 
+Other 1 
+Five-Item Personality Inventory (Gosling, 
+Rentfrow, & Swann, 2003) 
+Ultrashort 1 
+Five Factor Form (FFF; Rojas & Widiger, 2014) Other 1 
+Five Factor Model Rating Form (FFMRF; 
+Mullins-Sweatt, Jamerson, Samuel, Olson, & 
+Widiger, 2006) 
+Other 2 
+Five-Factor Personality Inventory (FFPI; 
+Hendriks, Hofstee, & Raad, 1999) 
+Other 1 
+International Personality Item Pool (IPIP) Scales 
+(Goldberg, 1999) 
+IPIP 28 
+
+PAGE 7
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO  7 
+ 
+Inventory  Inventory class 
+(moderator analyses) 
+k 
+IPIP-NEO-120 (Johnson, 2014; Maples, Guan, 
+Carter, & Miller, 2014) 
+NEO 10 
+IPIP-NEO-300 (Goldberg, 1999) NEO 1 
+Mini-IPIP (Donnellan, Oswald, Baird, & Lucas, 
+2006) 
+IPIP 2 
+Mini Markers (Saucier, 1994) Other 1 
+NEO-Five Factor Inventory (NEO-FFI; Costa & 
+McCrae, 1992) 
+NEO 27 
+NEO-Five Factor Inventory-3 (NEO-FFI-3; 
+McCrae, Costa, & Martin, 2005) 
+NEO 2 
+NEO-Personality Inventory Revised (NEO-PI-R; 
+Costa & McCrae, 1992) 
+NEO 10 
+NEO-Personality Inventory-3 (NEO-PI-3; 
+McCrae et al., 2005) 
+NEO 3 
+Persönlichkeits-Adjektiv Skalen (PASK5; 
+Brandstätter, 2009) 
+Other 3 
+Ten-Item Personality Inventory (TIPI; Gosling et 
+al., 2003) 
+Ultrashort 5 
+Trait Self-Descriptive Inventory (Tupes & 
+Christal, 1992) 
+Other 3 
+Note. BFAS = Big Five Aspect Scales, BFI = Big Five Inventory, IPIP = Inventories based on 
+International Personality Item Pool, NEO = Inventories based on NEO Personality Inventory-
+Revised. 
+
+PAGE 8
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO  8 
+ 
+Table S3 
+Indices of publication bias for correlations between Big5/FFM and HEXACO dimensions and 
+corrected effect size estimates 
+Dimensionsa Begg’s 𝜏̂ Egger’s z k missing studies trim-and-fill 
+adjusted 𝜌̂ 
+N – H .05 -0.94 0 -.13* 
+N – E .04 0.83 0 .63* 
+N – X .13 1.94 15* -.64* 
+N – A .01 -0.54 0 -.43* 
+N – C .01 0.44 0 -.20* 
+N – O .06 1.26 0 -.10* 
+X – H .05 -0.69 0 -.05* 
+X – E .07 1.13 2 -.06* 
+X – X -.01 0.47 0 .91* 
+X – A .01 -0.64 0 .08* 
+X – C -.03 0.22 4* .12* 
+X – O -.05 -0.62 2 .17* 
+A – H -.1 1.24 0 .47* 
+A – E -.03 0.65 1 .23* 
+A – X -.03 -0.79 0 .31* 
+A – A -.04 -0.78 12* .72* 
+A – C -.04 0.97 0 .24* 
+A – O .14* 0.79 1 .13* 
+C – H -.11 0.4 0 .24* 
+C – E -.08 0.93 2 .00 
+C – X -.06 -1.39 0 .29* 
+C – A -.03 -0.66 0 .15* 
+C – C -.03 1.2 0 .90* 
+C – O .03 0.51 0 .03 
+O – H .01 -0.18 0 .11* 
+O – E -.05 -0.13 1 -.02 
+O – X .02 0.66 1 .25* 
+O – A .01 0.86 0 .08* 
+O – C -.01 0.34 0 .16* 
+O – O -.05 -0.14 62* > .99* 
+Note. a First letter denotes Big5/FFM dimension, second letter denotes HEXACO dimension. A = 
+Agreeableness, C = Conscientiousness, E = HEXACO Emotionality, H = HEXACO Honesty-
+Humility, N = Big5/FFM Neuroticism, O = Openness to Experience, X = Extraversion.  
+Begg’s 𝜏̂ = Begg’s rank correlation, Egger’s z = z value from Egger’s regression test, k missing 
+studies = estimated number of missing studies according to trim-and-fill method, trim-and-fill 
+adjusted 𝜌̂ = trim-and-fill estimated mean true-score correlation corrected for unreliability. 
+* p < .05. 
+
+PAGE 9
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        9 
+ 
+Table S4 
+Meta-regressions predicting correlations between Big5/FFM and HEXACO dimensions 
+Dimensionsa k N Intercept NEO BFI IPIP BFAS Ultrashort HEX-60 HEX-100 HEX-200 OR Pseudo R² Q (df = 9) 
+N – H 172 90,788 -.11* -.01 .03 -.05 -.05 .03 -.03 -.04* -.01 -.08* 19.74 23.16* 
+N – E 115 57,749 .60* .01 .04 -.05 .00 -.04 .03 -.01 .00 .02 26.87 17.03* 
+N – X 115 57,194 -.55* -.06* .00 .09 .00 .01 -.08* -.04 .06 -.01 31.95 23.91* 
+N – A 123 60,208 -.34* -.03 -.13* -.17* -.22* .07 .04 -.02 -.01 -.04 50.80 65.58* 
+N – C 116 58,010 -.21* -.08* .05 .03 -.10 .08 .05 -.02 .02 .13* 32.13 31.64* 
+N – O 115 57,221 -.10* .00 -.02 .04 -.02 -.05 .01 .02 -.01 .04 33.47 16.52 
+X – H 175 90,392 -.05* -.01 -.01 -.12* -.02 .00 .04* .03* -.03 -.04 30.61 36.38* 
+X – E 114 57,183 -.04* -.01 -.01 .02 -.07 .02 -.04* .01 -.01 -.01 21.11 12.37 
+X – X 115 56,834 .87* .06* .04* .03 .02 -.15* .02 .01 -.01 .02 81.58 100.79* 
+X – A 121 59,462 .14* .07* -.14* -.15* -.02 -.12* -.04 .01 -.04 .03 48.60 63.14* 
+X – C 115 57,444 .08* .05 .04 .00 .19* -.07 .01 .05* -.03 -.08 36.62 34.30* 
+X – O 114 56,493 .16* .02 .04 .03 .14* -.03 -.02 -.02 -.03 .02 18.17 15.36 
+A – H 179 97,565 .52* .14* -.06 -.09* .05 -.22* -.07* -.01 -.01 .11* 61.23 116.89* 
+A – E 115 57,286 .17* .07* .03 .16* .24* -.09 -.02 .04 .02 -.05 47.83 57.14* 
+A – X 116 56,937 .22* .00 .13* .17* -.05 .07 .08* .00 -.06* .04 51.90 70.71* 
+A – A 129 64,664 .65* .04* .11* -.25* -.15* -.12* .04* .01 .00 .09* 70.79 162.79* 
+A – C 116 57,547 .20* .09* .01 .10* .11* -.07 -.03 .01 -.08* -.02 40.34 30.95* 
+A – O 115 56,596 .03 .06* .06 .16* .25* .04 .04 .04 -.03 .08 42.82 47.00* 
+
+PAGE 10
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        10 
+ 
+Dimensionsa k N Intercept NEO BFI IPIP BFAS Ultrashort HEX-60 HEX-100 HEX-200 OR Pseudo R² Q (df = 9) 
+C – H 171 89,962 .24* .03 .01 -.01 -.08* -.02 .00 .00 -.08* .08* 32.03 37.11* 
+C – E 116 57,610 -.02 .04 .03 .03 .07 .02 -.04 .00 -.05* .11* 33.92 23.18* 
+C – X 116 57,055 .25* .04 .03 -.08* .00 -.02 .07* .04 -.03 -.12* 33.93 29.17* 
+C – A 125 60,889 .14* .04 .04 .01 -.03 .02 -.05* -.02 -.10* .00 40.24 29.76* 
+C – C 117 57,871 .81* .10* .08* .08* .04 -.15* .00 .02 .00 .03 70.50 81.99* 
+C – O 116 56,920 .03 .01 -.02 .01 .04 -.01 .03 .03 -.06 .08 15.58 8.74 
+O – H 177 92,080 .04* .05* .04 -.01 .07* .04 .05* .05* -.05* .16* 48.42 73.60* 
+O – E 122 59,820 .04 .03 -.06 -.14* -.05 -.09 -.05 .00 -.06* .06 36.28 38.99* 
+O – X 122 59,265 .16* .00 .11* .19* .14* .14* .00 .01 .03 -.02 36.03 33.71* 
+O – A 128 61,894 .03* .07* .08* .01 .10* .09* -.05* .01 -.02 .03 70.57 71.18* 
+O – C 123 60,081 .04 .05 .08 .22* .34* .02 .04 .01 -.06 .08 55.36 86.06* 
+O – O 121 59,249 .76* .15* .11* .00 .12* -.18* .08* -.01 -.04 .04 78.87 139.56* 
+Note. a First letter denotes Big5/FFM dimension, second letter denotes HEXACO dimension. A = Agreeableness, C = Conscientiousness, E = 
+HEXACO Emotionality, H = HEXACO Honesty-Humility, N = Big5/FFM Neuroticism, O = Openness to Experience, X = Extraversion. 
+BFAS = Big Five Aspect Scales, BFI = Big Five Inventory, HEX = HEXACO, IPIP = Inventories based on International Personality Item Pool, NEO 
+= Inventories based on NEO Personality Inventory-Revised, OR = Observer Rating. 
+k = number of statistically independent samples, N = total sample size; Pseudo R² refers to the proportion of heterogeneity explained by the meta-
+regression model, which was tested for significance using the Q statistic. 
+* p < .05. 
+ 
+
+PAGE 11
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO          11 
+ 
+Table S5 
+Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a function of Big5/FFM inventory 
+Dim. a k N NEO  BFI  IPIP  BFAS  Ultrashort  Other R² Q (df = 5) 
+   k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE)  k N 𝜌̂ (SE) r (SE)   
+N – H 165 88,374 43 16,474 -.16* 
+(.03) 
+-.13* 
+(.02) 
+ 46 38,726 -.12* 
+(.03) 
+-.10* 
+(.03) 
+ 24 7,676 -.19* 
+(.03) 
+-.15* 
+(.02) 
+ 26 7,529 -.17* 
+(.02) 
+-.15* 
+(.02) 
+ 13 8,795 -.10* 
+(.04) 
+ 13 9,174 -.12* 
+(.03) 
+-.10* 
+(.02) 
+9.24 6.97 
+N – E 110 55,805 36 14,637 .62* 
+(.02) 
+.52* 
+(.02) 
+ 29 16,605 .65* 
+(.02) 
+.55* 
+(.01) 
+ 16 5,424 .56* 
+(.03) 
+.46* 
+(.02) 
+ 9 3,087 .60* 
+(.02) 
+.53* 
+(.02) 
+ 9 7,359 .55* 
+(.01) 
+ 11 8,693 .58* 
+(.06) 
+.51* 
+(.06) 
+19.38 10.55 
+N – X 110 55,250 37 14,893 -.65* 
+(.04) 
+-.55* 
+(.03) 
+ 29 16,605 -.59* 
+(.02) 
+-.50* 
+(.02) 
+ 15 4,613 -.50* 
+(.06) 
+-.41* 
+(.04) 
+ 9 3,087 -.56* 
+(.07) 
+-.50* 
+(.06) 
+ 9 7,359 -.54* 
+(.04) 
+ 11 8,693 -.48* 
+(.06) 
+-.42* 
+(.04) 
+20.01 12.81* 
+N – A 118 58,264 38 15,452 -.38* 
+(.03) 
+-.32* 
+(.03) 
+ 32 18,164 -.46* 
+(.02) 
+-.39* 
+(.02) 
+ 15 4,613 -.52* 
+(.03) 
+-.43* 
+(.02) 
+ 13 3,983 -.59* 
+(.03) 
+-.53* 
+(.02) 
+ 9 7,359 -.29* 
+(.02) 
+ 11 8,693 -.34* 
+(.04) 
+-.30* 
+(.04) 
+46.12 53.44* 
+N – C 111 56,066 37 15,173 -.27* 
+(.03) 
+-.23* 
+(.03) 
+ 29 16,605 -.13* 
+(.03) 
+-.11* 
+(.02) 
+ 15 4,613 -.17* 
+(.03) 
+-.14* 
+(.02) 
+ 9 3,087 -.33* 
+(.05) 
+-.29* 
+(.04) 
+ 9 7,359 -.13* 
+(.06) 
+ 12 9,229 -.13* 
+(.05) 
+-.11* 
+(.04) 
+27.31 22.39* 
+N – O 110 55,277 36 14,757 -.09* 
+(.02) 
+-.08* 
+(.01) 
+ 30 16,768 -.11* 
+(.02) 
+-.09* 
+(.01) 
+ 15 4,613 -.05* 
+(.02) 
+-.05* 
+(.02) 
+ 9 3,087 -.13* 
+(.02) 
+-.11* 
+(.02) 
+ 9 7,359 -.15* 
+(.02) 
+ 11 8,693 -.10* 
+(.01) 
+-.09* 
+(.01) 
+23.57 10.08 
+X – H 168 87,978 42 15,856 -.04 
+(.02) 
+-.03 
+(.02) 
+ 47 38,850 -.03 
+(.03) 
+-.03 
+(.02) 
+ 25 7,447 -.14* 
+(.02) 
+-.12* 
+(.02) 
+ 28 7,854 -.06* 
+(.02) 
+-.06* 
+(.02) 
+ 13 8,797 -.04 
+(.03) 
+ 13 9,174 -.04* 
+(.02) 
+-.03* 
+(.01) 
+16.44 19.72* 
+X – E 109 55,239 35 14,064 -.07* 
+(.03) 
+-.05* 
+(.02) 
+ 29 16,612 -.07* 
+(.02) 
+-.06* 
+(.01) 
+ 16 5,424 -.03 
+(.03) 
+-.03 
+(.02) 
+ 9 3,087 -.10* 
+(.03) 
+-.09* 
+(.02) 
+ 9 7,359 -.01 
+(.04) 
+ 11 8,693 -.03 
+(.02) 
+-.03 
+(.02) 
+10.67 5.85 
+X – X 110 54,890 36 14,320 .93* 
+(.01) 
+.77* 
+(.01) 
+ 29 16,612 .91* 
+(.01) 
+.78* 
+(.01) 
+ 15 4,613 .91* 
+(.02) 
+.78* 
+(.02) 
+ 10 3,293 .90* 
+(.03) 
+.80* 
+(.02) 
+ 9 7,359 .72* 
+(.03) 
+ 11 8,693 .81* 
+(.04) 
+.72* 
+(.02) 
+75.70 74.59* 
+X – A 116 57,518 36 14,655 .20* 
+(.03) 
+.16* 
+(.03) 
+ 31 18,009 -.01 
+(.02) 
+-.01 
+(.02) 
+ 15 4,613 -.03 
+(.02) 
+-.02 
+(.02) 
+ 14 4,189 .15* 
+(.04) 
+.13* 
+(.04) 
+ 9 7,359 .02 
+(.04) 
+ 11 8,693 .08 
+(.05) 
+.07 
+(.04) 
+41.95 48.52* 
+X – C 110 55,500 36 14,600 .14* 
+(.03) 
+.11* 
+(.02) 
+ 29 16,612 .13* 
+(.03) 
+.11* 
+(.02) 
+ 15 4,613 .11* 
+(.03) 
+.09* 
+(.02) 
+ 9 3,087 .29* 
+(.06) 
+.25* 
+(.05) 
+ 9 7,359 .03 
+(.03) 
+ 12 9,229 .04 
+(.05) 
+.03 
+(.04) 
+28.53 22.47* 
+
+PAGE 12
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO          12 
+ 
+Dim. a k N NEO  BFI  IPIP  BFAS  Ultrashort  Other R² Q (df = 5) 
+   k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE)  k N 𝜌̂ (SE) r (SE)   
+X – O 109 54,549 36 14,184 .15* 
+(.03) 
+.12* 
+(.02) 
+ 29 16,613 .17* 
+(.03) 
+.14* 
+(.02) 
+ 15 4,613 .17* 
+(.03) 
+.14* 
+(.02) 
+ 9 3,087 .32* 
+(.03) 
+.28* 
+(.03) 
+ 9 7,359 .12 
+(.08) 
+ 11 8,693 .12* 
+(.03) 
+.11* 
+(.03) 
+16.47 14.39* 
+A – H 172 95,151 44 18,361 .64* 
+(.02) 
+.51* 
+(.02) 
+ 48 41,238 .42* 
+(.03) 
+.36* 
+(.02) 
+ 24 7,320 .41* 
+(.04) 
+.32* 
+(.03) 
+ 29 9,059 .58* 
+(.02) 
+.49* 
+(.01) 
+ 13 8,794 .29* 
+(.03) 
+ 14 10,37
+9 
+.38* 
+(.08) 
+.31* 
+(.06) 
+53.00 86.02* 
+A – E 110 55,342 35 14,064 .25* 
+(.03) 
+.20* 
+(.02) 
+ 29 16,607 .20* 
+(.02) 
+.16* 
+(.02) 
+ 17 5,532 .34* 
+(.05) 
+.28* 
+(.05) 
+ 9 3,087 .42* 
+(.02) 
+.36* 
+(.02) 
+ 9 7,359 .10* 
+(.03) 
+ 11 8,693 .12* 
+(.06) 
+.11* 
+(.05) 
+42.91 40.42* 
+A – X 111 54,993 36 14,320 .24* 
+(.03) 
+.19* 
+(.02) 
+ 29 16,607 .37* 
+(.03) 
+.30* 
+(.02) 
+ 16 4,721 .42* 
+(.04) 
+.34* 
+(.03) 
+ 10 3,293 .15* 
+(.02) 
+.13* 
+(.02) 
+ 9 7,359 .27* 
+(.05) 
+ 11 8,693 .20* 
+(.04) 
+.18* 
+(.04) 
+36.96 39.78* 
+A – A 124 62,720 40 16,761 .72* 
+(.02) 
+.56* 
+(.02) 
+ 32 18,587 .79* 
+(.02) 
+.62* 
+(.02) 
+ 16 4,721 .44* 
+(.04) 
+.36* 
+(.03) 
+ 15 5,394 .51* 
+(.03) 
+.44* 
+(.02) 
+ 9 7,359 .53* 
+(.04) 
+ 12 9,898 .63* 
+(.05) 
+.53* 
+(.03) 
+65.33 121.82* 
+A – C 111 55,603 36 14,600 .26* 
+(.03) 
+.21* 
+(.03) 
+ 29 16,607 .18* 
+(.03) 
+.15* 
+(.02) 
+ 16 4,721 .28* 
+(.04) 
+.22* 
+(.02) 
+ 9 3,087 .34* 
+(.07) 
+.30* 
+(.06) 
+ 9 7,359 .11* 
+(.04) 
+ 12 9,229 .08 
+(.05) 
+.06 
+(.05) 
+33.76 23.99* 
+A – O 110 54,652 36 14,184 .13* 
+(.04) 
+.10* 
+(.03) 
+ 29 16,608 .13* 
+(.02) 
+.10* 
+(.02) 
+ 16 4,721 .23* 
+(.03) 
+.18* 
+(.02) 
+ 9 3,087 .29* 
+(.07) 
+.25* 
+(.06) 
+ 9 7,359 .07* 
+(.02) 
+ 11 8,693 -.02 
+(.04) 
+-.01 
+(.04) 
+32.79 29.99* 
+C – H 164 87,548 41 15,677 .27* 
+(.02) 
+.22* 
+(.02) 
+ 46 38,720 .24* 
+(.03) 
+.21* 
+(.02) 
+ 25 7,652 .23* 
+(.03) 
+.18* 
+(.02) 
+ 26 7,529 .17* 
+(.02) 
+.15* 
+(.02) 
+ 13 8,796 .20* 
+(.04) 
+ 13 9,174 .19* 
+(.02) 
+.16* 
+(.02) 
+10.49 11.16* 
+C – E 111 55,666 35 14,064 .00 
+(.03) 
+.00 
+(.02) 
+ 29 16,599 -.01 
+(.02) 
+-.01 
+(.02) 
+ 18 5,864 -.01 
+(.02) 
+-.01 
+(.02) 
+ 9 3,087 .07 
+(.04) 
+.06 
+(.04) 
+ 9 7,359 -.01 
+(.02) 
+ 11 8,693 -.08 
+(.05) 
+-.08 
+(.04) 
+17.25 6.92 
+C – X 111 55,111 36 14,320 .33* 
+(.03) 
+.27* 
+(.03) 
+ 29 16,599 .31* 
+(.02) 
+.26* 
+(.02) 
+ 17 5,053 .22* 
+(.03) 
+.18* 
+(.02) 
+ 9 3,087 .25* 
+(.06) 
+.21* 
+(.05) 
+ 9 7,359 .24* 
+(.03) 
+ 11 8,693 .23* 
+(.04) 
+.20* 
+(.04) 
+17.95 12.27* 
+C – A 120 58,945 39 15,861 .15* 
+(.03) 
+.12* 
+(.03) 
+ 31 17,996 .13* 
+(.02) 
+.11* 
+(.02) 
+ 17 5,053 .11* 
+(.03) 
+.09* 
+(.02) 
+ 13 3,983 .14* 
+(.04) 
+.13* 
+(.04) 
+ 9 7,359 .13 
+(.07) 
+ 11 8,693 .07* 
+(.02) 
+.06* 
+(.02) 
+7.27 2.58 
+C – C 112 55,927 36 14,600 .92* 
+(.01) 
+.77* 
+(.02) 
+ 29 16,599 .90* 
+(.01) 
+.74* 
+(.01) 
+ 17 5,053 .91* 
+(.02) 
+.75* 
+(.02) 
+ 9 3,087 .86* 
+(.04) 
+.75* 
+(.02) 
+ 9 7,359 .67* 
+(.05) 
+ 12 9,229 .73* 
+(.05) 
+.62* 
+(.03) 
+66.53 61.83* 
+C – O 111 54,976 36 14,184 .06 
+(.03) 
+.05 
+(.03) 
+ 29 16,600 .03 
+(.02) 
+.02 
+(.02) 
+ 17 5,053 .07 
+(.04) 
+.05 
+(.03) 
+ 9 3,087 .09 
+(.11) 
+.07 
+(.09) 
+ 9 7,359 .02 
+(.05) 
+ 11 8,693 .02 
+(.04) 
+.02 
+(.04) 
+2.32 2.06 
+
+PAGE 13
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO          13 
+ 
+Dim. a k N NEO  BFI  IPIP  BFAS  Ultrashort  Other R² Q (df = 5) 
+   k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE)  k N 𝜌̂ (SE) r (SE)   
+O – H 170 89,666 44 16,871 .12* 
+(.02) 
+.09* 
+(.02) 
+ 45 38,498 .12* 
+(.03) 
+.11* 
+(.03) 
+ 23 7,212 .06 
+(.04) 
+.05 
+(.03) 
+ 32 9,104 .13* 
+(.03) 
+.11* 
+(.02) 
+ 13 8,807 .09* 
+(.03) 
+ 13 9,174 -.01 
+(.03) 
+-.01 
+(.03) 
+20.07 13.87* 
+O – E 117 57,876 38 15,258 .04* 
+(.02) 
+.03* 
+(.01) 
+ 29 16,599 -.05* 
+(.03) 
+-.04* 
+(.02) 
+ 16 5,424 -.13* 
+(.04) 
+-.10* 
+(.03) 
+ 14 4,543 .00 
+(.03) 
+.00 
+(.02) 
+ 9 7,359 -.07* 
+(.03) 
+ 11 8,693 -.03 
+(.05) 
+-.03 
+(.05) 
+25.24 22.48* 
+O – X 117 57,321 39 15,514 .17* 
+(.02) 
+.13* 
+(.02) 
+ 29 16,599 .28* 
+(.02) 
+.23* 
+(.02) 
+ 15 4,613 .37* 
+(.03) 
+.30* 
+(.03) 
+ 14 4,543 .30* 
+(.02) 
+.26* 
+(.01) 
+ 9 7,359 .31* 
+(.05) 
+ 11 8,693 .17* 
+(.07) 
+.14* 
+(.06) 
+34.34 30.91* 
+O – A 123 59,950 39 15,849 .08* 
+(.02) 
+.07* 
+(.01) 
+ 31 17,997 .09* 
+(.01) 
+.07* 
+(.01) 
+ 15 4,613 .02 
+(.02) 
+.01 
+(.01) 
+ 18 5,439 .15* 
+(.02) 
+.13* 
+(.02) 
+ 9 7,359 .12* 
+(.03) 
+ 11 8,693 -.05 
+(.03) 
+-.05 
+(.03) 
+62.63 48.53* 
+O – C 118 58,137 39 15,794 .10* 
+(.03) 
+.08* 
+(.02) 
+ 29 16,599 .13* 
+(.02) 
+.11* 
+(.02) 
+ 15 4,613 .27* 
+(.04) 
+.21* 
+(.03) 
+ 14 4,543 .39* 
+(.06) 
+.34* 
+(.05) 
+ 9 7,359 .05 
+(.03) 
+ 12 9,229 -.03 
+(.06) 
+-.03 
+(.06) 
+49.94 67.58* 
+O – O 116 57,305 38 15,378 .94* 
+(.02) 
+.76* 
+(.01) 
+ 29 16,600 .90* 
+(.03) 
+.74* 
+(.03) 
+ 15 4,613 .79* 
+(.04) 
+.64* 
+(.03) 
+ 14 4,662 .88* 
+(.02) 
+.75* 
+(.01) 
+ 9 7,359 .56* 
+(.04) 
+ 11 8,693 .59* 
+(.06) 
+.51* 
+(.04) 
+71.34 88.79* 
+Note. a First letter denotes Big5/FFM dimension, second letter denotes HEXACO dimension. A = Agreeableness, C = Conscientiousness, Dim. = Dimensions, 
+E = HEXACO Emotionality, H = HEXACO Honesty-Humility, N = Big5/FFM Neuroticism, O = Openness to Experience, X = Extraversion. 
+BFAS = Big Five Aspect Scales, BFI = Big Five Inventory, IPIP = Inventories based on International Personality Item Pool, NEO = Inventories based on NEO 
+Personality Inventory-Revised. 
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score correlation corrected for unreliability, SE = standard error, r = mean 
+correlation. 
+Q refers to the test of Big5/FFM inventory as moderator. 
+* p < .05. 
+
+PAGE 14
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 14 
+ 
+Table S6 
+Meta-regressions predicting correlations between Big5/FFM and HEXACO dimensions by 
+contrast variables representing hypothesized differences between Big5/FFM inventories 
+Correlation k Q (df = 4) b (SE) 
+Big5/FFM AG – HEXACO HH 179 87.74*  
+ NEO vs. (BFI, IPIP)   .24* (.03) 
+ BFI vs. IPIP   .02 (.05) 
+ (BFI, IPIP) vs. (BFAS, other)   .07 (.06) 
+ BFAS vs. other    .23* (.04) 
+    
+Big5/FFM AG – HEXACO AG 129 132.75*  
+ (BFI, NEO) vs. IPIP   .15* (.06) 
+ NEO vs. IPIP   .14* (.06) 
+ (NEO, BFI) vs. (BFAS, other)   .25* (.06) 
+ BFAS vs. other   -.08 (.04) 
+    
+Big5/FFM OP – HEXACO OP 121 101.73*  
+ (BFI, NEO) vs. IPIP   .10* (.07) 
+ NEO vs. IPIP   -.07 (.07) 
+ (NEO, BFI) vs. (BFAS, other)   .36* (.07) 
+ BFAS vs. other   .29* (.05) 
+Note. 116 ≤ k ≤ 172; 57,305 ≤ N ≤ 95,151 (see Table S5 for details). 
+AG = Agreeableness, BFAS = Big Five Aspect Scales, BFI = Big Five Inventory, HH = 
+Honesty-Humility, IPIP = Inventories based on International Personality Item Pool, NEO = 
+Inventories based on the NEO Personality Inventory-Revised, OP = Openness to Experience. 
+k = number of statistically independent samples, b = unstandardized regression coefficient, 
+SE = standard error. Q refers to the test of Big5/FFM inventory (i.e., contrast variables) as 
+moderator. The contrast variables were built to specifically reflect our hypotheses regarding 
+the comparison of NEO-based inventories, the BFI, and IPIP-based inventories (e.g., the 
+contrast “NEO vs. (BFI, IPIP)” compares the correlation for NEO-based inventories against 
+the mean of BFI and IPIP-based inventories); the remaining contrast variables were 
+specified so as to ensure orthogonality of the contrast variables. The “other” category also 
+includes ultrashort inventories. 
+* p < .05. 
+ 
+
+PAGE 15
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        15 
+ 
+Table S7 
+Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a function of Big5/FFM inventory (NEO-based vs. IPIP-NEO-
+based) 
+Dimensionsa k N  NEO-based  IPIP-NEO-based R² Q (df = 1) 
+    k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)   
+N – H 34 13,528  26 11,061 -.17* (.02) -.14* (.02)  8 2,467 -.06 (.09) -.04 (.07) 18.73 3.31 
+N – E 27 11,691  24 10,761 .65* (.02) .54* (.02)  3 930 .59* (.04) .50* (.04) 5.11 0.97 
+N – X 28 11,947  25 11,017 -.67* (.03) -.57* (.03)  3 930 -.73* (.04) -.63* (.03) 2.13 0.46 
+N – A 29 12,506  24 10,761 -.35* (.03) -.29* (.03)  5 1,745 -.57* (.06) -.51* (.07) 41.89 11.67* 
+N – C 27 11,691  24 10,761 -.25* (.04) -.21* (.03)  3 930 -.35* (.10) -.29* (.08) 3.37 0.96 
+N – O 27 11,811  24 10,881 -.08* (.02) -.07* (.02)  3 930 -.17* (.05) -.14* (.05) 23.27 2.84 
+X – H 33 12,910  26 10,667 -.03 (.03) -.02 (.02)  7 2,243 -.08* (.04) -.07* (.04) 7.31 1.10 
+X – E 26 11,118  23 10,188 -.08* (.03) -.07* (.02)  3 930 -.04 (.05) -.04 (.04) 1.03 0.37 
+X – X 27 11,374  24 10,444 .94* (.01) .77* (.01)  3 930 .94* (.04) .83* (.03) 0.00 0.01 
+X – A 27 11,709  23 10,188 .19* (.04) .14* (.03)  4 1,521 .29* (.07) .26* (.07) 14.05 1.78 
+X – C 26 11,118  23 10,188 .11* (.04) .09* (.03)  3 930 .17* (.08) .14* (.07) 1.26 0.43 
+X – O 27 11,238  24 10,308 .14* (.03) .11* (.03)  3 930 .11* (.04) .09* (.03) 0.67 0.17 
+A – H 33 12,955  25 10,488 .60* (.02) .47* (.02)  8 2,467 .77* (.02) .64* (.02) 58.16 18.66* 
+A – E 26 11,118  23 10,188 .22* (.02) .18* (.02)  3 930 .43* (.09) .34* (.05) 32.22 9.86* 
+A – X 27 11,374  24 10,444 .28* (.04) .22* (.03)  3 930 .13* (.04) .11* (.03) 11.76 2.76 
+A – A 30 12,647  25 10,902 .74* (.03) .57* (.02)  5 1,745 .65* (.04) .56* (.05) 16.26 3.07 
+A – C 26 11,118  23 10,188 .24* (.03) .19* (.02)  3 930 .39* (.07) .31* (.04) 16.63 4.16* 
+A – O 27 11,238  24 10,308 .12* (.03) .09* (.02)  3 930 .09* (.04) .07* (.03) 1.07 0.16 
+C – H 32 12,731  25 10,488 .24* (.02) .20* (.01)  7 2,243 .39* (.02) .33* (.02) 70.13 18.90* 
+C – E 26 11,118  23 10,188 .01(.04) .01 (.03)  3 930 .01 (.09) .00 (.08) 0.24 0.00 
+C – X 27 11,374  24 10,444 .33* (.04) .27* (.04)  3 930 .31* (.04) .27* (.03) 0.26 0.04 
+
+PAGE 16
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        16 
+ 
+Dimensionsa k N  NEO-based  IPIP-NEO-based R² Q (df = 1) 
+    k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)   
+C – A 30 12,915  26 11,394 .13* (.03) .11* (.02)  4 1,521 .29* (.10) .26* (.10) 24.37 4.58* 
+C – C 26 11,118  23 10,188 .93* (.01) .76* (.02)  3 930 .95* (.04) .84* (.03) 0.00 0.43 
+C – O 27 11,238  24 10,308 .04 (.03) .03 (.02)  3 930 .08* (.04) .07* (.03) 3.24 0.47 
+O – H 31 12,612  24 10,369 .11* (.03) .08* (.02)  7 2,243 .14* (.03) .11* (.02) 1.75 0.46 
+O – E 25 10,999  22 10,069 .02 (.02) .01 (.01)  3 930 .19* (.06) .14* (.03) 52.73 11.05* 
+O – X 26 11,255  23 10,325 .17* (.03) .13* (.02)  3 930 .15* (.07) .13* (.06) 0.13 0.04 
+O – A 26 11,590  22 10,069 .05* (.01) .04* (.01)  4 1,521 .19* (.04) .15* (.03) 86.90 14.22* 
+O – C 25 10,999  22 10,069 .11* (.03) .08* (.02)  3 930 .05 (.05) .05 (.04) 0.59 0.50 
+O – O 25 10,999  22 10,069 .96* (.02) .77* (.02)  3 930 .90* (.06) .70* (.03) 30.86 1.40 
+Note. a First letter denotes Big5/FFM dimension, second letter denotes HEXACO dimension. A = Agreeableness, C = Conscientiousness, E = 
+HEXACO Emotionality, H = HEXACO Honesty-Humility, N = Big5/FFM Neuroticism, O = Openness to Experience, X = Extraversion. 
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score correlation corrected for unreliability, SE = 
+standard error, r = mean correlation. 
+Q refers to the test of Big5/FFM inventory as moderator. 
+* p < .05. 
+
+PAGE 17
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        17 
+ 
+Table S8 
+Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a function of HEXACO inventory 
+Dimensionsa k N HEXACO-60  HEXACO-100  HEXACO-200  Other R² Q (df = 3) 
+   k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)   
+N – H 143 70,391 55 38,115 -.13* 
+(.04) 
+-.11* 
+(.03) 
+ 65 22,982 -.15* 
+(.02) 
+-.13* 
+(.01) 
+ 12 5,385 -.11* 
+(.01) 
+-.10* 
+(.01) 
+ 11 3,909 -.04 
+(.07) 
+-.03 
+(.06) 
+7.09 7.81 
+N – E 90 38,787 36 16,829 .65* 
+(.02) 
+.53* 
+(.02) 
+ 40 14,617 .60* 
+(.02) 
+.50* 
+(.02) 
+ 10 5,118 .65* 
+(.02) 
+.59* 
+(.02) 
+ 4 2,223 .57* 
+(.03) 
+.48* 
+(.03) 
+11.73 4.85 
+N – X 90 38,232 35 16,018 -.64* 
+(.03) 
+-.53* 
+(.02) 
+ 40 14,617 -.61* 
+(.02) 
+-.52* 
+(.02) 
+ 10 5,118 -.52* 
+(.07) 
+-.49* 
+(.07) 
+ 5 2,479 -.48* 
+(.06) 
+-.44* 
+(.06) 
+15.33 8.05* 
+N – A 97 41,055 36 16,180 -.40* 
+(.03) 
+-.32* 
+(.03) 
+ 46 16,943 -.46* 
+(.02) 
+-.39* 
+(.02) 
+ 10 5,118 -.39* 
+(.03) 
+-.36* 
+(.03) 
+ 5 2,814 -.42* 
+(.10) 
+-.39* 
+(.10) 
+6.75 2.72 
+N – C 90 38,512 35 16,018 -.15* 
+(.04) 
+-.12* 
+(.03) 
+ 40 14,617 -.25* 
+(.03) 
+-.21* 
+(.03) 
+ 11 5,654 -.18* 
+(.03) 
+-.16* 
+(.03) 
+ 4 2,223 -.25* 
+(.03) 
+-.22* 
+(.04) 
+10.83 5.04 
+N – O 90 38,259 36 16,180 -.10* 
+(.01) 
+-.08* 
+(.01) 
+ 40 14,738 -.08* 
+(.01) 
+-.07* 
+(.01) 
+ 10 5,118 -.13* 
+(.03) 
+-.12* 
+(.02) 
+ 4 2,223 -.15* 
+(.03) 
+-.14* 
+(.03) 
+19.96 5.89 
+X – H 145 69,876 55 38,122 -.03 
+(.03) 
+-.03 
+(.02) 
+ 66 22,343 -.06* 
+(.02) 
+-.05* 
+(.01) 
+ 12 5,385 -.10* 
+(.03) 
+-.09* 
+(.03) 
+ 12 4,026 -.12* 
+(.02) 
+-.10* 
+(.02) 
+11.89 5.61 
+X – E 89 38,221 36 16,836 -.09* 
+(.02) 
+-.07* 
+(.01) 
+ 39 14,044 -.03 
+(.02) 
+-.03 
+(.02) 
+ 10 5,118 -.07* 
+(.03) 
+-.06* 
+(.03) 
+ 4 2,223 -.02 
+(.08) 
+-.02 
+(.06) 
+13.68 5.80 
+X – X 90 37,872 35 16,025 .93* 
+(.02) 
+.76* 
+(.01) 
+ 40 14,250 .92* 
+(.01) 
+.79* 
+(.01) 
+ 10 5,118 .87* 
+(.01) 
+.82* 
+(.01) 
+ 5 2,479 .81* 
+(.02) 
+.73* 
+(.03) 
+29.16 13.02* 
+X – A 95 40,309 35 16,025 .05 
+(.04) 
+.03 
+(.03) 
+ 45 16,352 .11* 
+(.02) 
+.09* 
+(.02) 
+ 10 5,118 .04 
+(.04) 
+.04 
+(.04) 
+ 5 2,814 .17* 
+(.08) 
+.17* 
+(.08) 
+12.32 4.31 
+X – C 89 37,946 35 16,025 .12* 
+(.02) 
+.10* 
+(.02) 
+ 39 14,044 .19* 
+(.03) 
+.16* 
+(.02) 
+ 11 5,654 .03 
+(.03) 
+.02 
+(.03) 
+ 4 2,223 .10 
+(.05) 
+.09 
+(.05) 
+24.04 11.52* 
+
+PAGE 18
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        18 
+ 
+Dimensionsa k N HEXACO-60  HEXACO-100  HEXACO-200  Other R² Q (df = 3) 
+   k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)   
+X – O 89 37,531 35 16,025 .16* 
+(.04) 
+.13* 
+(.03) 
+ 40 14,165 .15* 
+(.03) 
+.12* 
+(.02) 
+ 10 5,118 .13* 
+(.02) 
+.12* 
+(.01) 
+ 4 2,223 .28* 
+(.04) 
+.25* 
+(.05) 
+7.53 3.35 
+A – H 144 70,924 55 38,117 .43* 
+(.04) 
+.36* 
+(.03) 
+ 65 23,406 .52* 
+(.03) 
+.43* 
+(.02) 
+ 13 5,492 .51* 
+(.07) 
+.46* 
+(.05) 
+ 11 3,909 .60* 
+(.05) 
+.50* 
+(.04) 
+20.22 6.14 
+A – E 90 38,324 36 16,831 .20* 
+(.03) 
+.16* 
+(.02) 
+ 39 14,044 .29* 
+(.04) 
+.23* 
+(.03) 
+ 11 5,226 .20* 
+(.04) 
+.18* 
+(.03) 
+ 4 2,223 .18 
+(.10) 
+.17* 
+(.10) 
+9.53 5.26 
+A – X 91 37,975 35 16,020 .39* 
+(.03) 
+.30* 
+(.02) 
+ 40 14,250 .27* 
+(.03) 
+.23* 
+(.02) 
+ 11 5,226 .18* 
+(.07) 
+.17* 
+(.06) 
+ 5 2,479 .20* 
+(.06) 
+.18* 
+(.05) 
+29.98 15.70* 
+A – A 100 41,933 37 16,734 .74* 
+(.03) 
+.56* 
+(.03) 
+ 47 17,159 .66* 
+(.03) 
+.53* 
+(.02) 
+ 11 5,226 .67* 
+(.05) 
+.62* 
+(.04) 
+ 5 2,814 .52* 
+(.05) 
+.46* 
+(.05) 
+15.80 9.63* 
+A – C 90 38,049 35 16,020 .22* 
+(.03) 
+.17* 
+(.02) 
+ 39 14,044 .28* 
+(.03) 
+.23* 
+(.02) 
+ 12 5,762 .14* 
+(.03) 
+.13* 
+(.03) 
+ 4 2,223 .30* 
+(.04) 
+.27* 
+(.04) 
+19.77 8.10* 
+A – O 90 37,634 35 16,020 .15* 
+(.02) 
+.11* 
+(.02) 
+ 40 14,165 .16* 
+(.03) 
+.13* 
+(.03) 
+ 11 5,226 .02 
+(.03) 
+.02 
+(.03) 
+ 4 2,223 .09 
+(.09) 
+.10 
+(.09) 
+14.88 5.56 
+C – H 142 69,565 57 38,552 .25* 
+(.03) 
+.21* 
+(.02) 
+ 62 21,719 .23* 
+(.02) 
+.19* 
+(.01) 
+ 12 5,385 .17* 
+(.02) 
+.16* 
+(.02) 
+ 11 3,909 .28* 
+(.04) 
+.24* 
+(.04) 
+7.16 4.16 
+C – E 91 38,648 38 17,266 -.02 
+(.02) 
+-.01 
+(.02) 
+ 39 14,041 .04 
+(.02) 
+.03 
+(.02) 
+ 10 5,118 -.05 
+(.03) 
+-.05 
+(.03) 
+ 4 2,223 .09* 
+(.05) 
+.09* 
+(.04) 
+20.85 8.77* 
+C – X 91 38,093 37 16,455 .33* 
+(.02) 
+.27* 
+(.02) 
+ 39 14,041 .31* 
+(.03) 
+.26* 
+(.02) 
+ 10 5,118 .19* 
+(.07) 
+.18* 
+(.06) 
+ 5 2,479 .17* 
+(.07) 
+.15* 
+(.06) 
+19.95 10.28* 
+C – A 99 41,736 39 17,169 .12* 
+(.02) 
+.10* 
+(.02) 
+ 45 16,635 .16* 
+(.02) 
+.13* 
+(.02) 
+ 10 5,118 .06* 
+(.03) 
+.06* 
+(.03) 
+ 5 2,814 .31* 
+(.08) 
+.29* 
+(.08) 
+31.92 15.56* 
+C – C 91 38,373 35 16,015 .90* 
+(.03) 
+.72* 
+(.02) 
+ 39 14,041 .92* 
+(.01) 
+.77* 
+(.02) 
+ 13 6,094 .88* 
+(.02) 
+.79* 
+(.02) 
+ 4 2,223 .73* 
+(.03) 
+.64* 
+(.03) 
+26.21 14.56* 
+
+PAGE 19
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO        19 
+ 
+Dimensionsa k N HEXACO-60  HEXACO-100  HEXACO-200  Other R² Q (df = 3) 
+   k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)   
+C – O 91 37,958 37 16,455 .06* 
+(.02) 
+.05* 
+(.02) 
+ 40 14,162 .05 
+(.03) 
+.04 
+(.02) 
+ 10 5,118 -.10* 
+(.04) 
+-.09* 
+(.04) 
+ 4 2,223 .03 
+(.10) 
+.04 
+(.09) 
+18.02 5.92 
+O – H 142 70,108 55 38,111 .12* 
+(.03) 
+.11* 
+(.02) 
+ 64 22,703 .12* 
+(.02) 
+.10* 
+(.02) 
+ 12 5,385 .02 
+(.02) 
+.02 
+(.02) 
+ 11 3,909 .03 
+(.04) 
+.03 
+(.04) 
+15.11 11.19* 
+O – E 92 39,402 36 16,825 -.04 
+(.02) 
+-.03 
+(.02) 
+ 42 15,236 .01 
+(.02) 
+.00 
+(.02) 
+ 10 5,118 -.05 
+(.08) 
+-.04 
+(.07) 
+ 4 2,223 .09 
+(.05) 
+.07 
+(.04) 
+8.40 4.87 
+O – X 92 38,847 35 16,014 .24* 
+(.03) 
+.19* 
+(.02) 
+ 42 15,236 .26* 
+(.02) 
+.22* 
+(.02) 
+ 10 5,118 .26* 
+(.05) 
+.24* 
+(.04) 
+ 5 2,479 .21* 
+(.03) 
+.19* 
+(.03) 
+2.40 1.11 
+O – A 97 41,285 35 16,014 .05* 
+(.01) 
+.04* 
+(.01) 
+ 47 17,339 .10* 
+(.02) 
+.08* 
+(.01) 
+ 10 5,118 .05* 
+(.02) 
+.04* 
+(.02) 
+ 5 2,814 .16* 
+(.03) 
+.14* 
+(.03) 
+32.80 12.27* 
+O – C 92 39,127 35 16,014 .17* 
+(.03) 
+.13* 
+(.02) 
+ 42 15,236 .19* 
+(.03) 
+.15* 
+(.03) 
+ 11 5,654 .03 
+(.04) 
+.03 
+(.03) 
+ 4 2,223 .18* 
+(.07) 
+.17* 
+(.07) 
+16.74 5.51 
+O – O 91 38,711 35 16,014 .95* 
+(.02) 
+.76* 
+(.02) 
+ 41 15,115 .88* 
+(.02) 
+.72* 
+(.02) 
+ 11 5,359 .76* 
+(.06) 
+.69* 
+(.05) 
+ 4 2,223 .69* 
+(.03) 
+.61* 
+(.06) 
+45.58 30.17* 
+Note. a First letter denotes Big5/FFM dimension, second letter denotes HEXACO dimension. A = Agreeableness, C = Conscientiousness,  
+E = HEXACO Emotionality, H = HEXACO Honesty-Humility, N = Big5/FFM Neuroticism, O = Openness to Experience, X = Extraversion. 
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score correlation corrected for unreliability, SE = standard error, 
+r = mean correlation. 
+Q refers to the test of HEXACO inventory as moderator. 
+* p < .05. 
+
+PAGE 20
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 20 
+ 
+Table S9 
+Meta-analytic correlations between Big Five/FFM and HEXACO dimensions as a function of rating source 
+Dimensionsa k N  Self-Report  Observer Report R² Q (df = 1) 
+    k N 𝜌̂ (SE) r (SE)  k N 𝜌̂ (SE) r (SE)   
+N – H 148 71,755  138 67,680 -.13* (.02) -.11* (.02)  10 4,075 -.21* (.03) -.18* (.03) 5.04 3.54 
+N – E 93 39,681  87 37,034 .62* (.01) .52* (.01)  6 2,647 .65* (.02) .54* (.02) 0.61 0.35 
+N – X 93 39,126  87 36,479 -.60* (.02) -.51* (.02)  6 2,647 -.63* (.03) -.53* (.02) 0.31 0.13 
+N – A 100 41,949  94 39,302 -.42* (.02) -.35* (.02)  6 2,647 -.48* (.07) -.41* (.06) 1.45 0.94 
+N – C 93 39,406  87 36,759 -.20* (.02) -.17* (.02)  6 2,647 -.08 (.05) -.07 (.04) 4.66 2.85 
+N – O 93 39,153  87 36,506 -.10* (.01) -.08* (.01)  6 2,647 -.06* (.03) -.05* (.02) 4.03 1.38 
+X – H 150 71,240  140 67,165 -.05* (.02) -.04* (.02)  10 4,075 -.08* (.04) -.07* (.03) 1.02 0.56 
+X – E 92 39,115  86 36,468 -.06* (.01) -.05* (.01)  6 2,647 -.08* (.04) -.06* (.03) 0.26 0.14 
+X – X 93 38,766  87 36,119 .91* (.01) .77* (.01)  6 2,647 .94* (.02) .79* (.02) 2.69 0.71 
+X – A 98 41,203  92 38,556 .08* (.02) .07* (.02)  6 2,647 .10 (.06) .08 (.05) 0.10 0.10 
+X – C 92 38,840  86 36,193 .13* (.02) .11* (.02)  6 2,647 .08* (.04) .07* (.03) 1.14 0.79 
+X – O 92 38,425  86 35,778 .15* (.02) .13* (.02)  6 2,647 .20* (.03) .16* (.03) 0.74 0.39 
+A – H 149 72,288  139 68,213 .47* (.03) .39* (.03)  10 4,075 .58* (.03) .49* (.03) 4.21 3.24 
+A – E 93 39,218  87 36,571 .24* (.02) .19* (.02)  6 2,647 .21* (.06) .17* (.05) 0.36 0.21 
+A – X 94 38,869  88 36,222 .30* (.02) .24* (.02)  6 2,647 .36* (.06) .30* (.05) 1.65 0.81 
+A – A 103 42,827  97 40,180 .68* (.02) .54* (.02)  6 2,647 .79* (.07) .65* (.06) 3.85 2.00 
+A – C 93 38,943  87 36,296 .24* (.02) .19* (.02)  6 2,647 .22* (.02) .19* (.02) 0.02 0.03 
+A – O 93 38,528  87 35,881 .13* (.02) .10* (.02)  6 2,647 .24* (.02) .20* (.02) 6.40 3.40 
+C – H 147 70,929  137 66,854 .23* (.02) .20* (.02)  10 4,075 .33* (.02) .28* (.02) 6.97 5.06* 
+C – E 94 39,542  88 36,895 .00 (.01) .00 (.01)  6 2,647 .11* (.05) .09* (.04) 9.63 5.07* 
+C – X 94 38,987  88 36,340 .30* (.02) .25* (.02)  6 2,647 .21* (.04) .18* (.03) 3.10 1.98 
+C – A 102 42,630  96 39,983 .14* (.02) .12* (.02)  6 2,647 .14* (.02) .12* (.02) 0.02 0.00 
+C – C 94 39,267  88 36,620 .90* (.01) .74* (.01)  6 2,647 .94* (.02) .80* (.02) 2.06 0.73 
+C – O 94 38,852  88 36,205 .03 (.02) .02 (.02)  6 2,647 .14* (.04) .12* (.03) 5.13 2.76 
+O – H 147 71,472  137 67,397 .10* (.02) .09* (.02)  10 4,075 .28* (.03) .23* (.02) 21.14 20.18* 
+O – E 95 40,296  89 37,649 -.02 (.02) -.02 (.01)  6 2,647 .04 (.02) .03 (.02) 2.25 1.11 
+O – X 95 39,741  89 37,094 .25* (.02) .21* (.02)  6 2,647 .22* (.03) .18* (.02) 0.25 0.19 
+O – A 100 42,179  94 39,532 .08* (.01) .06* (.01)  6 2,647 .11* (.02) .09* (.02) 1.59 0.90 
+O – C 95 40,021  89 37,374 .15* (.02) .12* (.02)  6 2,647 .25* (.05) .21* (.04) 3.34 1.60 
+O – O 94 39,605  88 36,958 .88* (.02) .72* (.01)  6 2,647 .95* (.03) .77* (.03) 3.19 1.36 
+Note. a First letter denotes Big5/FFM dimension, second letter denotes HEXACO dimension. A = 
+Agreeableness, C = Conscientiousness, E = HEXACO Emotionality, H = HEXACO Honesty-Humility, N = 
+Big5/FFM Neuroticism, O = Openness to Experience, X = Extraversion. 
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score correlation corrected 
+for unreliability, SE = standard error, r = mean correlation. Q refers to the test of rating source as moderator.  
+* p < .05. 
+
+PAGE 21
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 21 
+ 
+Table S10 
+Average proportion of explained variance (mean R²) in Big5/FFM dimensions by HEXACO 
+dimensions, separated for different HEXACO inventories 
+Inventory Range of R² Mean R² Ratioa 
+Big5/FFM ← HEXACO   
+HEXACO-60 .74 (N) ≤ R² ≤ .91 (O) .83 1.18 
+HEXACO-100 .72 (A) ≤ R² ≤ .87 (X) .80 1.17 
+HEXACO-200 .60 (O) ≤ R² ≤ .81 (C) .70 1.11 
+Other HEXACO .49 (A) ≤ R² ≤ .69 (X) .57 1.11 
+Note. 87 ≤ k ≤ 142; 36,810 ≤ N ≤ 70,369. 
+a Ratio of variance explained when predicting the Big5/FFM by the HEXACO dimensions to 
+variance explained when predicting the HEXACO by the Big5/FFM dimensions. The ratio is 
+based on R² from regression models predicting variance in the corresponding HEXACO inventory 
+by the Big5/FFM dimensions (see Table S10).  
+A = Agreeableness, C = Conscientiousness, N = Neuroticism, O = Openness to Experience,  
+X = Extraversion. 
+ 
+
+PAGE 22
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 22 
+ 
+Table S11 
+Average proportion of explained variance (mean R²) in Big5/FFM dimensions by HEXACO 
+dimensions, separated for different Big5/FFM inventories 
+Inventory Range of R² Mean R² 
+Big5/FFM ← HEXACO  
+NEO .77 (N) ≤ R² ≤ .89 (O) .85 
+BFI .74 (N) ≤ R² ≤ .88 (X) .82 
+IPIP .60 (A) ≤ R² ≤ .90 (X) .73 
+BFAS .73 (A) ≤ R² ≤ .87 (O) .80 
+Ultrashort .36 (A) ≤ R² ≤ .56 (X) .46 
+Other .38 (O) ≤ R² ≤ .70 (X) .53 
+Note. 87 ≤ k ≤ 142; 36,810 ≤ N ≤ 70,369. 
+A = Agreeableness, BFAS = Big Five Aspect Scales, BFI = Big Five Inventory, IPIP = Inventories 
+based on International Personality Item Pool, NEO = Inventories based on NEO Personality 
+Inventory-Revised, O = Openness to Experience, X = Extraversion. 
+
+PAGE 23
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 23 
+ 
+Table S12 
+Average proportion of explained variance (mean R²) in HEXACO dimensions by the 
+Big5/FFM dimensions, separated for different HEXACO inventories 
+Inventory Range of R² Mean R² 
+HEXACO ← Big5/FFM  
+HEXACO-60 .23 (H) ≤ R² ≤ .97 (X) .71 
+HEXACO-100 .33 (H) ≤ R² ≤ .93 (X) .68 
+HEXACO-200 .31 (H) ≤ R² ≤ .83 (C) .63 
+Other HEXACO .36 (A) ≤ R² ≤ .70 (X) .52 
+Note. 87 ≤ k ≤ 142; 36,810 ≤ N ≤ 70,369. 
+A = Agreeableness, C = Conscientiousness, H = Honesty-Humility, X = Extraversion. 
+ 
+ 
+ 
+
+PAGE 24
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 24 
+ 
+Table S13 
+Results from meta-analytic regression predicting the HEXACO dimensions by the Big5/FFM 
+dimensions when both are measured with scales of similar length 
+HEXACO ← Big5/FFM R² 
+ 10-12 items 16-24 items across inventories 
+(for comparison) 
+Honesty-Humility .22 .41 .27 
+Emotionality .64 .85 .61 
+Extraversion .99 .97 .92 
+Agreeableness .68 .68 .58 
+Conscientiousness .87 .89 .82 
+Openness to Experience .93 .96 .81 
+Mean .72 .79 .67 
+
+PAGE 25
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 25 
+ 
+Table S14 
+Results from meta-analytic regression predicting the Big5/FFM dimensions by the HEXACO 
+dimensions when both are measured with scales of similar length 
+Big5/FFM ← HEXACO R² 
+ 10-12 items 16-24 items across inventories 
+(for comparison) 
+Neuroticism .77 .91 .73 
+Extraversion .92 .93 .86 
+Agreeableness .80 .82 .69 
+Conscientiousness .87 .94 .83 
+Openness to Experience .92 .91 .80 
+Mean .86 .90 .78 
+
+PAGE 26
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 26 
+ 
+Table S15 
+Meta-analysis of correlations among Big5/FFM dimensions for samples only for which 
+intercorrelations among Big5/FFM and HEXACO are available 
+Dimensions k N 𝜌̂ (SE) p Q T2 I2 r (SE) 
+N – X 84 36,654 -.40* (.02) < .001 653.86* .020 86.99* -.35* (.02) 
+N – A 85 36,874 -.27* (.02) < .001 710.83* .023 87.89* -.23* (.02) 
+N – C 84 36,641 -.32* (.02) < .001 758.66* .024 88.78* -.28* (.02) 
+N – O 84 37,209 -.10* (.02) < .001 542.19* .016 84.31* -.08* (.02) 
+X – A 85 36,862 .24* (.02) < .001 472.86* .014 81.81* .20* (.02) 
+X – C 84 36,648 .24* (.02) < .001 495.95* .015 82.85* .21* (.02) 
+X – O 84 36,644 .28* (.03) < .001 930.11* .031 90.84* .24* (.02) 
+A – C 84 36,643 .31* (.02) < .001 583.01* .019 85.40* .26* (.02) 
+A – O 84 36,639 .20* (.02) < .001 554.59* .018 84.65* .17* (.02) 
+C – O 84 36,631 .11* (.02) < .001 471.81* .014 81.96* .09* (.02) 
+Note. A = Agreeableness, C = Conscientiousness, N = Neuroticism, O = Openness to 
+Experience, X = Extraversion.  
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score 
+correlation corrected for unreliability, SE = standard error, Q = Cochran’s Q estimate, T2 = 
+between-sample variance, I2 = variation across samples due to heterogeneity rather than 
+chance, r = mean correlation. 
+* p < .05. 
+
+PAGE 27
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 27 
+ 
+Table S16 
+Meta-analysis of correlations among HEXACO dimensions for samples only for which 
+intercorrelations among Big5/FFM and HEXACO are available 
+Dimensions k N 𝜌̂ (SE) p Q T2 I2 r (SE) 
+H – E 78 41,075 .04 (.02) .060 351.72* .010 77.30 .03* (.02) 
+H – X  79 41,281 .03 (.02) .136 259.90* .006 68.95 .02 (.01) 
+H – A 86 44,198 .37* (.01) < .001 234.67* .005 62.73 .29* (.01) 
+H – C 78 41,075 .25* (.02) < .001 301.10* .008 73.54 .20* (.01) 
+H – O 78 41,076 .12* (.02) < .001 366.31* .011 78.23 .09* (.02) 
+E – X 78 41,074 -.18* (.02) < .001 324.73* .009 75.44 -.15* (.02) 
+E – A 78 41,075 -.16* (.02) < .001 231.00* .006 65.57 -.13* (.01) 
+E – C 78 41,074 .03 (.02) .208 349.20* .010 77.18 .02 (.02) 
+E – O 78 41,075 -.08* (.02) < .001 218.15* .005 63.62 -.06* (.01) 
+X – A 79 41,281 .20* (.02) < .001 363.78* .010 77.77 .16* (.02) 
+X – C 78 41,075 .21* (.02) < .001 390.72* .011 79.58 .17* (.02) 
+X – O 78 41,075 .20* (.02) < .001 323.62* .009 75.38 .17* (.02) 
+A – C 78 41,076 .08* (.03) .002 507.49* .016 84.25 .07* (.02) 
+A – O 78 41,077 .09* (.02) < .001 271.42* .007 70.68 .07* (.01) 
+C – O 78 41,076 .13* (.02) < .001 395.42* .012 79.85 .11* (.02) 
+Note. A = Agreeableness, C = Conscientiousness, E = Emotionality, H = Honesty-Humility, 
+O = Openness to Experience, X = Extraversion.  
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score 
+correlation corrected for unreliability, SE = standard error, Q = Cochran’s Q estimate, T2 = 
+between-sample variance, I2 = variation across samples due to heterogeneity rather than 
+chance, r = mean correlation. 
+* p < .05. 
+ 
+
+PAGE 28
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 28 
+ 
+Table S17 
+Meta-analytic, average correlations (mean |𝜌̂|) among Big5/FFM and HEXACO dimensions 
+as a function of inventory used to measure the respective dimensions 
+Inventory k N Mean |𝜌̂| Range of |𝜌̂| 
+Big5/FFM 138 ≤ k ≤ 142 69,726 ≤ N ≤ 70,669 .25 .09 ≤ |𝝆̂| ≤ .38 
+NEO 42 ≤ k ≤ 44 16,346 ≤ N ≤ 17,060 .24 .02 ≤ |𝜌̂| ≤ .48 
+BFI 44 ≤ k ≤ 45 38,847 ≤ N ≤ 39,092 .26 .10 ≤ |𝜌̂| ≤ .36 
+IPIP 23 7,808 .25 .09 ≤ |𝜌̂| ≤ .33 
+BFAS 26 ≤ k ≤ 28 7,535 ≤ N ≤ 7,860 .32 .18 ≤ |𝜌̂| ≤ .44 
+Short 12 8,628 ≤ N ≤ 8,635 .12 .04 ≤ |𝜌̂| ≤ .25 
+Other 12 9,155 .13 .01 ≤ |𝜌̂| ≤ .25 
+     
+HEXACO 86 ≤ k ≤ 94 46,868 ≤ N ≤ 49,992 .14 .01 ≤ |𝝆̂| ≤ .37 
+HEXACO-60 32 ≤ k ≤ 35 15,859 ≤ N ≤ 16,461 .14 .04 ≤ |𝜌̂| ≤ .35 
+HEXACO-100 37 ≤ k ≤ 45 22,764 ≤ N ≤ 25,537 .15 .01 ≤ |𝜌̂| ≤ .38 
+HEXACO-200 11 ≤ k ≤ 13 5,867 ≤ N ≤ 6,307 .12 .02 ≤ |𝜌̂| ≤ .35 
+Other 4 ≤ k ≤ 5 2,223 ≤ N ≤ 2,814 .19 .00 ≤ |𝜌̂| ≤ .53 
+Note. Values printed in bold show the average absolute correlations across all Big5/FFM and 
+HEXACO inventories, respectively.  
+ 
+
+PAGE 29
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO         29 
+ 
+Table S18 
+Meta-analytic correlations among Big Five/FFM dimensions as a function of Big5/FFM inventory 
+Dim.a k N NEO  BFI  IPIP  BFAS  Ultrashort  Other R² Q (df = 5) 
+   k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+ k N 𝜌̂ 
+(SE) 
+r (SE)   
+N – X 172 92,344 42 16,346 -.48* 
+(.02) 
+-.41* 
+(.02) 
+ 45 39,090 -.36* 
+(.04) 
+-.32* 
+(.03) 
+ 23 7,808 -.27* 
+(.05) 
+-.23* 
+(.04) 
+ 26 7,535 -.44* 
+(.03) 
+-.40* 
+(.03) 
+ 12 8,632 .08 
+(.13) 
+ 12 9,155 -.25* 
+(.05) 
+-.22* 
+(.04) 
+54.97 83.30* 
+N – A 173 92,561 43 16,570 -.23* 
+(.03) 
+-.19* 
+(.03) 
+ 45 39,087 -.34* 
+(.04) 
+-.29* 
+(.03) 
+ 23 7,808 -.24* 
+(.05) 
+-.20* 
+(.04) 
+ 26 7,535 -.18* 
+(.02) 
+-.17* 
+(.02) 
+ 12 8,628 .04 
+(.09) 
+ 12 9,155 -.22* 
+(.05) 
+-.20* 
+(.04) 
+38.65 23.41* 
+N – C 172 92,328 42 16,346 -.41* 
+(.03) 
+-.36* 
+(.03) 
+ 45 39,075 -.32* 
+(.05) 
+-.29* 
+(.04) 
+ 23 7,808 -.26* 
+(.04) 
+-.21* 
+(.04) 
+ 26 7,535 -.37* 
+(.03) 
+-.33* 
+(.03) 
+ 12 8,631 .04 
+(.10) 
+ 12 9,155 -.15* 
+(.03) 
+-.13* 
+(.02) 
+44.79 50.91* 
+N – O 171 92,681 42 16,919 -.02 
+(.02) 
+-.02 
+(.01) 
+ 44 38,851 -.10 
+(.04) 
+-.08* 
+(.03) 
+ 23 7,808 -.09* 
+(.03) 
+-.08* 
+(.03) 
+ 26 7,535 -.23* 
+(.03) 
+-.21* 
+(.03) 
+ 12 8,635 .13 
+(.07) 
+ 12 9,155 .01 
+(.07) 
+.02 
+(.07) 
+36.35 50.12* 
+X – A 174 92,670 42 16,346 .27* 
+(.03) 
+.22* 
+(.02) 
+ 45 39,092 .20* 
+(.03) 
+.18* 
+(.02) 
+ 23 7,808 .33* 
+(.03) 
+.27* 
+(.03) 
+ 28 7,860 .23* 
+(.01) 
+.20* 
+(.01) 
+ 12 8,631 .09* 
+(.04) 
+ 12 9,155 .15* 
+(.03) 
+.14* 
+(.03) 
+35.77 43.90* 
+X – C 172 92,338 42 16,346 .29* 
+(.03) 
+.24* 
+(.02) 
+ 45 39,082 .27* 
+(.03) 
+.25* 
+(.03) 
+ 23 7,808 .17* 
+(.03) 
+.14* 
+(.03) 
+ 26 7,535 .36* 
+(.04) 
+.32* 
+(.03) 
+ 12 8,634 .11* 
+(.03) 
+ 12 9,155 .11* 
+(.04) 
+.09* 
+(.03) 
+45.71 65.86* 
+X – O 172 92,236 42 16,346 .21* 
+(.03) 
+.17* 
+(.03) 
+ 44 38,860 .31* 
+(.03) 
+.28* 
+(.02) 
+ 23 7,808 .33* 
+(.03) 
+.27* 
+(.03) 
+ 27 7,654 .43* 
+(.02) 
+.38* 
+(.02) 
+ 12 8,635 .25* 
+(.09) 
+ 12 9,155 .17* 
+(.07) 
+.14* 
+(.06) 
+26.63 39.87* 
+A – C 174 93,043 44 17,060 .31* 
+(.03) 
+.26* 
+(.03) 
+ 45 39,077 .33* 
+(.03) 
+.29* 
+(.02) 
+ 23 7,808 .33* 
+(.04) 
+.26* 
+(.03) 
+ 26 7,535 .32* 
+(.04) 
+.29* 
+(.04) 
+ 12 8,630 .19* 
+(.02) 
+ 12 9,155 .10 
+(.07) 
+.09 
+(.06) 
+34.37 24.42* 
+
+PAGE 30
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO         30 
+ 
+Dim.a k N NEO  BFI  IPIP  BFAS  Ultrashort  Other R² Q (df = 5) 
+   k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+r (SE)  k N 𝜌̂ 
+(SE) 
+ k N 𝜌̂ 
+(SE) 
+r (SE)   
+A – O 172 92,229 42 16,346 .19* 
+(.02) 
+.15* 
+(.02) 
+ 44 38,855 .21* 
+(.04) 
+.18* 
+(.03) 
+ 23 7,808 .32* 
+(.04) 
+.25* 
+(.03) 
+ 27 7,654 .37* 
+(.03) 
+.33* 
+(.03) 
+ 12 8,633 .16* 
+(.03) 
+ 12 9,155 -.05 
+(.05) 
+-.05 
+(.05) 
+55.06 97.76* 
+C – O 171 92,104 42 16,346 .03 
+(.03) 
+.02 
+(.02) 
+ 44 38,847 .13* 
+(.03) 
+.11* 
+(.02) 
+ 23 7,808 .18* 
+(.04) 
+.14* 
+(.03) 
+ 26 7,535 .24* 
+(.05) 
+.21* 
+(.05) 
+ 12 8,635 .10* 
+(.02) 
+ 12 9,155 .06 
+(.04) 
+.05 
+(.04) 
+25.46 45.26* 
+Note. A = Agreeableness, C = Conscientiousness, Dim. = Dimensions, N = Neuroticism, O = Openness to Experience, X = Extraversion. 
+BFAS = Big Five Aspect Scales, BFI = Big Five Inventory, IPIP = Inventories based on International Personality Item Pool, NEO = Inventories based on NEO 
+Personality Inventory-Revised. 
+k = number of statistically independent samples, N = total sample size, 𝜌̂ = mean true-score correlation corrected for unreliability, SE = standard error, r = mean 
+correlation. 
+Q refers to the test of Big5/FFM inventory as moderator. 
+* p < .05. 
+
+PAGE 31
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 31 
+ 
+References 
+Brandstätter, H. (2009). Persönlichkeits-Adjektiv-Skalen (PASK5). Manual - Revidierte 
+Fassung [Personality Adjective Scales (PASK5). Manual - Revised version]. Retrieved 
+from https://www.gesis.org/fileadmin/upload/dienstleistung/methoden/spezielle_dienste/ 
+zis_ehes/PASK5manual_01.pdf 
+Čolović, P., Smederevac, S., & Mitrović, D. (2014). Velikih pet plus dva: Validacija skracéne 
+verzije [Big Five plus two: Validation of a short version]. Primenjena Psihologija, 
+7(Dodatak), 227–254. https://doi.org/10.19090/pp.2014.3-1.227-254 
+Costa, P. T., & McCrae, R. R. (1992). Revised NEO Personality Inventory (NEO-PI–R) and 
+NEO Five–Factor Inventory (NEO–FFI) professional manual. Odessa, FL US: 
+Psychological Assessment Resources. 
+DeYoung, C. G., Quilty, L. C., & Peterson, J. B. (2007). Between facets and domains: 10 
+aspects of the Big Five. Journal of Personality and Social Psychology, 93(5), 880–896. 
+https://doi.org/10.1037/0022-3514.93.5.880 
+Donnellan, M. B., Oswald, F. L., Baird, B. M., & Lucas, R. E. (2006). The Mini-IPIP Scales: 
+Tiny-yet-effective measures of the Big Five Factors of Personality. Psychological 
+Assessment, 18(2), 192–203. https://doi.org/10.1037/1040-3590.18.2.192 
+Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. 
+Psychological Assessment, 4(1), 26–42. https://doi.org/10.1037/1040-3590.4.1.26 
+Goldberg, L. R. (1999). A broad-bandwidth, public domain, personality inventory measuring 
+the lower-level facets of several lower-factor models. In I. Mervielde, I. J. Deary, F. De 
+Fruyt, & F. Ostendorf (Eds.), Personality psychology in Europe (Vol. 7, pp. 7–28). 
+Tilburg, The Netherlands. 
+Gosling, S. D., Rentfrow, P. J., & Swann, W. B. J. (2003). A very brief measure of the Big-
+Five personality domains. Journal of Research in Personality, 37(6), 504–528. 
+https://doi.org/10.1016/S0092-6566(03)00046-1 
+
+PAGE 32
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 32 
+ 
+Hendriks, A. a. J., Hofstee, W. K. B., & Raad, B. De. (1999). The Five-Factor Personality 
+Inventory (FFPI). Personality and Individual Differences, 27(2), 307–325. 
+https://doi.org/10.1016/S0191-8869(98)00245-1 
+John, O. P., Donahue, E. M., & Kentle, R. L. (1991). The Big Five Inventory: Versions 4a and 
+54. University of California, Berkeley, CA, US: Institute of Personality and Social 
+Research. 
+Johnson, J. A. (2014). Measuring thirty facets of the Five Factor Model with a 120-item 
+public domain inventory: Development of the IPIP-NEO-120. Journal of Research in 
+Personality, 51, 78–89. https://doi.org/10.1016/j.jrp.2014.05.003 
+Maples, J. L., Guan, L., Carter, N. T., & Miller, J. D. (2014). A test of the International 
+Personality Item Pool representation of the Revised NEO Personality Inventory and 
+development of a 120-item IPIP-based measure of the five-factor model. Psychological 
+Assessment, 26(4), 1070–1084. https://doi.org/10.1037/pas0000004 
+McCrae, R. R., Costa, P. T. J., & Martin, T. A. (2005). The NEO-PI-3: A more readable 
+revised NEO Personality Inventory. Journal of Personality Assessment, 84(3), 261–270. 
+https://doi.org/10.1207/s15327752jpa8403_05 
+Mullins-Sweatt, S. N., Jamerson, J. E., Samuel, D. B., Olson, D. R., & Widiger, T. A. (2006). 
+Psychometric properties of an abbreviated instrument of the five-factor model. 
+Assessment, 13(2), 119–137. https://doi.org/10.1177/1073191106286748 
+Rammstedt, B., & John, O. P. (2005). Kurzversion des Big Five Inventory (BFI-K): 
+Entwicklung und Validierung eines ökonomischen Inventars zur Erfassung der fünf 
+Faktoren der Persönlichkeit [Short version of the Big Five Inventory (BFI-K): 
+Development and validation of an economic inventory]. Diagnostica, 51(4), 195–206. 
+https://doi.org/10.1026/0012-1924.51.4.195 
+Rammstedt, B., & John, O. P. (2007). Measuring personality in one minute or less: A 10-item 
+short version of the Big Five Inventory in English and German. Journal of Research in 
+
+PAGE 33
+SUPPLEMENTAL MATERIALS – META-ANALYSIS BIG FIVE AND HEXACO 33 
+ 
+Personality, 41(1), 203–212. https://doi.org/10.1016/j.jrp.2006.02.001 
+Rojas, S. L., & Widiger, T. A. (2014). Convergent and discriminant validity of the Five Factor 
+Form. Assessment, 21(2), 143–157. https://doi.org/10.1177/1073191113517260 
+Saucier, G. (1994). Mini-Markers: A brief version of Goldberg’s unipolar Big-Five markers. 
+Journal of Personality Assessment, 63(3), 506–516. 
+https://doi.org/10.1207/s15327752jpa6303_8 
+Schupp, J., & Gerlitz, J.-Y. (2008). Big Five Inventory-SOEP (BFI-S). 
+https://doi.org/10.6102/zis54. 
+Soto, C. J., & John, O. P. (2017). The next Big Five Inventory (BFI-2): Developing and 
+assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and 
+predictive power. Journal of Personality and Social Psychology, 113(1), 117–143. 
+https://doi.org/10.1037/pspp0000096 
+Tupes, E. C., & Christal, R. E. (1992). Recurrent personality factors based on trait ratings. 
+Journal of Personality, 60(2), 225–251. https://doi.org/10.1111/j.1467-
+6494.1992.tb00973.x 
+van Kampen, D. (2012). The 5-dimensional personality test (5DPT): Relationships with two 
+lexically based instruments and the validation of the absorption scale. Journal of 
+Personality Assessment, 94(1), 92–101. https://doi.org/10.1080/00223891.2011.627966 
+Watson, D., Nus, E., & Wu, K. D. (2019). Development and validation of the Faceted 
+Inventory of the Five-Factor Model (FI-FFM). Assessment, 26(1), 17–44. 
+https://doi.org/10.1177/1073191117711022 
+ 

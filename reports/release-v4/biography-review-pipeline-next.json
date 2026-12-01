@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "status": "cohort_review_in_progress",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex editorial review",
+    "human_review_claimed": false
+  },
+  "reviewed_count": 6,
+  "profiles": [
+    {
+      "id": "6e00115f63bcb80e293eccb61ae26a04",
+      "name": "Alice Nowén",
+      "source_path": "artifacts/releases/v4/biographies/profiles/6e00115f63bcb80e293eccb61ae26a04.json",
+      "source_profile_sha256": "13a5ff0121fd8b633b3410f0d05ef01dd22940db4dc1eed719d266d5ea40c46b",
+      "source_file_sha256": "1d7ed88a8eb439842f63f0d1746ac387c0f7d89e3660d45dd4512f386aad840e",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "alice-nowen-adverb",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "Hon hoppar inte nödvändigt i dem",
+          "replacement": "Hon hoppar inte nödvändigtvis i dem",
+          "finding": "Incorrect adverb form.",
+          "evidence": [
+            "texts.sports_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "alice-nowen-teacher",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "ett fröknek knä",
+          "replacement": "en pedagogs knä",
+          "finding": "Malformed possessive phrase.",
+          "evidence": [
+            "life_record.details[id=d03]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "alice-nowen-asleep",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "När barnen sovit plockar de klossar och disk",
+          "replacement": "När barnen somnat plockar de klossar och disk",
+          "finding": "Restore the established evening sequence: adults tidy after the children fall asleep, not after they have finished sleeping.",
+          "evidence": [
+            "life_record.details[id=d21]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Two-year-old language, parallel play, preschool, adult-supported swimming and balance bike are age appropriate.",
+        "Mother Finland-born and father Sweden-born retained; fictional Finnish language use is not presented as an empirical consequence of birthplace.",
+        "Two resident children, cohabiting original parents and no household pets are consistent; neighboring hens do not become household pets.",
+        "No adult occupation, diagnosis or personal religious belief is imputed to the toddler."
+      ],
+      "life_only_warnings": [
+        "The immutable timeline calls Alice the parents' second child; this narrows a resident-child count into a parental lifetime count. The final portrait does not repeat that claim.",
+        "The original life ledger contains malformed teacher, meal, dipping and grandparent phrases; only errors carried into final text are requested for correction."
+      ]
+    },
+    {
+      "id": "03652c04e17383b4f41643f0067a9907",
+      "name": "Eva-Lena Ronström",
+      "source_path": "artifacts/releases/v4/biographies/profiles/03652c04e17383b4f41643f0067a9907.json",
+      "source_profile_sha256": "53a136a236889aa5849977eb3db5d178c157675fc00a21bb0e48b23b1370f14e",
+      "source_file_sha256": "32b5dec9565c7350146b9c047ed8ea40f4649c780ac0ebf06df45f4deac1d090",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "evalena-lending",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "När pannan behövde en dyr reparation lånade Mikael en del av beloppet, som hon nu betalar tillbaka med samma summa varje månad.",
+          "replacement": "När pannan behövde en dyr reparation lånade hon en del av beloppet av Mikael, och nu betalar hon tillbaka samma summa varje månad.",
+          "finding": "Swedish loan direction is ambiguous: the established story has the son lending to his mother, who repays him.",
+          "evidence": [
+            "life_record.details[id=d12]",
+            "texts.career_goals_and_ambitions"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "evalena-paints",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "hobbies_and_interests",
+          "target": "texts.hobbies_and_interests",
+          "quote": "breddar hon ut akvarellfärgerna",
+          "replacement": "breder hon ut akvarellfärgerna",
+          "finding": "Incorrect verb form.",
+          "evidence": [
+            "texts.hobbies_and_interests"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "evalena-paper-strip",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "arts_persona",
+          "target": "texts.arts_persona",
+          "quote": "en kassabiträkningsremsa",
+          "replacement": "en pappersremsa",
+          "finding": "Malformed invented compound; retain the established paper strip without adding a different device or source.",
+          "evidence": [
+            "life_record.details[id=d19]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Age75, widowhood at68, marriage22, child births24/27/32 and current children51/48/43 are internally consistent.",
+        "Three own children versus no resident children, alone in owned house, no household pets and former rather than current school-kitchen work remain distinct.",
+        "No emergency buffer coexists with regular-budget ease; actual financed holiday does not imply a buffer.",
+        "Christian identification, church membership, no belief in God and prior-year advent visit versus no current-year services remain separately scoped.",
+        "General good health and non-severe sleep endpoint coexist with mild worry/stress without adding a clinical diagnosis."
+      ],
+      "life_only_warnings": [
+        "Original life detail d12 contains the loan-direction ambiguity and d15/d19 contain malformed Swedish expressions carried into final text; the ledger remains immutable."
+      ]
+    },
+    {
+      "id": "2591015b6586ab86f862331330f3da34",
+      "name": "Fethi Hossain",
+      "source_path": "artifacts/releases/v4/biographies/profiles/2591015b6586ab86f862331330f3da34.json",
+      "source_profile_sha256": "8d218efa1e9a0ac7b7cdfb584b6b1bf49ca749f8bd3269917b9548bb01b2c62d",
+      "source_file_sha256": "b42e377d80807c91507cde684bb55b806f2571cc6d8f2d883ad1c5119318d50b",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "fethi-earned-order",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Ordningen är tillvunnet under ett liv med flera omstarter.",
+          "replacement": "Ordningen har vuxit fram under ett liv med flera omstarter.",
+          "finding": "Malformed Swedish agreement and idiom.",
+          "evidence": [
+            "texts.cultural_background"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "fethi-residence-category",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "flykting eller skyddsbehov är den senast registrerade grunden för hans bosättning.",
+          "replacement": "hans senaste registrerade bosättningsgrund är flykting eller skyddsbehövande.",
+          "finding": "Use the exact established category and grammatical parallelism; do not turn latest residence ground into a claim about his birthplace or every migration event.",
+          "evidence": [
+            "selected_components[id=migration_residence_history]",
+            "life_record.major_attributes[attribute=Migrationshistoria]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "fethi-gestures",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "i praktiska gesterna",
+          "replacement": "i de praktiska gesterna",
+          "finding": "Missing definite article.",
+          "evidence": [
+            "texts.healthcare_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Historical Czechoslovakia birthplace preserved; unresolved parental countries remain unspecified, and the name is not used to invent ancestral origin.",
+        "Age55, arrival39/2009, children28/24 now and12/8 on arrival, doctorate44 and divorce47/2017 align with the fixed reference-year chronology.",
+        "Two own children live elsewhere; the co-resident adult is a friend, not an inferred romantic partner.",
+        "University teaching, doctoral education and detailed methodological work are consistent with the validated work record.",
+        "Choir participation and monthly services coexist with no belief or affiliation; the artistic motivation is explicitly fictional life material.",
+        "Non-severe anxiety endpoint is not expanded into absence of all symptoms; no new diagnosis is asserted."
+      ],
+      "life_only_warnings": [
+        "The immutable life ledger contains several Swedish spacing/word-form errors omitted or corrected naturally by initial prose; the remaining three final-text errors are narrowly targeted."
+      ]
+    },
+    {
+      "id": "5152f09c77b3f33df071d820978a3d16",
+      "name": "Tea Wik",
+      "source_path": "artifacts/releases/v4/biographies/profiles/5152f09c77b3f33df071d820978a3d16.json",
+      "source_profile_sha256": "00930079660d78768cdc04dd9abf77753f086118c5f6bb3b0d5dcc1f4b6d63cb",
+      "source_file_sha256": "cd392c27e61dd08791764c5026f2991849a12558a1844af59e87aa931996571e",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": true,
+        "chronology_wording_error_found": true,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "tea-household-child-scope",
+          "severity": "major",
+          "category": "family_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Numera delar hon en hyreslägenhet i Upplands-Bro med Rami och sin 60-åriga mor Nadia.",
+          "replacement": "Numera bor hon med sin 60-åriga mor Nadia i en hyreslägenhet i Upplands-Bro.",
+          "finding": "Registered child position explicitly excludes a co-resident partner or own child. The life ledger wrongly marks her own partner co-resident. Remove the unsupported co-residence assertion while retaining the established mother and home; do not invent a new residence for her partner.",
+          "evidence": [
+            "selected_components[id=household_person_position].notes",
+            "life_record.household.members[id=r1]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "tea-health-syntax",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "Tea beskriver varken sin allmänna hälsa som bra eller mycket bra, och hennes psykiska välbefinnande har inte nått upp till ett gott mått under de senaste två veckorna.",
+          "replacement": "Tea beskriver inte sin allmänna hälsa som bra eller mycket bra, och hon har inte upplevt ett gott psykiskt välbefinnande under de senaste två veckorna.",
+          "finding": "Repair negation syntax and awkward measurement wording while retaining the two distinct self-report endpoints and recent wellbeing period.",
+          "evidence": [
+            "selected_components[id=health_good_general_health]",
+            "selected_components[id=health_good_mental_wellbeing]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "tea-savings-sequence",
+          "severity": "minor",
+          "category": "chronology",
+          "field": "travel_persona",
+          "target": "texts.travel_persona",
+          "quote": "Under sin senaste semester sparade Tea länge",
+          "replacement": "Inför sin senaste semester sparade Tea länge",
+          "finding": "Saving precedes the trip; the original phrase puts a long saving period inside the one-week holiday.",
+          "evidence": [
+            "life_record.details[id=d12]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "tea-holiday-cost",
+          "severity": "minor",
+          "category": "source_meaning",
+          "field": "travel_persona",
+          "target": "texts.travel_persona",
+          "quote": "men hon kan inte räkna med att upprepa den varje år.",
+          "replacement": "men hon har inte råd att upprepa den varje år.",
+          "finding": "Make the assigned annual affordability constraint explicit without invalidating the actual saved-for trip.",
+          "evidence": [
+            "selected_components[id=ulf_E223]",
+            "life_record.details[id=d12]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "tea-paid-activities",
+          "severity": "minor",
+          "category": "source_meaning",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "Regelbunden träning eller betald föreningsaktivitet ryms inte i ekonomin just nu.",
+          "replacement": "Betalda återkommande fritidsaktiviteter ryms inte i ekonomin just nu.",
+          "finding": "The economic measure concerns paid recurring leisure; do not imply that regular exercise of any kind requires unaffordable spending.",
+          "evidence": [
+            "selected_components[id=ulf_paid_leisure]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Syria birthplace remains separate from unresolved parental birth countries; name does not override origin.",
+        "Age32, children11/8 born at21/24, specialist training27, arrival29 and work30 align.",
+        "Two own children abroad remain distinguished from her own adult household-child position; the explicit contradictory partner co-residence is targeted.",
+        "Risk-positive low-frequency alcohol use is described without a clinical diagnosis; no general disease absence is inferred from the negative allergy endpoint.",
+        "Financial difficulty, inability to afford car/weekly personal spend/annual holiday and a separately assigned buffer are retained without resampling."
+      ],
+      "life_only_warnings": [
+        "The immutable life household and major-attribute ledger wrongly make her own partner a co-resident while assigning Tea child position. The assignment note defines that position as living with a parent and no own partner or own child in the household. Final text removes the explicit partner co-residence assertion; the original ledger remains visible as a limitation.",
+        "The invented workplace is described as a municipal primary-care centre in the validated work record; organizational ownership was not externally validated.",
+        "Life detail d22 contains the malformed word fototravanden, which final text does not repeat."
+      ]
+    },
+    {
+      "id": "c60c52b912a04c332da8029b1943a517",
+      "name": "Jan David",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c60c52b912a04c332da8029b1943a517.json",
+      "source_profile_sha256": "7a5d28518bfafebac7b7337954c2bd3ffdfd0967398ce62c22643ab3da5610af",
+      "source_file_sha256": "a5b01dbd2664d58a1047cf71b0e9cf553856e42464c5fbfb061fcdeb0f2d930f",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": true,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false,
+        "source_meaning_distortion_found": true
+      },
+      "findings": [
+        {
+          "id": "jan-present-birth",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Hon var född och uppvuxen i Uppsala",
+          "replacement": "Hon är född och uppvuxen i Uppsala",
+          "finding": "Incorrect tense in a current biography.",
+          "evidence": [
+            "texts.cultural_background"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "jan-cohabiting-marriage-scope",
+          "severity": "major",
+          "category": "family_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Redan vid 27 hade hon gift sig med Elisabet; Karin föddes två år senare och Oskar när Jan David var 32.",
+          "replacement": "Karin föddes när Jan David var 29 och Oskar när hon var 32.",
+          "finding": "The assigned household role is Bsamm (cohabiting partner), explicitly distinct from Bgift (person in a married couple), although legal civil status is married. The ledger incorrectly identifies the same co-resident partner as the spouse. Remove the unsupported specific marriage linkage, preserving child chronology and leaving legal marital status unchanged.",
+          "evidence": [
+            "selected_components[id=household_person_position].value",
+            "selected_components[id=household_person_position].value_labels.position",
+            "base.marital_status",
+            "life_record.household.members[id=r1]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "jan-political-conversation",
+          "severity": "minor",
+          "category": "source_meaning",
+          "field": "hobbies_and_interests",
+          "target": "texts.hobbies_and_interests",
+          "quote": "Natur, lokal historia och politik återkommer i läsningen och samtalen med Elisabet.",
+          "replacement": "Natur och lokal historia återkommer i läsningen och samtalen med Elisabet. Jan David läser också om politik.",
+          "finding": "Political interest and reading do not imply political discussion; none was assigned for the measured year.",
+          "evidence": [
+            "selected_components[id=som_political_discussion]",
+            "selected_components[id=som_political_interest]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "jan-weekly-friends",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "Den regelbundna rörelsen och de veckovisa vännernas promenader ger dagarna struktur.",
+          "replacement": "Den regelbundna rörelsen och veckans promenader med vännerna ger dagarna struktur.",
+          "finding": "Misplaced modifier makes the friends themselves weekly rather than the walks.",
+          "evidence": [
+            "life_record.details[id=d16]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "jan-second-read-spring-cleaning",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "Vid föreningens vårstäddning",
+          "replacement": "Vid föreningens vårstädning",
+          "finding": "Misspelled vårstädning; discovered during the separate complete derived reading and already present in the immutable original.",
+          "evidence": [
+            "texts.sports_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review",
+          "discovery_stage": "second_complete_read"
+        }
+      ],
+      "positive_observations": [
+        "Current female self-description and hon pronouns are preserved independently of male registered sex and name. Self-reported orientation is not used to rewrite a partner's sex or infer transition history.",
+        "Doctoral education is developed as historical research career; absent current occupation is not presented as current employment.",
+        "Two own adult children versus no resident children, two cats, house ownership and current age77 remain consistent.",
+        "Childbirth ages29/32 agree with children48/45; retirement67 and present77 give a ten-year retirement.",
+        "Positive general/mental wellbeing and light anxiety remain distinct; negative obesity endpoint is not translated into universal good health."
+      ],
+      "life_only_warnings": [
+        "The immutable life ledger calls the co-resident Elisabet a spouse and supplies a marriage event, while the assigned household role is Bsamm rather than Bgift. The final specific marriage assertion is removed; the original ledger defect remains visible.",
+        "Current woman identity, male registered sex and not_reported_yes trans history are separate source responses, not a basis to invent or deny transition history."
+      ]
+    },
+    {
+      "id": "e33f146bcfcda3f5d6f9f7bdceac20db",
+      "name": "Vivianne Farman",
+      "source_path": "artifacts/releases/v4/biographies/profiles/e33f146bcfcda3f5d6f9f7bdceac20db.json",
+      "source_profile_sha256": "1822a849f44ca41f655944a45cfc2c3d70dfe7572eefd2896a1e81c906487f32",
+      "source_file_sha256": "587ece03a44e885879daf65bb1bb3ea0d4f459214ca6dc9b314dbe0931d6e105",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": true,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "vivianne-partner-role",
+          "severity": "major",
+          "category": "family_scope",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "maken Mikael",
+          "replacement": "partnern Mikael",
+          "finding": "The assigned household role is cohabiting partner Bsamm, distinct from married-couple role Bgift; legal married status alone does not establish that the co-resident partner is the spouse.",
+          "evidence": [
+            "selected_components[id=household_person_position].value",
+            "selected_components[id=household_person_position].value_labels.position",
+            "base.marital_status"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "vivianne-marriage-link",
+          "severity": "major",
+          "category": "family_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Vivianne och Mikael, som gifte sig för elva år sedan, flyttade hit två år senare.",
+          "replacement": "Vivianne och Mikael flyttade hit för nio år sedan.",
+          "finding": "Remove the unsupported marriage linkage to the co-resident partner while retaining the established move date; leave legal marital status unchanged.",
+          "evidence": [
+            "selected_components[id=household_person_position]",
+            "life_record.timeline[age=47]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "vivianne-rummikub",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "hobbies_and_interests",
+          "target": "texts.hobbies_and_interests",
+          "quote": "Rummykub",
+          "replacement": "Rummikub",
+          "finding": "Correct the board-game name spelling.",
+          "evidence": [
+            "texts.hobbies_and_interests"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "vivianne-meal-reminder",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "Vivianne påminner dem att skriva upp den sista matlådan",
+          "replacement": "Vivianne påminner dem om att skriva upp när de tar den sista matlådan",
+          "finding": "Restore the missing preposition and the established instruction to record taking the last meal, rather than merely write down the meal.",
+          "evidence": [
+            "life_record.details[id=d27]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Two registered own children are separated from the partner's son; enumeration of named residents does not explicitly close the 3+ count.",
+        "Age56 and22years at the employer match the start at34; child ages27/24 match births29/32.",
+        "Severe musculoskeletal pain is genuinely present in base_health_context and may coexist with assigned good general health; no invented clinical diagnosis is asserted.",
+        "Household boat ownership, two seaworthy boats and the focal person's no-use year are all preserved; other household members may use them.",
+        "Insufficient household warmth is explicit despite ordinary budget ease and emergency-buffer capacity.",
+        "No political discussion is inferred from reading political news; sport spectator participation and her own exercise remain distinct."
+      ],
+      "life_only_warnings": [
+        "The immutable life ledger and current_activity identify co-resident Mikael as husband, conflicting with household role Bsamm rather than Bgift. Targeted final narrative changes remove that specific linkage while preserving legal married status and all recorded inputs.",
+        "Life ledger contains minor spacing and agreement errors (e.g. bonuss relationen, en elpiano) that the initial prose already repaired."
+      ]
+    }
+  ],
+  "summary": {
+    "major_findings": 4,
+    "minor_findings": 19
+  }
+}

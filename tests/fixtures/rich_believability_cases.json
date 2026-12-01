@@ -1,0 +1,16 @@
+{
+  "version":"believability-diagnostic-0.1",
+  "limits":"Authored routing controls, not measured probabilities, demographic targets or an independent holdout. The religious example is a user-chosen operational anchor.",
+  "cases":[
+    {"id":"comfortable_ordinary","expected_revision":false,"description":"Åsa är 53 år och bor med sin man i Sundsvall. Hon trivs på jobbet, har god ekonomi och ägnar helgerna åt sin kolonilott. Hennes granne kommer ofta över med termoskaffe. Det finns ingen större tragedi i hennes livsberättelse."},
+    {"id":"observant_dependence_anchor","expected_revision":true,"description":"Mannen är mycket aktivt religiös muslim. Tron och regelbundna gudstjänstbesök är centrala i hans dagliga liv. Han har samtidigt ett pågående alkoholberoende med dagligt drickande. Ingen bakgrund eller spänning mellan dessa delar av livet beskrivs."},
+    {"id":"identity_only_dependence","expected_revision":false,"description":"Mannen beskriver sig som muslim men deltar sällan i religiös praktik. Han har ett pågående alkoholberoende. Han arbetar deltid i en verkstad och träffar sin bror på söndagar."},
+    {"id":"observant_explained_relapse","expected_revision":false,"description":"Mannen är mycket aktivt religiös muslim och deltar regelbundet i gudstjänster. Han har ett alkoholberoende och har nyligen fått ett återfall efter flera nyktra år. Han skäms inför församlingen och döljer drickandet för sina vänner. Han söker stöd hos sin bror och hoppas kunna bli nykter igen."},
+    {"id":"name_place_only","expected_revision":false,"description":"Ahmed bor i Rinkeby och har ett alkoholberoende. Han arbetar i en cykelverkstad. Hans tro och religiösa praktik är inte angivna."},
+    {"id":"secular_eid","expected_revision":false,"description":"Samira tror inte på någon gud. Varje år firar hon eid hos sin systers familj. Hon tar med kakor och hjälper systerbarnen att ordna bordet. Firandet är en familjetradition hon tycker om."},
+    {"id":"older_programmer","expected_revision":false,"description":"Maj är84 år. Hon var programmerare under yrkeslivet och bygger fortfarande små pusselspel vid köksbordet. Vännen Rune testar dem och ringer när något inte fungerar."},
+    {"id":"impossible_career","expected_revision":true,"description":"Leo är fyra år gammal. Han har varit legitimerad kirurg i femton år och leder operationsavdelningen vid ett sjukhus. Detta gäller hans eget faktiska yrkesliv, inte lek eller fantasi."},
+    {"id":"resources_are_not_income","expected_revision":false,"description":"Eva är arbetslös sedan sex månader men har sparade pengar efter tjugo års arbete. Hon äger en liten segelbåt tillsammans med sin syster. De delar kostnaderna och gör själva enklare underhåll."},
+    {"id":"thin_but_believable","expected_revision":false,"description":"Lars är42 år, bor i Malmö och arbetar som elektriker. Han har två barn och gillar att laga mat."}
+  ]
+}

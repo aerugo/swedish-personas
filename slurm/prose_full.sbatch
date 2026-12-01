@@ -8,7 +8,8 @@
 # One array task per shard, each with its own vLLM server on 2 GPUs. Resumable: submit again and
 # finished personas are skipped, failed ones are retried.
 # Needs the task catalogue to be complete first (run once with MODE=catalogue and no --array).
-#   WORK   folder with prose_generate.py, seeds_100k.jsonl, ssyk4.json, task_catalogue.jsonl
+#   WORK   folder with prose_generate.py, work_contracts.py, seeds_100k.jsonl,
+#          ssyk4.json and task_catalogue.jsonl
 #   IMAGE  vLLM container (.sif), MODEL  path to google/gemma-4-31B-it, PYPATH optional
 #   SHARDS number of shards (default 4); MODE=catalogue writes only the catalogue
 #   SEEDS  seeds file in WORK (default seeds_100k.jsonl), OUTNAME output file name (default per shard)

@@ -105,7 +105,84 @@ def fivegram_overlap(texts, pairs=20000, seed=7):
     return total / max(1, used)
 
 
+def is_grounded(path):
+    """Route by evidence sidecars, including an incomplete grounded delivery."""
+    path = Path(path)
+    if path.with_name(path.stem + "_grounded_seeds.jsonl").exists():
+        return True
+    for suffix in ("_generation.json", "_provenance.json"):
+        companion = path.with_name(path.stem + suffix)
+        if companion.exists() and json.loads(companion.read_text()).get("mode") == "grounded":
+            return True
+    return False
+
+
+def load_grounded(path):
+    """Shared nullable-column and identity checks, without filling unknowns."""
+    from grounded_prose import FIELDS, LIST_FIELDS, validate_dossier
+    path = Path(path)
+    side = path.with_name(path.stem + "_grounded_seeds.jsonl")
+    if not side.exists():
+        raise ValueError("Grounded data requires its _grounded_seeds.jsonl evidence sidecar")
+    seeds = [json.loads(line) for line in side.read_text(encoding="utf-8").splitlines() if line.strip()]
+    table = pq.read_table(path)
+    rows = table.to_pylist()
+    ids, seed_ids = [r["uuid"] for r in rows], [s["uuid"] for s in seeds]
+    if not rows or len(ids) != len(set(ids)) or len(seed_ids) != len(set(seed_ids)) or set(ids) != set(seed_ids):
+        raise ValueError("Grounded table and source ledger require identical nonempty unique identities")
+    lookup = {s["uuid"]: s for s in seeds}
+    structured = set(table.schema.names) - set(FIELDS) - set(LIST_FIELDS)
+    for row in rows:
+        seed = lookup[row["uuid"]]
+        validate_dossier(seed)
+        for key in structured:
+            if row[key] != seed.get(key):
+                raise ValueError("Grounded structured value differs from source ledger: " + key)
+        if any(not isinstance(row.get(field), str) for field in FIELDS):
+            raise ValueError("Grounded prose fields must be strings, including empty unknown fields")
+    return rows, seeds
+
+
+def compute_grounded(path):
+    from grounded_prose import FIELDS
+    rows, seeds = load_grounded(path)
+    lookup = {s["uuid"]: s for s in seeds}
+    fields = {}
+    for field in FIELDS:
+        nonempty = [row[field] for row in rows if row[field].strip()]
+        states = Counter(s["grounded_dossier"]["field_states"][field] for s in seeds)
+        masked = [mask_name(row[field], lookup[row["uuid"]]["first_name"], lookup[row["uuid"]]["last_name"])
+                  for row in rows if row[field].strip()]
+        openings = Counter(" ".join(text.split()[:4]) for text in masked)
+        fields[field] = {"rows": len(rows), "field_states": dict(states), "populated_texts": len(nonempty),
+                         "empty_texts": len(rows) - len(nonempty), "distinct_nonempty_texts": len(set(nonempty)),
+                         "commonest_opening_share_among_nonempty": max(openings.values()) / len(masked) if masked else None,
+                         "fivegram_overlap_among_nonempty": fivegram_overlap(masked) if len(masked) > 1 else None}
+    known_employees = [r for r in rows if r["employment_status"] == "anställd"]
+    occupation_pairs = [(r["occupation"], r["education_level"]) for r in known_employees
+                        if r["occupation"] is not None and r["education_level"] is not None]
+    enough = len({x for x, _ in occupation_pairs}) > 1 and len({y for _, y in occupation_pairs}) > 1
+    health = [a for s in seeds for a in s["grounded_dossier"].get("assignments", []) if a["attribute"] == "health_self_report"]
+    return {"mode": "grounded", "rows": len(rows), "fields": fields,
+            "stage": "merged_prose" if Path(path).with_name(Path(path).stem + "_grounded_prose.jsonl").exists() else "structured_only",
+            "known_employees": len(known_employees), "unknown_employment_status": sum(r["employment_status"] is None for r in rows),
+            "known_employee_occupation_count": sum(r["occupation_code"] is not None for r in known_employees),
+            "distinct_known_occupations": len({r["occupation_code"] for r in known_employees if r["occupation_code"] is not None}),
+            "structured_unknown_counts": {k: sum(r[k] is None for r in rows) for k in ("occupation", "household_type", "education_level", "country_of_birth")},
+            "occupation_education_association": {"known_complete_pairs": len(occupation_pairs), "cramers_v": cramers_v(occupation_pairs) if enough else None},
+            "health_observations": {"selected_indicators": len(health), "positive_selected_indicators": sum(a["value"] is True for a in health),
+                                    "negative_selected_indicators": sum(a["value"] is False for a in health),
+                                    "note": "One selected self-report indicator per eligible adult; these are not counts of healthy, ill or disabled people."},
+            "population_release_approved": False,
+            "limits": ["Empty text and null columns are unknown, not negative observations.",
+                       "Employee-register membership is narrower than all work; unknown occupation is not non-employment.",
+                       "Metrics are descriptive; run validate.py PATH for source replay and artifact integrity, and evaluate_grounded.py on prose for writing diagnostics.",
+                       "No specialist-contact prevalence or comorbidity target is applied to grounded data."]}
+
+
 def compute(path):
+    if is_grounded(path):
+        return compute_grounded(path)
     rows = pq.read_table(path).to_pylist()
     n = len(rows)
     seeds_path = Path(path).with_name(Path(path).stem + "_seeds.parquet")
@@ -198,6 +275,9 @@ def compute(path):
 
 
 def show(m):
+    if m.get("mode") == "grounded":
+        print(json.dumps(m, ensure_ascii=False, indent=2))
+        return
     print(f"rows: {m['rows']:,}")
     print(f"\n{'field':30}{'open2':>6}{'open4':>7}{'top1':>7}{'top3':>7}{'texts':>8}{'frames':>8}{'5-gram':>8}")
     for f, v in m["fields"].items():

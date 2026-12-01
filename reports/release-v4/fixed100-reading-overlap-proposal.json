@@ -1,0 +1,3327 @@
+{
+  "schema_version": 1,
+  "assessed_utc": "2026-12-01T03:15:01.427128+00:00",
+  "status": "proposal_supported_by_bounded_fixed100_audit_not_integrated",
+  "reviewer": "population_design",
+  "human_review_claimed": false,
+  "scope": {
+    "population": "Exactly the existing fixed sample of 100 statistical dossiers",
+    "biography_review": false,
+    "full10M_prevalence_claimed": false,
+    "new_model_draws": false,
+    "provider_calls": false,
+    "existing_audit_code_ui_or_profiles_changed": false
+  },
+  "input": {
+    "sample_path": "artifacts/releases/v4/biographies/sampled.json",
+    "sample_file_sha256": "02dde6a0a52fe0b67855d9a4f171e9fb5191f58f9ff991e02f9ec5764bc73e67",
+    "sample_canonical_sha256": "e7a840b833bc285e75583a04967ac022cd00ad4343d612fe25d06f05d19dd51e",
+    "registry_path": "artifacts/releases/v4/population/registry.json",
+    "registry_file_sha256": "8602c25406cedfce719caeffeccc4735ba2cf741ce872af9a28694c2e0add575",
+    "record_count": 100,
+    "existing_activity_audit_path": "reports/release-v4/fixed100-activity-overlap-audit.json",
+    "existing_activity_audit_sha256": "65956829c543e238b735e257ed9bc079f979b4d1b0de89740be772ab96697fee"
+  },
+  "method": {
+    "frequency_order_low_to_high": [
+      "none_in_year",
+      "yearly_less_than_quarterly",
+      "quarterly_less_than_monthly",
+      "monthly_less_than_weekly",
+      "at_least_weekly"
+    ],
+    "rule": "Flag only when both values are assigned and reading-to-child ordinal bin is strictly greater than general-book-reading bin. Equal bins do not establish exact event counts.",
+    "eligibility": "Check all 100; compare all 81 assigned pairs, preserving 19 under-16 unavailable pairs.",
+    "canonical_hash_encoding": "UTF-8 json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(comma,colon))",
+    "source_review": "Read cached page-7 primary text and directly extracted page-7 PDF text through macOS PDFKit; checked PDF SHA-256 against frozen registry and existing activity audit. No page-image/layout inspection, original respondent microdata or additional survey instrument was inspected.",
+    "computation": "Build assignment map by assignment.id; compare index in declared frequency order; retain all 81 paired outcomes and 19 unavailable outcomes for reconstruction."
+  },
+  "source_evidence": {
+    "source_id": "som_culture_2025",
+    "title": "Kulturvanor i Sverige 1987–2025",
+    "url": "https://www.gu.se/sites/default/files/2026-06/Kulturvanor%20i%20Sverige%201987-2025.pdf",
+    "reference_year": 2025,
+    "cached_pdf": "research/rich_personas/everyday/raw/som_culture_2025.pdf",
+    "cached_pdf_sha256": "d08ec3d9c8b8803dbf7097b887b9bdbc3ef780c8790b0c60c75cde70d303df28",
+    "matches_frozen_registry": true,
+    "cached_text": "research/rich_personas/everyday/raw/som_culture_2025.txt",
+    "pages_inspected": [
+      7
+    ],
+    "cached_text_sha256": "22aa3f782778eecedffa52b610d75f384e90cf768da3977e4d15fa1af4ee9816",
+    "pdf_page_1based": 7,
+    "printed_page": 3,
+    "table": "2",
+    "matches_prior_audit_pdf_hash": true,
+    "question_exact_sv": "Hur ofta har du under den senaste 12 månaderna gjort följande?",
+    "general_item_exact_sv": "Läst någon bok",
+    "specific_item_exact_sv": "Läst bok för något barn",
+    "source_scope_finding": "The question and the general item on inspected page 7 contain no qualifier limiting general book reading to reading for oneself, in silence or adult books.",
+    "denominators": {
+      "som_book_reading": 1761,
+      "som_reading_to_child": 1729
+    },
+    "published_cumulative_percent": {
+      "som_book_reading": [
+        36,
+        51,
+        60,
+        78
+      ],
+      "som_reading_to_child": [
+        19,
+        29,
+        35,
+        48
+      ]
+    },
+    "cumulative_thresholds": [
+      "at_least_weekly",
+      "at_least_monthly",
+      "at_least_quarterly",
+      "at_least_once_year"
+    ],
+    "denominator_note": "Percent base is the respondents answering each subquestion; the published rows are separate marginals, not an observed joint distribution."
+  },
+  "component_definitions": [
+    {
+      "id": "som_reading_to_child",
+      "label_sv": "Läst bok för något barn",
+      "reference_year": 2025,
+      "reference_period": "past 12 months",
+      "source_id": "som_culture_2025",
+      "source_locator": {
+        "pdf_page_1based": 7,
+        "table": "2"
+      },
+      "unit": "person",
+      "eligible_population": {
+        "country": "Sweden",
+        "minimum_age": 16,
+        "maximum_age": null
+      },
+      "frequency_parent": null,
+      "component_definition_sha256": "14f6cfb81b94e02dcc824df538715cc8b9f6a74eb632a9afdaa7060c313ecc8f",
+      "respondents_n": 1729
+    },
+    {
+      "id": "som_book_reading",
+      "label_sv": "Läst någon bok",
+      "reference_year": 2025,
+      "reference_period": "past 12 months",
+      "source_id": "som_culture_2025",
+      "source_locator": {
+        "pdf_page_1based": 7,
+        "table": "2"
+      },
+      "unit": "person",
+      "eligible_population": {
+        "country": "Sweden",
+        "minimum_age": 16,
+        "maximum_age": null
+      },
+      "frequency_parent": null,
+      "component_definition_sha256": "cfe7e97799b1908b530f31c20aa0587a86b503cfa019b32c3f916fbfa029acfb",
+      "respondents_n": 1761
+    }
+  ],
+  "comparison": {
+    "id": "reading_to_child_vs_book_reading",
+    "components": [
+      "som_reading_to_child",
+      "som_book_reading"
+    ],
+    "classification": "source_wording_overlap_tension",
+    "interpretation": "Reading books to a child exceeds general book reading in the stored ordinal bins. Both items appear in Table 2 under the same past-twelve-month question. The inspected general item has no self-only, silent-reading or adult-book qualifier. This supports an overlap warning, not a contradiction established in empirical cross-item data and not permission to narrow either item to reconcile the draws. Reading to a child refers to any child, not necessarily an own or resident child.",
+    "assigned_pair_count": 81,
+    "unavailable_pair_count": 19,
+    "unavailable_reason": "All 19 unavailable pairs are persons below source minimum age 16; unavailable is not no.",
+    "matched_flags_count": 14,
+    "explicit_frequency_parent_in_component_definitions": {
+      "som_reading_to_child": null,
+      "som_book_reading": null
+    },
+    "flags": [
+      {
+        "persona_id": "463d12417586732a30181b1e914d257c",
+        "population_index": 752024,
+        "name": "Sara Nilsson",
+        "age": 21,
+        "sample_record_sha256": "bcc038e93d0498bec797c3dbd72e522290fdd4cd1027153ae61cee9ae6c19a6b",
+        "values": {
+          "som_reading_to_child": "yearly_less_than_quarterly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "d5a50c0b21abc933ae75d73465a6611216997fc64579fc29bbc37f24e7a99534",
+          "som_book_reading": "0d0a35b94cbf62ab59f5595abd87db6b1642c482efda44a2d1225c0093722f79"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "e1ca4f8cf463d26a3f6137f28cab09f1",
+        "population_index": 2252557,
+        "name": "Alexander Jernberg",
+        "age": 36,
+        "sample_record_sha256": "79951dd5d5a3965f7bf417c841c9600a0bd47d20be22014ae213fb79fcd13738",
+        "values": {
+          "som_reading_to_child": "at_least_weekly",
+          "som_book_reading": "monthly_less_than_weekly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "fb3b7ae21dec19f75bbae7349741a2f790b2a4245b21967a324855a4f6f30d4d",
+          "som_book_reading": "a8bcf32f3c7ff3c5c032118f54e0f54d095eadd5fbed5c9489f8b3206a1f7759"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "e9e8f079122518a6addb9c5a4ad56b1c",
+        "population_index": 2747183,
+        "name": "Ingvar Törnqvist",
+        "age": 86,
+        "sample_record_sha256": "203b17327eb47219c101f82e40b1d463e7ca38d2a1dbc05095536ca674d1f59a",
+        "values": {
+          "som_reading_to_child": "at_least_weekly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "7da31197b295a47742c580d58839c308df7ccf3ba9a0411debb9a484237dcfb0",
+          "som_book_reading": "900ecf0b04940c2b6c0162bd81ff15703cb5d55a633347eda0935022e19e800b"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "108aba6928e78bdf111dedbde75f037d",
+        "population_index": 4215166,
+        "name": "Elisabeth Alsalloum",
+        "age": 79,
+        "sample_record_sha256": "ebb707e8557553a0b72162f2551b18ab629b3e5c99c73b0fad6d62f8bc60bfc1",
+        "values": {
+          "som_reading_to_child": "monthly_less_than_weekly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "7e66fccc4f6550dcad31f65b9d992062999b246232f6ec91069966a877f52870",
+          "som_book_reading": "f0e4c09995b4f68c96f50216c7f8ec2c09933ed89e5ceb829a3eec554fa38c53"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "6c495bfbd431bc8d24f805044f5663e8",
+        "population_index": 4417431,
+        "name": "Helen Jönsson",
+        "age": 70,
+        "sample_record_sha256": "66b7488cae58c9ab683dc382bec1d4e94eb45a28a9d530aa65876ac3e97c4412",
+        "values": {
+          "som_reading_to_child": "quarterly_less_than_monthly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "0ac72fd0380a08d665a194c469137d9f0a5bb30eeb10c514a832cea19ad6b759",
+          "som_book_reading": "8b336cf5268c88a733c5426924417129cf0b782eb338820802359b7bc92bc981"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "d7a38bd8e18220debf751171c10d9d7c",
+        "population_index": 5791054,
+        "name": "Jenny Olsson",
+        "age": 45,
+        "sample_record_sha256": "10bc5de53c30447ef84ed3586df13fedb54af4bc7c9675a271f936a57ed50f32",
+        "values": {
+          "som_reading_to_child": "monthly_less_than_weekly",
+          "som_book_reading": "yearly_less_than_quarterly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "5338462b73254615dd50c7f00eaed95d0b01ed43e87035e086b50673a823ac0d",
+          "som_book_reading": "2206794b46419422ee96b58a22982b9cf99d336220c33451680467225a1b7f4b"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "77c81070e32ee296d97000644a5af118",
+        "population_index": 6487062,
+        "name": "Sophie Larsson",
+        "age": 36,
+        "sample_record_sha256": "3b55d88ac2596c58f465275e21d4f17eb5e8eb748d78af248727ad6a34da56db",
+        "values": {
+          "som_reading_to_child": "at_least_weekly",
+          "som_book_reading": "quarterly_less_than_monthly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "aec2ad064b29cdc9afc5e0846f543c10fbf94ccc6e1e709ab69d65753cfd8baa",
+          "som_book_reading": "413c04c3f4e3df530fb95e8009311237e5da47fd260137e9a05b21bd3b91804a"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "42acd7eee8eec51c2915871092e7e28e",
+        "population_index": 6779012,
+        "name": "Anton Karlsson",
+        "age": 23,
+        "sample_record_sha256": "35cd8bc6d583ffc35bbbdc53cfef65ae41404f41a89cb58aaa6852715da48989",
+        "values": {
+          "som_reading_to_child": "monthly_less_than_weekly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "8b626a907230bb5c9f9bba4deb747b03008c747c34533019f69eccc04124464d",
+          "som_book_reading": "374ebdaa95683c49c081e2d3aa6f903564baa7c5153628652b681d5fc5267a08"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "5152f09c77b3f33df071d820978a3d16",
+        "population_index": 7313531,
+        "name": "Tea Wik",
+        "age": 32,
+        "sample_record_sha256": "a309264aaae8a06b44046ecdfbee7dd9057c50d4ba4854f7b7350a5d6def1ea5",
+        "values": {
+          "som_reading_to_child": "at_least_weekly",
+          "som_book_reading": "monthly_less_than_weekly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "e29372f6f6f27ad91f9be1522d0a7519987dfa57ffc9ba7275a3c0c690e34774",
+          "som_book_reading": "41b4e408889d62db8f756eee9c722bbb7cc831011ce39f2a3cd8d9e386c41bfc"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "c7fabccfc04e6cf2a805d09e2712091d",
+        "population_index": 7602841,
+        "name": "Magnus Wickberg",
+        "age": 59,
+        "sample_record_sha256": "a9308670a4b263633719bf7323d85e82a59ba021055fb2d4f4b77caa2f49cfb5",
+        "values": {
+          "som_reading_to_child": "yearly_less_than_quarterly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "0d3045a3d3e62c106cfb5466a5e23d3112702b560c5d7b803d50be9e79d4c880",
+          "som_book_reading": "07c282bbae6cfbe249d4a63701e16dce22bbc6c3a1e96ddca1dd115219fa4610"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "9f62b9823e5202b48e3a55c140a6178a",
+        "population_index": 7702005,
+        "name": "Robin Nilsson",
+        "age": 31,
+        "sample_record_sha256": "7ab639e4b10f22b37f0ebe0ee879b23815b9bb2633f4f3a9ce2894e302bf5546",
+        "values": {
+          "som_reading_to_child": "at_least_weekly",
+          "som_book_reading": "yearly_less_than_quarterly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "8d3d27de69a2e4ceac0d00c0d5ca8dd7ba64f35b7d6cf8b34acdacc533da94f8",
+          "som_book_reading": "8edb60f7f6d3fdd0034cae1822952cb188acbfe48870476ac3caf840ae3d1afe"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "0e59985273c788ce8860952b3e6964a8",
+        "population_index": 7843357,
+        "name": "Anders Payne",
+        "age": 59,
+        "sample_record_sha256": "79e96e94423cc086d03070bd835fae3d24d59f32444c4caa55bbdb8ccd403ae9",
+        "values": {
+          "som_reading_to_child": "yearly_less_than_quarterly",
+          "som_book_reading": "none_in_year"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "b77cf74141272acf428ca14148db237ecea150e109db6a0caa8217a9f6a2b6a8",
+          "som_book_reading": "b71167f47d60735fa75e5c942a084ccb0ded6e841a5fc3bc64ffa40cc7d70036"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "38d2476f2d4f2c7bb30fe66e92211667",
+        "population_index": 9364422,
+        "name": "Carina Gunnarsson",
+        "age": 61,
+        "sample_record_sha256": "2b6bc797e486aaccb9c6d4b786066e89bb0f25ee3fd8b7e377321bf313fad516",
+        "values": {
+          "som_reading_to_child": "at_least_weekly",
+          "som_book_reading": "monthly_less_than_weekly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "0f8124ac52a1831e0c9ad39057345191cce454d7e5fc24d7ab23d5302a0b3af1",
+          "som_book_reading": "72c06c72c66378af7edb0a3cf8c946283ed03a39b27b7a6324df41257c6f3e9a"
+        },
+        "flagged": true
+      },
+      {
+        "persona_id": "cad42e521100c5cb23f84f83d1c3c1a2",
+        "population_index": 9648940,
+        "name": "Yusra Egenaes",
+        "age": 29,
+        "sample_record_sha256": "bae06a4236b3a7647cdd9d002073330e8b1b36f57fa455b37b4b799df25dd73b",
+        "values": {
+          "som_reading_to_child": "quarterly_less_than_monthly",
+          "som_book_reading": "yearly_less_than_quarterly"
+        },
+        "reference_periods": {
+          "som_reading_to_child": "past 12 months",
+          "som_book_reading": "past 12 months"
+        },
+        "source_reference_years": {
+          "som_reading_to_child": 2025,
+          "som_book_reading": 2025
+        },
+        "assignment_sha256": {
+          "som_reading_to_child": "7c096d6046d71b0893b9c9f3b61f0b582485daf3818a4bc97c7a0ee7920ef7fc",
+          "som_book_reading": "82e798c030feb661ca517d230b69761f31a90ae85e74e99ce5a73f54f6fc1fcc"
+        },
+        "flagged": true
+      }
+    ]
+  },
+  "summary": {
+    "sample_count": 100,
+    "assigned_pairs": 81,
+    "unavailable_under16": 19,
+    "flagged_pairs": 14,
+    "prior_four_comparison_flagged_pairs": 14,
+    "prior_four_comparison_unique_people": 14,
+    "overlap_with_prior_flagged_people": [
+      "77c81070e32ee296d97000644a5af118"
+    ],
+    "combined_five_comparison_flagged_pairs_if_accepted": 28,
+    "combined_five_comparison_unique_people_if_accepted": 27
+  },
+  "all_assigned_pairs": [
+    {
+      "persona_id": "90dab070ac0f06ec29bccf257cc5e44c",
+      "population_index": 50291,
+      "name": "Johanna Edvinsson",
+      "age": 45,
+      "sample_record_sha256": "eb9fafd066f7ecd28f4aa971c9a0b173c42e7b0b20890c693755a581e1ce2841",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "ecafe142d79ebf353a5f4bac4d58a0842d19d2544390801555e1b5933f8f8d81",
+        "som_book_reading": "3c5523513354a899da8c708761d6b32b6467612f1c2793a59589a4f8666f45a5"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "441a971de3df5148a151a61619b8d2d0",
+      "population_index": 90408,
+      "name": "Ann-Christin Kjellström",
+      "age": 80,
+      "sample_record_sha256": "a6284eab03914d62573135082813bf3f09702f4687b9cb25583666a1a81d0179",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "c1968019c1951f738b85965b50707af0d81e75a7cad3d63e482e2d5592243cd1",
+        "som_book_reading": "41c17ccd41683e8991d487b026773f115b8d8466425b0fae596ce50340f684f6"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "76f978595d79b1f256d3be048b198a66",
+      "population_index": 217925,
+      "name": "Tobias Peci",
+      "age": 17,
+      "sample_record_sha256": "5f90a305437edb5ceb09b67c139698a44b72e2aadf3e3cda7c2d2704bbe7bd18",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "quarterly_less_than_monthly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "369459a3b770df9a579f2e663d6ef01b3ca4daa207f608e29bbdadb391d37b0f",
+        "som_book_reading": "99cc387c33d14105d25a8cdc5eb79023137babf4a5e97f7fbb3ab1f994869c62"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "b94815ab5c60a3b3eeb00b3e94f7a83f",
+      "population_index": 259835,
+      "name": "Furat Chinbat",
+      "age": 39,
+      "sample_record_sha256": "54039c78d5e119415d9f4eb1635505c8ec369788179413256495e556bb46c19b",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "quarterly_less_than_monthly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "41826105ec5cdce1310ec21420524382b6a8472396d42c0febe02b403910c413",
+        "som_book_reading": "bdb3372e05a2e73ecd754357df8df9f7aaa4fd5a9c1667894fce49906e6f5f26"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "db282da7d1039dc950a7b21a29434012",
+      "population_index": 657399,
+      "name": "Carina Rosander",
+      "age": 50,
+      "sample_record_sha256": "cf9414e40abc9b1d9819641d18095436d3ef75796e39892505346628fd9f2288",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "5f5727a479566fc1acbc3c0ffdb00b4d95e9759bffa86b0d4bbc57fc282f80c9",
+        "som_book_reading": "58a1ca39b9a10c9dc1744bf0e6896fdb1d9e67858ceda2bd191e6999816f7fc9"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "463d12417586732a30181b1e914d257c",
+      "population_index": 752024,
+      "name": "Sara Nilsson",
+      "age": 21,
+      "sample_record_sha256": "bcc038e93d0498bec797c3dbd72e522290fdd4cd1027153ae61cee9ae6c19a6b",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "d5a50c0b21abc933ae75d73465a6611216997fc64579fc29bbc37f24e7a99534",
+        "som_book_reading": "0d0a35b94cbf62ab59f5595abd87db6b1642c482efda44a2d1225c0093722f79"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "815bd10a4780543f2c01c97ace8873b6",
+      "population_index": 854995,
+      "name": "Salme Alhaffar",
+      "age": 80,
+      "sample_record_sha256": "036f47860b95ca484dc750efd1c499c7baf6f75ef060651a9c75193c0c2eeee2",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "1e038b16e943419f672ad947c3f9ae40249d37cf9380ebd9ccef1dca2eb96e36",
+        "som_book_reading": "0a80f6a60d445c4c1aa13f8ff19e69a1e0c6871dbb3d63c57a9fdf4ff19ac247"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "1d2a24d492d52ebfba986dba3a8c430a",
+      "population_index": 942060,
+      "name": "Ella Marklund",
+      "age": 28,
+      "sample_record_sha256": "b20ac1354bab1b16181159bcd95a10dfe06cc17c81294becc3aee8f896ff365e",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "a86249f9ff59aa952377e0341045b013b5f49c8f3cbf421bd7fa527ff3019888",
+        "som_book_reading": "6e9ef0f71bc6849ef6262ae8483f8b5ae5b1eacfd0e029c4759e30a5f34fbb58"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "6c936c4c1310d2471dfae1731f6b4436",
+      "population_index": 993270,
+      "name": "Anna Tumurbaatar",
+      "age": 37,
+      "sample_record_sha256": "ca8f05898c45666c760802fac91258bb3020aac0ed9e04e3991d5ae7a246356c",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "ce3991e5f4b44b7b7ddb5374d8e8243af0e6646e03fb17a2511e3b5c8dd21d63",
+        "som_book_reading": "f87921ce383e506ba2d40d529b2774393f9042a78fb30e983b2105d8bdf96de8"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "090ee2a61bcd2c093d53dec5f718301d",
+      "population_index": 1114181,
+      "name": "Khalil Andersson",
+      "age": 41,
+      "sample_record_sha256": "7b75b283e02874c7d0a118839e09fe9e9286b7cc59749dd5d63922ff66291f7a",
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "58c23877cff06830ccab1a156ce048d560527aa121e7ea4e8fa8bf3bdb855e0c",
+        "som_book_reading": "ff8e260583f18d102dd8b1710a0d6a3f99ccae9d92b0dc864fb9a8deffe7b480"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "8c366bb32081b73d6e9c838de2f977e2",
+      "population_index": 1268695,
+      "name": "Jarl-Erik Einarsson",
+      "age": 85,
+      "sample_record_sha256": "4f46da3d167503a2181b0268adf220db438c9f424bea8ad4a07c5ec2b2f10a9a",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "a146a69d75c8cf9a9aaf925468f88e99f32a1968c7f3dc84733e2e3b78999c9e",
+        "som_book_reading": "414e0c033024e747d8fbfaeaa8e86779b85183bdff3d6b99ca806d10e3035dbe"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "622d94e4ca79b3e133fb2cb07f311e24",
+      "population_index": 1536611,
+      "name": "Bodil Paulsson",
+      "age": 78,
+      "sample_record_sha256": "a61fa4c5bc9c571fb82208c350e021ec936d2a93d28e0e3ab3a3530e89e5ac9c",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "81a243e29c07cc1d849c859650a98d4ac92ce2d9cd5258a0f77a47f905c5837e",
+        "som_book_reading": "94e7535c8e671ef394a400938333ca46d85f53463e1d680a0ba2dbf616f064bc"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "ae39f31aeab56616ef4c7a6796cbb940",
+      "population_index": 1536941,
+      "name": "Oscar Anjert",
+      "age": 41,
+      "sample_record_sha256": "0df3460d01e744137f90e29a001344c1c71876a3d043eb91aff0341f057da0ab",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "4ca1b3b5711992eb6afbb2df2f5b7f2da97b8a6042ee00e03a1545a862ef028e",
+        "som_book_reading": "23e20d86cd28012f53c2109ef41bd06cc032e574950d7bb12d8f3f820518233c"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "9161a2977fa86ccd736f10dfdffb0d71",
+      "population_index": 1571764,
+      "name": "Lena Yang",
+      "age": 60,
+      "sample_record_sha256": "2aacc96a1d15ff9393b19000e9d4455956881325d703bda0026877bb6ece4693",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "a95754f8961cf18e3f3d1058febb7e3dc3e1c608ab682e9fb456c73fa187f014",
+        "som_book_reading": "26319fd1492ddc9fcfc86c779f2ec9ab2cf7078867769498857f0d363326cbed"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "a4a09055a9bf68967e8342cedabd4115",
+      "population_index": 1749845,
+      "name": "Bertil Stefansson",
+      "age": 70,
+      "sample_record_sha256": "a20a4e88b66ceb3a1eabbd0595307b39e42013dedfe7cec913aefca7da1e084b",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "06539289cfa7cd76e70fc9f8102b1dc1ed25baa01cc4827a706a2bda020811c1",
+        "som_book_reading": "4f05fca3b277707a1ff8ada587a714a7dbf398a77b10ad6252c7a9eef555ab07"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "b24a599093ba47dd8e3519d5068a5bc2",
+      "population_index": 2021747,
+      "name": "Roger Bengtsson",
+      "age": 56,
+      "sample_record_sha256": "2d9801f80c8a9add9e723417c42d7fbbf8c26c9779d65c48a6cb9984d45c17f1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "quarterly_less_than_monthly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "bd4dad1bde43cbda4f5edbe1e0d335e659a0c8157ff08d17279bb8e179bdb731",
+        "som_book_reading": "2552eb1c97f8a0765dcd1311b997afabbe55feb7fe421d34fe164fbcf256d8ab"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "e1ca4f8cf463d26a3f6137f28cab09f1",
+      "population_index": 2252557,
+      "name": "Alexander Jernberg",
+      "age": 36,
+      "sample_record_sha256": "79951dd5d5a3965f7bf417c841c9600a0bd47d20be22014ae213fb79fcd13738",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "fb3b7ae21dec19f75bbae7349741a2f790b2a4245b21967a324855a4f6f30d4d",
+        "som_book_reading": "a8bcf32f3c7ff3c5c032118f54e0f54d095eadd5fbed5c9489f8b3206a1f7759"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "745c175d440a70abf051838e2d88b558",
+      "population_index": 2314358,
+      "name": "Bogumila Jönsson",
+      "age": 74,
+      "sample_record_sha256": "542879fe9a30808e814c2d5f171a6ad76f24c423d1f5a5d06d874d421925cc87",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "9f985931b3ea09e202e171a12a4ae0b05f2a998ea54e7b1aed42fd09bf48d20f",
+        "som_book_reading": "621cd8217faf60e0a74e937a784106a716c4494b748b6c6f2b9a38adfc5ee539"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "779dc06960e39717f5358e469b88e066",
+      "population_index": 2330114,
+      "name": "Ulla Andersson",
+      "age": 79,
+      "sample_record_sha256": "e9363b3db69f8c7a4d8e0f8e1eba88e357c353a41a7639169d20c3bdc7091ce1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "2a67e510087d3d3fb3cd56d97889c0e5427ed23477adf9030c18d14d98871a98",
+        "som_book_reading": "93b76853c79fd3d999e9aa93c7192e54cca9d8450abc8de9753576694713ecfc"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "685c7016046ca1f1e612a78b89b8b55c",
+      "population_index": 2346995,
+      "name": "Kimmo Salo",
+      "age": 40,
+      "sample_record_sha256": "11daa32c4d1708465160bd7921c69905b2f48d0907ac7ba476873bf960bc4924",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "e3dfa3550fe79bbdf0a8b412d3bf99b93ec68aa85cc9cbe67b3a54dddc54cab6",
+        "som_book_reading": "833c9a25cdb044a5beeac713729b90a04225c4be60b499fedcca0a0bbfbbc387"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "b9f2abe3cc0b5db90757761bc8d3b0df",
+      "population_index": 2366024,
+      "name": "Helen Frisk",
+      "age": 59,
+      "sample_record_sha256": "bd9aadaf60e193b2199a89bd0e7ff8442d07f19b8f7d28b750c9cc58544d0572",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "3cbd0a45fc6f213ba5f85caeef754d9ccfb1c795e63ab53be227d8a37a84396e",
+        "som_book_reading": "61178c0d9af079d1ef0a27911c9d8efbc41a35cd27b92223f0124eb799a23b87"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "09cc54642bc4b165053ca996b33aac00",
+      "population_index": 2450818,
+      "name": "Hanna Hammade",
+      "age": 35,
+      "sample_record_sha256": "400b453c9a80a7a0853c5da4e4eefce99b7159e9b5299c7f4dd86737b06f37f5",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "93c1c8f1d20cc13612a4c4ff4bca136d115bd0edcdb2b69e837b146e3a1422a1",
+        "som_book_reading": "56caf40bf568db10a38918032dc428e43a2927ab00e4f0bf37530b2d5bbcc4b2"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "e9e8f079122518a6addb9c5a4ad56b1c",
+      "population_index": 2747183,
+      "name": "Ingvar Törnqvist",
+      "age": 86,
+      "sample_record_sha256": "203b17327eb47219c101f82e40b1d463e7ca38d2a1dbc05095536ca674d1f59a",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "7da31197b295a47742c580d58839c308df7ccf3ba9a0411debb9a484237dcfb0",
+        "som_book_reading": "900ecf0b04940c2b6c0162bd81ff15703cb5d55a633347eda0935022e19e800b"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "1320efbe86fd8e60b923e57eec466b50",
+      "population_index": 2772061,
+      "name": "Victor Mårtensson",
+      "age": 18,
+      "sample_record_sha256": "bc2c8c9f53a0756bd64322e40ebea88a924804b98994a583d903f8c937842da3",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "8e9455c9581e6c99146b88191f2b765645878c36206d0426eaa5680436c2b9dd",
+        "som_book_reading": "e56c5a34ed4378d26a2dec8a41b6274287f84f27decf81db9567b76e0b8e3b33"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "3a9c4b546ae3676aac48d1f347308e3f",
+      "population_index": 3011599,
+      "name": "Bengt Olle Thim",
+      "age": 73,
+      "sample_record_sha256": "7034d195183cea43d19adf956576db4bd593e4f87e48509238e9f02cfbf6d777",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "772b3cc655f5666ce7de01e599bccc470a568c223b48fd10ea64926b87c5e850",
+        "som_book_reading": "79caa084a22b08e2192e0117a3f0483f3bd9b40071ad58850dc66191ad990494"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "5553823d2d70f7e0ab8508076d145d4c",
+      "population_index": 3384020,
+      "name": "Gunvor Larsson",
+      "age": 83,
+      "sample_record_sha256": "64c505ff917237f017fe0a21d8ec660168f7283f40138c359d6fad6f2bcd4074",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "a44fcc4868b8d791040219c35e00cd8386c29e109f696f271f389216da8ebd98",
+        "som_book_reading": "2df7d22a9349d675e10f0872c28c8930e0e1c889fc5772b989b3ca5909c2a63a"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "028431e4a161372a8d7ba27b683cd90d",
+      "population_index": 3470803,
+      "name": "Tin-Tin Åhman",
+      "age": 20,
+      "sample_record_sha256": "c65e563dc35f99240c9705f50ee7a82a88cb7db4825cfeff19920e7660c81cf9",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "e858e83a773cbf3eb5911ccbfad0e7ba6baad32943e66471066878ed7f4f3572",
+        "som_book_reading": "95887a6010aaab9544f42bab37af2ee7491478e9efd5cb7604f509f5cc42e5e9"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "c5ce98b12cd0da7eb3aae93b2c49312f",
+      "population_index": 3508955,
+      "name": "Siv Ekström",
+      "age": 80,
+      "sample_record_sha256": "89c57be91ed6d8b965e7104700bee51eef6d95e84b05ea386d9e8d15d0654749",
+      "values": {
+        "som_reading_to_child": "quarterly_less_than_monthly",
+        "som_book_reading": "quarterly_less_than_monthly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "d81456ceb509b7b24326f405db5448d476ab20b803fe6d28d349e8726926dfe8",
+        "som_book_reading": "90ddc4b97944d8d41c059872afd38752f87ee7d22d02ffedcbc261d2bc185388"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "b3448bd1f9a104668d48983e14f82f0e",
+      "population_index": 3527695,
+      "name": "Jenny Pernold",
+      "age": 48,
+      "sample_record_sha256": "c58ac825638179d27f92682c4855c1cd6d69e294d644e37de7a9ae53631950cf",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "d47c08c9e480864267d97a6c45149cd8194303639d779c1e1f14cb352e0ce3bd",
+        "som_book_reading": "22af346b0e6ba9ae6b8c563ee5ada30b0bc4fb8a1b44d76fad789fe21d4295eb"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "b89205202ffd33bb17b311fdd1b2cc01",
+      "population_index": 3566052,
+      "name": "Felix Paradis",
+      "age": 21,
+      "sample_record_sha256": "3e650b6e54bb5a0b0031d9ec05f2d82ea7c8f875d32c88328678e7ec36a1cb5f",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "6ecbfcbb0f8f3f1f8ce4690433267b4f79d64ae98cbd907d6fc120f3df2f8abe",
+        "som_book_reading": "1efc4d80f587adf5a2a5ca8a492d89212fa9a3ef52c8123b7e0d6f3de9637ccf"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "828180a6b9e2568d0fae13335bac150c",
+      "population_index": 3671884,
+      "name": "Tone Trygg",
+      "age": 64,
+      "sample_record_sha256": "68a283222a82dfd0e50cbc3723a76d66a9c7a70697d0802a2bf218dc04db6e16",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "2255ded3854358244136a0afdbfa7a3b07ed4f098ff58af1c39e5fffb72a88db",
+        "som_book_reading": "b3e2742f935dd73bb76f0029e05a4f4b503193bd0139d5ccbf771b7d0b8bc0a7"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "68ac54b5eb83780a4a26b215f44622ee",
+      "population_index": 3819930,
+      "name": "Jessica Wik",
+      "age": 24,
+      "sample_record_sha256": "986df03b730e72b8514d1977fe925d7c1166e962b24e67142a84fb115bcaead5",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "75276797e60acd504fb8ad66210d4ffac2030c20f5a281054f890b4e38468e3a",
+        "som_book_reading": "bd7defda25e9aed1c4485b6b4c662b301ab53b1aa341c58a71195ca648b7d337"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "b3f60a49c0a3b682e06d62a94493614c",
+      "population_index": 4078798,
+      "name": "Noah Bloch",
+      "age": 18,
+      "sample_record_sha256": "ee4f6daac8af5ae9e13fe06f1a206de75ef3aeb12f37e213836d7273eb9e495c",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "a9bdbe381eb3fc934efae175ccc1824c3434ef29d6520ccaf1b30c918bba4937",
+        "som_book_reading": "f92e59b60433e37ba1905105589a071f5f305d1d7f4851a87826f1a767eac32e"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "108aba6928e78bdf111dedbde75f037d",
+      "population_index": 4215166,
+      "name": "Elisabeth Alsalloum",
+      "age": 79,
+      "sample_record_sha256": "ebb707e8557553a0b72162f2551b18ab629b3e5c99c73b0fad6d62f8bc60bfc1",
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "7e66fccc4f6550dcad31f65b9d992062999b246232f6ec91069966a877f52870",
+        "som_book_reading": "f0e4c09995b4f68c96f50216c7f8ec2c09933ed89e5ceb829a3eec554fa38c53"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "6c495bfbd431bc8d24f805044f5663e8",
+      "population_index": 4417431,
+      "name": "Helen Jönsson",
+      "age": 70,
+      "sample_record_sha256": "66b7488cae58c9ab683dc382bec1d4e94eb45a28a9d530aa65876ac3e97c4412",
+      "values": {
+        "som_reading_to_child": "quarterly_less_than_monthly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "0ac72fd0380a08d665a194c469137d9f0a5bb30eeb10c514a832cea19ad6b759",
+        "som_book_reading": "8b336cf5268c88a733c5426924417129cf0b782eb338820802359b7bc92bc981"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "b7f6a1c35c4a61178ec9e4bd4a174821",
+      "population_index": 4760119,
+      "name": "Bartlomiej Lindefalk",
+      "age": 46,
+      "sample_record_sha256": "04beb7d03bac8454a597b5a6b3ba742bcf7293ae4354556aaaa16b04c35c8f93",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "74c66cd8142f5ba78ca97098c28ef79ac36bd41efde870448224aaebbf3ccf1e",
+        "som_book_reading": "50d818e504e61fcafabda5111be6c11bfd153c9d626da2f0d4f7a42274d0cc59"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "6ff8e50c22882233fd61bfdf7192609d",
+      "population_index": 4780282,
+      "name": "Johan Wiberg",
+      "age": 56,
+      "sample_record_sha256": "ed8a04f7ab9b5f5c088839f84e00888849f1e41568c29b96abc5bb34983b7b79",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "6d3a71d94340dbb6b6c6b9c07f1ff0cdf27a63c347dc77b46f5e0214ac88908d",
+        "som_book_reading": "7493b0f81b7195198692fd2f2688a40bd08d573d012bc34fe85e58468d860501"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "2485d9361f199053fc607c1cc5517bc0",
+      "population_index": 4892546,
+      "name": "Filip Andersson",
+      "age": 28,
+      "sample_record_sha256": "c4bb8b55406989eadb74b47b760243732ff83cc4c72daea0b49a4f4b9f9deaf1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "8d852b9e1db9f15d42b899946010755372af5bb6647d05533fd414da9bce10ac",
+        "som_book_reading": "6ec0e9a2f3408747c1d145359fe7a1d34d920a27c04414243c8680bd69dd5ac9"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "f0e6cbbb8cb0fe8a30edf1c2e4eb6e9e",
+      "population_index": 4930929,
+      "name": "Gry Blom",
+      "age": 26,
+      "sample_record_sha256": "37d7b1b771e7d98b4d88636da23fd184a0831b43602c1010899530d1fd7c1acf",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "3c85c99169948364add843d5f6fc04daba01d89f5ca7025409327f22fcb994db",
+        "som_book_reading": "d69850f3e53ebef69792b1efb70570321a86e1db25903e62d5094d18ed4acc6d"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "699c669586afe4da0c02473afc4d79b5",
+      "population_index": 4952547,
+      "name": "Per Gunnarsson",
+      "age": 39,
+      "sample_record_sha256": "17cf50ffbf7ebcc554766301b9661a636fba320eaff30dc5b600383495aae177",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "e1fea99a971f738539c181e71b7a508d0c0bacc61007796c7fbd01e792cbc6fa",
+        "som_book_reading": "6cbc117135fad916b3c2e2e9f7d22b5e35ac826849fd69255ee86b0ee882993c"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "0b1c9e1a0aa1b786a81e0145d3d4a8ae",
+      "population_index": 5244516,
+      "name": "Ulf Pettersson",
+      "age": 67,
+      "sample_record_sha256": "0dd28263bfb4f1f7d4eead194952760a1062a01eef9bb625f844d62457164c17",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "77e8422136d82132f5a65abda7d8066a0759fb7d592e972fc40837deb7667c9e",
+        "som_book_reading": "558b83c51abe8447fac03bada21de7b0d85a61eb9523a89115d09b751095c680"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "cb510175533922091d1cf720eeffe636",
+      "population_index": 5720574,
+      "name": "Carl-Otto Rahimi",
+      "age": 43,
+      "sample_record_sha256": "36c8e438c356576aa1417a1d66233b03de5a5df194644b4557576b8747eca929",
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "511788e8f0ad63d2b036d62cd635febd5188a8417833ce34262f3fb4c88962c3",
+        "som_book_reading": "00633b8b47b2c1d91d154a104b61287c8ee5dcf103b3505fde809b370db0650c"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "eba03e2736455211e40e3253721ac262",
+      "population_index": 5738743,
+      "name": "Celina Gonzalez",
+      "age": 18,
+      "sample_record_sha256": "f929b638c387e83b10a81657bd514e0a7694478e167403261ae2fb01de214927",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "62b09db9daa7560a2b38b6765c57f72292db5b6bcce1a0f4dd4d0dca228a5fb3",
+        "som_book_reading": "7de761fc03e401c2c629ce66d10ea26167be788e6d3111ca1a33596f86396357"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "c513657be03c7317fa0aab5f4a356a81",
+      "population_index": 5746938,
+      "name": "William Ozolins",
+      "age": 26,
+      "sample_record_sha256": "72e29c028c69073df437a537ad63d31f2bb22b18f661af948fe9eab142ae4913",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "21728dbb37518b9188e1d2dcd49ebeaf794aa661154804c356586a0344bbf0e3",
+        "som_book_reading": "be886efb61126e7ad35cfb825c41a0f8479b4ad39dc0c465bc0b9b44465fae6b"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "d7a38bd8e18220debf751171c10d9d7c",
+      "population_index": 5791054,
+      "name": "Jenny Olsson",
+      "age": 45,
+      "sample_record_sha256": "10bc5de53c30447ef84ed3586df13fedb54af4bc7c9675a271f936a57ed50f32",
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "5338462b73254615dd50c7f00eaed95d0b01ed43e87035e086b50673a823ac0d",
+        "som_book_reading": "2206794b46419422ee96b58a22982b9cf99d336220c33451680467225a1b7f4b"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "69097d01d42bb7623b07663090739e06",
+      "population_index": 6006650,
+      "name": "Kerstin Janson",
+      "age": 82,
+      "sample_record_sha256": "885e9e7ef1f4340c1a2c9f0349073a17f13d5fe3c9b051571adda1c373c9b09c",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "fbb24bc15d99026071375891b1906e1e199da44d7b2a0f413457e721b73db42e",
+        "som_book_reading": "1fde8affb4595bd05193282f0a4d613f248cdedcc1aa48fa39ba2f3cf7d0af6a"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "5e039ebb9175e63da9311c77946be30f",
+      "population_index": 6309031,
+      "name": "Ildiko Thulin",
+      "age": 64,
+      "sample_record_sha256": "4581fb630e6f0261a42b7c0594af9fe1e193b4bf06f6435b28713573a3551256",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "56e88abd57689b58da80944037d89d5d542a893ad950febd82cad14762b0ed3f",
+        "som_book_reading": "b830cee7b700ea6dcc9f0365cb6d766c9cf06adba22516972cfe2da6eea6bf76"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "a26a69af27655037dd2a725e54d1fd5b",
+      "population_index": 6327076,
+      "name": "Ture Jönsson",
+      "age": 52,
+      "sample_record_sha256": "206be9180e585a6cc58c740d5611471356162d03b024c1b32466636f203d73a0",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "7fe8f420d50a881e522cdb93f4ae382a6b83155126366659b5c4eb8c5a01e528",
+        "som_book_reading": "1bfdc7bf9f64576a5e18636dc1a47129fadf86ca05e6854a519fa0cf12266ef8"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "d5cdc02fb3992db7f028b8de859a016c",
+      "population_index": 6354679,
+      "name": "Susanna Andersson",
+      "age": 39,
+      "sample_record_sha256": "cd0921865a5219be767c727aaba711a860167066655d870e220f5b4403490966",
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "c78e1dbb866fb9baf19f7d53341e56db1956800dfa21a95671fac3e7d56b5094",
+        "som_book_reading": "6814b68a391748e5d1a70737a35d3f26f082b38a5a528c326be99601d5ee73f0"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "a1859ea2bcbf57b67bcc14cecc3ae109",
+      "population_index": 6363272,
+      "name": "Kent Burghauser",
+      "age": 69,
+      "sample_record_sha256": "af1764bb25692c0c59b4f9e6d263efee5580aab16d4eb42ed1ddf4f4933fab0e",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "c5f237a61811ea6cba9a2ab551e53b07b3219c49ba2a593f36fd08f77ddd4a2b",
+        "som_book_reading": "cd0ace5fc21b4dbfdebcfcbf229351a1ecf7955c38769095968e952378a01b52"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "097844c90653e794d5b5ff8907bee11c",
+      "population_index": 6477737,
+      "name": "Evert Håkansson",
+      "age": 77,
+      "sample_record_sha256": "6ea02683a491934b2be8ce1d8b07e5d92c318ca29809c66733cae46f6316944d",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "90e321650eee1819130cc0f01fe0fcc5afd2eb3336a1d494dcfa93308e299a1f",
+        "som_book_reading": "31ff805d7a8e2a5e15860b6b204e4f881cc1aeb9f0a99f7f8818659227a9076b"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "77c81070e32ee296d97000644a5af118",
+      "population_index": 6487062,
+      "name": "Sophie Larsson",
+      "age": 36,
+      "sample_record_sha256": "3b55d88ac2596c58f465275e21d4f17eb5e8eb748d78af248727ad6a34da56db",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "quarterly_less_than_monthly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "aec2ad064b29cdc9afc5e0846f543c10fbf94ccc6e1e709ab69d65753cfd8baa",
+        "som_book_reading": "413c04c3f4e3df530fb95e8009311237e5da47fd260137e9a05b21bd3b91804a"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "4be65e8e9832e4b8e5c28bdd0fc14a5d",
+      "population_index": 6753841,
+      "name": "Mats Davidsson",
+      "age": 72,
+      "sample_record_sha256": "80a37352c8d4a8512393b106ddf4f298e032b0b0612fe88bf38bf6cfcae98f1a",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "1adff5a7cc774454decb8d24618e90c909b3ccb9dedb35b7e1a23af9124a4a53",
+        "som_book_reading": "89b288faa57d652c73ea0a425755e0f2a62d7f8aa99169dd9fe7dd7343d122d8"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "42acd7eee8eec51c2915871092e7e28e",
+      "population_index": 6779012,
+      "name": "Anton Karlsson",
+      "age": 23,
+      "sample_record_sha256": "35cd8bc6d583ffc35bbbdc53cfef65ae41404f41a89cb58aaa6852715da48989",
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "8b626a907230bb5c9f9bba4deb747b03008c747c34533019f69eccc04124464d",
+        "som_book_reading": "374ebdaa95683c49c081e2d3aa6f903564baa7c5153628652b681d5fc5267a08"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "5152f09c77b3f33df071d820978a3d16",
+      "population_index": 7313531,
+      "name": "Tea Wik",
+      "age": 32,
+      "sample_record_sha256": "a309264aaae8a06b44046ecdfbee7dd9057c50d4ba4854f7b7350a5d6def1ea5",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "e29372f6f6f27ad91f9be1522d0a7519987dfa57ffc9ba7275a3c0c690e34774",
+        "som_book_reading": "41b4e408889d62db8f756eee9c722bbb7cc831011ce39f2a3cd8d9e386c41bfc"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "c7fabccfc04e6cf2a805d09e2712091d",
+      "population_index": 7602841,
+      "name": "Magnus Wickberg",
+      "age": 59,
+      "sample_record_sha256": "a9308670a4b263633719bf7323d85e82a59ba021055fb2d4f4b77caa2f49cfb5",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "0d3045a3d3e62c106cfb5466a5e23d3112702b560c5d7b803d50be9e79d4c880",
+        "som_book_reading": "07c282bbae6cfbe249d4a63701e16dce22bbc6c3a1e96ddca1dd115219fa4610"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "9f62b9823e5202b48e3a55c140a6178a",
+      "population_index": 7702005,
+      "name": "Robin Nilsson",
+      "age": 31,
+      "sample_record_sha256": "7ab639e4b10f22b37f0ebe0ee879b23815b9bb2633f4f3a9ce2894e302bf5546",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "8d3d27de69a2e4ceac0d00c0d5ca8dd7ba64f35b7d6cf8b34acdacc533da94f8",
+        "som_book_reading": "8edb60f7f6d3fdd0034cae1822952cb188acbfe48870476ac3caf840ae3d1afe"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "0e59985273c788ce8860952b3e6964a8",
+      "population_index": 7843357,
+      "name": "Anders Payne",
+      "age": 59,
+      "sample_record_sha256": "79e96e94423cc086d03070bd835fae3d24d59f32444c4caa55bbdb8ccd403ae9",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "b77cf74141272acf428ca14148db237ecea150e109db6a0caa8217a9f6a2b6a8",
+        "som_book_reading": "b71167f47d60735fa75e5c942a084ccb0ded6e841a5fc3bc64ffa40cc7d70036"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "a508d6b680173d0c04bef2c64311f67b",
+      "population_index": 7929304,
+      "name": "Viktor Mattila",
+      "age": 34,
+      "sample_record_sha256": "dfad4adb83a501b8897b10a29845fcb4d1ecb5e7c3f0dc4b22e25a4e78d10eea",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "7a2dc3b392d2b14eca446ba32cd3a47d0309366b7adaee4bbe626c4d011c77bd",
+        "som_book_reading": "db09d2c79c29b06d31666c0296eda7b3921e541b4e66ba4502f7e8dac33a68d5"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "c60c52b912a04c332da8029b1943a517",
+      "population_index": 7964608,
+      "name": "Jan David",
+      "age": 77,
+      "sample_record_sha256": "8fb032f5fd8c99907bdf8d12bdd35e0bc356fb643517e4293af110fe2d577420",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "669e61f7f13857ec46ea3b481f5098f46bf4d8ef5342981bfc8b70a83c94a65a",
+        "som_book_reading": "de6043eafc8e4454a79c7808e9502f3c0a87715727fddb186929d912fadf2ab6"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "2591015b6586ab86f862331330f3da34",
+      "population_index": 7993028,
+      "name": "Fethi Hossain",
+      "age": 55,
+      "sample_record_sha256": "44a26e37e74288a7e48ace8c6ceb2060639238a61e71e1d8405859dacbc0417e",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "1d3e7753eec50a745c0361fdd4ca86f46139aa37ad6e8f55bf2973acd4a19065",
+        "som_book_reading": "9c50bc3cbe088a3ea21060bbd54e7f56bbff8f76ecd5319f22b60644126bb8b6"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "03652c04e17383b4f41643f0067a9907",
+      "population_index": 8012227,
+      "name": "Eva-Lena Ronström",
+      "age": 75,
+      "sample_record_sha256": "a1a92cfb89550026b681f01ba9653a1fcd3b9a87f7448426bca432f6ecaccd71",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "cc75f654636f727e4060c2d6fb4b76310644014a6b006c9a9c25f63f9fca90b5",
+        "som_book_reading": "4b7d823b819523a16a7d132e1c94669bf6b07829072cba70475980c6d8f0a309"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "e33f146bcfcda3f5d6f9f7bdceac20db",
+      "population_index": 8022748,
+      "name": "Vivianne Farman",
+      "age": 56,
+      "sample_record_sha256": "e8e624d0fce81aa61a81366fd4c3bde93f58c8fd1bb7f4c362976ddea250e272",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "4d90e4116046ef234ef0a92e8e53fbe06fe476fae279dc3d21fe011e0cb2995a",
+        "som_book_reading": "c0613709763aacc103231d31cb04ce37704ea7f3657355eeec7ea37225888b78"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "ac202eed9e1c361aa44af134a704d03f",
+      "population_index": 8023341,
+      "name": "Cecilia Lidholm",
+      "age": 43,
+      "sample_record_sha256": "7c841bbb83842016205e95241cb9b8630bf379ea6114225ee7c356418c16a9b6",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "008013fbf041ec7d18ecc10d64ce5dc7dcaa6a49a994ac54fabd0921328407da",
+        "som_book_reading": "daccda1e651001fe2e55beca594206c61ead1886203244c75d6455c59b976150"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "5c80f04ad9a008f810a9ae086705a1bd",
+      "population_index": 8495510,
+      "name": "Lars-Ove Rundström",
+      "age": 76,
+      "sample_record_sha256": "ad9cd45ef47c0cc71a8487695cd75cd693babbac9cedec19a66676d13dd447e1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "4a1f949b4e7f011f344c565e962d922313bb0a53ec24ba280468d6be321f71bf",
+        "som_book_reading": "06ec3660038edae34ccecdb210dbc109d085d5df37de611906b8cb3818f3e467"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "728078521ddc54fa050288e6f42cc387",
+      "population_index": 8733952,
+      "name": "Daniel Sjöström",
+      "age": 37,
+      "sample_record_sha256": "75d0198fd12f2ba0d3ce54543e79e5f6828d186414c0e49fee0fd4d909b30955",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "ed1aeafccfda96164314298e5c7fd20f9d7f76a7913fc8551c867f3e69c6e0f6",
+        "som_book_reading": "fb84c3be85e04f88500d87275d3a4997cb1ef90d3aca5bb96bc2e6aa13ce7549"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "4006f655515fe8a2cdcecda5930e56a3",
+      "population_index": 8921847,
+      "name": "Daniel Svedin",
+      "age": 28,
+      "sample_record_sha256": "0a03375bff53009d5dc98f2ce346ed92a508d1bcac52e3ecd4fd0796be319d9e",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "0678d11f3304026ceb7f7e9b6cebd2c0c21695bc1feabceb51255e92b5e62100",
+        "som_book_reading": "e5d005221f188a1f8aefaa64b4ba1a5be66ce1a5ac84585aac23f3f6346c7682"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "259df3fd478fd6731379924dd18874d6",
+      "population_index": 9123728,
+      "name": "Erik Persson",
+      "age": 72,
+      "sample_record_sha256": "52613d1f7cfd4b8c699c23f4df6350c005d4f1c3878c2a244ac7e7e5705dfa93",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "49dc16b5bf05e5a0d884a8a885a2a8e4f18f6ec761bb3b4b6abd898cd0872e2e",
+        "som_book_reading": "c9976273a530b722324361aa7fbbef8b505eeb03500e04f79487f7990f444727"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "9931b8f2c347e80013ef9bebebdd66cf",
+      "population_index": 9295501,
+      "name": "Ida Söderbergh",
+      "age": 29,
+      "sample_record_sha256": "89259c1ef25dfbb3d33619eee6b3a6d26e2e80233939b5d444db3ef2d9097bb1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "5930286ff7306649bf94faa4cde25bb39f7718f9db1ba719a800d96387f89982",
+        "som_book_reading": "d4790856048f67976ac539ac64c462846d74db7f89bb8f4e9cda38e97c7f3e80"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "8c63d0c509dd6cb6bdd83c3c3e522f49",
+      "population_index": 9297230,
+      "name": "Marie Amer",
+      "age": 58,
+      "sample_record_sha256": "7c20c1b0dc9bef73ccc2e580485578f0e5354c5642bca24494ea61d415155771",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "2d50c169109c30c903d402302f5930986b62e767e663f2b27727bc7dc572cd29",
+        "som_book_reading": "64e3de8ac16034a20b9182f876335c002abd6ea4adf2ed8afc8d892a158d81eb"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "507b2983cf651ba9540098a076c1afc2",
+      "population_index": 9320516,
+      "name": "Sonja Rinde",
+      "age": 77,
+      "sample_record_sha256": "6c848c3d443b41772d5379b212fcaa888f064fad4f33efcf29dfdbe82ec47ac1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "959b3d37cc08b6d3f6e9e5cd3f52aff5df07a1b23c4175c1fda3eee0952a3da0",
+        "som_book_reading": "689077e69af441770828d198f4af1614e0a92d3d46535f07512f691c34c1a22f"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "fc33fd7f416f25818d25b9fae1cc7ed7",
+      "population_index": 9327478,
+      "name": "Ulrika Gustavsson",
+      "age": 58,
+      "sample_record_sha256": "bb53872e7aafd23984bcfb55f9ac139dd801ba39dcdfca01f1171214d5643369",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "99e31777f1cccc2bf2aaaf55bae414dd705574522824014b8ba30741a9c14578",
+        "som_book_reading": "1899daa14e93e49602653712c73046ced6772dcf301731f78eb096b0740df043"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "38d2476f2d4f2c7bb30fe66e92211667",
+      "population_index": 9364422,
+      "name": "Carina Gunnarsson",
+      "age": 61,
+      "sample_record_sha256": "2b6bc797e486aaccb9c6d4b786066e89bb0f25ee3fd8b7e377321bf313fad516",
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "0f8124ac52a1831e0c9ad39057345191cce454d7e5fc24d7ab23d5302a0b3af1",
+        "som_book_reading": "72c06c72c66378af7edb0a3cf8c946283ed03a39b27b7a6324df41257c6f3e9a"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "52b9ada1216c5e2746a7de8157f14d49",
+      "population_index": 9421417,
+      "name": "Käthe Frick",
+      "age": 81,
+      "sample_record_sha256": "8364a6d897aba5dbbb9849a58384ff1a0fba7940c07f6757dfb065c9128d70ae",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "215f6558f879a8fe30d4776e2857a83d08f51c7f54ee857db0f6a13dae1302ad",
+        "som_book_reading": "c69d12a275d28dc669867d02eaa900986627b25b47c924f3c53e20c68faf8005"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "6bbd068355b4aba82e3de92fc4d136d8",
+      "population_index": 9525340,
+      "name": "Fred Lagström",
+      "age": 51,
+      "sample_record_sha256": "09cb4ff1b03e6fc52d63bde5d9b7d9c5e32a39e4b2d7ab7c652ac232e3580c0b",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "d3363db4936f67f4a00372fb868811de63eb0c502dd459c3dcbd2e91a4afa5bc",
+        "som_book_reading": "f581ce574ad5b1f10dcfbbfa20a0b32e27f2ca7142591f5a3d92e0b2f40dbbef"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "368b4cb9f8284a671928937c4726c740",
+      "population_index": 9540469,
+      "name": "Karl Lindblad",
+      "age": 36,
+      "sample_record_sha256": "9f6a7473515d32318cb6aec14271fd45900e1f04e27f9150818fc05d2c14d78b",
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "fd82639a9cae68eec66b76ef497adce3380351e5a42fce8e78797beb21e28847",
+        "som_book_reading": "04b01187f05ccf47453fc17b089f8c30f480b92e60884006a6261afd124b8b26"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "cad42e521100c5cb23f84f83d1c3c1a2",
+      "population_index": 9648940,
+      "name": "Yusra Egenaes",
+      "age": 29,
+      "sample_record_sha256": "bae06a4236b3a7647cdd9d002073330e8b1b36f57fa455b37b4b799df25dd73b",
+      "values": {
+        "som_reading_to_child": "quarterly_less_than_monthly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "7c096d6046d71b0893b9c9f3b61f0b582485daf3818a4bc97c7a0ee7920ef7fc",
+        "som_book_reading": "82e798c030feb661ca517d230b69761f31a90ae85e74e99ce5a73f54f6fc1fcc"
+      },
+      "flagged": true
+    },
+    {
+      "persona_id": "2163f9057912aa28038cc18ed327615e",
+      "population_index": 9650290,
+      "name": "Kerstin Vestlin",
+      "age": 81,
+      "sample_record_sha256": "ac134e2fae2b1e7227e69923a548ccbbffe08027ffb1eeca619ba76c72ea790d",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "f0835ff881ba8d28b8a31b5cce79c4355ea993f8e6cf704364ce78fca3c2e263",
+        "som_book_reading": "7eb5f924372ba931d809d4122a6a9d84769b185dfa1dad2ed3a1187552dfa574"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "edc5d98747a390ff871a39a1f0e32204",
+      "population_index": 9783108,
+      "name": "Srboljub Bylund",
+      "age": 67,
+      "sample_record_sha256": "5299c5a8774872c5fa84213a0594c3e6211d78e78e4767b13328a547e7b7990e",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "at_least_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "87f1c3e7650bbd19d49552362ebbd6fd9ea2d77387886a8648a09f9d06b944cd",
+        "som_book_reading": "abf954c1594c3a97819fe5591723b7091e273bcf44b0396829d45812d76765f0"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "1f65d0937d2cb7587af21458704aebff",
+      "population_index": 9836417,
+      "name": "Jari Rzeppa",
+      "age": 74,
+      "sample_record_sha256": "2c409a21fcab2942302c803480698f52dd6bf34ba95c42f15c094493f1a75cf1",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "50465bbc0be3084989ff4f9291828b1a0230a3a90ef238eb9a7890589d04f460",
+        "som_book_reading": "7daf2864756aa2a54b67602ab6700b7954e854f65bf573dfae103c8afac5b392"
+      },
+      "flagged": false
+    },
+    {
+      "persona_id": "e46edf2c5796683e8f451dfd4a5bfb39",
+      "population_index": 9931893,
+      "name": "Robert Fredriksson",
+      "age": 60,
+      "sample_record_sha256": "be63936affec07080c5841d9a5a80f951d2e5e70d5a249ab4a5ee85879460332",
+      "values": {
+        "som_reading_to_child": "none_in_year",
+        "som_book_reading": "none_in_year"
+      },
+      "reference_periods": {
+        "som_reading_to_child": "past 12 months",
+        "som_book_reading": "past 12 months"
+      },
+      "source_reference_years": {
+        "som_reading_to_child": 2025,
+        "som_book_reading": 2025
+      },
+      "assignment_sha256": {
+        "som_reading_to_child": "a9c36567642ff0061184ac904c478b9223ef3d30ecbe5b68d259e9d4ad92c161",
+        "som_book_reading": "85c0072dbde99745fa0101ebe45e9016fae19fc19723a803e087114f8b38edf1"
+      },
+      "flagged": false
+    }
+  ],
+  "all_unavailable_pairs": [
+    {
+      "persona_id": "173b68ab463aa11af59c437c3f0bc3ec",
+      "population_index": 10348,
+      "name": "Wilmer Sjöstrand",
+      "age": 15,
+      "sample_record_sha256": "0e6e9566bcf5229a4d16f3f9e331ef52393409f00d8e84e3ffa6ae012949d33d",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "1694cff6c74d3824a439a3dcdff2a12f",
+      "population_index": 1142602,
+      "name": "Felicia Galloni",
+      "age": 10,
+      "sample_record_sha256": "2bda21c2690caf2caf797088e3fc8fffadf92fbaf97f15cc42ffa7e6bc6578f6",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "8c6edbd78708d3335a72a31c521a00a4",
+      "population_index": 1238248,
+      "name": "Julia Djupfeldt",
+      "age": 2,
+      "sample_record_sha256": "f6a98b1f6d251c39878daf7c700634672e6319221d297ed191af782f20ec8504",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "af33fd667fe10d28a401c8b5f285e6e4",
+      "population_index": 1709583,
+      "name": "Davina Olsson",
+      "age": 4,
+      "sample_record_sha256": "bda63e1b1be6acc36f50bed66b08ffa4710fa286a2f30c0b104396abb80ec961",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "8f555a14ce1a56724dd59b722198429e",
+      "population_index": 1752237,
+      "name": "Emma Östberg",
+      "age": 10,
+      "sample_record_sha256": "b8c1aca593f4abe0c36885ee6b9c7766aca4883c0d6b2e70561e29a7fb2e3578",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "d9ad2d7b79d0c7d62c81d6b929a9b836",
+      "population_index": 2019829,
+      "name": "Khadar Nushi",
+      "age": 6,
+      "sample_record_sha256": "ece614ac3607adfd4458aa73ade04dde17205ab4f36c0874cff8e491da670e6d",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "5e3db5796b57a49aabd3db468f6340cc",
+      "population_index": 2115012,
+      "name": "Emil Wastensson",
+      "age": 8,
+      "sample_record_sha256": "b94fb6cd1f75b84604c500e2b8ef25a8e659198ab73cc7020e0cae5d9421f61d",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "f30b48c09ec076689b77c29f333a3103",
+      "population_index": 2240620,
+      "name": "Alma Möller",
+      "age": 4,
+      "sample_record_sha256": "e1e4173d9a3e55c1e405c3d5c1caa30d130fb88b5d45fe56a8ede9c2fd20f10d",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "c031bec493bc7f57e047f554cd65f33c",
+      "population_index": 2327789,
+      "name": "Ludvig Hansson",
+      "age": 14,
+      "sample_record_sha256": "cc75e82051bd415d08448f886c78623e4ce48d9dcd73154d22d6bfa70bd9b673",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "00a7dc67e4ee0ce64e2d5f9c142e3f97",
+      "population_index": 2585675,
+      "name": "Indra Gupta",
+      "age": 1,
+      "sample_record_sha256": "415ac8d7bda9ee9af12d3c918d4e3caccd90b3dbb7c608f001f7765fbb464afa",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "a40543c3f03a985e23019e1e7226e974",
+      "population_index": 3533288,
+      "name": "Charlie Alström",
+      "age": 4,
+      "sample_record_sha256": "3dd782094cc36821eae17b9ae14906f3357094ca0ea12e67a344b56bb378ae37",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "4a149f7242aefac15c10960c1bf9264f",
+      "population_index": 4433819,
+      "name": "Selina Hoppe",
+      "age": 7,
+      "sample_record_sha256": "f514f2291aa67b7f05d216796914d272ddce6a2452868b32ea3056065caed201",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "b9d283dcf933e2d709b75403332abf08",
+      "population_index": 6160756,
+      "name": "Mateo Henriksson",
+      "age": 8,
+      "sample_record_sha256": "95b862af3675b301a9396c6b9ddd4b1e23c09596c0dd0d93c61824c21c07b6f2",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "eb062328fda7f4840efc2cc9defd5b1d",
+      "population_index": 6661385,
+      "name": "Malak Sandström",
+      "age": 10,
+      "sample_record_sha256": "285953d45a18ec3c6d4b69417c1aec4fbdbce6500158102ad52daff74098ad36",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "5e1be63de496b8ac0a71f34ea420a9ff",
+      "population_index": 7171462,
+      "name": "Molly Höglund",
+      "age": 10,
+      "sample_record_sha256": "7716c83e41eba43342475332a504a4300830422cbd7e6c3205fc8338db985e55",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "e1fd4ceae1989e8d6b12e97de5fe6b3a",
+      "population_index": 7387435,
+      "name": "Mohammad Lind",
+      "age": 11,
+      "sample_record_sha256": "256b6fcdd88d85d84bb8f65cb50aa228f940297f2714d0cd1dcd92684cdf733c",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "6e00115f63bcb80e293eccb61ae26a04",
+      "population_index": 7997991,
+      "name": "Alice Nowén",
+      "age": 2,
+      "sample_record_sha256": "1c45cfb5b5644a00d4f8b8c23070e2716cecdbe36c9ff3d1ace7c88bb8a67b53",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "e051d75ec60a1c521a27fcd8b8f71980",
+      "population_index": 8257232,
+      "name": "Agnes Granath",
+      "age": 7,
+      "sample_record_sha256": "41e16e022698b9bb859874215b36cd28953b0060de2f3fa9ecba8e21e815f83a",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    },
+    {
+      "persona_id": "43ed77481fa59a3fb652252adf035f8c",
+      "population_index": 8531450,
+      "name": "Olivia Dube",
+      "age": 9,
+      "sample_record_sha256": "a702bc9a11aaf6ad4443a6d28cea184e8de29abe1d9424e68ef0b6c40623ed3a",
+      "unavailable": [
+        {
+          "id": "som_book_reading",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        },
+        {
+          "id": "som_reading_to_child",
+          "reason": "outside measured age eligibility",
+          "source_ids": [
+            "som_culture_2025"
+          ]
+        }
+      ]
+    }
+  ],
+  "frequency_crosstab": [
+    {
+      "reading_to_child": "none_in_year",
+      "book_reading": "none_in_year",
+      "count": 14
+    },
+    {
+      "reading_to_child": "none_in_year",
+      "book_reading": "yearly_less_than_quarterly",
+      "count": 6
+    },
+    {
+      "reading_to_child": "none_in_year",
+      "book_reading": "quarterly_less_than_monthly",
+      "count": 3
+    },
+    {
+      "reading_to_child": "none_in_year",
+      "book_reading": "monthly_less_than_weekly",
+      "count": 11
+    },
+    {
+      "reading_to_child": "none_in_year",
+      "book_reading": "at_least_weekly",
+      "count": 12
+    },
+    {
+      "reading_to_child": "yearly_less_than_quarterly",
+      "book_reading": "none_in_year",
+      "count": 3
+    },
+    {
+      "reading_to_child": "yearly_less_than_quarterly",
+      "book_reading": "yearly_less_than_quarterly",
+      "count": 6
+    },
+    {
+      "reading_to_child": "yearly_less_than_quarterly",
+      "book_reading": "quarterly_less_than_monthly",
+      "count": 0
+    },
+    {
+      "reading_to_child": "yearly_less_than_quarterly",
+      "book_reading": "monthly_less_than_weekly",
+      "count": 1
+    },
+    {
+      "reading_to_child": "yearly_less_than_quarterly",
+      "book_reading": "at_least_weekly",
+      "count": 4
+    },
+    {
+      "reading_to_child": "quarterly_less_than_monthly",
+      "book_reading": "none_in_year",
+      "count": 1
+    },
+    {
+      "reading_to_child": "quarterly_less_than_monthly",
+      "book_reading": "yearly_less_than_quarterly",
+      "count": 1
+    },
+    {
+      "reading_to_child": "quarterly_less_than_monthly",
+      "book_reading": "quarterly_less_than_monthly",
+      "count": 1
+    },
+    {
+      "reading_to_child": "quarterly_less_than_monthly",
+      "book_reading": "monthly_less_than_weekly",
+      "count": 0
+    },
+    {
+      "reading_to_child": "quarterly_less_than_monthly",
+      "book_reading": "at_least_weekly",
+      "count": 0
+    },
+    {
+      "reading_to_child": "monthly_less_than_weekly",
+      "book_reading": "none_in_year",
+      "count": 2
+    },
+    {
+      "reading_to_child": "monthly_less_than_weekly",
+      "book_reading": "yearly_less_than_quarterly",
+      "count": 1
+    },
+    {
+      "reading_to_child": "monthly_less_than_weekly",
+      "book_reading": "quarterly_less_than_monthly",
+      "count": 0
+    },
+    {
+      "reading_to_child": "monthly_less_than_weekly",
+      "book_reading": "monthly_less_than_weekly",
+      "count": 0
+    },
+    {
+      "reading_to_child": "monthly_less_than_weekly",
+      "book_reading": "at_least_weekly",
+      "count": 3
+    },
+    {
+      "reading_to_child": "at_least_weekly",
+      "book_reading": "none_in_year",
+      "count": 1
+    },
+    {
+      "reading_to_child": "at_least_weekly",
+      "book_reading": "yearly_less_than_quarterly",
+      "count": 1
+    },
+    {
+      "reading_to_child": "at_least_weekly",
+      "book_reading": "quarterly_less_than_monthly",
+      "count": 1
+    },
+    {
+      "reading_to_child": "at_least_weekly",
+      "book_reading": "monthly_less_than_weekly",
+      "count": 3
+    },
+    {
+      "reading_to_child": "at_least_weekly",
+      "book_reading": "at_least_weekly",
+      "count": 6
+    }
+  ],
+  "proposed_integration": {
+    "add_fifth_comparison_to": "reports/release-v4/fixed100-activity-overlap-audit.json",
+    "attach_warning_for_exact_matches_only": true,
+    "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+    "requires_narrative_edit": false,
+    "fixed_values_changed": false,
+    "requires_resampling": false,
+    "acceptance_decision": "Pending parent integration decision; this report changes no delivery behavior."
+  },
+  "proposed_per_person_warnings": [
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:463d12417586732a30181b1e914d257c",
+      "persona_id": "463d12417586732a30181b1e914d257c",
+      "name": "Sara Nilsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "bcc038e93d0498bec797c3dbd72e522290fdd4cd1027153ae61cee9ae6c19a6b"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:e1ca4f8cf463d26a3f6137f28cab09f1",
+      "persona_id": "e1ca4f8cf463d26a3f6137f28cab09f1",
+      "name": "Alexander Jernberg",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "79951dd5d5a3965f7bf417c841c9600a0bd47d20be22014ae213fb79fcd13738"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:e9e8f079122518a6addb9c5a4ad56b1c",
+      "persona_id": "e9e8f079122518a6addb9c5a4ad56b1c",
+      "name": "Ingvar Törnqvist",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "203b17327eb47219c101f82e40b1d463e7ca38d2a1dbc05095536ca674d1f59a"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:108aba6928e78bdf111dedbde75f037d",
+      "persona_id": "108aba6928e78bdf111dedbde75f037d",
+      "name": "Elisabeth Alsalloum",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "ebb707e8557553a0b72162f2551b18ab629b3e5c99c73b0fad6d62f8bc60bfc1"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:6c495bfbd431bc8d24f805044f5663e8",
+      "persona_id": "6c495bfbd431bc8d24f805044f5663e8",
+      "name": "Helen Jönsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "quarterly_less_than_monthly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "66b7488cae58c9ab683dc382bec1d4e94eb45a28a9d530aa65876ac3e97c4412"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:d7a38bd8e18220debf751171c10d9d7c",
+      "persona_id": "d7a38bd8e18220debf751171c10d9d7c",
+      "name": "Jenny Olsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "10bc5de53c30447ef84ed3586df13fedb54af4bc7c9675a271f936a57ed50f32"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:77c81070e32ee296d97000644a5af118",
+      "persona_id": "77c81070e32ee296d97000644a5af118",
+      "name": "Sophie Larsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "quarterly_less_than_monthly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "3b55d88ac2596c58f465275e21d4f17eb5e8eb748d78af248727ad6a34da56db"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:42acd7eee8eec51c2915871092e7e28e",
+      "persona_id": "42acd7eee8eec51c2915871092e7e28e",
+      "name": "Anton Karlsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "monthly_less_than_weekly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "35cd8bc6d583ffc35bbbdc53cfef65ae41404f41a89cb58aaa6852715da48989"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:5152f09c77b3f33df071d820978a3d16",
+      "persona_id": "5152f09c77b3f33df071d820978a3d16",
+      "name": "Tea Wik",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "a309264aaae8a06b44046ecdfbee7dd9057c50d4ba4854f7b7350a5d6def1ea5"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:c7fabccfc04e6cf2a805d09e2712091d",
+      "persona_id": "c7fabccfc04e6cf2a805d09e2712091d",
+      "name": "Magnus Wickberg",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "a9308670a4b263633719bf7323d85e82a59ba021055fb2d4f4b77caa2f49cfb5"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:9f62b9823e5202b48e3a55c140a6178a",
+      "persona_id": "9f62b9823e5202b48e3a55c140a6178a",
+      "name": "Robin Nilsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "7ab639e4b10f22b37f0ebe0ee879b23815b9bb2633f4f3a9ce2894e302bf5546"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:0e59985273c788ce8860952b3e6964a8",
+      "persona_id": "0e59985273c788ce8860952b3e6964a8",
+      "name": "Anders Payne",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "yearly_less_than_quarterly",
+        "som_book_reading": "none_in_year"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "79e96e94423cc086d03070bd835fae3d24d59f32444c4caa55bbdb8ccd403ae9"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:38d2476f2d4f2c7bb30fe66e92211667",
+      "persona_id": "38d2476f2d4f2c7bb30fe66e92211667",
+      "name": "Carina Gunnarsson",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "at_least_weekly",
+        "som_book_reading": "monthly_less_than_weekly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "2b6bc797e486aaccb9c6d4b786066e89bb0f25ee3fd8b7e377321bf313fad516"
+    },
+    {
+      "id": "activity-overlap:reading_to_child_vs_book_reading:cad42e521100c5cb23f84f83d1c3c1a2",
+      "persona_id": "cad42e521100c5cb23f84f83d1c3c1a2",
+      "name": "Yusra Egenaes",
+      "category": "statistical_assignment_overlap",
+      "comparison_id": "reading_to_child_vs_book_reading",
+      "classification": "source_wording_overlap_tension",
+      "component_ids": [
+        "som_reading_to_child",
+        "som_book_reading"
+      ],
+      "values": {
+        "som_reading_to_child": "quarterly_less_than_monthly",
+        "som_book_reading": "yearly_less_than_quarterly"
+      },
+      "message": "Fixed assignments give reading a book to a child a higher frequency than general book reading in the same past-twelve-month window. The source does not restrict general reading to reading for oneself. This is a source-wording overlap tension, not a verified contradictory survey response. Preserve both draws and do not invent a self-only restriction to reconcile them.",
+      "audit_path": "reports/release-v4/fixed100-reading-overlap-proposal.json",
+      "requires_narrative_edit": false,
+      "fixed_values_changed": false,
+      "sample_record_sha256": "bae06a4236b3a7647cdd9d002073330e8b1b36f57fa455b37b4b799df25dd73b"
+    }
+  ],
+  "unsupported_inferences_rejected": [
+    "These counts estimate prevalence in the whole 10M population.",
+    "Every flagged pair is a contradictory empirical survey response.",
+    "General book reading means only reading for oneself.",
+    "Reading to a child necessarily means one of the person's own children.",
+    "A warning automatically requires a narrative edit, a statistical value change, or resampling."
+  ],
+  "fixed_inputs_unchanged": {
+    "artifacts/releases/v4/biographies/sampled.json": true,
+    "artifacts/releases/v4/population/registry.json": true,
+    "reports/release-v4/fixed100-activity-overlap-audit.json": true,
+    "research/rich_personas/everyday/raw/som_culture_2025.pdf": true,
+    "research/rich_personas/everyday/raw/som_culture_2025.txt": true
+  }
+}

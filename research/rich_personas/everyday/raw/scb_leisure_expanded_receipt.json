@@ -1,0 +1,15 @@
+{
+  "id": "scb_leisure_expanded",
+  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0101/LE0101F/LE01012021F01",
+  "sha256": "1605813c9bb24ef4607a50e6d09fe0cc9c0a7c0b7e552e76ae394b271f9d233f",
+  "reference_years": [
+    "2018-2019",
+    "2021-2021",
+    "2022-2022",
+    "2023-2023",
+    "2024-2024",
+    "2025-2025"
+  ],
+  "retrieved": "2026-11-28",
+  "row_count": 3060
+}

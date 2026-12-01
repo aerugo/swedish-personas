@@ -1,0 +1,91 @@
+[
+  [
+    "A1:No.",
+    "B1:Key",
+    "C1:English",
+    "D1:German",
+    "E1:French",
+    "F1:Italian",
+    "G1:Note"
+  ],
+  [
+    "A2:1",
+    "B2:0",
+    "C2:On the whole, I am satisfied with myself.",
+    "D2:Alles in allem bin ich mit mir selbst zufrieden.",
+    "E2:Dans l'ensemble, je suis satisfait(e) de moi.",
+    "F2:A volte penso di essere un buono a nulla."
+  ],
+  [
+    "A3:2",
+    "B3:1",
+    "C3:At times I think I am no good at all.",
+    "D3:Hin und wieder denke ich, dass ich gar nichts tauge.",
+    "E3:Il m'arrive de penser que je suis un(e) bon(ne) à rien.",
+    "F3:Complessivamente sono soddisfatto di me stesso."
+  ],
+  [
+    "A4:3",
+    "B4:0",
+    "C4:I feel that I have a number of good qualities.",
+    "D4:Ich besitze eine Reihe guter Eigenschaften.",
+    "E4:Je pense que je possède un certain nombre de belles qualités.",
+    "F4:Penso di avere un certo numero di qualità."
+  ],
+  [
+    "A5:4",
+    "B5:0",
+    "C5:I am able to do things as well as most other people.",
+    "D5:Ich besitze die gleichen Fähigkeiten wie die meisten anderen Menschen auch.",
+    "E5:Je suis capable de faire les choses aussi bien que la mojorité des gens.",
+    "F5:Sono in grado di fare le cose bene almeno come la maggior parte delle persone."
+  ],
+  [
+    "A6:5",
+    "B6:1",
+    "C6:I feel I do not have much to be proud of.",
+    "D6:Ich fürchte, es gibt nicht viel, worauf ich stolz sein kann.",
+    "E6:Je sens peu de raisons d'être fier(e) de moi.",
+    "F6:Penso di non avere molto di cui essere fiero."
+  ],
+  [
+    "A7:6",
+    "B7:1",
+    "C7:I certainly feel useless at times.",
+    "D7:Ich fühle mich von Zeit zu Zeit richtig nutzlos.",
+    "E7:Parfois je me sens vraiment inutile.",
+    "F7:Senza dubbio a volte mi sento inutile."
+  ],
+  [
+    "A8:7",
+    "B8:0",
+    "C8:I feel that I'm a person of worth, at least on an equal plane with others.",
+    "D8:Ich halte mich für einen wertvollen Menschen, jedenfalls bin ich nicht weniger wertvoll als andere auch.",
+    "E8:Je pense que je suis une personne de valeur, au moins égal(e) à n'importe qui d'autre.",
+    "F8:Penso di valere almeno quanto gli altri."
+  ],
+  [
+    "A9:8",
+    "B9:1",
+    "C9:I wish I could have more respect for myself.",
+    "D9:Ich wünschte, ich könnte vor mir selbst mehr Achtung haben.",
+    "E9:J'aimerais avoir plus de respect pour moi-même.",
+    "F9:Desidererei aver maggior rispetto di me stesso."
+  ],
+  [
+    "A10:9",
+    "B10:1",
+    "C10:All in all, I am inclined to feel that I am a failure.",
+    "D10:Alles in allem neige ich dazu, mich für einen Versager zu halten.",
+    "E10:Tout bien considéré, je suis porté(e) à me considérer comme un(e) raté(e) ",
+    "F10:Sono portato a pensare di essere un vero fallimento."
+  ],
+  [
+    "A11:10",
+    "B11:0",
+    "C11:I take a positive attitude toward myself.",
+    "D11:Ich habe eine positive Einstellung zu mir selbst gefunden.",
+    "E11:J'ai une attitude positive vis-à-vis moi-même.",
+    "F11:Ho un atteggiamento positivo verso me stesso."
+  ]
+]

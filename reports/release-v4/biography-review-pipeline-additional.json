@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "status": "cohort_review_in_progress",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex editorial review",
+    "human_review_claimed": false
+  },
+  "reviewed_count": 3,
+  "profiles": [
+    {
+      "id": "9931b8f2c347e80013ef9bebebdd66cf",
+      "name": "Ida Söderbergh",
+      "source_path": "artifacts/releases/v4/biographies/profiles/9931b8f2c347e80013ef9bebebdd66cf.json",
+      "source_profile_sha256": "323ff429b65a896e1bd2578f6a07be097af5bcd8bcfdc5ba153739f3c8611170",
+      "source_file_sha256": "474ba90670018cfc6d9089d734a77ec5931f3b133d9f09a29d16c28957dc2672",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "ida-agreement",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "Samma lugn praktiska hållning",
+          "replacement": "Samma lugna praktiska hållning",
+          "finding": "Incorrect adjective agreement.",
+          "evidence": [
+            "texts.persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "ida-parent-birthplace",
+          "severity": "minor",
+          "category": "source_meaning",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Pappan Per är svensk och har eftergymnasial utbildning",
+          "replacement": "Pappan Per är född i Sverige och har eftergymnasial utbildning",
+          "finding": "The supplied fact is birthplace, not citizenship or nationality. Retain the exact source meaning.",
+          "evidence": [
+            "base.parent_birth_countries.father",
+            "life_record.major_attributes[attribute=Föräldrarnas nuvarande situation]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Age29, study21–23, move24, partnership27 and boat purchase28 are internally consistent.",
+        "Living alone with no children/pets remains distinct from having a nonresident partner; ownership of the repair-needed boat does not become recent boating.",
+        "Mother Finland-born and father Sweden-born are preserved without inferring their nationality; parent education levels are correctly distinct.",
+        "No established current occupation is invented; education supports practical skills and home projects only.",
+        "Holiday affordability is genuinely positive while actual week-away is negative, so choosing a home-project year is consistent here.",
+        "Religious nonaffiliation/no belief does not preclude the explicitly fictional advent visit; no diagnosis is inferred from mild worry or negative diabetes endpoint."
+      ],
+      "life_only_warnings": [
+        "The immutable life ledger contains a few word-form errors (e.g. pockets bok) that final prose does not repeat."
+      ]
+    },
+    {
+      "id": "368b4cb9f8284a671928937c4726c740",
+      "name": "Karl Lindblad",
+      "source_path": "artifacts/releases/v4/biographies/profiles/368b4cb9f8284a671928937c4726c740.json",
+      "source_profile_sha256": "65b6716f0ca3863b38258d2aff218871adc17107787582db0b01b706e1bd7d10",
+      "source_file_sha256": "846e5be2e1b2319a1b0bda39b9f08cc2624da934baf3aff6a786ec0c5be14b54",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": true,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "karl-cohabiting-role",
+          "severity": "major",
+          "category": "family_scope",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "Han och hustrun Elin, 35, bor",
+          "replacement": "Han och partnern Elin, 35, bor",
+          "finding": "Household role Bsamm is cohabiting partner, distinct from Bgift; legal married status does not establish that the co-resident partner is the spouse. Remove only that unsupported relationship linkage.",
+          "evidence": [
+            "selected_components[id=household_person_position].value",
+            "selected_components[id=household_person_position].value_labels.position",
+            "base.marital_status"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "karl-workbay",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "låna en arbetsbås",
+          "replacement": "låna ett arbetsbås",
+          "finding": "Incorrect grammatical gender.",
+          "evidence": [
+            "texts.professional_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "karl-welding-sleeve",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "en gammal svetsarm som rustning",
+          "replacement": "en gammal svetsärm som rustning",
+          "finding": "The wearable welding sleeve is svetsärm; svetsarm denotes a welding arm and is not the costume garment described.",
+          "evidence": [
+            "life_record.details[id=d04]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "karl-second-read-glovebox",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "bilens handsfack",
+          "replacement": "bilens handskfack",
+          "finding": "Missing k in handskfack; found during the separate complete derived reading and already present in the immutable original.",
+          "evidence": [
+            "texts.healthcare_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review",
+          "discovery_stage": "second_complete_read"
+        }
+      ],
+      "positive_observations": [
+        "Two own children registered with their mother remain distinct from zero registered resident children; frequent visits do not change that scope.",
+        "Age36, births24/27, children12/9, mechanic19, adviser28 and manager32 match the timeline.",
+        "Recorded fraud event at23 falls inside the assigned15–30 history window; the later victimization is not confused with his own offending.",
+        "Allergy is a positive base endpoint; pollen type and medication are fictional life details rather than new source claims.",
+        "Important Christian identification without belief in God remains intact, and no affiliation or faith is inferred from his name.",
+        "A seaworthy household kayak can be used by Elin while Karl has not used it in the measured year."
+      ],
+      "life_only_warnings": [
+        "The immutable life ledger identifies the co-resident partner as wife and supplies a marriage event, while the registered household role is Bsamm rather than Bgift. Final text removes the specific spouse linkage; legal married status remains unchanged.",
+        "The life ledger contains a welding-arm versus wearable-sleeve word error propagated to final text; the targeted correction is limited to that spelling."
+      ]
+    },
+    {
+      "id": "52b9ada1216c5e2746a7de8157f14d49",
+      "name": "Käthe Frick",
+      "source_path": "artifacts/releases/v4/biographies/profiles/52b9ada1216c5e2746a7de8157f14d49.json",
+      "source_profile_sha256": "1fd443a7cc434411a0a05e67987497c12ac4b38644aeaf1f6b3b243919beb045",
+      "source_file_sha256": "86250b289a2b5befcb330076f943276a2e9d8b7b084ad0f6a38935d5f46cdb02",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": true,
+        "health_period_expansion_found": true
+      },
+      "findings": [
+        {
+          "id": "kathe-depression-period",
+          "severity": "major",
+          "category": "health_measurement",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "Efter ett år med depression och svår ängslan har han också flera lugna, innehållsrika dagar.",
+          "replacement": "Under det senaste året har han fått en depressionsdiagnos. Trots svår ängslan har han också flera lugna, innehållsrika dagar.",
+          "finding": "A reported diagnosis during the past12months and current severe anxiety do not establish that both conditions persisted for a full year. Preserve the observed periods without adding duration.",
+          "evidence": [
+            "selected_components[id=health_depression_doctor_history]",
+            "selected_components[id=health_anxiety_severity]",
+            "life_record.major_attributes[attribute=Psykisk hälsa]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Male self-description and han pronouns are retained independently of female registered sex and the name; no transition history or sexuality rewrite is inferred.",
+        "Household role Bgift supports the named co-resident spouse here; unlike Bsamm cases, no spouse wording needs correction.",
+        "Age81, marriage23/58years, children born25/28 now56/53, house61/20years and retirement65 are consistent.",
+        "High blood pressure is positive in base_health_context, and depression diagnosis in past12months is a positive assigned endpoint; medication and follow-up are fictional ledger elaborations.",
+        "Current severe anxiety and recent good wellbeing are not treated as mutually exclusive; no onset/duration is inferred after the targeted correction.",
+        "Weekly prayer and belief coexist with nonaffiliation, low religious importance, no recent services and an earlier advent visit."
+      ],
+      "life_only_warnings": [
+        "The immutable life timeline places the doctor diagnosis at age80, but the assigned source is diagnosis during the past12months, not symptom onset. Final summary must not expand it into a full year of both depression and severe anxiety."
+      ]
+    }
+  ],
+  "summary": {
+    "major_findings": 2,
+    "minor_findings": 5
+  }
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "nvidia/redhatai/diffusiongemma-26b-a4b-it-fp8-dynamic",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "evaluation"
+  },
+  {
+    "id": "nvidia/google/gemma-2-9b-it",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 4096,
+    "max_output_tokens": 4096
+  },
+  {
+    "id": "nvidia/google/gemma-4-31b-it",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/mistralai/mistral-7b-instruct-v0.3",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/mistralai/mixtral-8x22b-instruct-v01",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/nvidia/nv-rerankqa-mistral-4b-v3",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "rerank"
+  },
+  {
+    "id": "nvidia/qwen/qwen3-32b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/qwen/qwen3-embedding-0.6b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "embedding",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/qwen/qwen3-embedding-8b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "embedding",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/qwen/qwen3-next-80b-a3b-instruct",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3-reranker-0.6b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "rerank",
+    "max_input_tokens": 40960,
+    "max_output_tokens": 40960
+  },
+  {
+    "id": "nvidia/qwen/qwen3-reranker-8b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "rerank",
+    "max_input_tokens": 40960,
+    "max_output_tokens": 40960
+  },
+  {
+    "id": "nvidia/qwen/qwen3-vl-embedding-8b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "embedding",
+    "max_input_tokens": 8192,
+    "max_output_tokens": 8192
+  },
+  {
+    "id": "nvidia/qwen/qwen3.5-0.8b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3.5-122b-a10b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3.5-9b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3.6-27b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3.6-35b-a3b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3.5-35b-a3b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3.8-27b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 229376,
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia/deepseek-ai/deepseek-v4-flash",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "id": "nvidia/deepseek-ai/deepseek-v4-pro",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 384000
+  },
+  {
+    "id": "nvidia/moonshotai/kimi-k2.7",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262000
+  },
+  {
+    "id": "nvidia/moonshotai/kimi-k2.6",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 131072
+  },
+  {
+    "id": "nvidia/moonshotai/kimi-k2.5",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 131072
+  },
+  {
+    "id": "nvidia/zai-org/glm-5.3-flash",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "nvidia/zai-org/glm-5.2",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "nvidia/zai-org/glm-5.1",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000
+  },
+  {
+    "id": "nvidia/qwen/qwen-235b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 16384
+  },
+  {
+    "id": "nvidia/qwen/qwen3.8-flash-next",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_output_tokens": 32768
+  },
+  {
+    "id": "nvidia_dynamo/deepseek-ai/deepseek-v4-flash-nvfp4-elb",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576
+  },
+  {
+    "id": "nvidia_dynamo/moonshotai/kimi-k2.6-nvfp4-elb",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144
+  },
+  {
+    "id": "nvidia/qwen/qwen3-5-397b-a17b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 131072
+  },
+  {
+    "id": "nvidia/google/evals-gemma-4-31b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144
+  },
+  {
+    "id": "nvidia/google/evals-gemma-4-26b-a4b",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 262144
+  },
+  {
+    "id": "nvidia/deepseek-ai/deepseek-v4.1-flash-1017",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "id": "nvidia/moonshotai/kimi-k3.1-pro",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 1048576
+  },
+  {
+    "id": "nvidia/moonshotai/kimi-k3",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 262144
+  },
+  {
+    "id": "nvidia/zai-org/glm-5.3",
+    "object": "model",
+    "created": 1677610602,
+    "owned_by": "openai",
+    "mode": "chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000
+  }
+]

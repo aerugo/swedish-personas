@@ -1,0 +1,13 @@
+runTest (experiments.archive.frozen_runtime.FrozenRuntimeCase.runTest)
+Complete historical module using gemma_adjacent_statistics_v1_same8 ... ok
+runTest (experiments.archive.frozen_runtime.FrozenRuntimeCase.runTest)
+Complete historical module using gemma_v1_broad48_checkpoint ... ok
+runTest (experiments.archive.frozen_runtime.FrozenRuntimeCase.runTest)
+Complete historical module using gemma_portrait_composition_v1_probe3 ... ok
+runTest (experiments.archive.frozen_runtime.FrozenRuntimeCase.runTest)
+Complete historical module using gemma_relationship21_check ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 80.510s
+
+OK

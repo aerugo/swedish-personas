@@ -1,0 +1,145 @@
+{
+  "query": [
+    {
+      "code": "Indikator",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "F556",
+          "F670"
+        ]
+      }
+    },
+    {
+      "code": "Redovisningsgrupp",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "16+",
+          "16-84",
+          "30-49",
+          "50-64",
+          "65+",
+          "16-19",
+          "16-24",
+          "16-29",
+          "20-29",
+          "25-34",
+          "30-39",
+          "35-44",
+          "40-49",
+          "45-54",
+          "50-59",
+          "55-64",
+          "60-64",
+          "65-69",
+          "65-74",
+          "70-79",
+          "75-84",
+          "80+",
+          "85+",
+          "100",
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "306",
+          "TOTINUT",
+          "INFO",
+          "UTFO",
+          "UTNO",
+          "UTEU",
+          "UTOE",
+          "UTUE",
+          "TOTVIST",
+          "0-9",
+          "10+",
+          "11",
+          "21",
+          "3+4",
+          "8",
+          "8+",
+          "TOTKVINT",
+          "DKV1",
+          "DKV2",
+          "DKV3",
+          "DKV4",
+          "DKV5",
+          "HUSTOT",
+          "SYSSARB",
+          "ARBANST",
+          "ARBFOR",
+          "STUD",
+          "ARLO",
+          "PENS",
+          "OVR1",
+          "TOTNUTS",
+          "OVR2",
+          "SE11",
+          "SE12",
+          "SE21",
+          "SE22",
+          "SE23",
+          "SE31",
+          "SE32",
+          "SE33",
+          "TOTURB",
+          "STOS",
+          "MSFO",
+          "GLOM",
+          "E90",
+          "FU1",
+          "KVBO",
+          "FU2",
+          "ESUB",
+          "ESMB",
+          "SMUB",
+          "SBMB",
+          "SAMYRKE",
+          "ARBYRKE",
+          "TJMYRKE",
+          "BEF"
+        ]
+      }
+    },
+    {
+      "code": "Kon",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "00",
+          "030",
+          "020"
+        ]
+      }
+    },
+    {
+      "code": "ContentsCode",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "000005UY",
+          "000005V1"
+        ]
+      }
+    },
+    {
+      "code": "Tid",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "2018-2019",
+          "2021-2021",
+          "2022-2022",
+          "2023-2023",
+          "2024-2024",
+          "2025-2025"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "json"
+  }
+}

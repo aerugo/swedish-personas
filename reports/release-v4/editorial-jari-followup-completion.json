@@ -1,0 +1,22 @@
+{
+  "schema_version": "editorial-queue-completion-1",
+  "checked_utc": "2026-12-01T07:18:38.827950+00:00",
+  "status": "completed_and_separately_accepted",
+  "job_count": 1,
+  "recovery_messages": 0,
+  "person_id": "1f65d0937d2cb7587af21458704aebff",
+  "queue_sha256": "f2dc1d56d9c1026d1f5be8e66f46315b7429a54ea00c3025482480e6c2120cab",
+  "log_sha256": "70dc98f60f5c6ce2a1a4fac595510d45a4ea6e425b082ea63c71f3905a0afe7d",
+  "launch_sha256": "db29952450905ff04c512d983f82960e8851b1c915908edfc776024e238ea123",
+  "files_sha256": {
+    "artifacts/releases/v4/reviewed-biographies/1f65d0937d2cb7587af21458704aebff/followups/1f65d0937d2cb7587af21458704aebff/input.json": "85c65e309163e911e2daa549c0e1d6e84db7f227f2d12f166495aec92c167cf4",
+    "artifacts/releases/v4/reviewed-biographies/1f65d0937d2cb7587af21458704aebff/followups/1f65d0937d2cb7587af21458704aebff/revision.json": "e38d698849edc2a73a0dce61f008765ff893556295f10cb4a43238e2c354e8d9",
+    "artifacts/releases/v4/reviewed-biographies/1f65d0937d2cb7587af21458704aebff/followups/1f65d0937d2cb7587af21458704aebff/profile.json": "69e21c445171d02fb3c134f0baf592223e6711207041e1777150a9ec30e95b4e",
+    "artifacts/releases/v4/reviewed-biographies/1f65d0937d2cb7587af21458704aebff/followups/1f65d0937d2cb7587af21458704aebff/review.json": "6bd23f1638fea7d55011e38be7ccb154de660f3db95133024a385f8be5d01d1b"
+  },
+  "final_profile_sha256": "010699402fe8fd54b838ba6726ed765227e5af264f9d8b5469d3ca680fddf88a",
+  "revision_layers": 2,
+  "source_original_sha256": "317243d6f6b01c927109ed31cb1062d4f9583ad461f17928674fd34be02c6f6c",
+  "fixed_fields_unchanged": true,
+  "scope": "Actual one-job provider output, authenticated exact patch and separate full Codex reading; not human validation or all100 release acceptance."
+}

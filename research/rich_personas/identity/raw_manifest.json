@@ -1,0 +1,120 @@
+{
+  "created_on": "2026-11-28",
+  "files": [
+    {
+      "path": "raw/gfs_alcohol_supplement.xlsx",
+      "bytes": 9907,
+      "sha256": "215333bd008102f62d6487941db12ac5dcca5401cc04ea76fd544beed980265f"
+    },
+    {
+      "path": "raw/gfs_alcohol_tables.pdf",
+      "bytes": 17180282,
+      "sha256": "48cea65127a7f9f3950f5c8c2f5c3beb67384ffaaeb77be67a0a1a89687007bc"
+    },
+    {
+      "path": "raw/gfs_alcohol_tables.txt",
+      "bytes": 875412,
+      "sha256": "e7c585c3284ec13a4531d9db66b8398f2f1c29a0cdf4912b1b335fb3f1011d0a"
+    },
+    {
+      "path": "raw/gfs_sweden_alcohol_p64.png",
+      "bytes": 288235,
+      "sha256": "9bd7ec3473c3a000778a846b59273834b86286d6b81a03be966ed2ae4ce76e7c"
+    },
+    {
+      "path": "raw/scb_adoption_data.json",
+      "bytes": 2349,
+      "sha256": "d62619506bceb710d67f448d2eea09483fb034db37a219f08aab16d5ae7b53f6"
+    },
+    {
+      "path": "raw/scb_adoption_metadata.json",
+      "bytes": 1032,
+      "sha256": "3371a76d467a8868775df8a086be3684ad6dbd2437d1120b51d409d6ff752f40"
+    },
+    {
+      "path": "raw/scb_adoption_query.json",
+      "bytes": 455,
+      "sha256": "0d4bd220915e966fd78eb8967c48d5446fb7d4cb5364e980224ab39531a5497b"
+    },
+    {
+      "path": "raw/scb_adoption_receipt.json",
+      "bytes": 439,
+      "sha256": "2f167e72b37bca55e7e565d3712824e9923a2f67d49869d8f16a921483890773"
+    },
+    {
+      "path": "raw/scb_four_cohorts_2025.pdf",
+      "bytes": 645790,
+      "sha256": "8351422ece5bef7f88a3f9194f2e70db45a79b64f959c75bae59c286647538fd"
+    },
+    {
+      "path": "raw/scb_four_cohorts_p50.png",
+      "bytes": 188187,
+      "sha256": "efe79ff76cde3da5974345175e3e04078ff0b00fc0b9a5b45fb191cffa57f939"
+    },
+    {
+      "path": "raw/scb_household_children_data.json",
+      "bytes": 95278,
+      "sha256": "e044daee0173c3214141671cf0dd6e81c1114dcf2a330b8eebb6f44c35703250"
+    },
+    {
+      "path": "raw/scb_household_children_metadata.json",
+      "bytes": 9096,
+      "sha256": "1e463886412b3e2dda398c1bc8420cab957a16e26c90f2901883346cf6dc7f2b"
+    },
+    {
+      "path": "raw/scb_household_children_query.json",
+      "bytes": 1586,
+      "sha256": "14f5092397ea7c6a23f16898d4d51c4e43f092108960c3842b8aebbc49eda9e0"
+    },
+    {
+      "path": "raw/scb_household_children_receipt.json",
+      "bytes": 499,
+      "sha256": "87e1df2658bcbc911c794acf6a01e2e8b30600f9ae9645ebe64a08257f6d1fde"
+    },
+    {
+      "path": "raw/scb_household_index.json",
+      "bytes": 2473,
+      "sha256": "cc5846bdf0e23b17968b38ffc7e66552dc99725d3b6dc353fba0a29bc77abf76"
+    },
+    {
+      "path": "raw/scb_household_position_data.json",
+      "bytes": 119692,
+      "sha256": "a179655c96ba6ec07f7f12659c392fd60bbfce21f9f1f07af523f65b86685cf6"
+    },
+    {
+      "path": "raw/scb_household_position_metadata.json",
+      "bytes": 3572,
+      "sha256": "6a3a51943d495f7fca3afa9a2aa8660e046766cf9ba921887bd4d485217a2935"
+    },
+    {
+      "path": "raw/scb_household_position_query.json",
+      "bytes": 1583,
+      "sha256": "bc6978976b24d83fcf773b03b6e7a7f36f0b4a11e7a3cd4088573019ff40412a"
+    },
+    {
+      "path": "raw/scb_household_position_receipt.json",
+      "bytes": 488,
+      "sha256": "9fb352f7a80dc7f74936c3adc3bfb5cb1dcede6ea2bc2ded267fa9617474d50e"
+    },
+    {
+      "path": "raw/scb_integration_data.json",
+      "bytes": 56511,
+      "sha256": "0d7150d9defd4aba8f991ee8281f95f4122d46f18f8c22f4edd808252458dfb0"
+    },
+    {
+      "path": "raw/scb_integration_metadata.json",
+      "bytes": 2763,
+      "sha256": "85a8982c9d8859410494287d9ddb6f33eb0d6f584c6c24af4044bfeb97327195"
+    },
+    {
+      "path": "raw/scb_integration_query.json",
+      "bytes": 901,
+      "sha256": "8eeb203c4959b96a8d1dd8cc96d1b46403a78086da30ceabed936592fb948fd5"
+    },
+    {
+      "path": "raw/scb_integration_receipt.json",
+      "bytes": 340,
+      "sha256": "0fd2d0c6cbde68896b8db3157ac6f38764232728e6d02139f357425bee16f7a4"
+    }
+  ]
+}

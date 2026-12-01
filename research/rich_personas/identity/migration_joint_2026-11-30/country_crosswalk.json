@@ -1,0 +1,1021 @@
+{
+  "version": "migration-country-crosswalk-0.1",
+  "countries": {
+    "AF": {
+      "label": "Afghanistan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AL": {
+      "label": "Albanien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "DZ": {
+      "label": "Algeriet",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AD": {
+      "label": "Andorra",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AO": {
+      "label": "Angola",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AG": {
+      "label": "Antigua och Barbuda",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AR": {
+      "label": "Argentina",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AM": {
+      "label": "Armenien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AU": {
+      "label": "Australien",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AZ": {
+      "label": "Azerbajdzjan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BS": {
+      "label": "Bahamas",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BH": {
+      "label": "Bahrain",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BD": {
+      "label": "Bangladesh",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BB": {
+      "label": "Barbados",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BY": {
+      "label": "Belarus",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BE": {
+      "label": "Belgien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BZ": {
+      "label": "Belize",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BJ": {
+      "label": "Benin",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BM": {
+      "label": "Bermuda",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BT": {
+      "label": "Bhutan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BO": {
+      "label": "Bolivia",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BA": {
+      "label": "Bosnien och Hercegovina",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BW": {
+      "label": "Botswana",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BR": {
+      "label": "Brasilien",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "VG": {
+      "label": "Brittiska Jungfruöarna",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BN": {
+      "label": "Brunei",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BG": {
+      "label": "Bulgarien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BF": {
+      "label": "Burkina Faso",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "BI": {
+      "label": "Burundi",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CF": {
+      "label": "Centralafrikanska republiken",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CL": {
+      "label": "Chile",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CO": {
+      "label": "Colombia",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CR": {
+      "label": "Costa Rica",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CY": {
+      "label": "Cypern",
+      "region": "020",
+      "basis": "SCB table note: Europe from 2004"
+    },
+    "DK": {
+      "label": "Danmark",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CD": {
+      "label": "Demokratiska republiken Kongo",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "DJ": {
+      "label": "Djibouti",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "DM": {
+      "label": "Dominica",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "DO": {
+      "label": "Dominikanska republiken",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "EC": {
+      "label": "Ecuador",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "EG": {
+      "label": "Egypten",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GQ": {
+      "label": "Ekvatorialguinea",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SV": {
+      "label": "El Salvador",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CI": {
+      "label": "Elfenbenskusten",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ER": {
+      "label": "Eritrea",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "EE": {
+      "label": "Estland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SZ": {
+      "label": "Eswatini",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ET": {
+      "label": "Etiopien",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "FJ": {
+      "label": "Fiji",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PH": {
+      "label": "Filippinerna",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "FI": {
+      "label": "Finland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "FR": {
+      "label": "Frankrike",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AE": {
+      "label": "Förenade Arabemiraten",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GB": {
+      "label": "Förenade kungariket (Storbritannien och Nordirland)",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "US": {
+      "label": "Förenta staterna (USA)",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GA": {
+      "label": "Gabon",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GM": {
+      "label": "Gambia",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GE": {
+      "label": "Georgien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GH": {
+      "label": "Ghana",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GI": {
+      "label": "Gibraltar",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GR": {
+      "label": "Grekland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GD": {
+      "label": "Grenada",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GT": {
+      "label": "Guatemala",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GN": {
+      "label": "Guinea",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GW": {
+      "label": "Guinea-Bissau",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "GY": {
+      "label": "Guyana",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "HT": {
+      "label": "Haiti",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "HN": {
+      "label": "Honduras",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "HK": {
+      "label": "Hongkong",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IN": {
+      "label": "Indien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ID": {
+      "label": "Indonesien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IQ": {
+      "label": "Irak",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IR": {
+      "label": "Iran",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IE": {
+      "label": "Irland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IS": {
+      "label": "Island",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IL": {
+      "label": "Israel",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "IT": {
+      "label": "Italien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "JM": {
+      "label": "Jamaica",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "JP": {
+      "label": "Japan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "YE": {
+      "label": "Jemen",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "JO": {
+      "label": "Jordanien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "YU": {
+      "label": "Jugoslavien",
+      "region": "020",
+      "basis": "Historical Yugoslavia; geographic crosswalk"
+    },
+    "KH": {
+      "label": "Kambodja",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CM": {
+      "label": "Kamerun",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CA": {
+      "label": "Kanada",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CV": {
+      "label": "Kap Verde",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KZ": {
+      "label": "Kazakstan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KE": {
+      "label": "Kenya",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CN": {
+      "label": "Kina",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KG": {
+      "label": "Kirgizistan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KI": {
+      "label": "Kiribati",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KM": {
+      "label": "Komorerna",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CG": {
+      "label": "Kongo",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "XK": {
+      "label": "Kosovo",
+      "region": "020",
+      "basis": "Kosovo; geographic crosswalk"
+    },
+    "HR": {
+      "label": "Kroatien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CU": {
+      "label": "Kuba",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KW": {
+      "label": "Kuwait",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LA": {
+      "label": "Laos",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LS": {
+      "label": "Lesotho",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LV": {
+      "label": "Lettland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LB": {
+      "label": "Libanon",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LR": {
+      "label": "Liberia",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LY": {
+      "label": "Libyen",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LI": {
+      "label": "Liechtenstein",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LT": {
+      "label": "Litauen",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LU": {
+      "label": "Luxemburg",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MG": {
+      "label": "Madagaskar",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MW": {
+      "label": "Malawi",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MY": {
+      "label": "Malaysia",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MV": {
+      "label": "Maldiverna",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ML": {
+      "label": "Mali",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MT": {
+      "label": "Malta",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MA": {
+      "label": "Marocko",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MH": {
+      "label": "Marshallöarna",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MR": {
+      "label": "Mauretanien",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MU": {
+      "label": "Mauritius",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MX": {
+      "label": "Mexiko",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MZ": {
+      "label": "Moçambique",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MD": {
+      "label": "Moldavien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MC": {
+      "label": "Monaco",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MN": {
+      "label": "Mongoliet",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ME": {
+      "label": "Montenegro",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MM": {
+      "label": "Myanmar",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NA": {
+      "label": "Namibia",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NR": {
+      "label": "Nauru",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NL": {
+      "label": "Nederländerna",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NP": {
+      "label": "Nepal",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NI": {
+      "label": "Nicaragua",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NE": {
+      "label": "Niger",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NG": {
+      "label": "Nigeria",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KP": {
+      "label": "Nordkorea",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "MK": {
+      "label": "Nordmakedonien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NO": {
+      "label": "Norge",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "NZ": {
+      "label": "Nya Zeeland",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "OM": {
+      "label": "Oman",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PK": {
+      "label": "Pakistan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PW": {
+      "label": "Palau",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PS": {
+      "label": "Palestina",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PA": {
+      "label": "Panama",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PG": {
+      "label": "Papua Nya Guinea",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PY": {
+      "label": "Paraguay",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PE": {
+      "label": "Peru",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PL": {
+      "label": "Polen",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "PT": {
+      "label": "Portugal",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "QA": {
+      "label": "Qatar",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "RO": {
+      "label": "Rumänien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "RW": {
+      "label": "Rwanda",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "RU": {
+      "label": "Ryssland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KN": {
+      "label": "Saint Kitts och Nevis",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LC": {
+      "label": "Saint Lucia",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "VC": {
+      "label": "Saint Vincent och Grenadinerna",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SB": {
+      "label": "Salomonöarna",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "WS": {
+      "label": "Samoa",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SM": {
+      "label": "San Marino",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ST": {
+      "label": "Sao Tomé och Principe",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SA": {
+      "label": "Saudiarabien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CH": {
+      "label": "Schweiz",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SN": {
+      "label": "Senegal",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "RS": {
+      "label": "Serbien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CS": {
+      "label": "Serbien och Montenegro",
+      "region": "020",
+      "basis": "Historical Serbia and Montenegro; geographic crosswalk"
+    },
+    "SC": {
+      "label": "Seychellerna",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SL": {
+      "label": "Sierra Leone",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SG": {
+      "label": "Singapore",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SK": {
+      "label": "Slovakien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SI": {
+      "label": "Slovenien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SO": {
+      "label": "Somalia",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SU": {
+      "label": "Sovjetunionen",
+      "region": "050",
+      "basis": "SCB region explicitly includes Soviet Union"
+    },
+    "ES": {
+      "label": "Spanien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "LK": {
+      "label": "Sri Lanka",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SD": {
+      "label": "Sudan",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SR": {
+      "label": "Surinam",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SE": {
+      "label": "Sverige",
+      "region": "010",
+      "basis": "Sweden separately identified by SCB"
+    },
+    "ZA": {
+      "label": "Sydafrika",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "KR": {
+      "label": "Sydkorea",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SS": {
+      "label": "Sydsudan",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "SY": {
+      "label": "Syrien",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TJ": {
+      "label": "Tadzjikistan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TW": {
+      "label": "Taiwan",
+      "region": "040",
+      "basis": "Taiwan; geographic crosswalk"
+    },
+    "TZ": {
+      "label": "Tanzania",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TD": {
+      "label": "Tchad",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TH": {
+      "label": "Thailand",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "CZ": {
+      "label": "Tjeckien",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "QT": {
+      "label": "Tjeckoslovakien",
+      "region": "020",
+      "basis": "Historical Czechoslovakia; geographic crosswalk"
+    },
+    "TG": {
+      "label": "Togo",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TO": {
+      "label": "Tonga",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TT": {
+      "label": "Trinidad och Tobago",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TN": {
+      "label": "Tunisien",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "TR": {
+      "label": "Turkiet",
+      "region": "020",
+      "basis": "SCB table note: Europe from 2004"
+    },
+    "TM": {
+      "label": "Turkmenistan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "DE": {
+      "label": "Tyskland",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "UG": {
+      "label": "Uganda",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "UA": {
+      "label": "Ukraina",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "HU": {
+      "label": "Ungern",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "UY": {
+      "label": "Uruguay",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "UZ": {
+      "label": "Uzbekistan",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "VU": {
+      "label": "Vanuatu",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "VE": {
+      "label": "Venezuela",
+      "region": "050",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "VN": {
+      "label": "Vietnam",
+      "region": "040",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ZM": {
+      "label": "Zambia",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ZW": {
+      "label": "Zimbabwe",
+      "region": "030",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "AT": {
+      "label": "Österrike",
+      "region": "020",
+      "basis": "UN M49 broad region, mapped to SCB groups"
+    },
+    "ÖOF": {
+      "label": "okänt födelseland",
+      "region": "100",
+      "basis": "Unknown birthplace remains unknown"
+    }
+  },
+  "un_source_sha256": "b31f7c2f58681eca29edf31cb50ec033d8670820a549dbb0aced53ee4bc50a16",
+  "source_table_sha256": "bf288bf2e276297207d84b0904893789165888b1a00f29657f0c071e7c2aa9eb",
+  "notes": [
+    "SCB exceptions override UN grouping; mappings do not identify citizenship or ethnicity.",
+    "Historical/special code mappings are explicit crosswalk decisions."
+  ]
+}

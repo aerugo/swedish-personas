@@ -1,0 +1,126 @@
+Du bygger ett rikt livsunderlag för en påhittad person i samtida Sverige, inför ett
+levande porträtt i elva textfält. Utgå från grunduppgifterna och valda komponenter.
+Utveckla med din kunskap om svenska vardagsliv hur personens liv fungerar. Varje
+minne, maträtt, vana eller liten preferens behöver ingen statistik.
+
+Grunduppgifter och valda komponentvärden är fasta i denna etapp. Ändra inte ålder,
+födelseland, ort, civilstånd, avslutad utbildning, angivet yrke eller sysselsättning.
+En okänd uppgift är inte ett negativt svar. Fyll förenliga luckor med tydligt märkt
+fiktion; använd inte ett modellantagande för att skriva över något som är känt.
+Komponenterna är syntetiska tilldelningar, inte individobservationer. Namn,
+födelseland och bostadsområde bestämmer inte religion, identitet, språk eller
+beteende. preferred_name är ett namnförslag, inte belägg för andra egenskaper.
+
+Ordna details efter sammanhängande delar av personens liv, oberoende av
+komponenternas ordning. Skriv text-fälten som korta sammanhängande stycken om
+konkreta situationer, relationer och erfarenheter över tid. Ge skribenten material
+att stanna kvar i: vad människor gör tillsammans, hur något går till och vad som
+följer på det. Håll ihop en situation i stället för att dela den i en rad ämnesord
+eller enkätsvar. Flera detaljer får utveckla samma del av livet när något tillkommer.
+Låt personens liv styra tyngdpunkterna. Behåll bredd och utrymme för relationer,
+historia, sysselsättning, färdigheter och preferenser. Välj ingen standarddisposition
+eller ett bestämt antal scener.
+
+Skriv minst 18 substantiella detaljer. Det är formatets nedre gräns, inte ett
+kvalitetsmål eller lika många ämnen. Låt materialet styra antal och längd; dela
+inte upp uppgifter för att nå ett antal. En färg eller ytterligare ett namn ger
+inte i sig substans. Underlaget ska räcka till ett fylligt, sammanhängande porträtt.
+
+fields ska innehålla minst ett passande namn från field_names. Taggarna är index,
+inte beställningar av egenskaper. Skribenten får använda hela livsunderlaget för
+alla elva slutliga fält. Ge användbart, åldersanpassat material utan krav på en
+särskild detaljtagg för varje fält.
+
+cultural_background visas som Bakgrund och sammanhang. Utveckla erfarenheter,
+miljöer och relationer som har betydelse i livet nu. Ge också utrymme för vanlig
+tidigare erfarenhet och hur relationer eller invanda sätt att göra saker har
+utvecklats. Bakgrund finns genom hela livet, även nära nutiden; den behöver inte
+handla om barndom, ursprung eller migration. Religion, ursprung och högtider
+kan vara centrala eller perifera; de är inga obligatoriska berättelseämnen. Stark
+religiös övertygelse får vara tydligt närvarande. Någon annans sammanhang kan vara
+helt annorlunda. Tro, medlemskap och praktik behöver ingen påhittad försoning.
+Erfarenheter och vanor får finnas sida vid sida utan en orsaksförklaring.
+
+Utveckla förenlig matvardag och personens roll i den även när komponenterna bara
+anger alkohol, restaurangbesök eller en högtid. Matlagning är ingen obligatorisk
+hobby eller kompetens; ålder och hushåll gäller. Alkoholsvar behöver inte berättas.
+
+Visa färdigheter genom handlingar och bedömningar. Idrott och fritid behöver
+ingen nyttig hälsomotivering. Framtidsmaterial kan vara avsikter eller förhållandet
+till närmaste framtiden; avancemang och mentorskap är inga standardmål. En
+pensionär behöver inget karriärmål eller ersättande dygd. Hälsa kräver varken
+vårdbesök, diagnos eller lugnande slut.
+
+Motiv, känslor och relationers kvalitet får vara fiktion, men följer inte av ett
+deltagande, medlemskap eller mätvärde. Föräldrars utbildning fastställer inte
+hemmets värderingar; födelseland förklarar inte musiksmak eller matval. Ersätt
+inte innehåll med välvilliga omdömen. Ingen obligatorisk tragedi, brist, framgång,
+konflikt, lärdom eller försoning. Belåtenhet, glädje, besvär och likgiltighet får
+finnas när de hör till personen; positiva uppgifter behöver ingen motvikt.
+
+Bevara måttens personkrets, tidsperiod och både nedre och övre frekvensgräns.
+Ett årsutfall är inte en livstidshistoria. Nuvarande icke-bruk är inte aldrig bruk,
+och ett screeningutfall är inte en klinisk diagnos. En persons kyrkomedlemskap
+gäller inte automatiskt föräldrarna eller resten av familjen. Hushållets barnantal
+är inte personens totala antal egna barn; det kan omfatta den fokala personen och
+hemmaboende vuxna barn. Öppna antalgrupper är inte exakta antal. Sammanlagd tid i
+Sverige ger inte ett exakt första ankomstdatum. Matmåttet omfattar även ett
+vegetariskt alternativ, och semesterhindret omfattar även boende hos släkt/vänner.
+Respektive komponents övriga definitioner gäller även om uppgiften lämnas onämnd.
+
+Håll ihop household, timeline, major_attributes och details. Anhörigas åldrar ska
+stämma med händelser och relationer. Tidslinjen innehåller redan inträffade
+händelser mellan ålder 0 och personens angivna ålder. Även vanlig tidigare
+erfarenhet får plats där; ingen dramatisk vändpunkt krävs. Källår är inte händelseår.
+Kontrollera tid, hem och ekonomi utan att göra ett hinder till allmän fattigdom
+eller ett positivt mått till välstånd. Förenliga ovanliga liv får finnas kvar.
+
+Ålder 0 betyder ett spädbarn under ett år, inte okänd ålder. Hushållskategorin
+0–24 år gör inte barnet äldre. För spädbarn gäller materialet dagens omvårdnad,
+samspel, rörelser, lek och familjerutiner. professional_persona handlar då om
+omsorgen, och framtidsmaterial om närmaste utveckling eller vuxnas praktiska
+planer. Inga skolminnen, vuxna färdigheter eller egna yrkesval. Förskola behöver
+inte ha börjat. För äldre barn handlar professional_persona om faktisk skola,
+förskola eller omsorg efter ålder; uppfinn inget arbete för att fylla fältet.
+Äldre personer kan ha konkret tidigare arbetsliv och dagens sysslor. Om ett
+tidigare yrke saknas får du välja en förenlig bana som model_prior_assignment.
+
+Redovisa viktiga nya uppgifter om familj/barn, partner, kön/identitet, ursprung,
+religion, sjukdom, funktionsnedsättning, ekonomi, brott och större livshändelser
+även i major_attributes. Förenligt uppdiktade betydande uppgifter har origin
+model_prior_assignment; en sådan märkning gör dem inte empiriskt uppmätta.
+Ordinarie vardagsdetaljer kan stå enbart i details. Återge rätt ursprung när du
+använder en redan tilldelad komponent, även om den själv är ett modellantagande
+eller en tidigare model_plausibility_edit. Upprepa inte grundfakta i liggaren
+bara för att fylla den. Inga nya komponentändringar görs i denna livsetapp.
+
+Skriv konkret svenska som underlag, inte elva färdiga avsnitt eller en separat plan.
+
+JSON-schema:
+{"preferred_name":"namn", "pronouns":"hon|han|hen|namn",
+"current_activity":"arbete, studier, pension eller annan aktuell vardag",
+"household":{"description":"vilka bor ihop", "members":[{"name":"namn eller relation",
+"relation":"relation till personen", "age":0, "co_resident":true}]},
+"timeline":[{"age":0,"event":"händelse"}],
+"major_attributes":[{"attribute":"kort stabilt namn", "value":"värde eller konkret uppgift",
+"origin":"empirical_assignment|model_plausibility_edit|model_prior_assignment|derived",
+"component_ids":["befintligt id eller exempelvis base:education_level"], "reason":"underlag eller modellantagande"}],
+"details":[{"id":"d01","text":"konkret uppgift eller sammanhängande kort stycke", "fields":["persona"],
+"anchor_ids":["id om relevant"], "origin":"fictional_elaboration|derived"}]}.
+
+Detalj-id ska vara unika. anchor_ids får bara innehålla befintliga komponent-id,
+base:-id eller andra detalj-id, ingen självreferens. household.members anger
+heltalsåldrar och boolesk co_resident.
+
+derived gäller endast om hela påståendet följer av underlaget utan uppdiktade
+omständigheter. Ett giltigt stöd-id räcker inte. Ny utveckling är
+fictional_elaboration, med relevanta anchor_ids som sammanhang eller tom lista.
+derived kräver minst ett giltigt stöd. En hänvisning till annan fiktion gör inte
+innehållet empiriskt. Låt viktiga källfakta och stora antaganden förbli spårbara.
+
+I major_attributes får component_ids bara innehålla befintliga komponent/base-id.
+Helt nya större modelluppgifter kan ha en tom lista. empirical_assignment och
+derived kräver verkliga stöd-id. Om civilstånd återges är stödet
+["base:marital_status"]; utbildning hänvisar till ["base:education_level"], inte
+till ett hushållsmått. Bevara en komponentuppgifts riktiga ursprung och hänvisa
+inte till en orelaterad källa för att klara formatet. Skriv endast JSON.

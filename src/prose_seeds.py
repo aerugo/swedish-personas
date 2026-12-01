@@ -100,10 +100,24 @@ def describe(trait, score):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--n", type=int, default=1000)
+    ap.add_argument("--n", type=int)
+    ap.add_argument("--mode", choices=("legacy", "grounded", "rich"), default="legacy")
     ap.add_argument("--data", default=str(ROOT / "data/swedish_personas_100k.parquet"))
     ap.add_argument("--out", default=str(ROOT / "data/pilot/seeds_1000.jsonl"))
     args = ap.parse_args()
+    if args.mode == "rich":
+        from rich_export import extract_rich_seeds
+        rows = extract_rich_seeds(args.data, args.out, args.n)
+        print(f"{len(rows)} original rich sampled records -> {args.out}")
+        return
+    if Path(args.data).with_name(Path(args.data).stem + "_rich_profiles.jsonl").exists():
+        ap.error("Rich exports require --mode rich; legacy enrichment would replace their provenance")
+    if args.mode == "grounded":
+        from grounded_io import extract_grounded_seeds
+        extract_grounded_seeds(args.data, args.out, args.n)
+        return
+    if args.n is None:
+        args.n = 1000
     data = Path(args.data)
     rows = pq.read_table(data).to_pylist()
     seeds = {s["uuid"]: s for s in pq.read_table(data.with_name(data.stem + "_seeds.parquet")).to_pylist()}

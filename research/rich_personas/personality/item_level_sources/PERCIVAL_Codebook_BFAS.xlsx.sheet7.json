@@ -1,0 +1,193 @@
+[
+  [
+    "A1:No.",
+    "B1:Domain",
+    "C1:English",
+    "D1:German",
+    "E1:French",
+    "F1:Italian",
+    "G1:Note"
+  ],
+  [
+    "A2:1",
+    "B2:Gender",
+    "C2:What is your gender?\n1 = Male\n2 = Female\n3 = Nonconforming/other",
+    "D2:Was ist Ihr Geschlecht?\n1 = Männlich\n2 = Weiblich\n3 = Anderes",
+    "E2:Quel est votre genre ?\n1 = Masculin\n2 = Féminin\n3 = Autre",
+    "F2:Qual è il Suo genere?\n1 = Maschile\n2 = Femminile\n3 = Altro"
+  ],
+  [
+    "A3:2",
+    "B3:Age",
+    "C3:What is your age?\n1 = 18 years\n2 = 19 years\n3 = 20 years\n…\n82 = 99 years\n83 = older than 99 years",
+    "D3:Was ist Ihr Alter?\n1 = 18 Jahre\n2 = 19 Jahre\n3 = 20 Jahre\n…\n82 = 99 Jahre\n83 = älter als 99 Jahre",
+    "E3:Quel âge avez-vous ?\n1 =18 ans\n2 =19 ans\n3 = 20 ans\n...\n82 = 99 ans\n83 = plus de 99 ans",
+    "F3:Qual è la Sua età?\n1 = 18 anni\n2 = 19 anni\n3 = 20 anni\n...\n82 = 99 anni\n83 = più di 99 anni"
+  ],
+  [
+    "A4:3",
+    "B4:Training",
+    "C4:Are you currently undergoing training or further education? (Multiple choice possible)\n1 = Currently no training or further education\n2 = School\n3 = Vocational training\n4 = Student at a college or academy\n5 = Student at a university or technical college\n6 = Other education or training (please specify)",
+    "D4:Absolvieren Sie aktuell eine Aus- oder Weiterbildung? (Mehrfachauswahl möglich)\n1 = Aktuell keine Aus- oder Weiterbildung\n2 = Schule\n3 = Berufsausbildung\n4 = Studium an Fachhochschule oder Akademie\n5 = Studium an Universität oder (technischer) Hochschule\n6 = Andere Aus- oder Weiterbildung (bitte beschreiben)",
+    "E4:Suivez-vous actuellement une formation initiale ou continue ? (plusieurs choix possibles)\n1 = Aucune formation initiale ou continue actuellement\n2 = École\n3 = Formation professionnelle\n4 = Études dans une Haute École spécialisée ou une académie\n5 = Études dans une université ou une Haute École (technique)\n6 = Autre formation initiale ou continue (merci de la décrire)",
+    "F4:Attualmente segue una formazione o un corso di perfezionamento professionale (sono possibili più risposte)\n1 = Attualmente no\n2 = Scuola\n3 = Formazione professionale\n4 = Studio presso una scuola universitaria professionale o accademia\n5 = Studio presso università o scuola universitaria (tecnica)\n6 = Altra formazione o perfezionamento professionale (specificare)"
+  ],
+  [
+    "A5:4.3",
+    "B5:Education change",
+    "C5:Have you acquired a new educational qualification in the last twelve months?\n1 = No\n2 = Yes",
+    "D5:Haben Sie in den letzten zwölf Monaten einen neuen Bildungsabschluss erworben?\n1 = Nein\n2 = Ja",
+    "E5:Avez-vous acquis une nouvelle qualification éducative au cours des douze derniers mois?\n1 = Non\n2 = Oui",
+    "F5:Hai acquisito una nuova qualifica educativa negli ultimi dodici mesi?\n1 = No\n2 = Sì",
+    "G5:Only asked in waves 3 and 5; follow-up question 4 was asked only if this question was answered with 2 = yes"
+  ],
+  [
+    "A6:4",
+    "B6:Education",
+    "C6:What is the highest degree or level of education you have completed?\n1 = Currently no degree (yet)\n2 = Primary education\n3 = Lower secondary education\n4 = Upper secondary education\n5 = Bachelor's or equivalent\n6 = Master's or equivalent\n7 = Doctorate or equivalent",
+    "D6:Was ist der höchste Bildungsabschluss, den Sie erworben haben?\n1 = Aktuell (noch) kein Abschluss\n2 = Primarstufe (z.B. Primar- Volks- oder Grundschule)\n3 = Sekundarstufe 1 (Unterstufe; z.B. Sekundar-, Real- oder Oberschule)\n4 = Sekundarstufe 2 (Oberstufe; z.B. Maturitäts-, Berufs- oder Fachmittelschule)\n5 = Bachelor (oder vergleichbarer Abschluss; z.B. Fachhochschule, Akademie)\n6 = Master (oder vergleichbarer Abschluss; z.B. Fachhochschule, Akademie)\n7 = Promotion (oder vergleichbarer Abschluss)",
+    "E6:Quel est le diplôme le plus élevé que vous ayez obtenu ?\n1 = Pas (encore) de diplôme actuellement\n2 = Niveau primaire (p.ex. école primaire ou élémentaire)\n3 = Niveau secondaire 1 (degré inférieur ; p.ex. école secondaire ou générale)\n4 = Niveau secondaire 2 (degré supérieur ; p.ex. école de maturité, professionnelle ou de culture générale)\n5 = Bachelor (ou diplôme équivalent ; p.ex. Haute École spécialisée, académie)\n6 = Master (ou diplôme équivalent ; p.ex. Haute École spécialisée, académie)\n7 = Doctorat (ou diplôme équivalent)",
+    "F6:Qual è il grado di istruzione più elevato che ha conseguito?\n1 = Attualmente (ancora) nessuno\n2 = Livello primario (ad es. scuola elementare  )\n3 = Livello secondario 1 (livello inferiore, ad es. scuola media )\n4 = Livello secondario 2 (livello superiore, ad es. scuola di maturità liceale, scuola professionale o scuola specializzata )\n5 = Bachelor (o titolo analogo, ad es. di scuola universitaria professionale o accademia)\n6 = Master (o titolo analogo, ad es. di scuola universitaria professionale o accademia)\n7 = Dottorato (o titolo analogo)"
+  ],
+  [
+    "A7:5.3",
+    "B7:Employment change",
+    "C7:Has there been any change in your professional situation in the past twelve months (e.g., change of job, different workload, short-time work, loss of job, training, or retirement)?\n1 = No\n2 = Yes",
+    "D7:Hat sich in den letzten zwölf Monaten an Ihrer beruflichen Situation etwas verändert (z.B. Stellenwechsel, anderes Pensum, Kurzarbeit, Arbeitsplatzverlust, Ausbildung oder Pensionierung)?\n1 = Nein\n2 = Ja",
+    "E7:Y a-t-il eu un changement dans votre situation professionnelle au cours des douze derniers mois (par exemple, changement de poste, charge de travail différente, travail à temps partiel, perte d'emploi, formation ou retraite) ?\n1 = Non\n2 = Oui",
+    "F7:C'è stato qualche cambiamento nella tua situazione professionale negli ultimi dodici mesi (ad esempio, cambio di lavoro, carico di lavoro diverso, lavoro a orario ridotto, perdita del lavoro, formazione o pensionamento)?\n1 = No\n2 = Sì",
+    "G7:Only asked in waves 3 and 5; follow-up question 5 was asked only if this question was answered with 2 = yes"
+  ],
+  [
+    "A8:5",
+    "B8:Employment",
+    "C8:What is your current employment status? (Multiple choice possible)\n1 = Currently not employed (yet)\n2 = Employed (e.g., salaried, employee, or civil servant)\n3 = Self-employed (e.g., commercial, freelance, or primary production)\n4 = Unpaid gainfully employed (e.g., in family business, housekeeping, or voluntary work)\n5 = Gainfully employed in apprenticeship\n6 = Gainfully employed in military or civilian service\n7 = Retired",
+    "D8:Was ist Ihr aktueller Erwerbsstatus? (Mehrfachauswahl möglich)\n1 = Aktuell (noch) nicht erwerbstätig\n2 = Abhängig erwerbstätig (z.B. angestellt, bedienstet oder beamtet)\n3 = Selbstständig erwerbstätig (z.B. gewerblich, freiberuflich oder in Urproduktion)\n4 = Unentgeltlich erwerbstätig (z.B. in Familienbetrieb, Hauswirtschaft oder Ehrenamt)\n5 = Erwerbstätig in Ausbildungsverhältnis\n6 = Erwerbstätig in Militär- oder Zivildienst\n7 = In Rente, Pension oder Ruhestand",
+    "E8:Quel est actuellement votre statut socioprofessionnel ? (plusieurs choix possibles)\n1 = Je n’exerce pas (encore) d’activité à l’heure actuelle\n2 = Activité dépendante (p.ex. salarié(e), service ou administration publique)\n3 = Activité indépendante (p.ex. commerce, profession libérale ou production de base)\n4 = Activité bénévole (p.ex. dans une entreprise familiale, l’économie domestique ou le volontariat)\n5 = Activité rémunérée en contrat de formation\n6 = Activité rémunérée au service militaire ou civil\n7 = À la retraite, retraité(e)\n",
+    "F8:Qual è la sua attuale situazione lavorativa? (sono possibili più risposte)\n1 = Attualmente (ancora) disoccupato/a\n2 = Lavoro dipendente (ad es., impiegato/a o funzionario/a  )\n3 = Lavoro indipendente (ad es. nel settore commerciale, primario   o come libero professionista)\n4 = Occupato/a senza remunerazione  (ad es. azienda familiare, lavoro domestico o attività di volontariato)\n5 = Occupato/a con contratto di formazione\n6 = Occupato/a nel servizio militare o civile\n7 = In pensione"
+  ],
+  [
+    "A9:6.3",
+    "B9:Income change",
+    "C9:Has your net income changed in the past twelve months?\n1 = No\n2 = Yes",
+    "D9:Hat sich ihr Nettoeinkommen in den letzten zwölf Monaten verändert?\n1 = Nein\n2 = Ja",
+    "E9:Votre revenu net a-t-il changé au cours des douze derniers mois ?\n1 = Non\n2 = Oui",
+    "F9:Il tuo reddito netto è cambiato negli ultimi dodici mesi?\n1 = No\n2 = Sì",
+    "G9:Only asked in waves 3 and 5; follow-up question 6 was asked only if this question was answered with 2 = yes"
+  ],
+  [
+    "A10:6",
+    "B10:Income",
+    "C10:What is your average monthly net income (in CHF)?\n(please specify)",
+    "D10:Was ist Ihr durchschnittliches monatliches Nettoeinkommen (in CHF)?\n(bitte angeben)",
+    "E10:Quel est votre revenu mensuel net moyen (en CHF) ? \n(veuillez préciser)",
+    "F10:Qual è il Suo reddito netto mensile medio (in CHF)?\n(specificare)"
+  ],
+  [
+    "A11:7.3",
+    "B11:Marital status change",
+    "C11:Has your marital status changed in the past twelve months?\n1 = No\n2 = Yes",
+    "D11:Hat sich Ihr Familienstand in den letzten zwölf Monaten verändert?\n1 = Nein\n2 = Ja",
+    "E11:Votre état civil a-t-il changé au cours des douze derniers mois ?\n1 = Non\n2 = Oui",
+    "F11:Il tuo stato civile è cambiato negli ultimi dodici mesi?\n1 = No\n2 = Sì",
+    "G11:Only asked in waves 3 and 5; follow-up question 7 was asked only if this question was answered with 2 = yes"
+  ],
+  [
+    "A12:7",
+    "B12:Marital status",
+    "C12:What is your marital status?\n1 = Single\n2 = Married or in a registered partnership\n3 = Widowed\n4 = Divorced",
+    "D12:Was ist Ihr Familienstand?\n1 = Ledig\n2 = Verheirated oder in eingetragener Partnerschaft\n3 = Verwitwet\n4 = Geschieden",
+    "E12:Quel est votre état civil ?\n1 = Célibataire\n2 = Marié(e) ou dans un partenariat enregistré\n3 = Veuf / veuve\n4 = Divorcé(e)",
+    "F12:Qual è il Suo stato civile?\n1 = Celibe/nubile\n2 = Coniugato/a o in un’unione domestica registrata\n3 = Vedovo/a\n4 = Divorziato/a"
+  ],
+  [
+    "A13:8.3000000000000007",
+    "B13:Household change",
+    "C13:Has the composition of your household changed in the past twelve months?\n1 = No\n2 = Yes",
+    "D13:Hat sich die Zusammensetzung Ihres Haushalts in den letzten zwölf Monaten verändert?\n1 = Nein\n2 = Ja",
+    "E13:La composition de votre ménage a-t-elle changé au cours des douze derniers mois ?\n1 = Non\n2 = Oui",
+    "F13:La composizione del tuo nucleo familiare è cambiata negli ultimi dodici mesi?\n1 = No\n2 = Sì",
+    "G13:Only asked in waves 3 and 5; follow-up question 8 was asked only if this question was answered with 2 = yes"
+  ],
+  [
+    "A14:8",
+    "B14:Household",
+    "C14:What is the composition of your household? (Mutliple choice possible)\n1 = I live alone\n2 = I live together with my spouse or partner\n3 = I live together with my biological or adopted children\n4 = I live together with my parents or relatives\n5 = I live together with friends or acquaintances (shared flat)\n6 = Other household (please specify)",
+    "D14:Wie setzt sich Ihr Haushalt zusammen? (Mehrfachauswahl möglich)\n1 = Ich lebe allein\n2 = Ich lebe gemeinsam mit meinem Ehe- oder Lebenspartner\n3 = Ich lebe gemeinsam mit meinen leiblichen oder adoptierten Kindern\n4 = Ich lebe gemeinsam mit meinen Eltern oder Verwandten\n5 = Ich lebe gemeinsam mit Freunden oder Bekannten (Wohngemeinschaft)\n6 = Anderer Haushalt (bitte beschreiben)",
+    "E14:Comment se compose votre ménage ? (plusieurs choix possibles)\n1 = Je vis seul(e)\n2 = Je vis avec mon &eacute;poux / mon &eacute;pouse ou mon(ma) partenaire\n3 = Je vis avec mes enfants, biologiques ou adoptifs / adoptives\n4 = Je vis avec mes parents ou des proches\n5 = Je vis avec des amis / amies ou connaissances (en colocation)\n6 = Autre forme de ménage (merci de préciser)",
+    "F14:Com’è composto il Suo nucleo familiare? (sono possibili più risposte)\n1 = Vivo solo/a\n2 = Vivo insieme al mio/alla mia coniuge o al mio/alla mia partner\n3 = Vivo insieme ai miei figli biologici o adottivi\n4 = Vivo insieme ai miei genitori o parenti\n5 = Vivo insieme ad amici o conoscenti (comunità di inquilini)\n6 = Altro nucleo familiare (specificare)"
+  ],
+  [
+    "A15:9",
+    "B15:Nationality",
+    "C15:What is your nationality? (Multiple choice possible)\n1 = Switzerland\n2 = Italy\n3 = France\n4 = Germany\n5 = Austria\n6 = Portugal\n7 = Spain\n8 = Other nationality (please specify)",
+    "D15:Was ist Ihre Staatszugehörigkeit? (Mehrfachauswahl möglich)\n1 = Schweiz\n2 = Italien\n3 = Frankreich\n4 = Deutschland\n5 = Österreich\n6 = Portugal\n7 = Spanien\n8 = Andere Nationalität (bitte beschreiben)",
+    "E15:Quelle est votre nationalité ? (plusieurs choix possibles)\n1 = Suisse\n2 = Italie\n3 = France\n4 = Allemagne\n5 = Autriche\n6 = Portugal\n7 = Espagne\n8 = Autres pays\n9 = Pas de nationalité",
+    "F15:Qual è la Sua nazionalità (sono possibili più risposte)\n1  =Svizzera\n2 = Italia\n3 = Francia\n4 = Germania\n5 = Austria\n6 = Portogallo\n7 = Spagna\n8 = Altro paese\n9 = Nessuna nazionalità"
+  ],
+  [
+    "A16:10",
+    "B16:Primary language",
+    "C16:What language do you typically speak in your daily life?\n1 = Swiss German\n2 = French\n3 = Italian\n4 = Rhaeto-Romance\n5 = English\n6 = German\n7 = Spanish\n8 = Portuguese\n9 = Albanian\n10 = Croatian\n11 = Serbian\n12 = Turkish\n13 = Other language (please specify)",
+    "D16:Welche Sprache sprechen Sie typischerweise in Ihrem Alltag?\n1 = Schweizerdeutsch\n2 = Französisch\n3 = Italienisch\n4 = Rätoromanisch\n5 = Englisch\n6 = Deutsch\n7 = Spanisch\n8 = Portugiesisch\n9 = Albanisch\n10 = Kroatisch\n11 = Serbisch\n12 = Türkisch\n13 = Andere Sprache (bitte beschreiben)",
+    "E16:Quelle est ou quelles sont les langues que vous parlez le plus souvent à la maison ? Autres (veuillez préciser) :\n1 = Suisse allemand\n2 = Français\n3 = Italien\n4 = Romanche\n5 = Anglais\n6 = Allemand\n7 = Espagnol\n8 = Portugais\n9 = Albanais\n10 = Croate\n11 = Serbe\n12 = Turc\n13 = Autre langue (veuillez décrire)",
+    "F16:Quale lingua o quali lingue parla più spesso a casa?\n1 = Svizzero tedesco\n2 = Francese\n3 = Italiano\n4 = Romancio\n5 = Inglese\n6 = Tedesco\n7 = Spagnolo\n8 = Portoghese\n9 = Albanese\n10 = Croato\n11 = Serbo\n12 = Turco\n13 = Altra lingua (descrivere)"
+  ],
+  [
+    "A17:11",
+    "B17:Living in Switzerland since birth",
+    "C17:Have you lived in Switzerland since your birth?\n1 = Yes\n2 = No",
+    "D17:Leben Sie seit Ihrer Geburt in der Schweiz?\n1 = Ja\n2 = Nein",
+    "E17:Vivez-vous en Suisse depuis votre naissance ?\n1 = Oui\n2 = No",
+    "F17:Vive in Svizzera dalla sua nascita?\n1 = Sì\n2 = No"
+  ],
+  [
+    "A18:12",
+    "B18:Years living in Switzerland",
+    "C18:In your entire life, how many years have you lived in Switzerland? Please enter the number of years.\n(Open text field)",
+    "D18:In Ihrem ganzen Leben, wie viele Jahre haben Sie da in der Schweiz gelebt? Bitte Anzahl Jahre eingeben.\n(Offene Texteingabe)",
+    "E18:Sur l'ensemble de votre vie, combien d'années avez-vous vécu en Suisse ? \nMerci d'introduire le nombre d'années.",
+    "F18:Nell'arco della sua vita, quanti anni ha vissuto complessivamente in Svizzera?\nSi prega di annotare il numero di anni."
+  ],
+  [
+    "A19:13",
+    "B19:Birth country father",
+    "C19:In which country was your father born?\n-6 = Father unknown\n-1 = I do not know\n1 = Switzerland\n2 = Italy\n3 = France\n4 = Germany\n5 = Austria\n6 = Portugal\n7 = Spain\n8 = Other country (please specify)",
+    "D19:In welchem Land ist Ihr Vater geboren?\n-6 = Vater unbekannt\n-1 = Weiss nicht\n1 = Schweiz\n2 = Italien\n3 = Frankreich\n4 = Deutschland\n5 = Österreich\n6 = Portugal\n7 = Spanien\n8 = Anderes Land (bitte beschreiben)",
+    "E19:Dans quel pays est né votre père ?\n-6 = Père inconnu\n-1 = Ne sais pas\n1 = Suisse\n2 = Italie\n3 = France\n4 = Allemagne\n5 = Autriche\n6 = Portugal\n7 = Espagne\n8 = Autre pays",
+    "F19:In che paese è nato suo padre?\n-6 =  Padre sconosciuto\n-1 = Non so\n1 = Svizzera\n2 = Italia\n3 = Francia\n4 = Germania\n5 = Austria\n6 = Portogallo\n7 = Spagna\n8 = Altro paese"
+  ],
+  [
+    "A20:14.3",
+    "B20:Residence level of urbanization change",
+    "C20:Has your place of residence changed in the past twelve months?\n1 = No\n2 = Yes",
+    "D20:Hat sich Ihr Wohnort in den letzten zwölf Monaten verändert?\n1 = Nein\n2 = Ja",
+    "E20:Votre lieu de résidence a-t-il changé au cours des douze derniers mois ?\n1 = Non\n2 = Ou",
+    "F20:È cambiato il tuo luogo di residenza negli ultimi dodici mesi?\n1 = No\n2 = Sì",
+    "G20:Only asked in waves 3 and 5; follow-up question 14 was asked only if this question was answered with 2 = yes"
+  ],
+  [
+    "A21:14",
+    "B21:Residence level of urbanization",
+    "C21:How would you describe your place of living?\n1 = Rural\n2 = Suburban\n3 = Urban",
+    "D21:Wie würden Sie Ihren Wohnort beschreiben?\n1 = Ländlich\n2 = Vorstadt\n3 = Städtisch",
+    "E21:Comment décririez-vous votre lieu de résidence ?\n1 = Rural\n2 = Banlieue\n3 = Urbain",
+    "F21:Come descriverebbe il luogo in cui vive?\n1 = Rurale\n2 = Suburbano\n3 = Urbano"
+  ],
+  [
+    "A22:15",
+    "B22:Religiosity",
+    "C22:Do you see yourself as someone who is very religious?\n1 = No\n2 = Rather not\n3 = Neutral\n4 = Rather yes\n5 = Yes",
+    "D22:Sehen Sie sich selbst als sehr religiösen Menschen?\n1 = Nein\n2 = Eher nein\n3 = Neutral\n4 = Eher ja\n5 = Ja",
+    "E22:Vous considérez-vous comme quelqu’un de très religieux ?\n1 = Non\n2 = Plutôt non\n3 = Neutre\n4 = Plutôt oui\n5 = Oui",
+    "F22:Si considera religioso/a?\n1 = No\n2 = Piuttosto no\n3 = Neutro\n4 = Piuttosto sì\n5 = Sì"
+  ],
+  [
+    "A23:16",
+    "B23:Political orientation",
+    "C23:What is your political orientation?\n1 = Strongly conservative/right\n2 = Rather conservative/right\n3 = Neutral\n4 = Rather progressive/left\n5 = Strongly progressive/left",
+    "D23:Was ist Ihre politische Orientierung?\n1 = Stark konservativ/rechts\n2 = Eher konservativ/rechts\n3 = Neutral\n4 = Eher progressiv/links\n5 = Stark progressiv/links",
+    "E23:Quelle est votre ligne politique ?\n1 = Fortement conservatrice / droite\n2 = Plutôt  conservatrice / droite\n3 = Neutre\n4 = Plutôt  progressive / gauche\n5 = Fortement progressive / gauche",
+    "F23:Qual è il suo orientamento politico?\n1 = Molto conservatore/di destra\n2 = Piuttosto conservatore/di destra\n3 = Neutro\n4 = Piuttosto progressista/di sinistra\n5 = Molto progressista/di sinistra"
+  ]
+]

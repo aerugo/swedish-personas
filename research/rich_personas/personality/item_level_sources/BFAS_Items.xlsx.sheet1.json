@@ -1,0 +1,911 @@
+[
+  [
+    "A1:Aspect",
+    "B1:English",
+    "C1:German",
+    "D1:French",
+    "E1:Italian",
+    "F1:Short",
+    "G1:Reverse"
+  ],
+  [
+    "A2:Compassion",
+    "B2:Am not interested in other people's problems.",
+    "C2:Ich interessiere mich nicht für die Probleme anderer.",
+    "D2:Je ne m’intéresse pas aux problèmes des autres.",
+    "E2:Non sono interessato/a ai problemi degli altri.",
+    "F2:0",
+    "G2:1"
+  ],
+  [
+    "A3:Compassion",
+    "B3:Feel others' emotions.",
+    "C3:Ich habe ein Gespür für die Gefühle anderer. ",
+    "D3:Je suis sensible aux émotions des autres.",
+    "E3:Percepisco le emozioni degli altri.",
+    "F3:1",
+    "G3:0"
+  ],
+  [
+    "A4:Compassion",
+    "B4:Inquire about others' well-being.",
+    "C4:Ich erkundige mich nach dem Wohlbefinden anderer.",
+    "D4:Je m’inquiète du bien-être des autres.",
+    "E4:Mi informo sul benessere degli altri.",
+    "F4:1",
+    "G4:0"
+  ],
+  [
+    "A5:Compassion",
+    "B5:Can't be bothered with other's needs.",
+    "C5:Die Belange anderer Menschen interessieren mich nicht.",
+    "D5:Je ne m’occupe pas des besoins des autres.",
+    "E5:Non mi importa dei bisogni degli altri.",
+    "F5:1",
+    "G5:1"
+  ],
+  [
+    "A6:Compassion",
+    "B6:Sympathize with others' feelings.",
+    "C6:Ich kann die Gefühle anderer nachempfinden.",
+    "D6:Je fais preuve d’empathie.",
+    "E6:Empatizzo con i sentimenti degli altri.",
+    "F6:0",
+    "G6:0"
+  ],
+  [
+    "A7:Compassion",
+    "B7:Am indifferent to the feelings of others.",
+    "C7:Ich stehe den Gefühlen anderer gleichgültig gegenüber.",
+    "D7:Les sentiments des autres me laissent indifférent(e).",
+    "E7:Sono indifferente ai sentimenti degli altri.",
+    "F7:0",
+    "G7:1"
+  ],
+  [
+    "A8:Compassion",
+    "B8:Take no time for others.",
+    "C8:Ich nehme mir keine Zeit für andere. ",
+    "D8:Je ne prends pas de temps pour les autres.",
+    "E8:Non perdo tempo per gli altri.",
+    "F8:0",
+    "G8:1"
+  ],
+  [
+    "A9:Compassion",
+    "B9:Take an interest in other people's lives.",
+    "C9:Ich interessiere mich für das Leben anderer.",
+    "D9:Je m’intéresse à la vie des autres.",
+    "E9:Mi interesso alla vita degli altri.",
+    "F9:1",
+    "G9:0"
+  ],
+  [
+    "A10:Compassion",
+    "B10:Don't have a soft side.",
+    "C10:Mir fehlt eine weiche Seite. ",
+    "D10:Je n’ai pas un côté doux.",
+    "E10:Non ho un lato tenero.",
+    "F10:0",
+    "G10:1"
+  ],
+  [
+    "A11:Compassion",
+    "B11:Like to do things for others.",
+    "C11:Es bereitet mir Freude, etwas für andere zu tun.",
+    "D11:J’aime faire des choses pour les autres.",
+    "E11:Mi piace fare cose per gli altri.",
+    "F11:0",
+    "G11:0"
+  ],
+  [
+    "A12:Politeness",
+    "B12:Respect authority.",
+    "C12:Ich respektiere Autoritäten.",
+    "D12:Je respecte l’autorité.",
+    "E12:Rispetto l'autorità.",
+    "F12:0",
+    "G12:0"
+  ],
+  [
+    "A13:Politeness",
+    "B13:Believe that I am better than others.",
+    "C13:Ich fühle mich anderen überlegen.",
+    "D13:Je me crois meilleur(e) que les autres.",
+    "E13:Credo di essere migliore degli altri.",
+    "F13:1",
+    "G13:1"
+  ],
+  [
+    "A14:Politeness",
+    "B14:Hate to seem pushy.",
+    "C14:Es ist mir unangenehm, aufdringlich zu erscheinen.",
+    "D14:Je n’aime pas m’imposer.",
+    "E14:Odio sembrare insistente.",
+    "F14:0",
+    "G14:0"
+  ],
+  [
+    "A15:Politeness",
+    "B15:Take advantage of others.",
+    "C15:Ich nutze andere aus.",
+    "D15:Je profite des autres.",
+    "E15:Approfitto degli altri.",
+    "F15:0",
+    "G15:1"
+  ],
+  [
+    "A16:Politeness",
+    "B16:Avoid imposing my will on others.",
+    "C16:Ich vermeide es, anderen meinen Willen aufzuzwingen. ",
+    "D16:J’évite d’imposer aux autres ma volonté.",
+    "E16:Evito di imporre la mia volontà sugli altri.",
+    "F16:0",
+    "G16:0"
+  ],
+  [
+    "A17:Politeness",
+    "B17:Rarely put people under pressure.",
+    "C17:Ich setze andere nur selten unter Druck.",
+    "D17:Je mets rarement la pression aux autres.",
+    "E17:Raramente metto le persone sotto pressione.",
+    "F17:1",
+    "G17:0"
+  ],
+  [
+    "A18:Politeness",
+    "B18:Insult people.",
+    "C18:Manchmal beleidige ich andere Leute.",
+    "D18:J’insulte les autres.",
+    "E18:Insulto gli altri.",
+    "F18:1",
+    "G18:1"
+  ],
+  [
+    "A19:Politeness",
+    "B19:Seek conflict.",
+    "C19:Ich suche Streit. ",
+    "D19:Je recherche le conflit.",
+    "E19:Cerco il conflitto.",
+    "F19:1",
+    "G19:1"
+  ],
+  [
+    "A20:Politeness",
+    "B20:Love a good fight.",
+    "C20:Ich mag Diskussionen und Auseinandersetzungen.",
+    "D20:J’adore me battre.",
+    "E20:Adoro un buon litigio.",
+    "F20:0",
+    "G20:1"
+  ],
+  [
+    "A21:Politeness",
+    "B21:Am out for my own personal gain.",
+    "C21:Ich schaue auf meinen persönlichen Vorteil.",
+    "D21:Je ne recherche que mon profit personnel.",
+    "E21:Perseguo il profitto personale.",
+    "F21:0",
+    "G21:1"
+  ],
+  [
+    "A22:Industriousness",
+    "B22:Carry out my plans.",
+    "C22:Ich führe meine Vorhaben durch.",
+    "D22:Je vais jusqu’au bout de mes projets.",
+    "E22:Porto a termine i miei piani.",
+    "F22:0",
+    "G22:0"
+  ],
+  [
+    "A23:Industriousness",
+    "B23:Waste my time.",
+    "C23:Ich verschwende meine Zeit.",
+    "D23:Je perds mon temps.",
+    "E23:Perdo tempo.",
+    "F23:1",
+    "G23:1"
+  ],
+  [
+    "A24:Industriousness",
+    "B24:Find it difficult to get down to work.",
+    "C24:Es fällt mir schwer, mich an die Arbeit zu machen. ",
+    "D24:J’ai des difficultés à me mettre au travail.",
+    "E24:Trovo difficile mettermi al lavoro.",
+    "F24:1",
+    "G24:1"
+  ],
+  [
+    "A25:Industriousness",
+    "B25:Mess things up.",
+    "C25:Manche Dinge vermassele ich einfach.",
+    "D25:Je mets toujours la pagaille.",
+    "E25:Incasino le cose.",
+    "F25:1",
+    "G25:1"
+  ],
+  [
+    "A26:Industriousness",
+    "B26:Finish what I start.",
+    "C26:Was ich beginne, bringe ich auch zu Ende.",
+    "D26:Je finis ce que je commence.",
+    "E26:Finisco ciò che inizio.",
+    "F26:0",
+    "G26:0"
+  ],
+  [
+    "A27:Industriousness",
+    "B27:Don't put my mind on the task at hand.",
+    "C27:Manchmal bin ich mit meinen Gedanken nicht bei der Sache.",
+    "D27:Je n’arrive pas à me concentrer sur ce que je fais.",
+    "E27:Non riesco a concentrarmi sui compiti che devo svolgere..",
+    "F27:0",
+    "G27:1"
+  ],
+  [
+    "A28:Industriousness",
+    "B28:Get things done quickly.",
+    "C28:Ich erledige meine Aufgaben rasch.",
+    "D28:Je fais les choses en vitesse.",
+    "E28:Porto a termine le cose velocemente",
+    "F28:0",
+    "G28:0"
+  ],
+  [
+    "A29:Industriousness",
+    "B29:Always know what I am doing.",
+    "C29:Ich weiss immer, was ich tue. ",
+    "D29:Je sais toujours ce que je fais.",
+    "E29:So sempre cosa sto facendo.",
+    "F29:0",
+    "G29:0"
+  ],
+  [
+    "A30:Industriousness",
+    "B30:Postpone decisions.",
+    "C30:Ich schiebe Entscheidungen auf.",
+    "D30:Je repousse le moment de prendre des décisions.",
+    "E30:Rimando le decisioni.",
+    "F30:0",
+    "G30:1"
+  ],
+  [
+    "A31:Industriousness",
+    "B31:Am easily distracted.",
+    "C31:Ich lasse mich leicht ablenken.",
+    "D31:Je suis facilement distrait(e).",
+    "E31:Mi distraggo facilmente.",
+    "F31:1",
+    "G31:1"
+  ],
+  [
+    "A32:Orderliness",
+    "B32:Leave my belongings around.",
+    "C32:Ich lasse meine Sachen herumliegen.",
+    "D32:Je laisse traîner mes affaires partout.",
+    "E32:Lascio le mie cose in giro.",
+    "F32:0",
+    "G32:1"
+  ],
+  [
+    "A33:Orderliness",
+    "B33:Like order.",
+    "C33:Ich mag Ordnung.",
+    "D33:J’aime l’ordre.",
+    "E33:Mi piace l’ordine.",
+    "F33:1",
+    "G33:0"
+  ],
+  [
+    "A34:Orderliness",
+    "B34:Keep things tidy.",
+    "C34:Ich räume meine Sachen stets auf.",
+    "D34:J’aime que les choses soient bien rangées.",
+    "E34:Tengo le mie cose in ordine.",
+    "F34:1",
+    "G34:0"
+  ],
+  [
+    "A35:Orderliness",
+    "B35:Follow a schedule.",
+    "C35:Ich halte mich an Zeitpläne. ",
+    "D35:Je respecte mon emploi du temps.",
+    "E35:Seguo un programma preciso. ",
+    "F35:0",
+    "G35:0"
+  ],
+  [
+    "A36:Orderliness",
+    "B36:Am not bothered by messy people.",
+    "C36:Es stört mich nicht, wenn andere Menschen unordentlich sind.",
+    "D36:Les gens désordonnés ne me dérangent pas.",
+    "E36:Le persone disordinate non mi danno fastidio.",
+    "F36:0",
+    "G36:1"
+  ],
+  [
+    "A37:Orderliness",
+    "B37:Want everything to be “just right.”",
+    "C37:Ich wünsche mir, dass alles perfekt ist. ",
+    "D37:Je veux que tout soit “parfait”.",
+    "E37:Voglio che tutto sia come si deve.",
+    "F37:0",
+    "G37:0"
+  ],
+  [
+    "A38:Orderliness",
+    "B38:Am not bothered by disorder.",
+    "C38:Unordnung stört mich nicht.",
+    "D38:Le désordre ne me dérange pas.",
+    "E38:Non sono infastidito dal disordine.",
+    "F38:1",
+    "G38:1"
+  ],
+  [
+    "A39:Orderliness",
+    "B39:Dislike routine.",
+    "C39:Routine mag ich nicht.",
+    "D39:Je n’aime pas la routine.",
+    "E39:Non mi piace la routine.",
+    "F39:0",
+    "G39:1"
+  ],
+  [
+    "A40:Orderliness",
+    "B40:See that rules are observed.",
+    "C40:Ich achte darauf, dass Regeln eingehalten werden. ",
+    "D40:Je m’assure que les règles sont respectées.",
+    "E40:Voglio che le regole vengano rispettate.",
+    "F40:1",
+    "G40:0"
+  ],
+  [
+    "A41:Orderliness",
+    "B41:Want every detail taken care of.",
+    "C41:Ich lege grossen Wert auf Details. ",
+    "D41:Je veux que chaque détail soit pris en compte.",
+    "E41:Voglio che ogni dettaglio venga curato.",
+    "F41:0",
+    "G41:0"
+  ],
+  [
+    "A42:Assertiveness",
+    "B42:Take charge.",
+    "C42:Ich übernehme Verantwortung.",
+    "D42:Je suis responsable.",
+    "E42:Prendo il comando nelle situazioni.",
+    "F42:1",
+    "G42:0"
+  ],
+  [
+    "A43:Assertiveness",
+    "B43:Have a strong personality.",
+    "C43:Ich habe eine starke Persönlichkeit.",
+    "D43:J’ai une forte personnalité.",
+    "E43:Ho una personalità forte.",
+    "F43:0",
+    "G43:0"
+  ],
+  [
+    "A44:Assertiveness",
+    "B44:Lack the talent for influencing people.",
+    "C44:Ich bin nicht gut darin, andere zu beeinflussen. ",
+    "D44:Je ne parviens pas à influencer les autres.",
+    "E44:Mi manca il talento per influenzare le persone.",
+    "F44:1",
+    "G44:1"
+  ],
+  [
+    "A45:Assertiveness",
+    "B45:Know how to captivate people.",
+    "C45:Ich kann andere faszinieren.",
+    "D45:Je sais comment captiver les autres.",
+    "E45:So come affascinare le persone.",
+    "F45:0",
+    "G45:0"
+  ],
+  [
+    "A46:Assertiveness",
+    "B46:Wait for others to lead the way.",
+    "C46:Ich überlasse es anderen, den Weg zu weisen.",
+    "D46:J’attends que l’on me montre le chemin.",
+    "E46:Aspetto che gli altri facciano strada.",
+    "F46:1",
+    "G46:1"
+  ],
+  [
+    "A47:Assertiveness",
+    "B47:See myself as a good leader.",
+    "C47:Ich bin gut darin, Führung zu übernehmen.",
+    "D47:Je me considère comme un(e) bon(ne) meneur/meneuse.",
+    "E47:Mi vedo come un/a buon/a leader.",
+    "F47:1",
+    "G47:0"
+  ],
+  [
+    "A48:Assertiveness",
+    "B48:Can talk others into doing things.",
+    "C48:Ich kann andere dazu bringen, Dinge zu tun, die ich will.",
+    "D48:Je sais convaincre les autres de faire des choses.",
+    "E48:So convincere gli altri a fare delle cose. ",
+    "F48:0",
+    "G48:0"
+  ],
+  [
+    "A49:Assertiveness",
+    "B49:Hold back my opinions.",
+    "C49:Ich halte mich mit meiner Meinung eher zurück. ",
+    "D49:Je refoule mes opinions.",
+    "E49:Tengo le mie opinioni per me stesso/a.",
+    "F49:0",
+    "G49:1"
+  ],
+  [
+    "A50:Assertiveness",
+    "B50:Am the first to act.",
+    "C50:Ich übernehme häufig die Initiative.",
+    "D50:Je suis toujours le/la premier(ère) à agir.",
+    "E50:Sono il /la primo/a ad agire. ",
+    "F50:0",
+    "G50:0"
+  ],
+  [
+    "A51:Assertiveness",
+    "B51:Do not have an assertive personality.",
+    "C51:Ich bin nicht durchsetzungsfähig.",
+    "D51:Je ne suis pas sûr(e) de moi.",
+    "E51:Non ho una personalità assertiva.",
+    "F51:0",
+    "G51:1"
+  ],
+  [
+    "A52:Enthusiasm",
+    "B52:Make friends easily.",
+    "C52:Es fällt mir leicht, neue Freundschaften zu schliessen.",
+    "D52:Je me fais facilement des amis.",
+    "E52:Stringo amicizie facilmente.",
+    "F52:0",
+    "G52:0"
+  ],
+  [
+    "A53:Enthusiasm",
+    "B53:Am hard to get to know.",
+    "C53:Mich näher kennenzulernen fällt schwer.",
+    "D53:Je suis difficile à approcher.",
+    "E53:È difficile imparare a conoscermi.",
+    "F53:0",
+    "G53:1"
+  ],
+  [
+    "A54:Enthusiasm",
+    "B54:Keep others at a distance.",
+    "C54:Ich halte andere auf Distanz. ",
+    "D54:Je garde les autres à distance.",
+    "E54:Tengo gli altri a distanza.",
+    "F54:1",
+    "G54:1"
+  ],
+  [
+    "A55:Enthusiasm",
+    "B55:Reveal little about myself.",
+    "C55:Ich gebe wenig über mich preis.",
+    "D55:Je révèle peu de choses sur moi.",
+    "E55:Rivelo poco di me stesso/a.",
+    "F55:1",
+    "G55:1"
+  ],
+  [
+    "A56:Enthusiasm",
+    "B56:Warm up quickly to others.",
+    "C56:Ich lerne schnell neue Leute kennen.",
+    "D56:Je suis très vite chaleureux(se) avec les autres.",
+    "E56:Mi affeziono alle persone facilmente.",
+    "F56:1",
+    "G56:0"
+  ],
+  [
+    "A57:Enthusiasm",
+    "B57:Rarely get caught up in the excitement.",
+    "C57:Ich lasse mich nicht durch den Trubel der Ereignisse mitreissen.",
+    "D57:Je me laisse rarement emporter dans l’agitation générale.",
+    "E57:Mi faccio prendere raramente dall’eccitazione.",
+    "F57:0",
+    "G57:1"
+  ],
+  [
+    "A58:Enthusiasm",
+    "B58:Am not a very enthusiastic person.",
+    "C58:Ich bin keine besonders enthusiastische Person. ",
+    "D58:Je ne suis pas une personne très enthousiaste.",
+    "E58:Non sono una persona particolarmente entusiasta.",
+    "F58:1",
+    "G58:1"
+  ],
+  [
+    "A59:Enthusiasm",
+    "B59:Show my feelings when I'm happy.",
+    "C59:Wenn ich glücklich bin, dann zeige ich das auch.",
+    "D59:Je montre mes sentiments quand je suis heureux(se).",
+    "E59:Quando sono felice mostro i miei sentimenti.",
+    "F59:0",
+    "G59:0"
+  ],
+  [
+    "A60:Enthusiasm",
+    "B60:Have a lot of fun.",
+    "C60:Ich habe viel Spass. ",
+    "D60:Je m’amuse beaucoup.",
+    "E60:Mi diverto molto.",
+    "F60:0",
+    "G60:0"
+  ],
+  [
+    "A61:Enthusiasm",
+    "B61:Laugh a lot.",
+    "C61:Ich lache viel.",
+    "D61:Je ris beaucoup.",
+    "E61:Rido molto.",
+    "F61:0",
+    "G61:0"
+  ],
+  [
+    "A62:Volatility",
+    "B62:Get angry easily.",
+    "C62:Ich werde schnell ärgerlich.",
+    "D62:Je me mets facilement en colère.",
+    "E62:Mi arrabbio facilmente.",
+    "F62:1",
+    "G62:0"
+  ],
+  [
+    "A63:Volatility",
+    "B63:Rarely get irritated.",
+    "C63:Ich bin selten irritiert.",
+    "D63:Je me mets rarement en colère.",
+    "E63:Mi innervosisco raramente.",
+    "F63:0",
+    "G63:1"
+  ],
+  [
+    "A64:Volatility",
+    "B64:Get upset easily.",
+    "C64:Ich gerate leicht aus der Fassung.",
+    "D64:Je me vexe facilement.",
+    "E64:Mi irrito facilmente.",
+    "F64:0",
+    "G64:0"
+  ],
+  [
+    "A65:Volatility",
+    "B65:Keep my emotions under control.",
+    "C65:Ich kann meine Gefühle gut kontrollieren.",
+    "D65:Je garde mes émotions sous contrôle.",
+    "E65:Tengo sotto controllo le mie emozioni.",
+    "F65:0",
+    "G65:1"
+  ],
+  [
+    "A66:Volatility",
+    "B66:Change my mood a lot.",
+    "C66:Meine Stimmung ändert sich häufig.",
+    "D66:Je change d’humeur très souvent.",
+    "E66:Il mio umore cambia spesso.",
+    "F66:0",
+    "G66:0"
+  ],
+  [
+    "A67:Volatility",
+    "B67:Rarely lose my composure.",
+    "C67:Es kommt selten vor, dass ich die Fassung verliere. ",
+    "D67:Je perds rarement mon calme.",
+    "E67:Raramente perdo la calma.",
+    "F67:0",
+    "G67:1"
+  ],
+  [
+    "A68:Volatility",
+    "B68:Am a person whose moods go up and down easily.",
+    "C68:Meine Stimmung verändert sich leicht.",
+    "D68:Je suis quelqu’un dont les humeurs changent très rapidement.",
+    "E68:Sono una persona il cui umore cambia facilmente.",
+    "F68:0",
+    "G68:0"
+  ],
+  [
+    "A69:Volatility",
+    "B69:Am not easily annoyed.",
+    "C69:Ich bin nicht schnell verärgert.",
+    "D69:On ne m’agace pas facilement.",
+    "E69:Non mi infastidisco facilmente.",
+    "F69:1",
+    "G69:1"
+  ],
+  [
+    "A70:Volatility",
+    "B70:Get easily agitated.",
+    "C70:Ich bin schnell aufgewühlt.",
+    "D70:Je m’agite facilement.",
+    "E70:Mi agito facilmente.",
+    "F70:1",
+    "G70:0"
+  ],
+  [
+    "A71:Volatility",
+    "B71:Can be stirred up easily.",
+    "C71:Ich bin schnell gerührt.",
+    "D71:On peut me provoquer facilement.",
+    "E71:Mi sento facilmente provocato.",
+    "F71:1",
+    "G71:0"
+  ],
+  [
+    "A72:Withdrawal",
+    "B72:Seldom feel blue.",
+    "C72:Ich bin selten deprimiert. ",
+    "D72:Je ne me sens jamais déprimé(e).",
+    "E72:Mi sento raramente triste.",
+    "F72:0",
+    "G72:1"
+  ],
+  [
+    "A73:Withdrawal",
+    "B73:Am filled with doubts about things.",
+    "C73:Ich bin häufig beunruhigt.",
+    "D73:Je doute toujours de tout.",
+    "E73:Sono pieno di dubbi su tutto. ",
+    "F73:0",
+    "G73:0"
+  ],
+  [
+    "A74:Withdrawal",
+    "B74:Feel comfortable with myself.",
+    "C74:Ich bin mit mir zufrieden.",
+    "D74:Je suis bien dans ma peau.",
+    "E74:Mi sento a mio agio con me stesso.",
+    "F74:0",
+    "G74:1"
+  ],
+  [
+    "A75:Withdrawal",
+    "B75:Feel threatened easily.",
+    "C75:Ich fühle mich schnell bedroht.",
+    "D75:Je me sens facilement menacé(e).",
+    "E75:Mi sento minacciato/a facilmente.",
+    "F75:0",
+    "G75:0"
+  ],
+  [
+    "A76:Withdrawal",
+    "B76:Rarely feel depressed.",
+    "C76:Es kommt selten vor, dass ich mich niedergeschlagen fühle.",
+    "D76:Je me sens rarement déprimé(e).",
+    "E76:Mi sento raramente depresso.",
+    "F76:1",
+    "G76:1"
+  ],
+  [
+    "A77:Withdrawal",
+    "B77:Worry about things.",
+    "C77:Ich mache mir häufig Sorgen.",
+    "D77:Je m’inquiète de tout.",
+    "E77:Mi preoccupo di tutto.",
+    "F77:1",
+    "G77:0"
+  ],
+  [
+    "A78:Withdrawal",
+    "B78:Am easily discouraged.",
+    "C78:Ich lasse mich schnell entmutigen.",
+    "D78:Je me décourage facilement.",
+    "E78:Mi scoraggio facilmente.",
+    "F78:0",
+    "G78:0"
+  ],
+  [
+    "A79:Withdrawal",
+    "B79:Am not embarrassed easily.",
+    "C79:Mir ist selten etwas peinlich.",
+    "D79:Je ne m’embarrasse pas facilement.",
+    "E79:Non mi imbarazzo facilmente.",
+    "F79:1",
+    "G79:1"
+  ],
+  [
+    "A80:Withdrawal",
+    "B80:Become overwhelmed by events.",
+    "C80:Manchmal ist mir alles zu viel.",
+    "D80:Je me laisse submerger par les évènements.",
+    "E80:Mi faccio sopraffare dagli eventi.",
+    "F80:1",
+    "G80:0"
+  ],
+  [
+    "A81:Withdrawal",
+    "B81:Am afraid of many things.",
+    "C81:Ich sorge mich über viele Dinge. ",
+    "D81:J’ai peur de beaucoup de choses.",
+    "E81:Ho paura di molte cose.",
+    "F81:0",
+    "G81:0"
+  ],
+  [
+    "A82:Intellect",
+    "B82:Am quick to understand things.",
+    "C82:Ich habe eine gute Auffassungsgabe.",
+    "D82:Je comprends vite.",
+    "E82:Sono svelto/a a capire le cose.",
+    "F82:1",
+    "G82:0"
+  ],
+  [
+    "A83:Intellect",
+    "B83:Have difficulty understanding abstract ideas.",
+    "C83:Ich habe Schwierigkeiten, abstrakte Ideen zu verstehen.",
+    "D83:J’ai du mal à comprendre les notions abstraites.",
+    "E83:Ho difficoltà nel comprendere idee astratte.",
+    "F83:1",
+    "G83:1"
+  ],
+  [
+    "A84:Intellect",
+    "B84:Can handle a lot of information.",
+    "C84:Ich kann mit einer grossen Menge an Informationen umgehen.",
+    "D84:J’arrive à gérer de nombreuses informations en même temps.",
+    "E84:Sono in grado di gestire numerose informazioni.",
+    "F84:1",
+    "G84:0"
+  ],
+  [
+    "A85:Intellect",
+    "B85:Like to solve complex problems.",
+    "C85:Es bereitet mir Freude, komplexe Probleme zu lösen.",
+    "D85:J’aime résoudre des problèmes compliqués.",
+    "E85:Mi piace risolvere problemi complessi",
+    "F85:0",
+    "G85:0"
+  ],
+  [
+    "A86:Intellect",
+    "B86:Avoid philosophical discussions.",
+    "C86:Ich vermeide philosophische Diskussionen.",
+    "D86:J’évite les discussions philosophiques.",
+    "E86:Evito discussioni filosofiche.",
+    "F86:0",
+    "G86:1"
+  ],
+  [
+    "A87:Intellect",
+    "B87:Avoid difficult reading material.",
+    "C87:Ich vermeide schwierigen Lesestoff.",
+    "D87:J’évite les lectures compliquées.",
+    "E87:Evito letture difficili.",
+    "F87:1",
+    "G87:1"
+  ],
+  [
+    "A88:Intellect",
+    "B88:Have a rich vocabulary.",
+    "C88:Ich habe einen reichen Wortschatz.",
+    "D88:J’ai un vocabulaire très riche.",
+    "E88:Ho un vocabolario ampio.",
+    "F88:0",
+    "G88:0"
+  ],
+  [
+    "A89:Intellect",
+    "B89:Think quickly.",
+    "C89:Ich habe eine schnelle Auffassungsgabe.",
+    "D89:Je réfléchis vite.",
+    "E89:Penso velocemente.",
+    "F89:0",
+    "G89:0"
+  ],
+  [
+    "A90:Intellect",
+    "B90:Learn things slowly.",
+    "C90:Ich brauche manchmal länger, um etwas Neues zu lernen. ",
+    "D90:J’apprends lentement.",
+    "E90:Imparo le cose lentamente.",
+    "F90:0",
+    "G90:1"
+  ],
+  [
+    "A91:Intellect",
+    "B91:Formulate ideas clearly.",
+    "C91:Ich kann meine Gedanken klar formulieren. ",
+    "D91:Je formule clairement mes idées.",
+    "E91:Formulo chiaramente le idee che voglio esprimere.",
+    "F91:0",
+    "G91:0"
+  ],
+  [
+    "A92:Openness",
+    "B92:Enjoy the beauty of nature.",
+    "C92:Es bereitet mir Freude, die Schönheit der Natur zu geniessen.",
+    "D92:J’apprécie la beauté de la nature.",
+    "E92:Mi piace la bellezza della natura.",
+    "F92:0",
+    "G92:0"
+  ],
+  [
+    "A93:Openness",
+    "B93:Believe in the importance of art.",
+    "C93:Kunst ist sehr wichtig für mich. ",
+    "D93:Je crois en l’importance de l’art.",
+    "E93:Credo nell’importanza dell’arte.",
+    "F93:0",
+    "G93:0"
+  ],
+  [
+    "A94:Openness",
+    "B94:Love to reflect on things.",
+    "C94:Es bereitet mir Freude, über die Dinge nachzudenken.",
+    "D94:J’aime réfléchir avant d’agir. a",
+    "E94:Amo riflettere sulle cose.",
+    "F94:1",
+    "G94:0"
+  ],
+  [
+    "A95:Openness",
+    "B95:Get deeply immersed in music.",
+    "C95:Ich gehe manchmal völlig in einer Musik auf, die ich höre.",
+    "D95:Je me laisse profondément emporter par la musique.",
+    "E95:Mi immergo profondamente nella musica. ",
+    "F95:0",
+    "G95:0"
+  ],
+  [
+    "A96:Openness",
+    "B96:Do not like poetry.",
+    "C96:Poesie beeindruckt mich wenig oder gar nicht.",
+    "D96:Je n’aime pas la poésie.",
+    "E96:Non mi piace la poesia.",
+    "F96:0",
+    "G96:1"
+  ],
+  [
+    "A97:Openness",
+    "B97:Seldom notice the emotional aspects of paintings and pictures.",
+    "C97:Gemälde oder Fotografien berühren mich nicht.",
+    "D97:Je remarque rarement les aspects émotionnels des tableaux et des images.",
+    "E97:Noto raramente gli aspetti emotivi nei dipinti e nelle immagini.",
+    "F97:0",
+    "G97:1"
+  ],
+  [
+    "A98:Openness",
+    "B98:Need a creative outlet.",
+    "C98:Ich muss mich kreativ betätigen.",
+    "D98:J’ai besoin d’un exutoire créatif.",
+    "E98:Ho bisogno di uno sfogo creativo.",
+    "F98:0",
+    "G98:0"
+  ],
+  [
+    "A99:Openness",
+    "B99:Seldom get lost in thought.",
+    "C99:Es passiert selten, dass ich meinen Gedanken nachhänge.",
+    "D99:Je me perds rarement dans mes pensées.",
+    "E99:Raramente mi perdo nei miei pensieri.",
+    "F99:1",
+    "G99:1"
+  ],
+  [
+    "A100:Openness",
+    "B100:Seldom daydream.",
+    "C100:Es kommt selten vor, dass ich Tagträumen nachgehe.",
+    "D100:Je rêvasse rarement.",
+    "E100:Raramente sogno ad occhi aperti.",
+    "F100:1",
+    "G100:1"
+  ],
+  [
+    "A101:Openness",
+    "B101:See beauty in things that others might not notice. ",
+    "C101:In manchen Dingen sehe ich etwas Schönes, das anderen verborgen bleibt. ",
+    "D101:Je vois dans les choses une beauté que les autres ne remarquent pas.",
+    "E101:Vedo il bello in cose che gli altri potrebbero non notare.",
+    "F101:1",
+    "G101:0"
+  ]
+]

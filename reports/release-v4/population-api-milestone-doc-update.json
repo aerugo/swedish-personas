@@ -1,0 +1,93 @@
+{
+  "schema_version": "population-api-milestone-documentation-1",
+  "recorded_utc": "2026-12-01T05:29:05.790052+00:00",
+  "status": "passed_scoped_documentation_checks",
+  "scope": "Approved four-document status/results update and single live pipeline render after the source-bound canonical API rerun. No runtime source/config edits, provider calls, full browser rerun or final biography/report/release acceptance.",
+  "approved_proposal_sha256": "a26f4ec766cc681f5e0859b818737dd2d9d19649cace2fe4fccfef2343c499a9",
+  "canonical_population_receipt_sha256": "43dfe00ed027ee9bd51b2d9d8bb81f8dd5eac8bd924541847b120bafdf008ed2",
+  "canonical_api": {
+    "path": "reports/release-v4/population-api-acceptance.json",
+    "sha256": "e2ef85ab2c81b6e7a5d2672e1ff4e6747d01af97ac29c4691e7e7e0fb4730715",
+    "started_utc": "2026-12-01T05:21:54.567597+00:00",
+    "finished_utc": "2026-12-01T05:27:32.315372+00:00",
+    "passed": true,
+    "assertions": 146,
+    "requests": 58,
+    "latency": {
+      "requests": 58,
+      "median_seconds": 1.625064,
+      "p95_seconds": 6.121117,
+      "max_seconds": 6.268615,
+      "method": "Sequential requests including first-use queries; independent oracle scans run between requests; not a concurrent load benchmark."
+    },
+    "runtime_sources": {
+      "src/population_store.py": "c946976092eb970052798504c5dfc863cd1b3baffec0cdcf2498a9a449793410",
+      "src/report_assets.py": "c07317936328e918a5753db494b9f96ee964036260507e7ef10bb6d5eea5481d",
+      "report_v4/app.js": "93a299d2243a9d72722f08548bee5dd31f6bc46d5b9575181d6cd0c98176dccb"
+    }
+  },
+  "changed_files": {
+    "docs/RELEASE_V4_STATUS.md": {
+      "before_sha256": "b3ddcc8f1bf663c4fee6b120c54326d2cf40156fa2f892c111b38b1ee7297039",
+      "after_sha256": "4cda02baa036d3f5c1b9effa98cffff2f8c280edbdba7cf6a0bb7cdc6cc5f651",
+      "bytes": 6475
+    },
+    "docs/PIPELINE_REPORT_V4.md": {
+      "before_sha256": "852d9d9205f783ca9f8723c268b747cca0c1bbd22c54da3ec7d172012b638016",
+      "after_sha256": "dae5f087b969b57b6ade65722653ab3594f41902be9d394f43673ea1a9095c2a",
+      "bytes": 43005
+    },
+    "docs/RELEASE_NOTES_V4.md": {
+      "before_sha256": "c61caf59c7b0035303d1b9f7e5c3d765c6696a069d456a68a63a71cadbe075ae",
+      "after_sha256": "6a7aac57228f26e83748734aa6f8926866eda749b0cf32047c5396beed4d0dcf",
+      "bytes": 31412
+    },
+    "docs/REPORT_UX.md": {
+      "before_sha256": "2b74561ad8778b51c8d4f38c047e9cdb733eba64aa11abf0e69f688f1ca11b90",
+      "after_sha256": "2c9a3f0100cab10ada48296c8cbf815d2c36552ced1e57dc5a852ce76beefb7d",
+      "bytes": 12555
+    },
+    "report_v4/pipeline.html": {
+      "before_sha256": "02ed59b9d861942183978cc2cdf7773327fc27ffc75e54747d996ae264a22d6e",
+      "after_sha256": "7d140410a9f444c506b87140eff073e519dc211d5e0a9a7ae71c63a270fb658a",
+      "bytes": 54080
+    }
+  },
+  "preserved_receipts_and_history": {
+    "reports/release-v4/documentation-cleanup-validation.json": "e1b62aa16355aaeeeb826b4c8f233879c86ac8081877c4ce7f0a9e8284313c4c",
+    "reports/release-v4/base-population-milestone-doc-update.json": "2672ab83782aae56e25154f5a454c318d4a3124ec55a54642b3b703f4dcbe6e3",
+    "docs/history/V4_EXECUTION_NOTES_2026-12-01.md": "a1748412ef2fbb1c81f4cd2e1295466fc7bdd6c13b5fdf62572a35b2fe1e3d7b",
+    "docs/RICH_PERSONAS_POR.md": "70c05d74801a3f5ddfe027799e954ad3049f7f4e869c276199f2527641781ec9",
+    "reports/release-v4/biography-checkpoint-55.json": "f9af218608a14fa15af783a6b1ad61a0121abde01dd90f0ad8cd4b51f464212b",
+    "reports/release-v4/biography-review-checkpoint-55.json": "038d2bb37feea066b0764f0e195209509a28339e00fef45ba4d58151ba4349a6",
+    "reports/release-v4/population-acceptance.json": "43dfe00ed027ee9bd51b2d9d8bb81f8dd5eac8bd924541847b120bafdf008ed2",
+    "reports/release-v4/population-api-acceptance.json": "e2ef85ab2c81b6e7a5d2672e1ff4e6747d01af97ac29c4691e7e7e0fb4730715",
+    "reports/release-v4/ui-population-development/binding-receipt.json": "c2c8c4c7aa057edf4259ab24f8c1e72d4c951e7c97189cd7109c14338b8dc2f5",
+    "reports/release-v4/ui-population-development/checks.json": "5ee2241a25d49dfe38c9d4f57bb610e301e793aa3e5002f8111968640942f49a"
+  },
+  "unchanged_operational_files": {
+    "count": 134,
+    "selection": "Recursive src/scripts/config files with .py/.json/.yaml/.yml/.toml/.mjs suffixes, plus report_v4/app.js,index.html,styles.css.",
+    "inventory_sha256": "28257f3514dea80b11fa46dd1329950bbe7c6de06b8bca73227a965ece023c1e",
+    "inventory_encoding": "UTF-8 JSON path-to-SHA256 mapping, sorted keys, compact separators; verified identical before and after."
+  },
+  "validation": {
+    "markdown_local_link_occurrences": 107,
+    "markdown_missing_files": [],
+    "markdown_unserved_routes": [],
+    "rendered_local_links_and_anchors": 71,
+    "rendered_sections": 12,
+    "rendered_unique_ids": 13,
+    "byte_identical_disposable_rebuild": true,
+    "renderer_sha256": "1e7e7e38900af5302ddcd88c527e99355b8ff1f298504bc029a7cea18b0909f3",
+    "source_markdown_sha256": "dae5f087b969b57b6ade65722653ab3594f41902be9d394f43673ea1a9095c2a",
+    "biography_counts_and_endpoint_boundary_unchanged": true,
+    "historical_browser_scope_preserved": true,
+    "no_full_browser_rerun": true
+  },
+  "pending": [
+    "71 originals read /55 accepted /16 queued with57 confirmed findings /29 incomplete; explicit endpoint approval pending.",
+    "Final100-biography joins, semantic acceptance and complete report/browser/public-content/restart acceptance.",
+    "Final release seal."
+  ]
+}

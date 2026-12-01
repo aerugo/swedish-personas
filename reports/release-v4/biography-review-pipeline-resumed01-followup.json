@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "status": "followup_findings_validated",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex editorial review",
+    "human_review_claimed": false
+  },
+  "reviewed_count": 2,
+  "source_chain_note": "Generation inputs are the verified first derived profiles. Original-source anchors are preserved separately; the authoritative resumed01 register already includes these findings against originals, so do not aggregate this file twice.",
+  "summary": {
+    "major_findings": 0,
+    "minor_findings": 2
+  },
+  "profiles": [
+    {
+      "id": "e9e8f079122518a6addb9c5a4ad56b1c",
+      "name": "Ingvar Törnqvist",
+      "source_path": "artifacts/releases/v4/reviewed-biographies/e9e8f079122518a6addb9c5a4ad56b1c/profile.json",
+      "source_profile_sha256": "4c260d322d1d265ad16dc8cc4d9432fa546102b635f3c1a42cd30b2c13696b25",
+      "source_file_sha256": "8e555c1c7b5cbf78c4bdba2c5879e91a01832bf7b2cdece910d154de33295439",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "ingvar-second-read-door",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "på soffdörren",
+          "replacement": "på dörren",
+          "finding": "Malformed compound for a door; use the neutral noun without inventing a room. Found in the original during the separate complete derived reading.",
+          "evidence": [
+            "life_record.details[id=d28]",
+            "texts.healthcare_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review",
+          "discovery_stage": "second_complete_read"
+        }
+      ],
+      "positive_observations": [
+        "Separate complete derived reading accepted the first layer and identified one further original typo."
+      ],
+      "life_only_warnings": [
+        "The same malformed door word remains in original life detail d28."
+      ],
+      "review_type": "separate_derived_reading_followup",
+      "original_source_path": "artifacts/releases/v4/biographies/profiles/e9e8f079122518a6addb9c5a4ad56b1c.json",
+      "original_source_profile_sha256": "a0a6d484b10364adda5743e405435fcd1e37aa4c6f626e889fd0609d5a00ac1b",
+      "output_directory": "artifacts/releases/v4/reviewed-biographies/e9e8f079122518a6addb9c5a4ad56b1c/followups"
+    },
+    {
+      "id": "b9f2abe3cc0b5db90757761bc8d3b0df",
+      "name": "Helen Frisk",
+      "source_path": "artifacts/releases/v4/reviewed-biographies/b9f2abe3cc0b5db90757761bc8d3b0df/profile.json",
+      "source_profile_sha256": "7d5e56bd65d1dbb109573bee8dcd4855f2677abcd58ae83365e08a5ef245617a",
+      "source_file_sha256": "dd7f27c1cb65d6ae23f437926b1b93e7055e9ee8d7970dbedbde44faf30b7d48",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": true,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false,
+        "source_meaning_distortion_found": true
+      },
+      "findings": [
+        {
+          "id": "helen-second-read-service-distance",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "välja en ny efter serviceväg",
+          "replacement": "välja en ny utifrån hur nära det var till service",
+          "finding": "Replace the unclear serviceväg construction with its established meaning: the original ledger compares the distance to service for two washing machines.",
+          "evidence": [
+            "life_record.details[id=d27]",
+            "texts.cultural_background"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review",
+          "discovery_stage": "second_complete_read"
+        }
+      ],
+      "positive_observations": [
+        "Separate complete derived reading accepted first-layer findings and identified one further original clarity defect."
+      ],
+      "life_only_warnings": [],
+      "review_type": "separate_derived_reading_followup",
+      "original_source_path": "artifacts/releases/v4/biographies/profiles/b9f2abe3cc0b5db90757761bc8d3b0df.json",
+      "original_source_profile_sha256": "91a366723100c94ba976ef45e63be4f1403187a4c9261b2c46527373a0de3cd2",
+      "output_directory": "artifacts/releases/v4/reviewed-biographies/b9f2abe3cc0b5db90757761bc8d3b0df/followups"
+    }
+  ]
+}

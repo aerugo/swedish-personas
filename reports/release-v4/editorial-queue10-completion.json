@@ -1,0 +1,71 @@
+{
+  "schema_version": "editorial-queue-completion-1",
+  "recorded_utc": "2026-12-01T06:55:37.184761+00:00",
+  "status": "all_6_exact_revisions_generated",
+  "jobs": {
+    "path": "artifacts/releases/v4/editorial-jobs-10.json",
+    "sha256": "217817ed2ead34fb1015387eef951ea96a232e0806f367547ea0f8631f4cb3eb"
+  },
+  "log": {
+    "path": "artifacts/releases/v4/editorial-queue10.log",
+    "sha256": "1d23f4146b2fb9962e0b6f5185159f35068bd3bdb350eb96c033d841cb427a31"
+  },
+  "launch": {
+    "path": "artifacts/releases/v4/editorial-queue10.launch.json",
+    "sha256": "f5c0eb6c06eb056ebf6d65800a85c49a12f076c733a4f160a52733942a55ab44"
+  },
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime-v2",
+    "source_files": 116,
+    "manifest_sha256": "124695d9efc1dfc45bb6a508620740cec6e83fa4ea05f41ab1fd592e2f68ab30"
+  },
+  "generated_revisions": [
+    {
+      "id": "76f978595d79b1f256d3be048b198a66",
+      "original_file_sha256": "95eae722268bad84caf1d01645e34a4282aeb247047d63a826a47e8bfa727136",
+      "profile_sha256": "945a329af642e932f287ed82f6776c11e4266d47669930b20f7697b53d5306fb",
+      "revision_sha256": "8eef2a6c7eab3327d5d96a369c92a43cdb6b820b93d0259d461a8389b909e679",
+      "accepted_at_this_snapshot": false
+    },
+    {
+      "id": "9161a2977fa86ccd736f10dfdffb0d71",
+      "original_file_sha256": "e07734d836ca5ad3e5e0800a33eb865701c497ce516b6b9b82d3fdef15af6034",
+      "profile_sha256": "812396c4ffeb8b389d58086e339f6560c165af812896d5bf2571593d1b751452",
+      "revision_sha256": "93b683d3c14568bb88ae77f7599bd635a8b9b4d0864e7456acd1bfe8e2afd1cd",
+      "accepted_at_this_snapshot": false
+    },
+    {
+      "id": "ae39f31aeab56616ef4c7a6796cbb940",
+      "original_file_sha256": "4b690df0d1b30b71b804822ea2cd79eaeb29ef246d553820c6af78e5fad61575",
+      "profile_sha256": "4feb3362b9687918ff5a6d85f5f6ce46741e9f793e8582ca32544f97deafbc54",
+      "revision_sha256": "3e2e6355daa5b87bd1c246ddf5702c3a42fcea4dc21cfdba752d7449b4bec75e",
+      "accepted_at_this_snapshot": false
+    },
+    {
+      "id": "09cc54642bc4b165053ca996b33aac00",
+      "original_file_sha256": "b5a3800aa48afad767483eecac39193e52fb69041c3a48867460ed1fdec8e8e8",
+      "profile_sha256": "d3f1832ceda2cd5c010ed71afa4333b6c3e35041f7f12a6dbc6aa28497b60e2a",
+      "revision_sha256": "bde3be64c3de98262fb0135358f34120e5fbf3b44459d210b5a4939358fecfbd",
+      "accepted_at_this_snapshot": true
+    },
+    {
+      "id": "828180a6b9e2568d0fae13335bac150c",
+      "original_file_sha256": "319871e8e7fac4b12848d32881d692f0c9acf42a7f9d8bf878b39b1d6f45d71e",
+      "profile_sha256": "ded03a8fcf3615aa0c95286648b44fedb095b71858d0e534c2214f97a3edb83f",
+      "revision_sha256": "94bdf869bb7ec68536c77700e1166e933defdfcb4885aef4ba4f6d10d1430e3c",
+      "accepted_at_this_snapshot": false
+    },
+    {
+      "id": "68ac54b5eb83780a4a26b215f44622ee",
+      "original_file_sha256": "5b6b0d0fa69b67f123593d0a5bdbf3862ba97bc492e284572c71c09d5217a898",
+      "profile_sha256": "87f217202b2993e6b49cecbaa2dbbaf23bb5c9045faf34810df534db1ebd5500",
+      "revision_sha256": "70f6478d06ef74388e54644e62dabdf0244192487e63c34c27aba88813be9ec4",
+      "accepted_at_this_snapshot": false
+    }
+  ],
+  "all_original_profile_file_hashes_unchanged": true,
+  "all_exact_patch_and_stage_provenance_validated": true,
+  "recovery_messages": 0,
+  "scope": "Generation completion is not final cohort acceptance. Each revision requires its separate complete editorial reading; acceptance booleans are a time-of-assessment snapshot."
+}

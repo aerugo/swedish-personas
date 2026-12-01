@@ -13,15 +13,12 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from dataset_schema import STRUCTURED, TEXT
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "hub_v2" / "data"
-STRUCTURED = ("sex", "age", "marital_status", "household_type", "education_level", "occupation", "occupation_code", "industry",
-              "employment_status", "country_of_birth", "background", "kommun", "lan", "country")
 SEED = ("first_name", "last_name", "name_heritage", "parents_country_of_birth", "birth_year",
         "openness", "conscientiousness", "extraversion", "agreeableness", "neuroticism")
-TEXT = ("persona", "cultural_background", "professional_persona", "skills_and_expertise", "skills_and_expertise_list",
-        "hobbies_and_interests", "hobbies_and_interests_list", "career_goals_and_ambitions", "sports_persona", "arts_persona",
-        "travel_persona", "culinary_persona", "healthcare_persona")
 
 
 def main():

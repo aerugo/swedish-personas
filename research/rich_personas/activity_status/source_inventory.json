@@ -1,0 +1,132 @@
+{
+  "checked_date": "2026-11-29",
+  "scope": "Primary public SCB sources; no credentials or inference",
+  "files": [
+    {
+      "path": "raw/ArbStatusM_metadata.json",
+      "sha256": "7df6ec8022f2bf07364835c7a40313d5d45d1c6b79aa336e54352f3bc7b8d321",
+      "bytes": 8812,
+      "source_url": null,
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/ArbStatusUtbM_metadata.json",
+      "sha256": "0f89e90ceb964d0963c6101ad87252eaf323a78f34bb6bbe1c49a0694d638126",
+      "bytes": 8743,
+      "source_url": null,
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB2606_2025M12_data.json",
+      "sha256": "36f2a60799d4d396ad261251f776379b12afb8aa00ab36a07372b5f648751cec",
+      "bytes": 15467,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-24%2C25-54%2C55-74%2C15-74&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=00000106&valueCodes%5BTid%5D=2025M12",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB2606_2025M12_query.json",
+      "sha256": "019addab18a3b3c5dfec946589bda3f105db6f6fb5a9667df219442bdf243cb5",
+      "bytes": 1172,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-24%2C25-54%2C55-74%2C15-74&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=00000106&valueCodes%5BTid%5D=2025M12",
+      "role": "exact_query"
+    },
+    {
+      "path": "raw/TAB2606_metadata.json",
+      "sha256": "d241a5c13ab1a0fc3a92973d71560167725579abc4140d49898bba8dace78305",
+      "bytes": 16971,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/metadata?lang=sv",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB3200_metadata.json",
+      "sha256": "16bb3535f39897609ac2e7ccfc80aabb50eb1db2e1dc90873d6c33bf16423f04",
+      "bytes": 15570,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3200/metadata?lang=sv",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB6260_2025M12_boundaries_data.json",
+      "sha256": "deaf5e17ebacadc205668aa1ad3a6e03d69719baa243368858c91ff1d4a03ec3",
+      "bytes": 15074,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=16-64%2C16-65&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=000006HI%2C000004YH%2C000006IE%2C000006IF%2C000006IG%2C000006IH%2C000006I8&valueCodes%5BTid%5D=2025M12",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB6260_2025M12_boundaries_query.json",
+      "sha256": "f7df708ad181ccf4b0976ccbd14a1df2299b3f6f1bb29a16495f2dbac234bb7c",
+      "bytes": 1151,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=16-64%2C16-65&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=000006HI%2C000004YH%2C000006IE%2C000006IF%2C000006IG%2C000006IH%2C000006I8&valueCodes%5BTid%5D=2025M12",
+      "role": "exact_query"
+    },
+    {
+      "path": "raw/TAB6260_2025M12_data.json",
+      "sha256": "d6a891c54e33cf57bf9b5263341cea807f3c1eb3450f9b92400bc8dbb80baecf",
+      "bytes": 64995,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-19%2C20-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59%2C060-64%2C65-69%2C70-74%2C15-74%2C16-19&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=000006HI%2C000004YH%2C000006IE%2C000006IF%2C000006IG%2C000006IH%2C000006I8&valueCodes%5BTid%5D=2025M12",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB6260_2025M12_query.json",
+      "sha256": "e826ab370373cd8840882ec7e51b1b7afa10d29d9cd209b09705e526dcc6d75f",
+      "bytes": 1429,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-19%2C20-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59%2C060-64%2C65-69%2C70-74%2C15-74%2C16-19&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=000006HI%2C000004YH%2C000006IE%2C000006IF%2C000006IG%2C000006IH%2C000006I8&valueCodes%5BTid%5D=2025M12",
+      "role": "exact_query"
+    },
+    {
+      "path": "raw/TAB6260_metadata.json",
+      "sha256": "0f400b52b982f4cc9a4b00c24747dab0e503a5731fee5b03ecbe1da4eef30d31",
+      "bytes": 18509,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/metadata?lang=sv",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/TAB6666_metadata.json",
+      "sha256": "46f6fcd8ab902578386e4aa6d6800c0016fab8d26106b04322f1c600c5f17928",
+      "bytes": 18058,
+      "source_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6666/metadata?lang=sv",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/bas_2025_method.pdf",
+      "sha256": "bcf3861a4adb06d74616e8d0f47398e8e7c211be5379d06082ca6f0494ceef09",
+      "bytes": 189401,
+      "source_url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2025_prel_man_20250331.pdf",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/bas_2026_method.pdf",
+      "sha256": "0dfd5501304d042b32de40f6e164fbdcfcefe4d79c4037d0bd95df22e4d1e2b6",
+      "bytes": 358879,
+      "source_url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2026.pdf",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/bas_preliminary_revision_2026.pdf",
+      "sha256": "b3b62ce8f346c873654a89e2f87784a336128c553c0a286eda3479825b5b61bd",
+      "bytes": 155912,
+      "source_url": "https://www.scb.se/contentassets/f7fc10dacfef4075a98be3b56724f7e6/revidering-i-preliminar-bas-statistik.pdf",
+      "role": "cached_primary_source"
+    },
+    {
+      "path": "raw/data_download_receipt.json",
+      "sha256": "65b050e3847017d971b18cbf7330dd81d547dfb960d0e3c0b8c0b2423d6c07c6",
+      "bytes": 1527,
+      "source_url": null,
+      "role": "download_receipt"
+    },
+    {
+      "path": "raw/download_receipt.json",
+      "sha256": "06e174702f0372183cfb9e752ac285f58133f87d6463d34b0ae6ba72b5260e82",
+      "bytes": 1376,
+      "source_url": null,
+      "role": "download_receipt"
+    },
+    {
+      "path": "raw/yreg_2024_definition.html",
+      "sha256": "80f3fdf903dbdb5b679e8bbd0d7949365fdee95fc7996adc5e34e404c42aa584",
+      "bytes": 36565,
+      "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/yrkesregistret-med-yrkesstatistik/pong/tabell-och-diagram/30-vanligaste-yrkena/",
+      "role": "cached_primary_source"
+    }
+  ]
+}

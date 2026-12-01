@@ -1,0 +1,238 @@
+{
+  "reference_year": 2025,
+  "country_examples": [
+    {
+      "country_code": "FI",
+      "country": "Finland",
+      "Utr": 122462,
+      "Inr2uS": 60745,
+      "Inr2uOF": 4731,
+      "Inr2uOM": 13924,
+      "Inr1uF": 65513,
+      "Inr1uM": 111158,
+      "sweden_born_with_parent_link": 256071,
+      "total_own_or_parent_link": 378533,
+      "sweden_born_share_of_link_percent": 67.64826316331734
+    },
+    {
+      "country_code": "SY",
+      "country": "Syrien",
+      "Utr": 194606,
+      "Inr2uS": 44973,
+      "Inr2uOF": 10067,
+      "Inr2uOM": 10951,
+      "Inr1uF": 5564,
+      "Inr1uM": 2013,
+      "sweden_born_with_parent_link": 73568,
+      "total_own_or_parent_link": 268174,
+      "sweden_born_share_of_link_percent": 27.43293533303005
+    },
+    {
+      "country_code": "IQ",
+      "country": "Irak",
+      "Utr": 141451,
+      "Inr2uS": 64590,
+      "Inr2uOF": 12158,
+      "Inr2uOM": 6398,
+      "Inr1uF": 9154,
+      "Inr1uM": 3470,
+      "sweden_born_with_parent_link": 95770,
+      "total_own_or_parent_link": 237221,
+      "sweden_born_share_of_link_percent": 40.37163657517674
+    },
+    {
+      "country_code": "TR",
+      "country": "Turkiet",
+      "Utr": 57783,
+      "Inr2uS": 32154,
+      "Inr2uOF": 6472,
+      "Inr2uOM": 3974,
+      "Inr1uF": 11972,
+      "Inr1uM": 3844,
+      "sweden_born_with_parent_link": 58416,
+      "total_own_or_parent_link": 116199,
+      "sweden_born_share_of_link_percent": 50.272377559187255
+    },
+    {
+      "country_code": "VN",
+      "country": "Vietnam",
+      "Utr": 21998,
+      "Inr2uS": 8063,
+      "Inr2uOF": 1107,
+      "Inr2uOM": 1095,
+      "Inr1uF": 720,
+      "Inr1uM": 2412,
+      "sweden_born_with_parent_link": 13397,
+      "total_own_or_parent_link": 35395,
+      "sweden_born_share_of_link_percent": 37.84997881056646
+    },
+    {
+      "country_code": "IR",
+      "country": "Iran",
+      "Utr": 87292,
+      "Inr2uS": 20637,
+      "Inr2uOF": 6576,
+      "Inr2uOM": 4636,
+      "Inr1uF": 10728,
+      "Inr1uM": 5835,
+      "sweden_born_with_parent_link": 48412,
+      "total_own_or_parent_link": 135704,
+      "sweden_born_share_of_link_percent": 35.67470376702234
+    },
+    {
+      "country_code": "DE",
+      "country": "Tyskland",
+      "Utr": 58461,
+      "Inr2uS": 6664,
+      "Inr2uOF": 4908,
+      "Inr2uOM": 6006,
+      "Inr1uF": 24350,
+      "Inr1uM": 26176,
+      "sweden_born_with_parent_link": 68104,
+      "total_own_or_parent_link": 126565,
+      "sweden_born_share_of_link_percent": 53.80950499743215
+    },
+    {
+      "country_code": "PK",
+      "country": "Pakistan",
+      "Utr": 32075,
+      "Inr2uS": 8375,
+      "Inr2uOF": 1511,
+      "Inr2uOM": 1442,
+      "Inr1uF": 1402,
+      "Inr1uM": 614,
+      "sweden_born_with_parent_link": 13344,
+      "total_own_or_parent_link": 45419,
+      "sweden_born_share_of_link_percent": 29.379774984037518
+    },
+    {
+      "country_code": "SO",
+      "country": "Somalia",
+      "Utr": 65960,
+      "Inr2uS": 30849,
+      "Inr2uOF": 2963,
+      "Inr2uOM": 4494,
+      "Inr1uF": 1575,
+      "Inr1uM": 4153,
+      "sweden_born_with_parent_link": 44034,
+      "total_own_or_parent_link": 109994,
+      "sweden_born_share_of_link_percent": 40.03309271414805
+    }
+  ],
+  "national_and_age_examples": [
+    {
+      "age": "tot",
+      "TotUI": 10605529,
+      "08": 2210638,
+      "4": 726205,
+      "5": 845089,
+      "6": 6823598,
+      "percent_of_published_total": {
+        "08": 20.844203056726354,
+        "4": 6.847418926486364,
+        "5": 7.968381398042474,
+        "6": 64.34000604778885
+      }
+    },
+    {
+      "age": "0",
+      "TotUI": 97926,
+      "08": 621,
+      "4": 21998,
+      "5": 14726,
+      "6": 60585,
+      "percent_of_published_total": {
+        "08": 0.6341523190980944,
+        "4": 22.463901313236526,
+        "5": 15.037885750464637,
+        "6": 61.86814533423197
+      }
+    },
+    {
+      "age": "10",
+      "TotUI": 123450,
+      "08": 12075,
+      "4": 21511,
+      "5": 16043,
+      "6": 73827,
+      "percent_of_published_total": {
+        "08": 9.781287970838395,
+        "4": 17.424868367760226,
+        "5": 12.995544754961523,
+        "6": 59.80315917375456
+      }
+    },
+    {
+      "age": "20",
+      "TotUI": 121626,
+      "08": 22510,
+      "4": 12437,
+      "5": 12789,
+      "6": 73889,
+      "percent_of_published_total": {
+        "08": 18.507555950208015,
+        "4": 10.225609655830167,
+        "5": 10.515021459227468,
+        "6": 60.750990742111064
+      }
+    },
+    {
+      "age": "40",
+      "TotUI": 140046,
+      "08": 48920,
+      "4": 5198,
+      "5": 9222,
+      "6": 76708,
+      "percent_of_published_total": {
+        "08": 34.93137968953058,
+        "4": 3.711637604786999,
+        "5": 6.584979221113063,
+        "6": 54.773431586764346
+      }
+    },
+    {
+      "age": "60",
+      "TotUI": 136811,
+      "08": 28363,
+      "4": 3556,
+      "5": 10050,
+      "6": 94842,
+      "percent_of_published_total": {
+        "08": 20.731520126305632,
+        "4": 2.5992062041794886,
+        "5": 7.345900548932469,
+        "6": 69.3233731205824
+      }
+    },
+    {
+      "age": "80",
+      "TotUI": 92254,
+      "08": 10058,
+      "4": 381,
+      "5": 2487,
+      "6": 79323,
+      "percent_of_published_total": {
+        "08": 10.902508292323368,
+        "4": 0.4129902226461725,
+        "5": 2.695818067509268,
+        "6": 85.98326359832636
+      }
+    }
+  ],
+  "category_sums": {
+    "Utr": 2210629,
+    "Inr2uS": 540441,
+    "Inr2uOF": 185770,
+    "Inr2uOM": 185771,
+    "Inr1uF": 423047,
+    "Inr1uM": 422074
+  },
+  "two_foreign_parents_same_country_percent_approx": 74.41922910887531,
+  "notes": [
+    "Derived summaries from frozen official SCB JSON-stat responses; not name-conditioned rates.",
+    "Foreign-born parentage is not resolved by the origin table.",
+    "Country-linked Sweden-born total counts each person once within a particular country; totals across countries overlap for mixed-country parents.",
+    "Inr2uOF and Inr2uOM describe the same population and must not both be added to estimate its size.",
+    "2025 cells contain controlled random perturbation and do not necessarily add to published totals."
+  ]
+}

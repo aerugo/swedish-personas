@@ -1,0 +1,88 @@
+{
+  "schema_version": "biography-editorial-review-1",
+  "status": "followup_findings_validated",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "human_review_claimed": false,
+    "method": "Full original biography previously read; targeted reread of household assignment meaning, life household/timeline, all11 final texts and both lists after identifying the Bsamm versus Bgift distinction."
+  },
+  "reviewed_count": 1,
+  "target_count": 1,
+  "source_chain_note": "These exact findings are anchored to the original profile and are disjoint from initial7 findings. If applied after that correction, re-anchor profile/file hashes to the derived input; do not overwrite original findings or original profile.",
+  "summary": {
+    "major_findings": 2,
+    "minor_findings": 0
+  },
+  "profiles": [
+    {
+      "id": "fc33fd7f416f25818d25b9fae1cc7ed7",
+      "name": "Ulrika Gustavsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/fc33fd7f416f25818d25b9fae1cc7ed7.json",
+      "source_profile_sha256": "f5841e95ac14f2b55113a95e85f24289292dc6dd7fda5d5493543cd77fc91f77",
+      "source_file_sha256": "b98263ababe8bed28796c642983cf6b7ce0e5b036c69c228b088eba8840aa616",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": true,
+        "unsupported_major_family_scope_claim_found": true,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false,
+        "source_meaning_distortion_found": true
+      },
+      "findings": [
+        {
+          "id": "ULRIKA-HOUSEHOLD-01",
+          "severity": "major",
+          "category": "source_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Paret bor i en bostadsrätt i Skarpnäck",
+          "replacement": "Ulrika är juridiskt gift men bor med Mats som sambo i en bostadsrätt i Skarpnäck",
+          "finding": "Bsamm means a cohabiting relationship and is distinct from Bgift. The legal married status does not establish that the co-resident partner Mats is the spouse; explicitly keep the two assigned facts separate.",
+          "evidence": [
+            "base.marital_status",
+            "selected_components[id=household_person_position].value",
+            "selected_components[id=household_person_position].value_labels.position",
+            "life_record.household.members[id=r1]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "ULRIKA-HOUSEHOLD-02",
+          "severity": "major",
+          "category": "source_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Erik föddes året innan hon gifte sig med Mats",
+          "replacement": "Erik föddes när Ulrika var 28",
+          "finding": "The life record invents marriage to the co-resident Bsamm partner, contradicting the assigned household role. Remove the unsupported relational marriage chronology and retain the established son birth age. This does not overlap the initial own-child-scope correction.",
+          "evidence": [
+            "selected_components[id=household_person_position]",
+            "life_record.timeline",
+            "life_record.household.members[id=r1]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Followup corrects a missed household-role distinction in the first review; the earlier review is retained as historical evidence, not treated as source-scope acceptance.",
+        "No statistical value, person identity, original life field or prior review finding is changed."
+      ],
+      "life_only_warnings": [
+        "The immutable life household description, member r1 relation=make, major family attribute and timeline marriage-to-Mats event contradict the Bsamm source assignment. This is a known original-ledger issue; the final-text corrections do not silently repair it."
+      ],
+      "review_type": "targeted_household_source_scope_followup"
+    }
+  ]
+}

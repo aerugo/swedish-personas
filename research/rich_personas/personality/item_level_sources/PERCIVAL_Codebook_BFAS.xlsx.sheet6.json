@@ -1,0 +1,51 @@
+[
+  [
+    "A1:No.",
+    "B1:Key",
+    "C1:English",
+    "D1:German",
+    "E1:French",
+    "F1:Italian",
+    "G1:Note"
+  ],
+  [
+    "A2:1",
+    "B2:0",
+    "C2:In most ways my life is close to my ideal. ",
+    "D2:In den meisten Bereichen entspricht mein Leben meinen Idealvorstellungen.",
+    "E2:En général, ma vie correspond de près à mes idéaux.",
+    "F2:Per la maggior parte la mia vita si avvicina al mio ideale."
+  ],
+  [
+    "A3:2",
+    "B3:0",
+    "C3:The conditions of my life are excellent.",
+    "D3:Meine Lebensbedingungen sind ausgezeichnet.",
+    "E3:Mes conditions de vie sont excellentes.",
+    "F3:Le mie condizioni di vita sono eccellenti."
+  ],
+  [
+    "A4:3",
+    "B4:0",
+    "C4:I am satisfied with my life.",
+    "D4:Ich bin mit meinem Leben zufrieden.",
+    "E4:Je suis satisfait(e) de ma vie.",
+    "F4:Sono soddisfatto della mia vita."
+  ],
+  [
+    "A5:4",
+    "B5:0",
+    "C5:So far I have gotten the important things I want in life.",
+    "D5:Bisher habe ich die wesentlichen Dinge erreicht, die ich mir für mein Leben wünsche.",
+    "E5:Jusqu’à maintenant, j’ai obtenu les choses importantes que je voulais de la vie.",
+    "F5:Fino ad ora ho ottenuto le cose importanti che voglio nella vita."
+  ],
+  [
+    "A6:5",
+    "B6:0",
+    "C6:If I could live my life over, I would change almost nothing.",
+    "D6:Wenn ich mein Leben noch einmal leben könnte, würde ich kaum etwas ändern.",
+    "E6:Si je pouvais recommencer ma vie, je n’y changerais presque rien.",
+    "F6:Se potessi vivere la mia vita di nuovo, non cambierei quasi nulla."
+  ]
+]

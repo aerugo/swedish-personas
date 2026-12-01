@@ -1,0 +1,110 @@
+[
+  {
+    "file": "TAB3205_2024_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3205/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-24%2C16-64%2C25-54&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=000002XS&valueCodes%5BTid%5D=2024",
+    "sha256": "822b135bde00fc04fa00c061d06383f0d3eb7e33ceb7dabea9e27bd96029e6d9",
+    "bytes": 4303,
+    "size": [
+      1,
+      4,
+      2,
+      3,
+      1,
+      1,
+      1
+    ],
+    "cells": 24
+  },
+  {
+    "file": "TAB3163_2024_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3163/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-24%2C16-64%2C25-54&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=000002BQ&valueCodes%5BTid%5D=2024M11%2C2024M12",
+    "sha256": "e687d39fc046ace4163dac92897d5a67788a6df444c3b28a7034be31c5d54c01",
+    "bytes": 4517,
+    "size": [
+      1,
+      4,
+      2,
+      3,
+      1,
+      1,
+      2
+    ],
+    "cells": 48
+  },
+  {
+    "file": "TAB2606_2024_2025_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-24%2C16-64%2C25-54&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=00000106&valueCodes%5BTid%5D=2024M11%2C2024M12%2C2025M11%2C2025M12",
+    "sha256": "b68ec1fa30261a4b220d1d1707639b9d67799583aadc066f2f663cb0d1ab970c",
+    "bytes": 5037,
+    "size": [
+      1,
+      4,
+      2,
+      3,
+      1,
+      1,
+      4
+    ],
+    "cells": 96
+  },
+  {
+    "file": "TAB4447_ellen_cell_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB4447/data?lang=sv&outputFormat=json-stat2&valueCodes%5BYrke2012%5D=5221&valueCodes%5BUtbNivaSun2020%5D=2&valueCodes%5BAlder%5D=16-24&valueCodes%5BKon%5D=2&valueCodes%5BContentsCode%5D=000006Y4&valueCodes%5BTid%5D=2024",
+    "sha256": "8dc22d0e88457d207e533545e7df91d2a6ab51bc980115ee25978caf183a109f",
+    "bytes": 3455,
+    "size": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cells": 1
+  },
+  {
+    "file": "TAB3200_reconciliation_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3200/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=16-19%2C20-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59%2C060-64%2C65-69%2C16-64&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=000002NT%2C000002NM%2C000002NR%2C000002NP%2C000002NQ%2C000002NO%2C000002NU&valueCodes%5BTid%5D=2024",
+    "sha256": "9de933efbf29be3449bd21bd9915d37e79c7b6a9421ad8fef1afb886fd478dec",
+    "bytes": 5743,
+    "size": [
+      1,
+      2,
+      12,
+      1,
+      7,
+      1
+    ],
+    "cells": 168
+  },
+  {
+    "file": "TAB2948_reconciliation_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2948/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=16-19%2C20-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59%2C060-64%2C65-69%2C16-64&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=00000253%2C000001ZW%2C00000201%2C000001ZZ%2C00000200%2C000001ZY%2C0000027N&valueCodes%5BTid%5D=2024M11%2C2024M12",
+    "sha256": "200670d90684cb216919d5c7f90b323ef3c26b91a59d3c0b3b60360ecf282937",
+    "bytes": 6991,
+    "size": [
+      1,
+      2,
+      12,
+      1,
+      7,
+      2
+    ],
+    "cells": 336
+  },
+  {
+    "file": "TAB6260_reconciliation_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=16-19%2C20-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59%2C060-64%2C65-69%2C16-64&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=000006HI%2C000004YH%2C000006IE%2C000006IF%2C000006IG%2C000006IH%2C000006I8&valueCodes%5BTid%5D=2024M11%2C2024M12%2C2025M11%2C2025M12",
+    "sha256": "8aa4fbd165654967aa6d8003f1578d26ee05da1cafd91adf0d9a4af43c0ca327",
+    "bytes": 9118,
+    "size": [
+      1,
+      2,
+      12,
+      1,
+      7,
+      4
+    ],
+    "cells": 672
+  }
+]

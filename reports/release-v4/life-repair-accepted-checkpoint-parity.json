@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "accepted_checkpoint_count": 55,
+  "repair_count": 0,
+  "public_editorial_metadata_identical_to_prior_projection": true,
+  "statistical_warning_count_for_fixed100": 28,
+  "source_sha256": {
+    "src/report_delivery.py": "f64a8f4b6fe0b104f0008004b1dc18d1d1ddf45b98e3a873a4a9e4e25e721615",
+    "src/life_reference_repair.py": "a76ab79d0da3e005021a3be11848a7cc1ce3c66111bc4f09dfd1cd095e311109"
+  },
+  "scope": "Read-only projection of55 accepted checkpoint biographies using current accepted chains and bounded warning audit; not final100 delivery."
+}

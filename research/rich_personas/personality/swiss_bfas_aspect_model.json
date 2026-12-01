@@ -1,0 +1,28 @@
+{
+  "version": "swiss-bfas-ten-aspect-0.1",
+  "source_id": "haehner_2025_swiss_bfas",
+  "source_url": "https://journals.sagepub.com/doi/full/10.1177/27000710251391609",
+  "source_year": 2025,
+  "sample_n": 4492,
+  "population": "Swiss adult probability-frame respondents; German, French and Italian questionnaires, first wave",
+  "table": "BFAS Table 6 overall-sample standard deviations and Table 7 lower-triangle BFAS aspect correlations (not BFAS-40 upper triangle)",
+  "aspects": ["compassion", "politeness", "industriousness", "orderliness", "assertiveness", "enthusiasm", "volatility", "withdrawal", "intellect", "openness"],
+  "domain_order": ["agreeableness", "conscientiousness", "extraversion", "neuroticism", "openness"],
+  "standard_deviations": [0.52, 0.46, 0.58, 0.55, 0.56, 0.55, 0.65, 0.68, 0.59, 0.54],
+  "correlations_lower_triangle": [
+    [1.0],
+    [0.34, 1.0],
+    [0.12, 0.12, 1.0],
+    [0.05, 0.09, 0.39, 1.0],
+    [0.21, -0.29, 0.37, 0.12, 1.0],
+    [0.43, 0.06, 0.27, 0.04, 0.42, 1.0],
+    [-0.14, -0.28, -0.38, -0.01, -0.15, -0.18, 1.0],
+    [-0.01, -0.04, -0.54, 0.00, -0.36, -0.31, 0.61, 1.0],
+    [0.27, -0.10, 0.27, 0.01, 0.50, 0.25, -0.24, -0.24, 1.0],
+    [0.38, 0.08, -0.08, -0.07, 0.13, 0.20, 0.02, 0.10, 0.29, 1.0]
+  ],
+  "bridge_source_id": "soto_john_2017_bfi2_bfas",
+  "bridge_source_url": "https://escholarship.org/uc/item/16x6n05t",
+  "bridge_note": "Study 3 reports average same-domain BFI-2/BFAS correlation .82 (N=438); it does not establish an exact BFI-2-XS to BFAS aspect conversion or Swedish conditional norms.",
+  "assumption": "Transport Swiss BFAS within-domain and cross-aspect conditional covariance to Swedish fictional adults; identify each standardized BFAS domain composite with the corresponding Swedish PIAAC BFI-2-XS latent domain for conditional sampling. This is a model bridge, not an empirical Swedish ten-aspect distribution."
+}

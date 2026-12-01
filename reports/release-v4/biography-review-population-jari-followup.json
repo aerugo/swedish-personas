@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "status": "followup_findings_validated",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex population editorial review",
+    "human_review_claimed": false
+  },
+  "recorded_utc": "2026-12-01T07:15:14.611733+00:00",
+  "reviewed_count": 1,
+  "source_chain_note": "Generation-only derived input. The fifth finding is also appended to the authoritative original population register; do not aggregate this file twice.",
+  "profiles": [
+    {
+      "id": "1f65d0937d2cb7587af21458704aebff",
+      "name": "Jari Rzeppa",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "life_only_warnings": [
+        "Life d08 gives weekly coffee with friends and d09 narrows inability to afford monthly social meals to cafe/out-of-home costs. E220 has no such location restriction. The proposal restores the broad source threshold without pretending to resolve the remaining fictional-life tension or changing any draw.",
+        "Life d16 retains the week-lasting bedside book despite the less-than-weekly reading assignment; final-text correction preserves the book while using a compatible frequency.",
+        "The original life treatment routine is a fictional elaboration of a positive self-report, not measured evidence for medication or care access. No statistical treatment field is created."
+      ],
+      "source_path": "artifacts/releases/v4/reviewed-biographies/1f65d0937d2cb7587af21458704aebff/profile.json",
+      "source_profile_sha256": "49157053f5d6b6659afe414f5c72523da0b18893d3c95c5d69668feb007894cf",
+      "source_file_sha256": "7189ebdd883284125afe9fae650ecca347e61fcfa69e4bef52c45329d9f431dd",
+      "original_source_path": "artifacts/releases/v4/biographies/profiles/1f65d0937d2cb7587af21458704aebff.json",
+      "original_source_profile_sha256": "317243d6f6b01c927109ed31cb1062d4f9583ad461f17928674fd34be02c6f6c",
+      "status": "revision_required",
+      "findings": [
+        {
+          "id": "jari-home-coffee-not-exemption",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "När något större behöver lagas eller bytas får det vänta tills ekonomin räcker, och Jari lägger hellre fram kaffe hemma för vänner och släkt.",
+          "replacement": "När något större behöver lagas eller bytas får det vänta tills ekonomin räcker.",
+          "finding": "Remove the remaining home-coffee-as-cheaper-alternative cue adjacent to the restored broad E220 affordability threshold. The measure has no home-versus-restaurant restriction. Preserve the separate weekly social activity and immutable life-record tension without claiming this narrative fixes the joint assignment.",
+          "evidence": [
+            "selected_components[id=ulf_E220].notes",
+            "life_record.details[id=d08]",
+            "life_record.details[id=d09]",
+            "texts.career_goals_and_ambitions"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review",
+          "discovery_stage": "separate_complete_derived_reading"
+        }
+      ],
+      "review_type": "separate_derived_reading_followup",
+      "output_directory": "artifacts/releases/v4/reviewed-biographies/1f65d0937d2cb7587af21458704aebff/followups",
+      "positive_observations": [
+        "Every corrected final text and both complete lists reread. Four original corrections are exact and fixed fields are identical. One adjacent scope cue remains; no final-cohort acceptance is claimed."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "a1babca189329ce5209594df7fa6195e04009df9a19991278979b863fec28693",
+        "also_composes_against_original_with_first_four_findings": true
+      }
+    }
+  ]
+}

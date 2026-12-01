@@ -1,0 +1,802 @@
+[
+  {
+    "column": "bfas_withdrawal_01",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Rarely feel blue.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_compassion_01",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Am not interested in other people's problems.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_industriousness_01",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Carry out my plans.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_enthusiasm_01",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Make friends easily.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_intellect_01",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Am quick to understand things.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_volatility_01",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Get angry easily.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_politeness_01",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Respect authority.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_orderliness_01",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Leave my belongings around.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_assertiveness_01",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Take charge.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_openness_01",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Enjoy the beauty of nature.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_withdrawal_02",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Am filled with doubts about things.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_compassion_02",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Feel others' emotions.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_industriousness_02",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Waste my time.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_enthusiasm_02",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Am hard to get to know.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_intellect_02",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Have difficulty understanding abstract ideas.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_volatility_02",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Rarely get irritated.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_politeness_02",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Believe that I am better than others.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_orderliness_02",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Like order.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_assertiveness_02",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Have a strong personality.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_openness_02",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Believe in the importance of art.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_withdrawal_03",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Feel comfortable with myself.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_compassion_03",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Inquire about others' well-being.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_industriousness_03",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Find it difficult to get down to work.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_enthusiasm_03",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Keep others at a distance.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_intellect_03",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Can handle a lot of information.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_volatility_03",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Get upset easily.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_politeness_03",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Hate to seem pushy.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_orderliness_03",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Keep things tidy.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_assertiveness_03",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Lack the talent for influencing people.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_openness_03",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Love to reflect on things.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_withdrawal_04",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Feel threatened easily.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_compassion_04",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Can't be bothered with other's needs.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_industriousness_04",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Mess things up.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_enthusiasm_04",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Reveal little about myself.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_intellect_04",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Like to solve complex problems.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_volatility_04",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Keep my emotions under control.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_politeness_04",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Take advantage of others.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_orderliness_04",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Follow a schedule.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_assertiveness_04",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Know how to captivate people.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_openness_04",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Get deeply immersed in music.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_withdrawal_05",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Rarely feel depressed.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_compassion_05",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Sympathize with others' feelings.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_industriousness_05",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Finish what I start.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_enthusiasm_05",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Warm up quickly to others.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_intellect_05",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Avoid philosophical discussions.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_volatility_05",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Change my mood a lot.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_politeness_05",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Avoid imposing my will on others.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_orderliness_05",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Am not bothered by messy people.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_assertiveness_05",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Wait for others to lead the way.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_openness_05",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Do not like poetry.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_withdrawal_06",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Worry about things.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_compassion_06",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Am indifferent to the feelings of others.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_industriousness_06",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Don't put my mind on the task at hand.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_enthusiasm_06",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Rarely get caught up in the excitement.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_intellect_06",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Avoid difficult reading material.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_volatility_06",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Rarely lose my composure.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_politeness_06",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Rarely put people under pressure.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_orderliness_06",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Want everything to be “just right.”",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_assertiveness_06",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "See myself as a good leader.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_openness_06",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Rarely notice the emotional aspects of paintings and pictures.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_withdrawal_07",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Am easily discouraged.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_compassion_07",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Take no time for others.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_industriousness_07",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Get things done quickly.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_enthusiasm_07",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Am not a very enthusiastic person.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_intellect_07",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Have a rich vocabulary.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_volatility_07",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Am a person whose moods go up and down easily.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_politeness_07",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Insult people.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_orderliness_07",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Am not bothered by disorder.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_assertiveness_07",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Can talk others into doing things.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_openness_07",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Need a creative outlet.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_withdrawal_08",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Am not embarrassed easily.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_compassion_08",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Take an interest in other people's lives.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_industriousness_08",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Always know what I am doing.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_enthusiasm_08",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Show my feelings when I'm happy.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_intellect_08",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Think quickly.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_volatility_08",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Am not easily annoyed.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_politeness_08",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Seek conflict.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_orderliness_08",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Dislike routine.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_assertiveness_08",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Hold back my opinions.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_openness_08",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Rarely get lost in thought.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_withdrawal_09",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Become overwhelmed by events.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_compassion_09",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Don't have a soft side.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_industriousness_09",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Postpone decisions.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_enthusiasm_09",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Have a lot of fun.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_intellect_09",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Learn things slowly.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_volatility_09",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Get easily agitated.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_politeness_09",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Love a good fight.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_orderliness_09",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "See that rules are observed.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_assertiveness_09",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Am the first to act.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_openness_09",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "Rarely daydream.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_withdrawal_10",
+    "aspect": "withdrawal",
+    "domain": "Neuroticism",
+    "english": "Am afraid of many things.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_compassion_10",
+    "aspect": "compassion",
+    "domain": "Agreeableness",
+    "english": "Like to do things for others.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_industriousness_10",
+    "aspect": "industriousness",
+    "domain": "Conscientiousness",
+    "english": "Am easily distracted.",
+    "reverse": true,
+    "short": true
+  },
+  {
+    "column": "bfas_enthusiasm_10",
+    "aspect": "enthusiasm",
+    "domain": "Extraversion",
+    "english": "Laugh a lot.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_intellect_10",
+    "aspect": "intellect",
+    "domain": "Openness/Intellect",
+    "english": "Formulate ideas clearly.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_volatility_10",
+    "aspect": "volatility",
+    "domain": "Neuroticism",
+    "english": "Can be stirred up easily.",
+    "reverse": false,
+    "short": true
+  },
+  {
+    "column": "bfas_politeness_10",
+    "aspect": "politeness",
+    "domain": "Agreeableness",
+    "english": "Am out for my own personal gain.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_orderliness_10",
+    "aspect": "orderliness",
+    "domain": "Conscientiousness",
+    "english": "Want every detail taken care of.",
+    "reverse": false,
+    "short": false
+  },
+  {
+    "column": "bfas_assertiveness_10",
+    "aspect": "assertiveness",
+    "domain": "Extraversion",
+    "english": "Do not have an assertive personality.",
+    "reverse": true,
+    "short": false
+  },
+  {
+    "column": "bfas_openness_10",
+    "aspect": "openness",
+    "domain": "Openness/Intellect",
+    "english": "See beauty in things that others might not notice. ",
+    "reverse": false,
+    "short": true
+  }
+]

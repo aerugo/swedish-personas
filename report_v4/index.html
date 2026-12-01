@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a synthetic Swedish population, its statistical construction, and one hundred written lives.">
+  <title>Swedish Personas · Population atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#overview" aria-label="Swedish Personas overview"><span class="brand-mark" aria-hidden="true">sp</span><span>Swedish Personas<span class="brand-sub">Population atlas · v4 candidate</span></span></a>
+    <nav aria-label="Main navigation"><a href="#population">Population</a><a href="#people">Find a person</a><a href="#biographies">100 lives</a><a href="#method">How it works</a></nav>
+    <div id="connection" class="connection" role="status">Connecting to dataset</div>
+  </header>
+  <main id="main">
+    <section id="overview" class="hero section-anchor" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">A statistical population. Individual fictional lives.</p><h1 id="hero-title">Sweden,<br><em>person by person.</em></h1><p class="lead">Explore the patterns across a synthetic population, then meet the people behind the numbers. Every chart comes from the statistical draw. Written biographies are a separate layer.</p><div class="hero-actions"><a class="button primary" href="#population">Explore the population</a><a class="button secondary" href="#biographies">Read the biographies</a></div>
+<p class="quiet hero-note">All people are fictional. Names and life stories are not records of actual residents.</p></div>
+      <div class="hero-illustration" aria-label="Illustration of the population draw and the smaller biography layer">
+        <svg id="population-illustration" viewBox="0 0 530 350" role="img" aria-labelledby="illustration-title illustration-desc"><title id="illustration-title">A population becomes individual stories</title><desc id="illustration-desc">A symbolic field of dots flows into three fictional record cards. Dots do not represent measured geographic locations.</desc><defs><linearGradient id="atlas-line" x1="0" x2="1"><stop offset="0" stop-color="#65c8c0" stop-opacity=".2"/><stop offset="1" stop-color="#65c8c0"/></linearGradient></defs><g id="illustration-dots"></g><path d="M245 78 C315 78 290 105 344 105 M245 174 C305 174 300 185 344 185 M245 270 C310 270 299 265 344 265" fill="none" stroke="url(#atlas-line)" stroke-width="2"/><g class="draw-card"><rect x="344" y="72" width="162" height="65" rx="9"/><circle cx="368" cy="94" r="8"/><path d="M388 91h87 M388 101h55 M359 119h119"/></g><g class="draw-card"><rect x="344" y="152" width="162" height="65" rx="9"/><circle cx="368" cy="174" r="8"/><path d="M388 171h73 M388 181h94 M359 199h103"/></g><g class="draw-card"><rect x="344" y="232" width="162" height="65" rx="9"/><circle cx="368" cy="254" r="8"/><path d="M388 251h93 M388 261h63 M359 279h120"/></g><text x="38" y="329">STATISTICAL DRAW</text><text x="344" y="329">WRITTEN LIVES</text></svg>
+        <span class="illustration-note">Process illustration · not a geographic or quantitative chart</span>
+      </div>
+    </section>
+    <div id="dataset-notice" class="notice" role="status">Loading dataset metadata. The delivery targets are 10,000,000 statistical records and 100 biographies; completed counts will be shown when verified data is available.</div>
+    <section class="metrics" aria-label="Dataset at a glance">
+      <div class="metric"><span class="metric-label">Statistical records</span><strong id="metric-population">—</strong><span id="metric-population-note">Target: 10,000,000</span></div>
+      <div class="metric"><span class="metric-label">Written biographies</span><strong id="metric-bios">—</strong><span id="metric-bios-note">Target: 100 selected people</span></div>
+      <div class="metric"><span class="metric-label">Explorable properties</span><strong id="metric-properties">—</strong><span>Definitions and unknowns included</span></div>
+      <div class="metric"><span class="metric-label">Population reference</span><strong id="metric-year">2025</strong><span>Individual sources can use other periods</span></div>
+    </section>
+
+    <section id="population-overview" class="page-section section-anchor" aria-labelledby="overview-title">
+      <div class="section-heading"><div><p class="eyebrow">Read the population before the portraits</p><h2 id="overview-title">The shape of the draw</h2><p>These unfiltered charts describe every persisted statistical record. The explorer below lets you examine any property and compare groups.</p></div>
+<span class="scope-pill">Full population · independent of biography selection</span></div>
+      <div class="overview-grid">
+        <article class="panel overview-age"><p class="eyebrow">Age and registered sex</p><h3>Every generation, side by side</h3><p class="quiet">Five-year age groups; 100+ remains an open-ended source category. Registered sex is distinct from self-described gender identity.</p><div id="age-pyramid" class="overview-chart" aria-live="polite"><div class="empty">Waiting for the population distribution.</div>
+</div>
+<details><summary>Read the age-by-sex counts</summary><div id="age-pyramid-table" class="table-scroll"></div>
+</details>
+</article>
+        <article class="panel overview-counties"><p class="eyebrow">County of residence</p><h3>Where the draw lives</h3><p class="quiet">County shares follow the statistical population weights. These are counts of synthetic residents, not geographic locations of real people.</p><div id="county-overview" class="overview-chart" aria-live="polite"><div class="empty">Waiting for county counts.</div>
+</div>
+</article>
+        <article class="panel overview-context"><p class="eyebrow">Circumstances and source scope</p><h3>Different measures, different meanings</h3><div id="context-overview" class="context-grid"><div class="empty">Summary distributions load with the dataset.</div>
+</div>
+<p class="quiet">Unassigned values remain visible. Background is a register category; it does not determine ethnicity, language or religion. Open a measure to inspect its complete definition.</p></article>
+      </div>
+    </section>
+
+    <section id="population" class="page-section section-anchor" aria-labelledby="population-title">
+      <div class="section-heading"><div><p class="eyebrow">The whole statistical draw</p><h2 id="population-title">Explore the population</h2><p>Choose any property, compare groups, and follow a pattern into individual records.</p></div>
+<button id="reset-filters" class="button secondary small" type="button">Reset all filters</button></div>
+      <div class="filter-panel"><div class="filter-title"><strong>Population filters</strong><span>OR within one property · AND between properties</span></div>
+<div id="filter-chips" class="filter-chips" aria-live="polite"><span class="quiet">No filters. Showing the full statistical draw.</span></div>
+<form id="filter-form" class="filter-form"><label>Property<select id="filter-property" aria-label="Property to filter"><option value="">Choose a property</option></select></label><label id="filter-value-label">Value<input id="filter-value" placeholder="Choose a property first" list="filter-suggestions" autocomplete="off"><datalist id="filter-suggestions"></datalist></label><label class="number-filter hidden" id="filter-max-label">Maximum<input id="filter-max" type="number" placeholder="No upper bound"></label><button class="button dark small" type="submit">Add filter</button><button class="button text small" id="filter-missing" type="button">Select unassigned</button></form>
+</div>
+      <div class="explorer-layout">
+        <aside class="property-sidebar" aria-label="Property dictionary"><label class="search-label" for="property-search">Find a property<input id="property-search" type="search" placeholder="Age, housing, interests…"></label><div id="property-count" class="quiet property-count"></div>
+<div id="property-list" class="property-list"><p class="empty">The property dictionary loads with the dataset.</p></div>
+</aside>
+        <div class="explorer-main">
+          <div class="panel distribution-panel"><div class="panel-header"><div><p class="eyebrow" id="property-domain">Property distribution</p><h3 id="property-title">Choose a property</h3></div>
+<button class="button text small" id="download-distribution" type="button" disabled>Download CSV</button></div>
+<p id="property-description" class="property-description">Explore the recorded statistical properties and their source boundaries.</p><div id="property-evidence" class="evidence-strip"></div>
+<div class="chart-toolbar"><div class="segmented" role="group" aria-label="Chart display"><button type="button" data-display="count" aria-pressed="true">Count</button><button type="button" data-display="percent" aria-pressed="false">Share</button></div>
+<label>Share denominator<select id="denominator"><option value="all">All matching records</option><option value="assigned">Assigned records only</option></select></label><label>Order<select id="chart-order"><option value="count">Most common</option><option value="value">Value order</option></select></label></div>
+<div id="distribution-summary" class="distribution-summary"></div>
+<div id="distribution-chart" class="chart" aria-live="polite"><div class="empty large">The full-population chart will appear here.</div>
+</div>
+<p id="chart-caption" class="chart-caption">Click a bar to filter to that value. Each chart uses the actual matching statistical records.</p><details class="data-table-details"><summary>View returned distribution values as a table</summary><div id="distribution-table" class="table-scroll"></div>
+</details>
+<div id="property-notes" class="source-note"></div>
+</div>
+          <div class="panel comparison-panel"><div class="panel-header"><div><p class="eyebrow">Understand relationships</p><h3>Compare two properties</h3></div>
+</div>
+<div class="comparison-controls"><label>Compare with<select id="compare-property"><option value="">Choose a second property</option></select></label><label>Cell values<select id="comparison-mode"><option value="count">Record count</option><option value="row">Share within each row</option><option value="total">Share of all matching records</option></select></label><button id="compare-button" class="button dark small" type="button">Compare</button></div>
+<p class="quiet">These relationships come from the synthetic model. Agreement with a marginal source table does not validate every joint pattern.</p><div id="comparison-chart" class="comparison-chart" aria-live="polite"><div class="empty">Choose a second property to reveal a cross-tabulation.</div>
+</div>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="people" class="page-section section-anchor" aria-labelledby="people-title"><div class="section-heading"><div><p class="eyebrow">Every record is within reach</p><h2 id="people-title">Find a synthetic person</h2><p>Search names, fragments, or an exact ID across the entire population. Duplicate names remain separate people.</p></div>
+<span class="scope-pill" id="search-scope">Full population search</span></div>
+<form class="person-search" id="person-search-form"><label class="sr-only" for="person-search">Name or person ID</label><input id="person-search" type="search" placeholder="Search a name or paste a person ID" autocomplete="off"><button class="button primary" type="submit">Search population</button></form>
+<label class="check-label"><input id="search-use-filters" type="checkbox" checked> Apply the population filters above</label><div id="search-status" class="search-status" role="status">Search requires the local dataset service. A match can have a complete statistical record without a written biography.</div>
+<div class="panel"><div id="search-results" class="table-scroll"><div class="empty large">Enter a name or leave the search empty to browse.</div>
+</div>
+<div class="pagination"><button id="search-prev" class="button secondary small" type="button" disabled>Previous</button><span id="search-page">No search yet</span><button id="search-next" class="button secondary small" type="button" disabled>Next</button></div>
+</div>
+</section>
+
+    <section id="biographies" class="page-section section-anchor biographies-section" aria-labelledby="bios-title"><div class="section-heading"><div><p class="eyebrow">A smaller sample, a closer view</p><h2 id="bios-title">One hundred written lives</h2><p>Meet the preselected biography sample. Read all eleven fields, inspect the statistical record, and follow the generation trace.</p></div>
+<span id="bio-model" class="scope-pill">Kimi K3.1 · requested writer</span></div>
+<div class="bio-toolbar"><label class="search-label" for="bio-search">Find in the biography sample<input id="bio-search" type="search" placeholder="Name, place, occupation…"></label><span id="bio-count" class="quiet" role="status">Loading biography index</span></div>
+<div id="bio-grid" class="bio-grid"><div class="empty large">Biographies will appear here when the saved run is available. The population view does not depend on these texts.</div>
+</div>
+</section>
+
+    <section id="method" class="page-section section-anchor" aria-labelledby="method-title"><div class="section-heading"><div><p class="eyebrow">From evidence to a fictional life</p><h2 id="method-title">How the pipeline works</h2><p>Statistical assignments, modeled dependencies, editorial choices, and narrative fiction keep their own provenance.</p></div>
+<a class="button secondary small" href="pipeline.html">Read the pipeline report</a></div>
+<div class="pipeline-flow" aria-label="Pipeline stages"><button class="pipeline-step" data-stage="sources" type="button"><span class="stage-icon" aria-hidden="true">▤</span><strong>Source evidence</strong><span>Scope, period, definitions</span></button><button class="pipeline-step" data-stage="identity" type="button"><span class="stage-icon" aria-hidden="true">◉</span><strong>Joint identity draw</strong><span>Names and family birthplaces</span></button><button class="pipeline-step" data-stage="population" type="button"><span class="stage-icon" aria-hidden="true">▦</span><strong>Statistical population</strong><span>Properties and dependencies</span></button><button class="pipeline-step" data-stage="life" type="button"><span class="stage-icon" aria-hidden="true">✎</span><strong>Life material</strong><span>Work, relationships, history</span></button><button class="pipeline-step" data-stage="prose" type="button"><span class="stage-icon" aria-hidden="true">¶</span><strong>Written biographies</strong><span>Eleven fields, full trace</span></button></div>
+<div id="stage-detail" class="panel stage-detail" aria-live="polite"></div>
+<div class="method-grid"><article class="panel"><span class="method-kicker">Reading a number</span><h3>Prevalence is not attention</h3><p>A property’s draw probability controls how often it is assigned. A narrative-selection probability controls which existing facts receive emphasis. Neither guarantees that the final prose mentions a fact accurately.</p><div class="meaning-steps"><span>Source evidence</span><span>Model probability</span><span>Realized assignment</span><span>Writing priority</span><span>Actual mention</span></div>
+</article>
+<article class="panel"><span class="method-kicker">Reading a name</span><h3>Uncertainty stays visible</h3><p>Name associations are features in an experimental joint model. They do not establish an individual’s identity or ancestry. Fully unresolved names retain the demographic prior; unsupported parental countries remain unresolved.</p><a href="../docs/NAME_FAMILY_BIRTHPLACES.md">Inspect the joint-name methodology</a></article>
+<article class="panel"><span class="method-kicker">Reading a source</span><h3>A synthetic population</h3><p>Ten million is the requested dataset size. The name/family model’s SCB reference population is 10,605,529. Source counts, model expectations, and the actual draw are distinct; every chart states its own denominator.</p><a href="../docs/RELEASE_NOTES_V4.md">Read release notes and limitations</a></article>
+</div>
+<details class="historical"><summary>Historical pipeline anatomy and review findings</summary><p>The frozen Eva/Gemma walkthrough preserves 47 steps and exact request receipts. Its 75 review findings across 12 categories remain historical evidence. It does not certify the new population or Kimi biographies.</p><a href="../reports/pipeline-anatomy-2026-11-30/report.html">Open the frozen anatomy report</a> · <a href="../reports/name-family-birthplaces-2026-12-01/report.html">Open the name/family-birthplace report</a></details>
+</section>
+    <footer><span class="brand-word">Swedish Personas</span><p>A local, inspectable research report. All people are synthetic.</p><div><a href="../docs/RELEASE_NOTES_V4.md">Release notes</a><a href="pipeline.html">Pipeline</a><a href="../docs/RELEASE_V4_POR.md">Plan of Record</a><a href="../docs/REPORT_UX.md">Run and explore</a></div>
+<span id="build-info" class="quiet">Candidate v4 · verification status comes from the delivery manifest</span></footer>
+  </main>
+  <dialog id="person-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><p class="eyebrow" id="dialog-eyebrow">Synthetic person</p><h2 id="dialog-title">Person details</h2><p id="dialog-subtitle"></p></div>
+<button id="dialog-close" class="icon-button" type="button" aria-label="Close person details">×</button></div>
+<div class="dialog-tabs" role="tablist" aria-label="Person views"><button type="button" role="tab" id="tab-biography" aria-selected="true" aria-controls="person-biography" data-person-tab="biography">Biography</button><button type="button" role="tab" id="tab-record" aria-selected="false" aria-controls="person-record" data-person-tab="record" tabindex="-1">Statistical record</button><button type="button" role="tab" id="tab-trace" aria-selected="false" aria-controls="person-trace" data-person-tab="trace" tabindex="-1">Generation trace</button></div>
+<div id="person-biography" class="dialog-content" role="tabpanel" aria-labelledby="tab-biography"></div>
+<div id="person-record" class="dialog-content hidden" role="tabpanel" aria-labelledby="tab-record"></div>
+<div id="person-trace" class="dialog-content hidden" role="tabpanel" aria-labelledby="tab-trace"></div>
+</dialog>
+  <div id="toast" class="toast hidden" role="status"></div>
+</body>
+</html>

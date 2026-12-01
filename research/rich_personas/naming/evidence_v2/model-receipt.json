@@ -1,0 +1,60 @@
+{
+  "version": "name-encoder-candidate-1.0",
+  "classes": [
+    "AFR",
+    "AR",
+    "BALK",
+    "EAS",
+    "EEU",
+    "FI",
+    "HOA",
+    "IR",
+    "LAT",
+    "SAS",
+    "SV",
+    "TR",
+    "WEU"
+  ],
+  "dimension": 64,
+  "dataset_size": 122876,
+  "seed": 20261130192,
+  "baseline": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "weights": "model.safetensors",
+    "path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/naming/evidence_v2/pretrained",
+    "purpose": "Frozen generic multilingual baseline, not a name classifier"
+  },
+  "source_hashes": {
+    "research/rich_personas/naming/model.json": "7bd64a4a9e89fe35612927c60738faed06aa76ce27a260c140c1ce452b8218f2",
+    "data/heritage/name_heritage.csv": "1504e6c643b28ca122db1c0cd50e95f348ee933be60d11bd47c666b33edb5512",
+    "data/scb/given_names_2020.csv": "0aa35d477eaca8ef17d0a434152b6d85bc3557bf3cf5caab256d7d03aa812698",
+    "data/scb/surnames_2020.csv": "28377a9f7b03e08cce8faf896b31a3e79bf7f0c912e848dd47ae813e152412b1",
+    "data/scb/given_names_mean_age_2020.csv": "7614293f564dc26846721469dd27a890bd96a5cdb5506a2b7e21350ff0468dd5",
+    "data/scb/given_names_top100_by_birth_year.csv": "fa39bf7dd508dd9be83201206c253259988b151c4a899c32d4d83187d553fe54",
+    "research/rich_personas/naming/evidence_v2/policy.json": "bdb3423d17aee05801e51e6330d04fe0338fa36f80a19ec7db2cbddc6d6b2523",
+    "research/rich_personas/naming/evidence_v2/reviewed_evidence.json": "402e411fc69084160c610b8f8b7d6d1f88c952397a6cdf45cd2dfeb3c3c11dba",
+    "data/scb/surname_landsdel_2021.csv": "41a60d1d66aa83ae50e57a3f7aa4fc08ed9741ba980153107c5bf48b0a6aeaee",
+    "data/scb/newborn_names_kommun_2020_2022.csv": "284a94efa3afd1736c0d11a2f93126ab34f1196ef0e4697d0a50435784c711cd",
+    "research/rich_personas/naming/evidence_v2/train.py": "8ad87b3e7843effa1e36b0c4c150e6bcbed95435ca2a846ad44792e9d46e672d",
+    "research/rich_personas/naming/evidence_v2/encoder.py": "d842730b1762403aa2c2a4b713dd5b2ec51e056b3a9df62b0f05a4a67126903f",
+    "research/rich_personas/naming/evidence_v2/requirements.lock": "6c6bae3980c8e46c719919389612df7cb26d38b2d9a5555b52a1f46bbd8df27a"
+  },
+  "artifacts": {
+    "embedding-ids.json": "2587fd871b1164a7d08fa80431458a41a0723487a22ce5f7486ecc5d45e7e1ee",
+    "training-history.json": "320aa2c71a4b43e390fdf2a534407a4ab6e349ff0085aa643121e3e36c2dc07e",
+    "pretrained-embeddings.npy": "95296e02ecd43229e35746721e6805e6dd7bb80b85131722f1bedb1354b08fa8",
+    "training-index.json": "7562ca69180eece7925fe0fb2ec12dca584b797d80ecf4e96acf5caad027d53f",
+    "byte-encoder.pt": "0eb0253b11ce409a1df8f99441ef09f38966a39f7229be0d40da4fc33a8821e8",
+    "baseline-head.pt": "85ae17fd76afad594b3d314e0c06c34328bcbaa57f5238b4054ff5a45ff2de50",
+    "clusters-96.npz": "1618bdbf6eb63e77c558c5e97c9d1616d06582ef4cfaeaa036d584a50921f2b9",
+    "clusters-24.npz": "dd468f68038beeacdaf3be7d72ce153965bcf84f3949c574abb2055245792d27",
+    "byte-embeddings.npy": "c006cc1ead3b9f1e9517956363c845f8efeadad3469a07c0b5d7b4adaf4428fa",
+    "clusters.json": "4fd262f9bcd34d8851660e12a815476ac9e031204617b60f15b04193e7e9ce2e",
+    "predictions.json": "d956a2d9184215ecbda9052164536edc3712e6a9423e66f19d304d291d3fc15d"
+  },
+  "independently_calibrated": false,
+  "pairing_enabled": false,
+  "split_manifest_sha256": "9ef1a70ed52a3cef008ee24f8670db2ee3aed1178fdfab91ffa884f5f6e898d1",
+  "gpu_training_bitwise_reproducibility_guaranteed": false
+}

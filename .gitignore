@@ -13,3 +13,87 @@ data/full/
 data/v3/
 data/scratch_names/
 briefs/
+research/rich_personas/personality/raw/
+
+# Isolated name-encoder research environment and downloaded baseline
+.venv-names/
+.cache/names-uv/
+.cache/names-python/
+.cache/name-models/
+research/rich_personas/naming/evidence_v2/pretrained/
+
+# Generated populations, biographies, requests, checkpoints and frozen run copies.
+# Keep these locally; Git contains the implementation and compact evidence only.
+/artifacts/
+/report_v4/report-data.json
+/reports/*/
+!/reports/release-v4/
+/reports/release-v4/*/
+
+# Large dataset formats, fitted arrays and downloaded model weights.
+*.parquet
+*.arrow
+*.feather
+*.sqlite
+*.sqlite-*
+*.db
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.bin
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+.cache/
+.pytest_cache/
+
+# Large source downloads and generated JSON/tokenizer datasets.
+/research/rich_personas/health_crime/raw/fhm_hbsc_2021_22_national_results.pdf
+/research/rich_personas/identity/raw/gfs_alcohol_tables.pdf
+/research/rich_personas/methods/continuous_life_cores.json
+/research/rich_personas/methods/tokenizer/gemma4/tokenizer.json
+/research/rich_personas/naming/cluster_matching/decisions.json
+/research/rich_personas/naming/evidence_v2/predictions.json
+
+# Historical source snapshots remain available locally, outside maintained code.
+/research/rich_personas/naming/prechange/
+/research/rich_personas/coverage_history/
+
+# Local credentials and machine-specific settings.
+.env
+.env.*
+!.env.example
+!.env.template
+inference-key.txt
+*.pem
+*.key
+
+# Additional large local reference/generated data (over 1 MiB at publication).
+/reports/release-v4/release-manifest.json
+/reports/release-v4/worked-example-ella.json
+/research/rich_personas/activity_status/bas_2025_candidate.json
+/research/rich_personas/everyday/raw/boating_2025.pdf
+/research/rich_personas/everyday/raw/som_culture_2025.pdf
+/research/rich_personas/everyday/raw/som_trends_2025.pdf
+/research/rich_personas/health_crime/crime_history_evidence.json
+/research/rich_personas/health_crime/crime_history_sources/bra_cohort_report.pdf
+/research/rich_personas/health_crime/crime_history_sources/skatteverket_tax_gap_2022.pdf
+/research/rich_personas/health_crime/crime_history_sources/sou_2020_52_rut_older_people.pdf
+/research/rich_personas/health_crime/raw/can242_2025.pdf
+/research/rich_personas/health_crime/raw/ntu2026_tables.xlsx
+/research/rich_personas/identity/migration_joint_2026-11-30/marginal_checks.json
+/research/rich_personas/identity/migration_joint_2026-11-30/un_m49.html
+/research/rich_personas/identity/raw/activation/scb_childlessness_2025.html
+/research/rich_personas/identity/raw/activation/scb_parity_2020.pdf
+/research/rich_personas/identity/raw/activation/sst_religious_landscape_2019.pdf
+/research/rich_personas/methods/broad48_prior_inventory.json
+/research/rich_personas/naming/cluster_matching/references.json
+/research/rich_personas/naming/evidence_v2/embedding-ids.json
+/research/rich_personas/naming/evidence_v2/training-index.json
+/research/rich_personas/personality/crime_links_sources/bridge_data_ma_big5_hexaco.csv

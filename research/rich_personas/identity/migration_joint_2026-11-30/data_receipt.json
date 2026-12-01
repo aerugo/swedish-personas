@@ -1,0 +1,8 @@
+{
+  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/START/LE/LE0105/LE0105X/LE0105Demogr01N",
+  "method": "POST",
+  "query_sha256": "854f6b27118b754915c12256cc16138d4c63392a0880da949f9b5538d8de2368",
+  "response_sha256": "bf288bf2e276297207d84b0904893789165888b1a00f29657f0c071e7c2aa9eb",
+  "retrieved_date": "2026-11-30",
+  "note": "Includes totals and disjoint five-year ages; suppressed cells must not become zero."
+}

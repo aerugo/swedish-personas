@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-12-01T02:00:55.556904+00:00",
+  "scope": "supervisor guard tests and read-only 2000-record readiness fixture; canonical work not started",
+  "passed": true,
+  "tests": 7,
+  "command": [
+    "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/.venv-names/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_population_supervisor.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "log": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/reports/release-v4/population-supervisor-guards.log",
+  "log_sha256": "b5ff65545bdd97332ea31a54fee0c9528fad77e60a4c0edda73f5893f48afd6a",
+  "implementation_sha256": "9c43f2654dff830d345e012576c0f731aa22eaf6a9c583177dc402319217939e",
+  "test_sha256": "71630a01d087af3611f8f785d5d30c356d4ce8054af7f0c94cde350e75af7c0f",
+  "fixture_completion": {
+    "verified_utc": "2026-12-01T02:00:55.800073+00:00",
+    "materialized_rows": 2000,
+    "shards": 4,
+    "base_summary_properties": 283,
+    "summary_sha256": "ca90a1f554d77559d3a58d36254e4e5e27f065c49d50f8af34871240456ee5ba",
+    "identity_index_sha256": "053721e4d518b6bc63c6cbc25511ff420ee571fbbfc048d3b99690450e6a9efb",
+    "identity_index_coverage": [
+      2000,
+      0,
+      1999
+    ],
+    "biography_sample_count": 4,
+    "progress": {
+      "status": "complete",
+      "completed_rows": 2000,
+      "elapsed_seconds": 175.15,
+      "unique_ids": 2000,
+      "identity_index_sha256": "053721e4d518b6bc63c6cbc25511ff420ee571fbbfc048d3b99690450e6a9efb",
+      "population_contract_sha256": "d4d8a0b4d267961739185d4831ffa7277b77680a7d252b3e2d309b6fd4c89a7b"
+    }
+  },
+  "canonical_current_state": "waiting"
+}

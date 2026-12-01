@@ -1,0 +1,52 @@
+{
+  "status": "unapplied_proposal",
+  "paths_relative_to": "repository_root",
+  "source_sha256": {
+    "src/rich_pipeline.py": "32a1b14e985c9555057b461ff239980401ab633a0fb93492fb5b3e0b8da56c87",
+    "src/rich_export.py": "06380558376c46c6508341eb8cf98ee4e9c4a129c9d3f1d503c9853b04daa5a7",
+    "src/rich_run_inputs.py": "c1674385176ef07ca8a3b47bba1b0c1060e66769f2c7bfd544a32d3192484825",
+    "src/rich_generate.py": "645c90d439ab246e2772c2484823705a8ca547197d4dc9b693be042f25f568a1",
+    "src/rich_styleguide.py": "cfde5696847ed26abe46e01047e057e12888ebf3250bf2746130b63bccd34b72",
+    "tests/test_rich_pipeline.py": "f105c45b9544d2bba3c61c7667cad3b2bff6767f947d0b968ead4673727d59a4",
+    "tests/test_rich_life_context_refs.py": "db7950b4be81dbf7ce297c4f461de7967878245fce9eac38601808681a507a54",
+    "tests/test_rich_integrated_pipeline.py": "6b92e2cd99ff1ca57cd323f46dd6f68c6478601ba9aae812c19a765611491f59",
+    "tests/test_rich_export.py": "9b6db6542f1e7dcf6c62b97a0383ce552fd195ea946303cc3756e3e8ee9e5d15",
+    "tests/test_rich_export_integrated.py": "a2fe623936c34f6828fe8153683367ed3acf43702c62ceae69263761d4123d12",
+    "artifacts/rich/gemma_family23_check/sampled.json": "c16dcf050367b4e785a74edaa6c3381380293bc76734c50cbc89916474ec9e38",
+    "artifacts/rich/gemma_family23_check/manifest.json": "efab709ca58a55422e57f3e71434405badc1919c224cdb0dba4a21887a09a50b",
+    "artifacts/rich/gemma_family23_check/failures.json": "90ad7f4a01917da159516fd09587329511beb97caeb2b3ac643fdac76e1a0532",
+    "artifacts/rich/gemma_family23_check/profiles/deb8a3d9d1e218e2903a58faac7b08dc.json": "db361065693293845be1589bc16884e00401aef20651da9e6c5ea855c035b794",
+    "artifacts/rich/gemma_family23_check/stages/5e6796c4314fd859f227f284093c52db/believability.json": "1158d13de32d24fed4c68cb98bb223ba775a839e26bf4153d7f67026fea17060",
+    "artifacts/rich/gemma_family23_check/stages/5e6796c4314fd859f227f284093c52db/editor.budget1.json": "8398ba20e4997b806eb2b1a3ac0d950e835b80f9f6904b81a70dfde4380dbe3d",
+    "artifacts/rich/gemma_family23_check/stages/5e6796c4314fd859f227f284093c52db/editor.attempt1.json": "df29b26a9cc0029fb6ab5b9ce2c0388b289428bd7cb0c801023885b41c7196be",
+    "artifacts/rich/gemma_family23_check/stages/5e6796c4314fd859f227f284093c52db/editor.attempt2.json": "5c4734e5b2e5cbd9f475877cdc891a6039f4f5e3c5c8cf3321b90ce55cb56220",
+    "artifacts/rich/gemma_family23_check/stages/5e6796c4314fd859f227f284093c52db/editor.attempt3.json": "44164dc8659095bbf4cb9f4336ef6b8e08236cf021af560c1b25d0228bef6bf5",
+    "artifacts/rich/gemma_child_health22_check/stages/9a6d5a5b0ca0b63a72a004fccdac1211/life.attempt1.json": "ff15ee594102a05f97c0be1cf8c297946a2d6b3b7724b3d660add2b59e32ad96",
+    "artifacts/rich/gemma_child_health22_check/profiles/9a6d5a5b0ca0b63a72a004fccdac1211.json": "8a19ef9e918331a1866e821bb1dbfadcd74cb30e8a23adcaec5c497b52b21f15"
+  },
+  "evidence": [
+    {
+      "file": "artifacts/rich/gemma_family23_check/profiles/deb8a3d9d1e218e2903a58faac7b08dc.json",
+      "path": "/selected_components/13/origin",
+      "value": "model_prior_assignment"
+    },
+    {
+      "file": "artifacts/rich/gemma_family23_check/profiles/deb8a3d9d1e218e2903a58faac7b08dc.json",
+      "path": "/life_record/major_attributes/0/origin",
+      "value": "empirical_assignment"
+    },
+    {
+      "file": "artifacts/rich/gemma_family23_check/profiles/deb8a3d9d1e218e2903a58faac7b08dc.json",
+      "path": "/life_record/major_attributes/0/component_ids",
+      "value": [
+        "child_registered_family_type"
+      ]
+    }
+  ],
+  "boundaries": [
+    "No production source changes or model calls.",
+    "Ellen conflict is a model judgment; no claim that her job is impossible.",
+    "Old and proposed new acceptance are deliberately different policies.",
+    "Prototype tests use temporary files and fake clients; no generated artifact is repaired."
+  ]
+}

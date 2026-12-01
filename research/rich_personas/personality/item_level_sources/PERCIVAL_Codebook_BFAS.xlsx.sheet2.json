@@ -1,0 +1,51 @@
+[
+  [
+    "A1:Instrument",
+    "B1:English",
+    "C1:German",
+    "D1:French",
+    "E1:Italian"
+  ],
+  [
+    "A2:Introduction",
+    "B2:The first part of the survey deals with various aspects of personality. Please note that some of the statements contain negations. While filling it out, you may get the impression that you are evaluating yourself on a statement multiple times; this is intended and allows us to assess your personality more accurately.",
+    "C2:Der erste Teil der Umfrage beschäftigt sich mit diversen Aspekten der Persönlichkeit. Bitte achten Sie darauf, dass einige der Aussagen Verneinungen enthalten. Beim Ausfüllen kann der Eindruck entstehen, dass Sie sich hinsichtlich einer Aussage mehrmals einschätzen; dies ist gewünscht und ermöglicht uns Ihre Persönlichkeit genauer einzuschätzen. ",
+    "D2:La première partie de l'enquête porte sur divers aspects de la personnalité. Veuillez noter que certaines affirmations sont écrites au négatif. En remplissant le questionnaire, vous pouvez avoir l'impression d'évaluer plusieurs fois la même affirmation. Ceci est voulu et nous permet d'évaluer votre personnalité avec plus de précision.",
+    "E2:La prima parte dell'indagine riguarda vari aspetti della personalità. Si noti che alcune affermazioni contengono delle negazioni. Quando si compila il sondaggio, si può avere l'impressione di valutarsi più di una volta rispetto a un'affermazione; questo è auspicabile e ci permette di valutare la Sua personalità in modo più accurato."
+  ],
+  [
+    "A3:BFAS, HEXACO-PI-R, RSES, SWLS",
+    "B3:Here are a number of characteristics that may or may not describe you. For example, do you agree that you rarely feel blue? Please fill in the number that best indicates the extent to which you agree or disagree with each statement listed below. Be as honest as possible, but rely on your initial feeling and do not think too much about each item.",
+    "C3:Inwieweit treffen die folgenden Aussagen auf Sie zu? Stimmen Sie zum Beispiel zu, dass Sie selten deprimiert sind? Bitte wählen Sie auf der fünfstufigen Skala die Zahl, die am ehesten Ihrer Einschätzung entspricht. Seien Sie so ehrlich wie möglich und verlassen Sie sich auf Ihr spontanes Gefühl, ohne lange zu überlegen. Es gibt keine richtigen oder falschen Antworten.",
+    "D3:Voici un certain nombre de caractéristiques susceptibles ou non de vous décrire. Par exemple, vous accordez-vous à dire que vous vous sentez rarement déprimé ?  Veuillez indiquer le chiffre qui indique le mieux dans quelle mesure vous êtes d’accord ou pas d’accord avec les phrases ci-dessous. Soyez le plus honnête possible, mais fiez-vous à votre première impression et ne réfléchissez pas trop longtemps à chaque phrase.",
+    "E3:Di seguito sono elencate una serie di caratteristiche che potrebbero o meno descriverLa. Per esempio, concorda sul fatto che in confronto alla maggior parte delle persone raramente si sente giù di morale? Per favore inserisca il numero che indica al meglio la misura in cui è d'accordo o in disaccordo con ciascuna delle affermazioni elencate qui di seguito. La preghiamo di essere il più onesto/a possibile, ma di affidarsi alla Sua sensazione iniziale senza pensarci troppo su. "
+  ],
+  [
+    "A4:C-BFAS",
+    "B4:How much do you want to change yourself? Here are a number of personality traits that you may or may not want to change within yourself. Please rate the extent to which you want to change each trait. Preface to every item: \"I want to be someone...\"",
+    "C4:Wie sehr wollen Sie sich selbst verändern? Im Folgenden finden Sie eine Reihe von Persönlichkeitsmerkmalen, die Sie möglicherweise an sich selbst ändern möchten. Bitte bewerten Sie, inwieweit Sie die einzelnen Eigenschaften verändern möchten. Vorspann zu jedem Item: \"Ich möchte jemand sein…\"",
+    "D4:Combien voulez-vous vous changer? Voici un certain nombre de traits de personnalité que vous voudrez peut-être changer en vous. Veuillez évaluer dans quelle mesure vous souhaitez changer chaque trait. Préface pour chaque élément : \"Je veux être quelqu'un…\"",
+    "E4:Quanto vuoi cambiare te stesso? Ecco una serie di caratteristiche della personalità che potresti o non potresti voler cambiare in te stesso. Valuta quanto desideri cambiare ogni caratteristica. Prefazione per ogni voce: \"Voglio essere qualcuno...\""
+  ],
+  [
+    "A5:ICAR16",
+    "B5:Please select the correct answers to the following questions based on the given information.",
+    "C5:Der zweite Teil der Umfrage besteht aus einem Quiz zu den Themen Logik, Sprachverständnis und räumliches Vorstellungsvermögen. Bei jeder Quizfrage gibt es genau eine richtige Antwort. Lesen Sie jede Frage und Anweisung sorgfältig durch, bevor Sie mit der Beantwortung beginnen. Dieser Teil der Studie nimmt am meisten Zeit in Anspruch, die folgenden Teile sind weniger zeitintensiv.",
+    "D5:La deuxième partie de l'enquête consiste en un quiz sur les thèmes de la logique, de la compréhension linguistique et de la représentation spatiale. Pour chaque question du quiz, il y a qu'une seule bonne réponse. Lisez attentivement chaque question et chaque consigne avant de commencer à répondre. Cette partie de l'étude prend le plus de temps, les parties suivantes sont plus rapides à remplir.",
+    "E5:La seconda parte del sondaggio consiste in un quiz sui temi della logica, della comprensione linguistica e della rappresentazione spaziale. Per ogni domanda del quiz c'è una sola risposta corretta. Prima di iniziare a rispondere, legga attentamente ogni domanda e ogni istruzione. Questa parte dell'indagine richiede la maggior parte del tempo, mentre le parti successive sono meno dispendiose."
+  ],
+  [
+    "A6:Civic engagement, demographics",
+    "B6:The next part of the survey deals with your everyday behavior. Please answer to the best of your knowledge and belief.",
+    "C6:Der nächste Teil der Umfrage beschäftigt sich mit Ihrem Alltagsverhalten. Bitte antworten Sie nach bestem Wissen und Gewissen.",
+    "D6:La prochaine partie de l'enquête porte sur votre comportement au quotidien. Merci de répondre de la manière la plus sincère et précise.",
+    "E6:La prossima parte del sondaggio riguarda il Suo comportamento quotidiano. La preghiamo di rispondere in buona fede."
+  ],
+  [
+    "A7:Self-help products",
+    "B7:Many people try to work on their personality, self-knowledge or mindset to be happier with their lives and reach their full potential. People often rely on books, podcasts, smartphone apps, workshops or coachings as guides for their attempted change. We are interested in whether you have purchased such self-help products (including services) or subscribed to them. To be clear, we do not mean psychotherapy or other professional health treatments.",
+    "C7:Viele Menschen versuchen, ihre Persönlichkeit, ihr Selbstbewusstsein, oder ihre Einstellungen zu verändern, um glücklicher zu werden und ihr volles Potential auszuschöpfen. Dafür holen sich Menschen häufig Rat in Büchern, Podcasts, Handy-Apps, Workshops oder Coachings. Wir interessieren uns dafür, ob Sie solche Selbsthilfe-Produkte (inklusive Dienstleistungen) gekauft oder abonniert haben. Damit meinen wir jedoch nicht Psychotherapie oder sonstige professionelle gesundheitliche Behandlungen.",
+    "D7:De nombreuses personnes essaient de changer leur personnalité, leur confiance en soi ou leur attitude afin d'être plus heureuses et de pouvoir réaliser leur plein potentiel. Pour cela, les personnes cherchent souvent des conseils dans des livres, des podcasts, des applications mobiles, des ateliers ou des coachings. Nous nous intéressons à savoir si vous avez acheté ou souscrit à de tels produits de développement personnel (y compris des services). Nous ne faisons ici pas référence à la psychothérapie ou à d'autres traitements de santé professionnels.",
+    "E7:Molte persone cercano di cambiare la propria personalità, la consapevolezza di sé o gli atteggiamenti e gli schemi mentali per essere più felici e per sfruttare fino in fondo le proprie potenzialità. Consultano libri, ascoltano podcast, utilizzano app digitali, frequentano workshop oppure seguono sessioni di coaching. Ci interessa sapere se anche lei ha acquistato prodotti e contenuti di crescita personale (inclusi servizi) o se ha sottoscritto un abbonamento per questo tipo di prodotti e contenuti. Non consideri la psicoterapia né qualsiasi altro trattamento fornito da professionisti della salute."
+  ]
+]

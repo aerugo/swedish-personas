@@ -1,0 +1,9252 @@
+{
+  "source_sha256": "e609881b14fb5e2b20d5c7309218b19a01b0c3cacbcdb03382b7ee19fd0ab57d",
+  "scope": "Research-only availability and disjoint-partition audit. Not a fitted joint population model.",
+  "queried_cells": 13662,
+  "query_missing_values": 0,
+  "counties": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "12",
+    "13",
+    "14",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25"
+  ],
+  "sampling_age_partition": [
+    {
+      "code": "-5",
+      "min_inclusive": 0,
+      "max_inclusive": 5
+    },
+    {
+      "code": "6-12",
+      "min_inclusive": 6,
+      "max_inclusive": 12
+    },
+    {
+      "code": "13-19",
+      "min_inclusive": 13,
+      "max_inclusive": 19
+    },
+    {
+      "code": "20-24",
+      "min_inclusive": 20,
+      "max_inclusive": 24
+    },
+    {
+      "code": "25-29",
+      "min_inclusive": 25,
+      "max_inclusive": 29
+    },
+    {
+      "code": "30-39",
+      "min_inclusive": 30,
+      "max_inclusive": 39
+    },
+    {
+      "code": "40-49",
+      "min_inclusive": 40,
+      "max_inclusive": 49
+    },
+    {
+      "code": "50-59",
+      "min_inclusive": 50,
+      "max_inclusive": 59
+    },
+    {
+      "code": "060-64",
+      "min_inclusive": 60,
+      "max_inclusive": 64
+    },
+    {
+      "code": "065-69",
+      "min_inclusive": 65,
+      "max_inclusive": 69
+    },
+    {
+      "code": "70-79",
+      "min_inclusive": 70,
+      "max_inclusive": 79
+    },
+    {
+      "code": "80+",
+      "min_inclusive": 80,
+      "max_inclusive": null
+    }
+  ],
+  "sampling_forms": [
+    "SMAG",
+    "SMBO",
+    "SMHY0",
+    "FBBO",
+    "FBHY0",
+    "SPBO",
+    "OB",
+    "ÖVRIGT"
+  ],
+  "sampling_sexes": [
+    "1",
+    "2"
+  ],
+  "sampling_cells": 4032,
+  "sampling_slices": 504,
+  "missing_slices": [],
+  "zero_denominator_slices": [],
+  "ckm_sum_minus_published_total": {
+    "minimum": -14,
+    "maximum": 13,
+    "nonzero_slices": 466,
+    "maximum_absolute_relative_difference": 0.004132231404958678
+  },
+  "age_alias_checks": [
+    {
+      "codes": [
+        "SAMAB",
+        "SAMA"
+      ],
+      "coordinates_compared": 594,
+      "differences": []
+    },
+    {
+      "codes": [
+        "30-39",
+        "030-39"
+      ],
+      "coordinates_compared": 594,
+      "differences": []
+    },
+    {
+      "codes": [
+        "40-49",
+        "040-49"
+      ],
+      "coordinates_compared": 594,
+      "differences": []
+    },
+    {
+      "codes": [
+        "50-59",
+        "050-59"
+      ],
+      "coordinates_compared": 594,
+      "differences": []
+    },
+    {
+      "codes": [
+        "70-79",
+        "070-79"
+      ],
+      "coordinates_compared": 594,
+      "differences": []
+    },
+    {
+      "codes": [
+        "80+",
+        "080+"
+      ],
+      "coordinates_compared": 594,
+      "differences": []
+    }
+  ],
+  "national_allage_allsex_counts": {
+    "SMAG": 4973448,
+    "SMBO": 260291,
+    "SMHY0": 166373,
+    "FBBO": 1885113,
+    "FBHY0": 2729534,
+    "SPBO": 230501,
+    "OB": 114353,
+    "ÖVRIGT": 245909,
+    "TOT": 10605529
+  },
+  "national_state_sum": 10605522,
+  "national_unknown_share_of_state_sum": 0.023186883210463378,
+  "slices": [
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 23590,
+        "SMBO": 3788,
+        "SMHY0": 406,
+        "FBBO": 29623,
+        "FBHY0": 20406,
+        "SPBO": 425,
+        "OB": 875,
+        "ÖVRIGT": 2385
+      },
+      "state_sum": 81498,
+      "published_total": 81502,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 41085,
+        "SMBO": 4640,
+        "SMHY0": 695,
+        "FBBO": 26202,
+        "FBHY0": 26382,
+        "SPBO": 365,
+        "OB": 1030,
+        "ÖVRIGT": 3225
+      },
+      "state_sum": 103624,
+      "published_total": 103620,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 48507,
+        "SMBO": 3421,
+        "SMHY0": 846,
+        "FBBO": 24705,
+        "FBHY0": 26854,
+        "SPBO": 466,
+        "OB": 1044,
+        "ÖVRIGT": 2292
+      },
+      "state_sum": 108135,
+      "published_total": 108139,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 20475,
+        "SMBO": 1359,
+        "SMHY0": 528,
+        "FBBO": 18266,
+        "FBHY0": 20277,
+        "SPBO": 5236,
+        "OB": 739,
+        "ÖVRIGT": 1472
+      },
+      "state_sum": 68352,
+      "published_total": 68357,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 9816,
+        "SMBO": 1107,
+        "SMHY0": 458,
+        "FBBO": 31835,
+        "FBHY0": 28049,
+        "SPBO": 5813,
+        "OB": 1149,
+        "ÖVRIGT": 1989
+      },
+      "state_sum": 80216,
+      "published_total": 80217,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 33957,
+        "SMBO": 5364,
+        "SMHY0": 1213,
+        "FBBO": 85267,
+        "FBHY0": 59963,
+        "SPBO": 4379,
+        "OB": 2779,
+        "ÖVRIGT": 6116
+      },
+      "state_sum": 199038,
+      "published_total": 199035,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 53347,
+        "SMBO": 5785,
+        "SMHY0": 1363,
+        "FBBO": 55146,
+        "FBHY0": 48856,
+        "SPBO": 1485,
+        "OB": 2057,
+        "ÖVRIGT": 6239
+      },
+      "state_sum": 174278,
+      "published_total": 174277,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 63010,
+        "SMBO": 3703,
+        "SMHY0": 1242,
+        "FBBO": 45811,
+        "FBHY0": 40736,
+        "SPBO": 853,
+        "OB": 1870,
+        "ÖVRIGT": 4151
+      },
+      "state_sum": 161376,
+      "published_total": 161380,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 26046,
+        "SMBO": 1306,
+        "SMHY0": 538,
+        "FBBO": 21075,
+        "FBHY0": 18827,
+        "SPBO": 475,
+        "OB": 859,
+        "ÖVRIGT": 1572
+      },
+      "state_sum": 70698,
+      "published_total": 70697,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 19458,
+        "SMBO": 1014,
+        "SMHY0": 383,
+        "FBBO": 17590,
+        "FBHY0": 15139,
+        "SPBO": 592,
+        "OB": 624,
+        "ÖVRIGT": 1041
+      },
+      "state_sum": 55841,
+      "published_total": 55841,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 29363,
+        "SMBO": 1417,
+        "SMHY0": 643,
+        "FBBO": 31432,
+        "FBHY0": 20506,
+        "SPBO": 1809,
+        "OB": 961,
+        "ÖVRIGT": 1393
+      },
+      "state_sum": 87524,
+      "published_total": 87511,
+      "sum_minus_total": 13
+    },
+    {
+      "region": "01",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 18158,
+        "SMBO": 728,
+        "SMHY0": 333,
+        "FBBO": 20588,
+        "FBHY0": 9180,
+        "SPBO": 2873,
+        "OB": 678,
+        "ÖVRIGT": 806
+      },
+      "state_sum": 53344,
+      "published_total": 53352,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 22270,
+        "SMBO": 3693,
+        "SMHY0": 370,
+        "FBBO": 28336,
+        "FBHY0": 19636,
+        "SPBO": 377,
+        "OB": 861,
+        "ÖVRIGT": 2207
+      },
+      "state_sum": 77750,
+      "published_total": 77746,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 38817,
+        "SMBO": 4280,
+        "SMHY0": 647,
+        "FBBO": 25101,
+        "FBHY0": 24829,
+        "SPBO": 363,
+        "OB": 958,
+        "ÖVRIGT": 3045
+      },
+      "state_sum": 98040,
+      "published_total": 98042,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 44494,
+        "SMBO": 3263,
+        "SMHY0": 778,
+        "FBBO": 23561,
+        "FBHY0": 25746,
+        "SPBO": 457,
+        "OB": 998,
+        "ÖVRIGT": 2077
+      },
+      "state_sum": 101374,
+      "published_total": 101375,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 16590,
+        "SMBO": 1184,
+        "SMHY0": 412,
+        "FBBO": 18406,
+        "FBHY0": 20509,
+        "SPBO": 5422,
+        "OB": 797,
+        "ÖVRIGT": 1237
+      },
+      "state_sum": 64557,
+      "published_total": 64558,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 8417,
+        "SMBO": 1112,
+        "SMHY0": 319,
+        "FBBO": 34189,
+        "FBHY0": 27403,
+        "SPBO": 5006,
+        "OB": 1198,
+        "ÖVRIGT": 1413
+      },
+      "state_sum": 79057,
+      "published_total": 79057,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 38210,
+        "SMBO": 6328,
+        "SMHY0": 892,
+        "FBBO": 81418,
+        "FBHY0": 57241,
+        "SPBO": 3217,
+        "OB": 2610,
+        "ÖVRIGT": 5101
+      },
+      "state_sum": 195017,
+      "published_total": 195016,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 54875,
+        "SMBO": 5727,
+        "SMHY0": 1081,
+        "FBBO": 51350,
+        "FBHY0": 46078,
+        "SPBO": 999,
+        "OB": 1877,
+        "ÖVRIGT": 4466
+      },
+      "state_sum": 166453,
+      "published_total": 166452,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 59322,
+        "SMBO": 3849,
+        "SMHY0": 994,
+        "FBBO": 48416,
+        "FBHY0": 41101,
+        "SPBO": 714,
+        "OB": 1786,
+        "ÖVRIGT": 2666
+      },
+      "state_sum": 158848,
+      "published_total": 158842,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 22918,
+        "SMBO": 1416,
+        "SMHY0": 502,
+        "FBBO": 23933,
+        "FBHY0": 19592,
+        "SPBO": 365,
+        "OB": 811,
+        "ÖVRIGT": 930
+      },
+      "state_sum": 70467,
+      "published_total": 70471,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 16669,
+        "SMBO": 1060,
+        "SMHY0": 398,
+        "FBBO": 20690,
+        "FBHY0": 16399,
+        "SPBO": 539,
+        "OB": 666,
+        "ÖVRIGT": 739
+      },
+      "state_sum": 57160,
+      "published_total": 57161,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 27186,
+        "SMBO": 1634,
+        "SMHY0": 630,
+        "FBBO": 40041,
+        "FBHY0": 24993,
+        "SPBO": 2298,
+        "OB": 1275,
+        "ÖVRIGT": 1146
+      },
+      "state_sum": 99203,
+      "published_total": 99198,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "01",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 16895,
+        "SMBO": 962,
+        "SMHY0": 447,
+        "FBBO": 30936,
+        "FBHY0": 15104,
+        "SPBO": 7119,
+        "OB": 1339,
+        "ÖVRIGT": 1600
+      },
+      "state_sum": 74402,
+      "published_total": 74405,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 5552,
+        "SMBO": 673,
+        "SMHY0": 113,
+        "FBBO": 2541,
+        "FBHY0": 2901,
+        "SPBO": 167,
+        "OB": 83,
+        "ÖVRIGT": 567
+      },
+      "state_sum": 12597,
+      "published_total": 12602,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 9245,
+        "SMBO": 814,
+        "SMHY0": 170,
+        "FBBO": 2398,
+        "FBHY0": 3488,
+        "SPBO": 95,
+        "OB": 131,
+        "ÖVRIGT": 758
+      },
+      "state_sum": 17099,
+      "published_total": 17096,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 10101,
+        "SMBO": 565,
+        "SMHY0": 188,
+        "FBBO": 2334,
+        "FBHY0": 3498,
+        "SPBO": 164,
+        "OB": 151,
+        "ÖVRIGT": 463
+      },
+      "state_sum": 17464,
+      "published_total": 17453,
+      "sum_minus_total": 11
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3890,
+        "SMBO": 172,
+        "SMHY0": 133,
+        "FBBO": 3533,
+        "FBHY0": 3559,
+        "SPBO": 3398,
+        "OB": 146,
+        "ÖVRIGT": 391
+      },
+      "state_sum": 15222,
+      "published_total": 15228,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2381,
+        "SMBO": 158,
+        "SMHY0": 122,
+        "FBBO": 4272,
+        "FBHY0": 4586,
+        "SPBO": 2219,
+        "OB": 184,
+        "ÖVRIGT": 468
+      },
+      "state_sum": 14390,
+      "published_total": 14394,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 9582,
+        "SMBO": 1045,
+        "SMHY0": 335,
+        "FBBO": 8234,
+        "FBHY0": 8208,
+        "SPBO": 1333,
+        "OB": 300,
+        "ÖVRIGT": 1374
+      },
+      "state_sum": 30411,
+      "published_total": 30410,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 11891,
+        "SMBO": 841,
+        "SMHY0": 251,
+        "FBBO": 4748,
+        "FBHY0": 5180,
+        "SPBO": 359,
+        "OB": 246,
+        "ÖVRIGT": 1100
+      },
+      "state_sum": 24616,
+      "published_total": 24617,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 13783,
+        "SMBO": 568,
+        "SMHY0": 198,
+        "FBBO": 4459,
+        "FBHY0": 3788,
+        "SPBO": 183,
+        "OB": 229,
+        "ÖVRIGT": 657
+      },
+      "state_sum": 23865,
+      "published_total": 23873,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 6314,
+        "SMBO": 217,
+        "SMHY0": 123,
+        "FBBO": 2266,
+        "FBHY0": 1676,
+        "SPBO": 88,
+        "OB": 97,
+        "ÖVRIGT": 289
+      },
+      "state_sum": 11070,
+      "published_total": 11067,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5378,
+        "SMBO": 165,
+        "SMHY0": 102,
+        "FBBO": 2029,
+        "FBHY0": 1392,
+        "SPBO": 162,
+        "OB": 93,
+        "ÖVRIGT": 243
+      },
+      "state_sum": 9564,
+      "published_total": 9563,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 9524,
+        "SMBO": 288,
+        "SMHY0": 174,
+        "FBBO": 4123,
+        "FBHY0": 2229,
+        "SPBO": 475,
+        "OB": 171,
+        "ÖVRIGT": 323
+      },
+      "state_sum": 17307,
+      "published_total": 17309,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "03",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4910,
+        "SMBO": 140,
+        "SMHY0": 108,
+        "FBBO": 3012,
+        "FBHY0": 1160,
+        "SPBO": 707,
+        "OB": 125,
+        "ÖVRIGT": 183
+      },
+      "state_sum": 10345,
+      "published_total": 10346,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 5158,
+        "SMBO": 708,
+        "SMHY0": 104,
+        "FBBO": 2507,
+        "FBHY0": 2775,
+        "SPBO": 148,
+        "OB": 103,
+        "ÖVRIGT": 583
+      },
+      "state_sum": 12086,
+      "published_total": 12080,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 8676,
+        "SMBO": 744,
+        "SMHY0": 187,
+        "FBBO": 2216,
+        "FBHY0": 3461,
+        "SPBO": 83,
+        "OB": 126,
+        "ÖVRIGT": 701
+      },
+      "state_sum": 16194,
+      "published_total": 16197,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 9293,
+        "SMBO": 538,
+        "SMHY0": 172,
+        "FBBO": 2400,
+        "FBHY0": 3302,
+        "SPBO": 224,
+        "OB": 130,
+        "ÖVRIGT": 445
+      },
+      "state_sum": 16504,
+      "published_total": 16504,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3243,
+        "SMBO": 155,
+        "SMHY0": 88,
+        "FBBO": 4563,
+        "FBHY0": 3929,
+        "SPBO": 5284,
+        "OB": 171,
+        "ÖVRIGT": 364
+      },
+      "state_sum": 17797,
+      "published_total": 17799,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2124,
+        "SMBO": 198,
+        "SMHY0": 93,
+        "FBBO": 4253,
+        "FBHY0": 4418,
+        "SPBO": 2170,
+        "OB": 179,
+        "ÖVRIGT": 408
+      },
+      "state_sum": 13843,
+      "published_total": 13842,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 10272,
+        "SMBO": 1186,
+        "SMHY0": 306,
+        "FBBO": 7312,
+        "FBHY0": 7720,
+        "SPBO": 1027,
+        "OB": 279,
+        "ÖVRIGT": 1315
+      },
+      "state_sum": 29417,
+      "published_total": 29410,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 11923,
+        "SMBO": 868,
+        "SMHY0": 242,
+        "FBBO": 4574,
+        "FBHY0": 5162,
+        "SPBO": 222,
+        "OB": 207,
+        "ÖVRIGT": 828
+      },
+      "state_sum": 24026,
+      "published_total": 24033,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 12807,
+        "SMBO": 557,
+        "SMHY0": 219,
+        "FBBO": 5106,
+        "FBHY0": 4174,
+        "SPBO": 149,
+        "OB": 223,
+        "ÖVRIGT": 511
+      },
+      "state_sum": 23746,
+      "published_total": 23745,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5700,
+        "SMBO": 240,
+        "SMHY0": 133,
+        "FBBO": 2608,
+        "FBHY0": 1928,
+        "SPBO": 114,
+        "OB": 117,
+        "ÖVRIGT": 234
+      },
+      "state_sum": 11074,
+      "published_total": 11067,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4964,
+        "SMBO": 187,
+        "SMHY0": 123,
+        "FBBO": 2456,
+        "FBHY0": 1746,
+        "SPBO": 152,
+        "OB": 112,
+        "ÖVRIGT": 161
+      },
+      "state_sum": 9901,
+      "published_total": 9904,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 8449,
+        "SMBO": 346,
+        "SMHY0": 197,
+        "FBBO": 5652,
+        "FBHY0": 2978,
+        "SPBO": 550,
+        "OB": 174,
+        "ÖVRIGT": 302
+      },
+      "state_sum": 18648,
+      "published_total": 18647,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "03",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4410,
+        "SMBO": 184,
+        "SMHY0": 144,
+        "FBBO": 4669,
+        "FBHY0": 2004,
+        "SPBO": 1513,
+        "OB": 167,
+        "ÖVRIGT": 296
+      },
+      "state_sum": 13387,
+      "published_total": 13386,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4185,
+        "SMBO": 361,
+        "SMHY0": 158,
+        "FBBO": 712,
+        "FBHY0": 2893,
+        "SPBO": 15,
+        "OB": 96,
+        "ÖVRIGT": 545
+      },
+      "state_sum": 8965,
+      "published_total": 8966,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6926,
+        "SMBO": 429,
+        "SMHY0": 224,
+        "FBBO": 674,
+        "FBHY0": 4203,
+        "SPBO": 19,
+        "OB": 136,
+        "ÖVRIGT": 695
+      },
+      "state_sum": 13306,
+      "published_total": 13305,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7343,
+        "SMBO": 353,
+        "SMHY0": 234,
+        "FBBO": 673,
+        "FBHY0": 4086,
+        "SPBO": 23,
+        "OB": 165,
+        "ÖVRIGT": 505
+      },
+      "state_sum": 13382,
+      "published_total": 13386,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2670,
+        "SMBO": 104,
+        "SMHY0": 121,
+        "FBBO": 937,
+        "FBHY0": 3655,
+        "SPBO": 129,
+        "OB": 116,
+        "ÖVRIGT": 247
+      },
+      "state_sum": 7979,
+      "published_total": 7978,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1710,
+        "SMBO": 142,
+        "SMHY0": 99,
+        "FBBO": 1416,
+        "FBHY0": 3674,
+        "SPBO": 86,
+        "OB": 134,
+        "ÖVRIGT": 263
+      },
+      "state_sum": 7524,
+      "published_total": 7528,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 7336,
+        "SMBO": 572,
+        "SMHY0": 308,
+        "FBBO": 2690,
+        "FBHY0": 6942,
+        "SPBO": 119,
+        "OB": 255,
+        "ÖVRIGT": 991
+      },
+      "state_sum": 19213,
+      "published_total": 19215,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 8896,
+        "SMBO": 464,
+        "SMHY0": 283,
+        "FBBO": 1671,
+        "FBHY0": 5284,
+        "SPBO": 77,
+        "OB": 223,
+        "ÖVRIGT": 880
+      },
+      "state_sum": 17778,
+      "published_total": 17783,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11093,
+        "SMBO": 384,
+        "SMHY0": 280,
+        "FBBO": 1843,
+        "FBHY0": 4478,
+        "SPBO": 111,
+        "OB": 209,
+        "ÖVRIGT": 688
+      },
+      "state_sum": 19086,
+      "published_total": 19081,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5461,
+        "SMBO": 204,
+        "SMHY0": 133,
+        "FBBO": 1136,
+        "FBHY0": 2086,
+        "SPBO": 71,
+        "OB": 86,
+        "ÖVRIGT": 302
+      },
+      "state_sum": 9479,
+      "published_total": 9473,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4894,
+        "SMBO": 183,
+        "SMHY0": 100,
+        "FBBO": 1120,
+        "FBHY0": 1787,
+        "SPBO": 92,
+        "OB": 89,
+        "ÖVRIGT": 225
+      },
+      "state_sum": 8490,
+      "published_total": 8489,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 8637,
+        "SMBO": 384,
+        "SMHY0": 217,
+        "FBBO": 2621,
+        "FBHY0": 2998,
+        "SPBO": 319,
+        "OB": 164,
+        "ÖVRIGT": 361
+      },
+      "state_sum": 15701,
+      "published_total": 15702,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "04",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4531,
+        "SMBO": 269,
+        "SMHY0": 123,
+        "FBBO": 2119,
+        "FBHY0": 1908,
+        "SPBO": 509,
+        "OB": 141,
+        "ÖVRIGT": 197
+      },
+      "state_sum": 9797,
+      "published_total": 9797,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 3929,
+        "SMBO": 343,
+        "SMHY0": 129,
+        "FBBO": 664,
+        "FBHY0": 2783,
+        "SPBO": 11,
+        "OB": 82,
+        "ÖVRIGT": 479
+      },
+      "state_sum": 8420,
+      "published_total": 8425,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6584,
+        "SMBO": 379,
+        "SMHY0": 222,
+        "FBBO": 623,
+        "FBHY0": 4010,
+        "SPBO": 15,
+        "OB": 115,
+        "ÖVRIGT": 623
+      },
+      "state_sum": 12571,
+      "published_total": 12567,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6837,
+        "SMBO": 331,
+        "SMHY0": 197,
+        "FBBO": 618,
+        "FBHY0": 4033,
+        "SPBO": 22,
+        "OB": 160,
+        "ÖVRIGT": 437
+      },
+      "state_sum": 12635,
+      "published_total": 12630,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1922,
+        "SMBO": 101,
+        "SMHY0": 88,
+        "FBBO": 803,
+        "FBHY0": 3480,
+        "SPBO": 133,
+        "OB": 108,
+        "ÖVRIGT": 195
+      },
+      "state_sum": 6830,
+      "published_total": 6831,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1658,
+        "SMBO": 160,
+        "SMHY0": 91,
+        "FBBO": 1145,
+        "FBHY0": 3332,
+        "SPBO": 44,
+        "OB": 120,
+        "ÖVRIGT": 247
+      },
+      "state_sum": 6797,
+      "published_total": 6805,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 7939,
+        "SMBO": 671,
+        "SMHY0": 351,
+        "FBBO": 2026,
+        "FBHY0": 6589,
+        "SPBO": 53,
+        "OB": 210,
+        "ÖVRIGT": 1014
+      },
+      "state_sum": 18853,
+      "published_total": 18859,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 8883,
+        "SMBO": 517,
+        "SMHY0": 274,
+        "FBBO": 1392,
+        "FBHY0": 5288,
+        "SPBO": 55,
+        "OB": 224,
+        "ÖVRIGT": 766
+      },
+      "state_sum": 17399,
+      "published_total": 17394,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10541,
+        "SMBO": 469,
+        "SMHY0": 284,
+        "FBBO": 2005,
+        "FBHY0": 4848,
+        "SPBO": 70,
+        "OB": 199,
+        "ÖVRIGT": 597
+      },
+      "state_sum": 19013,
+      "published_total": 19018,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5034,
+        "SMBO": 234,
+        "SMHY0": 135,
+        "FBBO": 1277,
+        "FBHY0": 2250,
+        "SPBO": 63,
+        "OB": 99,
+        "ÖVRIGT": 224
+      },
+      "state_sum": 9316,
+      "published_total": 9319,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4493,
+        "SMBO": 225,
+        "SMHY0": 121,
+        "FBBO": 1389,
+        "FBHY0": 2004,
+        "SPBO": 78,
+        "OB": 80,
+        "ÖVRIGT": 230
+      },
+      "state_sum": 8620,
+      "published_total": 8626,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7899,
+        "SMBO": 493,
+        "SMHY0": 218,
+        "FBBO": 3433,
+        "FBHY0": 3965,
+        "SPBO": 352,
+        "OB": 219,
+        "ÖVRIGT": 316
+      },
+      "state_sum": 16895,
+      "published_total": 16898,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "04",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3981,
+        "SMBO": 297,
+        "SMHY0": 156,
+        "FBBO": 3049,
+        "FBHY0": 3152,
+        "SPBO": 1228,
+        "OB": 214,
+        "ÖVRIGT": 291
+      },
+      "state_sum": 12368,
+      "published_total": 12374,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 7374,
+        "SMBO": 639,
+        "SMHY0": 458,
+        "FBBO": 1151,
+        "FBHY0": 4179,
+        "SPBO": 14,
+        "OB": 51,
+        "ÖVRIGT": 367
+      },
+      "state_sum": 14233,
+      "published_total": 14232,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 11555,
+        "SMBO": 629,
+        "SMHY0": 651,
+        "FBBO": 965,
+        "FBHY0": 5226,
+        "SPBO": 16,
+        "OB": 89,
+        "ÖVRIGT": 335
+      },
+      "state_sum": 19466,
+      "published_total": 19464,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 11756,
+        "SMBO": 452,
+        "SMHY0": 766,
+        "FBBO": 1062,
+        "FBHY0": 5732,
+        "SPBO": 153,
+        "OB": 102,
+        "ÖVRIGT": 314
+      },
+      "state_sum": 20337,
+      "published_total": 20335,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3994,
+        "SMBO": 153,
+        "SMHY0": 329,
+        "FBBO": 2155,
+        "FBHY0": 6792,
+        "SPBO": 2228,
+        "OB": 138,
+        "ÖVRIGT": 281
+      },
+      "state_sum": 16070,
+      "published_total": 16069,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2658,
+        "SMBO": 174,
+        "SMHY0": 318,
+        "FBBO": 3019,
+        "FBHY0": 8044,
+        "SPBO": 908,
+        "OB": 162,
+        "ÖVRIGT": 288
+      },
+      "state_sum": 15571,
+      "published_total": 15573,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 12421,
+        "SMBO": 974,
+        "SMHY0": 782,
+        "FBBO": 4816,
+        "FBHY0": 12698,
+        "SPBO": 526,
+        "OB": 252,
+        "ÖVRIGT": 865
+      },
+      "state_sum": 33334,
+      "published_total": 33332,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 14817,
+        "SMBO": 754,
+        "SMHY0": 729,
+        "FBBO": 2664,
+        "FBHY0": 8271,
+        "SPBO": 186,
+        "OB": 175,
+        "ÖVRIGT": 592
+      },
+      "state_sum": 28188,
+      "published_total": 28191,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 17276,
+        "SMBO": 524,
+        "SMHY0": 671,
+        "FBBO": 3040,
+        "FBHY0": 7211,
+        "SPBO": 187,
+        "OB": 213,
+        "ÖVRIGT": 537
+      },
+      "state_sum": 29659,
+      "published_total": 29667,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 8021,
+        "SMBO": 227,
+        "SMHY0": 320,
+        "FBBO": 1782,
+        "FBHY0": 3325,
+        "SPBO": 100,
+        "OB": 112,
+        "ÖVRIGT": 248
+      },
+      "state_sum": 14135,
+      "published_total": 14133,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 7037,
+        "SMBO": 232,
+        "SMHY0": 274,
+        "FBBO": 1615,
+        "FBHY0": 2826,
+        "SPBO": 113,
+        "OB": 99,
+        "ÖVRIGT": 204
+      },
+      "state_sum": 12400,
+      "published_total": 12403,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 12141,
+        "SMBO": 463,
+        "SMHY0": 434,
+        "FBBO": 3535,
+        "FBHY0": 4684,
+        "SPBO": 343,
+        "OB": 146,
+        "ÖVRIGT": 231
+      },
+      "state_sum": 21977,
+      "published_total": 21977,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "05",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 6482,
+        "SMBO": 235,
+        "SMHY0": 269,
+        "FBBO": 2530,
+        "FBHY0": 3162,
+        "SPBO": 885,
+        "OB": 127,
+        "ÖVRIGT": 164
+      },
+      "state_sum": 13854,
+      "published_total": 13864,
+      "sum_minus_total": -10
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 6877,
+        "SMBO": 567,
+        "SMHY0": 401,
+        "FBBO": 1146,
+        "FBHY0": 3895,
+        "SPBO": 20,
+        "OB": 50,
+        "ÖVRIGT": 353
+      },
+      "state_sum": 13309,
+      "published_total": 13312,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 10677,
+        "SMBO": 587,
+        "SMHY0": 647,
+        "FBBO": 920,
+        "FBHY0": 5040,
+        "SPBO": 21,
+        "OB": 73,
+        "ÖVRIGT": 352
+      },
+      "state_sum": 18317,
+      "published_total": 18309,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 11020,
+        "SMBO": 460,
+        "SMHY0": 613,
+        "FBBO": 1044,
+        "FBHY0": 5459,
+        "SPBO": 116,
+        "OB": 115,
+        "ÖVRIGT": 275
+      },
+      "state_sum": 19102,
+      "published_total": 19100,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3153,
+        "SMBO": 130,
+        "SMHY0": 301,
+        "FBBO": 2054,
+        "FBHY0": 7096,
+        "SPBO": 1948,
+        "OB": 153,
+        "ÖVRIGT": 200
+      },
+      "state_sum": 15035,
+      "published_total": 15037,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2648,
+        "SMBO": 228,
+        "SMHY0": 288,
+        "FBBO": 2229,
+        "FBHY0": 6764,
+        "SPBO": 577,
+        "OB": 119,
+        "ÖVRIGT": 220
+      },
+      "state_sum": 13073,
+      "published_total": 13070,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 13430,
+        "SMBO": 1074,
+        "SMHY0": 880,
+        "FBBO": 3543,
+        "FBHY0": 10871,
+        "SPBO": 292,
+        "OB": 218,
+        "ÖVRIGT": 723
+      },
+      "state_sum": 31031,
+      "published_total": 31028,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 14556,
+        "SMBO": 739,
+        "SMHY0": 771,
+        "FBBO": 2160,
+        "FBHY0": 7984,
+        "SPBO": 132,
+        "OB": 178,
+        "ÖVRIGT": 471
+      },
+      "state_sum": 26991,
+      "published_total": 26989,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 16065,
+        "SMBO": 601,
+        "SMHY0": 720,
+        "FBBO": 3113,
+        "FBHY0": 7422,
+        "SPBO": 103,
+        "OB": 202,
+        "ÖVRIGT": 400
+      },
+      "state_sum": 28626,
+      "published_total": 28625,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 7375,
+        "SMBO": 267,
+        "SMHY0": 323,
+        "FBBO": 1833,
+        "FBHY0": 3557,
+        "SPBO": 78,
+        "OB": 101,
+        "ÖVRIGT": 183
+      },
+      "state_sum": 13717,
+      "published_total": 13713,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 6320,
+        "SMBO": 300,
+        "SMHY0": 299,
+        "FBBO": 1841,
+        "FBHY0": 3263,
+        "SPBO": 96,
+        "OB": 113,
+        "ÖVRIGT": 142
+      },
+      "state_sum": 12374,
+      "published_total": 12374,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 11089,
+        "SMBO": 512,
+        "SMHY0": 512,
+        "FBBO": 4466,
+        "FBHY0": 6289,
+        "SPBO": 424,
+        "OB": 171,
+        "ÖVRIGT": 233
+      },
+      "state_sum": 23696,
+      "published_total": 23693,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "05",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5726,
+        "SMBO": 311,
+        "SMHY0": 352,
+        "FBBO": 3942,
+        "FBHY0": 5321,
+        "SPBO": 1904,
+        "OB": 211,
+        "ÖVRIGT": 275
+      },
+      "state_sum": 18042,
+      "published_total": 18045,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 7369,
+        "SMBO": 242,
+        "SMHY0": 156,
+        "FBBO": 715,
+        "FBHY0": 2841,
+        "SPBO": 15,
+        "OB": 107,
+        "ÖVRIGT": 391
+      },
+      "state_sum": 11836,
+      "published_total": 11828,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 11098,
+        "SMBO": 238,
+        "SMHY0": 248,
+        "FBBO": 568,
+        "FBHY0": 3378,
+        "SPBO": 16,
+        "OB": 120,
+        "ÖVRIGT": 437
+      },
+      "state_sum": 16103,
+      "published_total": 16099,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 11500,
+        "SMBO": 196,
+        "SMHY0": 260,
+        "FBBO": 675,
+        "FBHY0": 3419,
+        "SPBO": 138,
+        "OB": 156,
+        "ÖVRIGT": 276
+      },
+      "state_sum": 16620,
+      "published_total": 16617,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 4498,
+        "SMBO": 87,
+        "SMHY0": 162,
+        "FBBO": 1151,
+        "FBHY0": 4063,
+        "SPBO": 783,
+        "OB": 167,
+        "ÖVRIGT": 232
+      },
+      "state_sum": 11143,
+      "published_total": 11145,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 3136,
+        "SMBO": 113,
+        "SMHY0": 182,
+        "FBBO": 1800,
+        "FBHY0": 5065,
+        "SPBO": 499,
+        "OB": 191,
+        "ÖVRIGT": 301
+      },
+      "state_sum": 11287,
+      "published_total": 11288,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 12377,
+        "SMBO": 405,
+        "SMHY0": 376,
+        "FBBO": 2843,
+        "FBHY0": 8189,
+        "SPBO": 409,
+        "OB": 340,
+        "ÖVRIGT": 819
+      },
+      "state_sum": 25758,
+      "published_total": 25753,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 13918,
+        "SMBO": 295,
+        "SMHY0": 331,
+        "FBBO": 1539,
+        "FBHY0": 5044,
+        "SPBO": 128,
+        "OB": 228,
+        "ÖVRIGT": 581
+      },
+      "state_sum": 22064,
+      "published_total": 22061,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 15971,
+        "SMBO": 261,
+        "SMHY0": 310,
+        "FBBO": 1763,
+        "FBHY0": 4283,
+        "SPBO": 117,
+        "OB": 235,
+        "ÖVRIGT": 444
+      },
+      "state_sum": 23384,
+      "published_total": 23382,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 7480,
+        "SMBO": 154,
+        "SMHY0": 151,
+        "FBBO": 994,
+        "FBHY0": 1961,
+        "SPBO": 84,
+        "OB": 97,
+        "ÖVRIGT": 208
+      },
+      "state_sum": 11129,
+      "published_total": 11135,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 6459,
+        "SMBO": 140,
+        "SMHY0": 123,
+        "FBBO": 945,
+        "FBHY0": 1701,
+        "SPBO": 87,
+        "OB": 109,
+        "ÖVRIGT": 177
+      },
+      "state_sum": 9741,
+      "published_total": 9739,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 11519,
+        "SMBO": 313,
+        "SMHY0": 221,
+        "FBBO": 1979,
+        "FBHY0": 2850,
+        "SPBO": 292,
+        "OB": 178,
+        "ÖVRIGT": 269
+      },
+      "state_sum": 17621,
+      "published_total": 17628,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "06",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 6062,
+        "SMBO": 162,
+        "SMHY0": 159,
+        "FBBO": 1508,
+        "FBHY0": 2098,
+        "SPBO": 679,
+        "OB": 137,
+        "ÖVRIGT": 176
+      },
+      "state_sum": 10981,
+      "published_total": 10983,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 6868,
+        "SMBO": 221,
+        "SMHY0": 141,
+        "FBBO": 694,
+        "FBHY0": 2746,
+        "SPBO": 4,
+        "OB": 108,
+        "ÖVRIGT": 379
+      },
+      "state_sum": 11161,
+      "published_total": 11159,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 10496,
+        "SMBO": 222,
+        "SMHY0": 240,
+        "FBBO": 553,
+        "FBHY0": 3235,
+        "SPBO": 14,
+        "OB": 133,
+        "ÖVRIGT": 445
+      },
+      "state_sum": 15338,
+      "published_total": 15343,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 10787,
+        "SMBO": 167,
+        "SMHY0": 240,
+        "FBBO": 670,
+        "FBHY0": 3277,
+        "SPBO": 130,
+        "OB": 153,
+        "ÖVRIGT": 279
+      },
+      "state_sum": 15703,
+      "published_total": 15717,
+      "sum_minus_total": -14
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3320,
+        "SMBO": 63,
+        "SMHY0": 149,
+        "FBBO": 1110,
+        "FBHY0": 3933,
+        "SPBO": 884,
+        "OB": 155,
+        "ÖVRIGT": 224
+      },
+      "state_sum": 9838,
+      "published_total": 9840,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 3062,
+        "SMBO": 110,
+        "SMHY0": 152,
+        "FBBO": 1479,
+        "FBHY0": 4030,
+        "SPBO": 330,
+        "OB": 152,
+        "ÖVRIGT": 222
+      },
+      "state_sum": 9537,
+      "published_total": 9530,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 13111,
+        "SMBO": 444,
+        "SMHY0": 375,
+        "FBBO": 2023,
+        "FBHY0": 6603,
+        "SPBO": 233,
+        "OB": 273,
+        "ÖVRIGT": 779
+      },
+      "state_sum": 23841,
+      "published_total": 23838,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 13566,
+        "SMBO": 327,
+        "SMHY0": 304,
+        "FBBO": 1373,
+        "FBHY0": 4747,
+        "SPBO": 95,
+        "OB": 212,
+        "ÖVRIGT": 448
+      },
+      "state_sum": 21072,
+      "published_total": 21070,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 14860,
+        "SMBO": 330,
+        "SMHY0": 314,
+        "FBBO": 1817,
+        "FBHY0": 4434,
+        "SPBO": 93,
+        "OB": 235,
+        "ÖVRIGT": 358
+      },
+      "state_sum": 22441,
+      "published_total": 22447,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 6848,
+        "SMBO": 190,
+        "SMHY0": 150,
+        "FBBO": 1117,
+        "FBHY0": 2069,
+        "SPBO": 49,
+        "OB": 111,
+        "ÖVRIGT": 153
+      },
+      "state_sum": 10687,
+      "published_total": 10688,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5844,
+        "SMBO": 176,
+        "SMHY0": 136,
+        "FBBO": 1089,
+        "FBHY0": 1941,
+        "SPBO": 76,
+        "OB": 94,
+        "ÖVRIGT": 148
+      },
+      "state_sum": 9504,
+      "published_total": 9511,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 10509,
+        "SMBO": 336,
+        "SMHY0": 284,
+        "FBBO": 2518,
+        "FBHY0": 3877,
+        "SPBO": 347,
+        "OB": 208,
+        "ÖVRIGT": 256
+      },
+      "state_sum": 18335,
+      "published_total": 18339,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "06",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5554,
+        "SMBO": 224,
+        "SMHY0": 266,
+        "FBBO": 2402,
+        "FBHY0": 3986,
+        "SPBO": 1624,
+        "OB": 239,
+        "ÖVRIGT": 281
+      },
+      "state_sum": 14576,
+      "published_total": 14578,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 3759,
+        "SMBO": 341,
+        "SMHY0": 186,
+        "FBBO": 383,
+        "FBHY0": 1529,
+        "SPBO": 23,
+        "OB": 50,
+        "ÖVRIGT": 102
+      },
+      "state_sum": 6373,
+      "published_total": 6374,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 5946,
+        "SMBO": 337,
+        "SMHY0": 269,
+        "FBBO": 240,
+        "FBHY0": 1766,
+        "SPBO": 27,
+        "OB": 55,
+        "ÖVRIGT": 137
+      },
+      "state_sum": 8777,
+      "published_total": 8776,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6045,
+        "SMBO": 253,
+        "SMHY0": 275,
+        "FBBO": 243,
+        "FBHY0": 1917,
+        "SPBO": 109,
+        "OB": 89,
+        "ÖVRIGT": 115
+      },
+      "state_sum": 9046,
+      "published_total": 9039,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2169,
+        "SMBO": 76,
+        "SMHY0": 138,
+        "FBBO": 434,
+        "FBHY0": 2306,
+        "SPBO": 1363,
+        "OB": 116,
+        "ÖVRIGT": 90
+      },
+      "state_sum": 6692,
+      "published_total": 6695,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1517,
+        "SMBO": 123,
+        "SMHY0": 171,
+        "FBBO": 721,
+        "FBHY0": 2692,
+        "SPBO": 452,
+        "OB": 110,
+        "ÖVRIGT": 122
+      },
+      "state_sum": 5908,
+      "published_total": 5909,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 6599,
+        "SMBO": 547,
+        "SMHY0": 361,
+        "FBBO": 1183,
+        "FBHY0": 4097,
+        "SPBO": 354,
+        "OB": 209,
+        "ÖVRIGT": 290
+      },
+      "state_sum": 13640,
+      "published_total": 13641,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 7794,
+        "SMBO": 417,
+        "SMHY0": 325,
+        "FBBO": 639,
+        "FBHY0": 2743,
+        "SPBO": 141,
+        "OB": 121,
+        "ÖVRIGT": 236
+      },
+      "state_sum": 12416,
+      "published_total": 12421,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 8733,
+        "SMBO": 333,
+        "SMHY0": 328,
+        "FBBO": 692,
+        "FBHY0": 2204,
+        "SPBO": 111,
+        "OB": 133,
+        "ÖVRIGT": 184
+      },
+      "state_sum": 12718,
+      "published_total": 12717,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4071,
+        "SMBO": 158,
+        "SMHY0": 151,
+        "FBBO": 393,
+        "FBHY0": 1022,
+        "SPBO": 48,
+        "OB": 76,
+        "ÖVRIGT": 91
+      },
+      "state_sum": 6010,
+      "published_total": 6018,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 3620,
+        "SMBO": 126,
+        "SMHY0": 155,
+        "FBBO": 357,
+        "FBHY0": 879,
+        "SPBO": 64,
+        "OB": 45,
+        "ÖVRIGT": 71
+      },
+      "state_sum": 5317,
+      "published_total": 5319,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7029,
+        "SMBO": 286,
+        "SMHY0": 301,
+        "FBBO": 759,
+        "FBHY0": 1331,
+        "SPBO": 176,
+        "OB": 112,
+        "ÖVRIGT": 94
+      },
+      "state_sum": 10088,
+      "published_total": 10090,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "07",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3972,
+        "SMBO": 128,
+        "SMHY0": 194,
+        "FBBO": 559,
+        "FBHY0": 1033,
+        "SPBO": 404,
+        "OB": 95,
+        "ÖVRIGT": 81
+      },
+      "state_sum": 6466,
+      "published_total": 6458,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 3652,
+        "SMBO": 315,
+        "SMHY0": 152,
+        "FBBO": 324,
+        "FBHY0": 1473,
+        "SPBO": 28,
+        "OB": 41,
+        "ÖVRIGT": 86
+      },
+      "state_sum": 6071,
+      "published_total": 6065,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 5516,
+        "SMBO": 297,
+        "SMHY0": 232,
+        "FBBO": 236,
+        "FBHY0": 1806,
+        "SPBO": 21,
+        "OB": 45,
+        "ÖVRIGT": 141
+      },
+      "state_sum": 8294,
+      "published_total": 8288,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 5583,
+        "SMBO": 250,
+        "SMHY0": 241,
+        "FBBO": 249,
+        "FBHY0": 1787,
+        "SPBO": 125,
+        "OB": 76,
+        "ÖVRIGT": 103
+      },
+      "state_sum": 8414,
+      "published_total": 8411,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1726,
+        "SMBO": 64,
+        "SMHY0": 144,
+        "FBBO": 426,
+        "FBHY0": 2247,
+        "SPBO": 1227,
+        "OB": 113,
+        "ÖVRIGT": 88
+      },
+      "state_sum": 6035,
+      "published_total": 6038,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1525,
+        "SMBO": 128,
+        "SMHY0": 143,
+        "FBBO": 629,
+        "FBHY0": 2143,
+        "SPBO": 343,
+        "OB": 95,
+        "ÖVRIGT": 85
+      },
+      "state_sum": 5091,
+      "published_total": 5099,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 6867,
+        "SMBO": 597,
+        "SMHY0": 383,
+        "FBBO": 912,
+        "FBHY0": 3427,
+        "SPBO": 190,
+        "OB": 123,
+        "ÖVRIGT": 223
+      },
+      "state_sum": 12722,
+      "published_total": 12721,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 7484,
+        "SMBO": 446,
+        "SMHY0": 368,
+        "FBBO": 560,
+        "FBHY0": 2469,
+        "SPBO": 94,
+        "OB": 125,
+        "ÖVRIGT": 171
+      },
+      "state_sum": 11717,
+      "published_total": 11721,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 8026,
+        "SMBO": 377,
+        "SMHY0": 394,
+        "FBBO": 761,
+        "FBHY0": 2252,
+        "SPBO": 59,
+        "OB": 124,
+        "ÖVRIGT": 146
+      },
+      "state_sum": 12139,
+      "published_total": 12132,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 3739,
+        "SMBO": 141,
+        "SMHY0": 213,
+        "FBBO": 452,
+        "FBHY0": 1042,
+        "SPBO": 40,
+        "OB": 51,
+        "ÖVRIGT": 57
+      },
+      "state_sum": 5735,
+      "published_total": 5730,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 3347,
+        "SMBO": 182,
+        "SMHY0": 171,
+        "FBBO": 429,
+        "FBHY0": 951,
+        "SPBO": 51,
+        "OB": 48,
+        "ÖVRIGT": 50
+      },
+      "state_sum": 5229,
+      "published_total": 5217,
+      "sum_minus_total": 12
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 6287,
+        "SMBO": 294,
+        "SMHY0": 417,
+        "FBBO": 970,
+        "FBHY0": 1920,
+        "SPBO": 181,
+        "OB": 105,
+        "ÖVRIGT": 85
+      },
+      "state_sum": 10259,
+      "published_total": 10255,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "07",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3545,
+        "SMBO": 166,
+        "SMHY0": 352,
+        "FBBO": 854,
+        "FBHY0": 1901,
+        "SPBO": 907,
+        "OB": 133,
+        "ÖVRIGT": 121
+      },
+      "state_sum": 7979,
+      "published_total": 7978,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4717,
+        "SMBO": 123,
+        "SMHY0": 135,
+        "FBBO": 429,
+        "FBHY0": 1367,
+        "SPBO": 25,
+        "OB": 47,
+        "ÖVRIGT": 189
+      },
+      "state_sum": 7032,
+      "published_total": 7029,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7011,
+        "SMBO": 129,
+        "SMHY0": 222,
+        "FBBO": 338,
+        "FBHY0": 1719,
+        "SPBO": 27,
+        "OB": 60,
+        "ÖVRIGT": 257
+      },
+      "state_sum": 9763,
+      "published_total": 9761,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7085,
+        "SMBO": 94,
+        "SMHY0": 220,
+        "FBBO": 398,
+        "FBHY0": 1935,
+        "SPBO": 34,
+        "OB": 84,
+        "ÖVRIGT": 208
+      },
+      "state_sum": 10058,
+      "published_total": 10059,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2536,
+        "SMBO": 45,
+        "SMHY0": 106,
+        "FBBO": 583,
+        "FBHY0": 2257,
+        "SPBO": 338,
+        "OB": 116,
+        "ÖVRIGT": 164
+      },
+      "state_sum": 6145,
+      "published_total": 6152,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2019,
+        "SMBO": 41,
+        "SMHY0": 136,
+        "FBBO": 949,
+        "FBHY0": 2605,
+        "SPBO": 164,
+        "OB": 127,
+        "ÖVRIGT": 173
+      },
+      "state_sum": 6214,
+      "published_total": 6215,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8305,
+        "SMBO": 209,
+        "SMHY0": 304,
+        "FBBO": 1659,
+        "FBHY0": 4323,
+        "SPBO": 180,
+        "OB": 199,
+        "ÖVRIGT": 500
+      },
+      "state_sum": 15679,
+      "published_total": 15678,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9131,
+        "SMBO": 142,
+        "SMHY0": 255,
+        "FBBO": 909,
+        "FBHY0": 2774,
+        "SPBO": 90,
+        "OB": 131,
+        "ÖVRIGT": 385
+      },
+      "state_sum": 13817,
+      "published_total": 13816,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10947,
+        "SMBO": 137,
+        "SMHY0": 274,
+        "FBBO": 1066,
+        "FBHY0": 2628,
+        "SPBO": 108,
+        "OB": 135,
+        "ÖVRIGT": 362
+      },
+      "state_sum": 15657,
+      "published_total": 15657,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5696,
+        "SMBO": 89,
+        "SMHY0": 143,
+        "FBBO": 635,
+        "FBHY0": 1275,
+        "SPBO": 52,
+        "OB": 76,
+        "ÖVRIGT": 167
+      },
+      "state_sum": 8133,
+      "published_total": 8131,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5330,
+        "SMBO": 72,
+        "SMHY0": 114,
+        "FBBO": 640,
+        "FBHY0": 1082,
+        "SPBO": 57,
+        "OB": 56,
+        "ÖVRIGT": 139
+      },
+      "state_sum": 7490,
+      "published_total": 7493,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 10184,
+        "SMBO": 203,
+        "SMHY0": 255,
+        "FBBO": 1491,
+        "FBHY0": 2035,
+        "SPBO": 228,
+        "OB": 137,
+        "ÖVRIGT": 242
+      },
+      "state_sum": 14775,
+      "published_total": 14772,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "08",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5465,
+        "SMBO": 102,
+        "SMHY0": 196,
+        "FBBO": 1009,
+        "FBHY0": 1420,
+        "SPBO": 489,
+        "OB": 72,
+        "ÖVRIGT": 182
+      },
+      "state_sum": 8935,
+      "published_total": 8936,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4431,
+        "SMBO": 95,
+        "SMHY0": 153,
+        "FBBO": 360,
+        "FBHY0": 1313,
+        "SPBO": 20,
+        "OB": 43,
+        "ÖVRIGT": 181
+      },
+      "state_sum": 6596,
+      "published_total": 6593,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6614,
+        "SMBO": 137,
+        "SMHY0": 221,
+        "FBBO": 320,
+        "FBHY0": 1658,
+        "SPBO": 22,
+        "OB": 72,
+        "ÖVRIGT": 249
+      },
+      "state_sum": 9293,
+      "published_total": 9294,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6639,
+        "SMBO": 121,
+        "SMHY0": 224,
+        "FBBO": 410,
+        "FBHY0": 1824,
+        "SPBO": 60,
+        "OB": 92,
+        "ÖVRIGT": 171
+      },
+      "state_sum": 9541,
+      "published_total": 9546,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1828,
+        "SMBO": 28,
+        "SMHY0": 123,
+        "FBBO": 579,
+        "FBHY0": 2334,
+        "SPBO": 396,
+        "OB": 124,
+        "ÖVRIGT": 153
+      },
+      "state_sum": 5565,
+      "published_total": 5573,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1985,
+        "SMBO": 40,
+        "SMHY0": 127,
+        "FBBO": 758,
+        "FBHY0": 2153,
+        "SPBO": 161,
+        "OB": 101,
+        "ÖVRIGT": 122
+      },
+      "state_sum": 5447,
+      "published_total": 5449,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8568,
+        "SMBO": 237,
+        "SMHY0": 330,
+        "FBBO": 1106,
+        "FBHY0": 3591,
+        "SPBO": 92,
+        "OB": 157,
+        "ÖVRIGT": 416
+      },
+      "state_sum": 14497,
+      "published_total": 14497,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 8716,
+        "SMBO": 182,
+        "SMHY0": 289,
+        "FBBO": 768,
+        "FBHY0": 2762,
+        "SPBO": 65,
+        "OB": 142,
+        "ÖVRIGT": 306
+      },
+      "state_sum": 13230,
+      "published_total": 13238,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10375,
+        "SMBO": 172,
+        "SMHY0": 293,
+        "FBBO": 1191,
+        "FBHY0": 2740,
+        "SPBO": 77,
+        "OB": 147,
+        "ÖVRIGT": 274
+      },
+      "state_sum": 15269,
+      "published_total": 15274,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5324,
+        "SMBO": 130,
+        "SMHY0": 174,
+        "FBBO": 754,
+        "FBHY0": 1402,
+        "SPBO": 29,
+        "OB": 86,
+        "ÖVRIGT": 148
+      },
+      "state_sum": 8047,
+      "published_total": 8048,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5099,
+        "SMBO": 105,
+        "SMHY0": 170,
+        "FBBO": 771,
+        "FBHY0": 1266,
+        "SPBO": 56,
+        "OB": 69,
+        "ÖVRIGT": 131
+      },
+      "state_sum": 7667,
+      "published_total": 7674,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 9129,
+        "SMBO": 253,
+        "SMHY0": 362,
+        "FBBO": 1873,
+        "FBHY0": 2774,
+        "SPBO": 262,
+        "OB": 138,
+        "ÖVRIGT": 258
+      },
+      "state_sum": 15049,
+      "published_total": 15053,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "08",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5115,
+        "SMBO": 158,
+        "SMHY0": 355,
+        "FBBO": 1576,
+        "FBHY0": 2725,
+        "SPBO": 1171,
+        "OB": 161,
+        "ÖVRIGT": 277
+      },
+      "state_sum": 11538,
+      "published_total": 11539,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 1009,
+        "SMBO": 32,
+        "SMHY0": 74,
+        "FBBO": 109,
+        "FBHY0": 159,
+        "SPBO": 4,
+        "OB": 12,
+        "ÖVRIGT": 99
+      },
+      "state_sum": 1498,
+      "published_total": 1503,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 1658,
+        "SMBO": 33,
+        "SMHY0": 155,
+        "FBBO": 121,
+        "FBHY0": 263,
+        "SPBO": 3,
+        "OB": 17,
+        "ÖVRIGT": 115
+      },
+      "state_sum": 2365,
+      "published_total": 2364,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 1640,
+        "SMBO": 39,
+        "SMHY0": 180,
+        "FBBO": 114,
+        "FBHY0": 331,
+        "SPBO": 12,
+        "OB": 21,
+        "ÖVRIGT": 105
+      },
+      "state_sum": 2442,
+      "published_total": 2441,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 781,
+        "SMBO": 18,
+        "SMHY0": 125,
+        "FBBO": 171,
+        "FBHY0": 274,
+        "SPBO": 125,
+        "OB": 32,
+        "ÖVRIGT": 120
+      },
+      "state_sum": 1646,
+      "published_total": 1640,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 583,
+        "SMBO": 29,
+        "SMHY0": 87,
+        "FBBO": 215,
+        "FBHY0": 328,
+        "SPBO": 83,
+        "OB": 25,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 1463,
+      "published_total": 1460,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 1911,
+        "SMBO": 70,
+        "SMHY0": 171,
+        "FBBO": 428,
+        "FBHY0": 682,
+        "SPBO": 67,
+        "OB": 42,
+        "ÖVRIGT": 265
+      },
+      "state_sum": 3636,
+      "published_total": 3633,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 2095,
+        "SMBO": 54,
+        "SMHY0": 176,
+        "FBBO": 240,
+        "FBHY0": 470,
+        "SPBO": 19,
+        "OB": 32,
+        "ÖVRIGT": 175
+      },
+      "state_sum": 3261,
+      "published_total": 3257,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 2597,
+        "SMBO": 55,
+        "SMHY0": 235,
+        "FBBO": 311,
+        "FBHY0": 433,
+        "SPBO": 20,
+        "OB": 38,
+        "ÖVRIGT": 168
+      },
+      "state_sum": 3857,
+      "published_total": 3859,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 1373,
+        "SMBO": 33,
+        "SMHY0": 75,
+        "FBBO": 182,
+        "FBHY0": 234,
+        "SPBO": 20,
+        "OB": 25,
+        "ÖVRIGT": 83
+      },
+      "state_sum": 2025,
+      "published_total": 2018,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 1406,
+        "SMBO": 30,
+        "SMHY0": 89,
+        "FBBO": 180,
+        "FBHY0": 186,
+        "SPBO": 21,
+        "OB": 19,
+        "ÖVRIGT": 77
+      },
+      "state_sum": 2008,
+      "published_total": 2010,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 2482,
+        "SMBO": 83,
+        "SMHY0": 155,
+        "FBBO": 484,
+        "FBHY0": 320,
+        "SPBO": 68,
+        "OB": 40,
+        "ÖVRIGT": 116
+      },
+      "state_sum": 3748,
+      "published_total": 3741,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "09",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 1382,
+        "SMBO": 56,
+        "SMHY0": 80,
+        "FBBO": 378,
+        "FBHY0": 174,
+        "SPBO": 137,
+        "OB": 13,
+        "ÖVRIGT": 64
+      },
+      "state_sum": 2284,
+      "published_total": 2284,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 961,
+        "SMBO": 30,
+        "SMHY0": 66,
+        "FBBO": 121,
+        "FBHY0": 179,
+        "SPBO": 3,
+        "OB": 11,
+        "ÖVRIGT": 101
+      },
+      "state_sum": 1472,
+      "published_total": 1469,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 1480,
+        "SMBO": 43,
+        "SMHY0": 130,
+        "FBBO": 127,
+        "FBHY0": 260,
+        "SPBO": 0,
+        "OB": 14,
+        "ÖVRIGT": 111
+      },
+      "state_sum": 2165,
+      "published_total": 2171,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 1601,
+        "SMBO": 34,
+        "SMHY0": 190,
+        "FBBO": 140,
+        "FBHY0": 301,
+        "SPBO": 11,
+        "OB": 22,
+        "ÖVRIGT": 78
+      },
+      "state_sum": 2377,
+      "published_total": 2371,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 633,
+        "SMBO": 23,
+        "SMHY0": 80,
+        "FBBO": 171,
+        "FBHY0": 239,
+        "SPBO": 126,
+        "OB": 38,
+        "ÖVRIGT": 127
+      },
+      "state_sum": 1437,
+      "published_total": 1432,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 496,
+        "SMBO": 22,
+        "SMHY0": 59,
+        "FBBO": 174,
+        "FBHY0": 250,
+        "SPBO": 64,
+        "OB": 23,
+        "ÖVRIGT": 117
+      },
+      "state_sum": 1205,
+      "published_total": 1210,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 2008,
+        "SMBO": 59,
+        "SMHY0": 192,
+        "FBBO": 366,
+        "FBHY0": 619,
+        "SPBO": 50,
+        "OB": 45,
+        "ÖVRIGT": 220
+      },
+      "state_sum": 3559,
+      "published_total": 3562,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 2073,
+        "SMBO": 68,
+        "SMHY0": 244,
+        "FBBO": 272,
+        "FBHY0": 514,
+        "SPBO": 18,
+        "OB": 29,
+        "ÖVRIGT": 160
+      },
+      "state_sum": 3378,
+      "published_total": 3373,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 2476,
+        "SMBO": 72,
+        "SMHY0": 247,
+        "FBBO": 383,
+        "FBHY0": 490,
+        "SPBO": 18,
+        "OB": 41,
+        "ÖVRIGT": 197
+      },
+      "state_sum": 3924,
+      "published_total": 3917,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 1372,
+        "SMBO": 39,
+        "SMHY0": 96,
+        "FBBO": 259,
+        "FBHY0": 289,
+        "SPBO": 17,
+        "OB": 28,
+        "ÖVRIGT": 95
+      },
+      "state_sum": 2195,
+      "published_total": 2191,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 1255,
+        "SMBO": 47,
+        "SMHY0": 118,
+        "FBBO": 272,
+        "FBHY0": 236,
+        "SPBO": 17,
+        "OB": 16,
+        "ÖVRIGT": 72
+      },
+      "state_sum": 2033,
+      "published_total": 2040,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 2235,
+        "SMBO": 108,
+        "SMHY0": 211,
+        "FBBO": 684,
+        "FBHY0": 436,
+        "SPBO": 99,
+        "OB": 36,
+        "ÖVRIGT": 131
+      },
+      "state_sum": 3940,
+      "published_total": 3946,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "09",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 1295,
+        "SMBO": 84,
+        "SMHY0": 165,
+        "FBBO": 633,
+        "FBHY0": 324,
+        "SPBO": 323,
+        "OB": 42,
+        "ÖVRIGT": 90
+      },
+      "state_sum": 2956,
+      "published_total": 2963,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 3016,
+        "SMBO": 44,
+        "SMHY0": 62,
+        "FBBO": 124,
+        "FBHY0": 900,
+        "SPBO": 0,
+        "OB": 41,
+        "ÖVRIGT": 67
+      },
+      "state_sum": 4254,
+      "published_total": 4255,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 4635,
+        "SMBO": 33,
+        "SMHY0": 96,
+        "FBBO": 88,
+        "FBHY0": 1165,
+        "SPBO": 11,
+        "OB": 50,
+        "ÖVRIGT": 105
+      },
+      "state_sum": 6183,
+      "published_total": 6184,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 4957,
+        "SMBO": 48,
+        "SMHY0": 112,
+        "FBBO": 121,
+        "FBHY0": 1336,
+        "SPBO": 58,
+        "OB": 55,
+        "ÖVRIGT": 94
+      },
+      "state_sum": 6781,
+      "published_total": 6783,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1962,
+        "SMBO": 15,
+        "SMHY0": 62,
+        "FBBO": 392,
+        "FBHY0": 2090,
+        "SPBO": 392,
+        "OB": 81,
+        "ÖVRIGT": 81
+      },
+      "state_sum": 5075,
+      "published_total": 5080,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1489,
+        "SMBO": 16,
+        "SMHY0": 57,
+        "FBBO": 564,
+        "FBHY0": 1929,
+        "SPBO": 146,
+        "OB": 83,
+        "ÖVRIGT": 93
+      },
+      "state_sum": 4377,
+      "published_total": 4380,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 5554,
+        "SMBO": 81,
+        "SMHY0": 152,
+        "FBBO": 846,
+        "FBHY0": 2833,
+        "SPBO": 110,
+        "OB": 116,
+        "ÖVRIGT": 200
+      },
+      "state_sum": 9892,
+      "published_total": 9893,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 6209,
+        "SMBO": 44,
+        "SMHY0": 142,
+        "FBBO": 438,
+        "FBHY0": 1902,
+        "SPBO": 66,
+        "OB": 98,
+        "ÖVRIGT": 225
+      },
+      "state_sum": 9124,
+      "published_total": 9120,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 7625,
+        "SMBO": 68,
+        "SMHY0": 142,
+        "FBBO": 597,
+        "FBHY0": 1700,
+        "SPBO": 57,
+        "OB": 100,
+        "ÖVRIGT": 154
+      },
+      "state_sum": 10443,
+      "published_total": 10445,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 3628,
+        "SMBO": 51,
+        "SMHY0": 63,
+        "FBBO": 330,
+        "FBHY0": 796,
+        "SPBO": 36,
+        "OB": 57,
+        "ÖVRIGT": 82
+      },
+      "state_sum": 5043,
+      "published_total": 5043,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 3274,
+        "SMBO": 47,
+        "SMHY0": 52,
+        "FBBO": 345,
+        "FBHY0": 693,
+        "SPBO": 28,
+        "OB": 33,
+        "ÖVRIGT": 68
+      },
+      "state_sum": 4540,
+      "published_total": 4538,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 5981,
+        "SMBO": 87,
+        "SMHY0": 121,
+        "FBBO": 771,
+        "FBHY0": 1152,
+        "SPBO": 123,
+        "OB": 69,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 8417,
+      "published_total": 8414,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "10",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3553,
+        "SMBO": 81,
+        "SMHY0": 98,
+        "FBBO": 588,
+        "FBHY0": 915,
+        "SPBO": 289,
+        "OB": 73,
+        "ÖVRIGT": 82
+      },
+      "state_sum": 5679,
+      "published_total": 5675,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 2880,
+        "SMBO": 41,
+        "SMHY0": 63,
+        "FBBO": 101,
+        "FBHY0": 874,
+        "SPBO": 4,
+        "OB": 29,
+        "ÖVRIGT": 45
+      },
+      "state_sum": 4037,
+      "published_total": 4043,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 4329,
+        "SMBO": 33,
+        "SMHY0": 101,
+        "FBBO": 85,
+        "FBHY0": 1168,
+        "SPBO": 10,
+        "OB": 35,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 5874,
+      "published_total": 5872,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 4537,
+        "SMBO": 32,
+        "SMHY0": 88,
+        "FBBO": 144,
+        "FBHY0": 1341,
+        "SPBO": 38,
+        "OB": 63,
+        "ÖVRIGT": 95
+      },
+      "state_sum": 6338,
+      "published_total": 6332,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1352,
+        "SMBO": 8,
+        "SMHY0": 44,
+        "FBBO": 317,
+        "FBHY0": 1745,
+        "SPBO": 136,
+        "OB": 98,
+        "ÖVRIGT": 59
+      },
+      "state_sum": 3759,
+      "published_total": 3764,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1352,
+        "SMBO": 24,
+        "SMHY0": 67,
+        "FBBO": 352,
+        "FBHY0": 1422,
+        "SPBO": 60,
+        "OB": 66,
+        "ÖVRIGT": 58
+      },
+      "state_sum": 3401,
+      "published_total": 3395,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 5769,
+        "SMBO": 76,
+        "SMHY0": 147,
+        "FBBO": 465,
+        "FBHY0": 2255,
+        "SPBO": 52,
+        "OB": 107,
+        "ÖVRIGT": 186
+      },
+      "state_sum": 9057,
+      "published_total": 9062,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 6028,
+        "SMBO": 70,
+        "SMHY0": 153,
+        "FBBO": 328,
+        "FBHY0": 1826,
+        "SPBO": 42,
+        "OB": 76,
+        "ÖVRIGT": 135
+      },
+      "state_sum": 8658,
+      "published_total": 8660,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 7052,
+        "SMBO": 100,
+        "SMHY0": 161,
+        "FBBO": 592,
+        "FBHY0": 1799,
+        "SPBO": 43,
+        "OB": 103,
+        "ÖVRIGT": 134
+      },
+      "state_sum": 9984,
+      "published_total": 9980,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 3375,
+        "SMBO": 66,
+        "SMHY0": 87,
+        "FBBO": 368,
+        "FBHY0": 939,
+        "SPBO": 23,
+        "OB": 50,
+        "ÖVRIGT": 77
+      },
+      "state_sum": 4985,
+      "published_total": 4978,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 2909,
+        "SMBO": 54,
+        "SMHY0": 78,
+        "FBBO": 440,
+        "FBHY0": 821,
+        "SPBO": 33,
+        "OB": 32,
+        "ÖVRIGT": 57
+      },
+      "state_sum": 4424,
+      "published_total": 4412,
+      "sum_minus_total": 12
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 5625,
+        "SMBO": 127,
+        "SMHY0": 174,
+        "FBBO": 1013,
+        "FBHY0": 1751,
+        "SPBO": 149,
+        "OB": 88,
+        "ÖVRIGT": 114
+      },
+      "state_sum": 9041,
+      "published_total": 9036,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "10",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3368,
+        "SMBO": 101,
+        "SMHY0": 139,
+        "FBBO": 990,
+        "FBHY0": 1735,
+        "SPBO": 667,
+        "OB": 146,
+        "ÖVRIGT": 133
+      },
+      "state_sum": 7279,
+      "published_total": 7278,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 20908,
+        "SMBO": 1999,
+        "SMHY0": 912,
+        "FBBO": 6956,
+        "FBHY0": 12592,
+        "SPBO": 107,
+        "OB": 438,
+        "ÖVRIGT": 1405
+      },
+      "state_sum": 45317,
+      "published_total": 45320,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 33843,
+        "SMBO": 2365,
+        "SMHY0": 1510,
+        "FBBO": 5825,
+        "FBHY0": 15372,
+        "SPBO": 131,
+        "OB": 549,
+        "ÖVRIGT": 1529
+      },
+      "state_sum": 61124,
+      "published_total": 61127,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 36130,
+        "SMBO": 2010,
+        "SMHY0": 1592,
+        "FBBO": 5658,
+        "FBHY0": 15274,
+        "SPBO": 295,
+        "OB": 553,
+        "ÖVRIGT": 1149
+      },
+      "state_sum": 62661,
+      "published_total": 62662,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 14232,
+        "SMBO": 817,
+        "SMHY0": 825,
+        "FBBO": 6652,
+        "FBHY0": 13679,
+        "SPBO": 4726,
+        "OB": 528,
+        "ÖVRIGT": 1007
+      },
+      "state_sum": 42466,
+      "published_total": 42461,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 8540,
+        "SMBO": 693,
+        "SMHY0": 719,
+        "FBBO": 10415,
+        "FBHY0": 17581,
+        "SPBO": 2464,
+        "OB": 613,
+        "ÖVRIGT": 1092
+      },
+      "state_sum": 42117,
+      "published_total": 42120,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 33957,
+        "SMBO": 3218,
+        "SMHY0": 1988,
+        "FBBO": 21840,
+        "FBHY0": 33548,
+        "SPBO": 1658,
+        "OB": 1303,
+        "ÖVRIGT": 3333
+      },
+      "state_sum": 100845,
+      "published_total": 100856,
+      "sum_minus_total": -11
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 45116,
+        "SMBO": 3066,
+        "SMHY0": 1926,
+        "FBBO": 13413,
+        "FBHY0": 24027,
+        "SPBO": 625,
+        "OB": 940,
+        "ÖVRIGT": 2665
+      },
+      "state_sum": 91778,
+      "published_total": 91777,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 50977,
+        "SMBO": 2500,
+        "SMHY0": 1811,
+        "FBBO": 12127,
+        "FBHY0": 19288,
+        "SPBO": 477,
+        "OB": 820,
+        "ÖVRIGT": 1990
+      },
+      "state_sum": 89990,
+      "published_total": 89994,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 23186,
+        "SMBO": 1166,
+        "SMHY0": 836,
+        "FBBO": 6282,
+        "FBHY0": 8609,
+        "SPBO": 285,
+        "OB": 354,
+        "ÖVRIGT": 883
+      },
+      "state_sum": 41601,
+      "published_total": 41597,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 19199,
+        "SMBO": 1100,
+        "SMHY0": 721,
+        "FBBO": 5653,
+        "FBHY0": 7214,
+        "SPBO": 283,
+        "OB": 272,
+        "ÖVRIGT": 707
+      },
+      "state_sum": 35149,
+      "published_total": 35144,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 33266,
+        "SMBO": 2264,
+        "SMHY0": 1375,
+        "FBBO": 11073,
+        "FBHY0": 11664,
+        "SPBO": 1022,
+        "OB": 499,
+        "ÖVRIGT": 1030
+      },
+      "state_sum": 62193,
+      "published_total": 62186,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "12",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 18529,
+        "SMBO": 1526,
+        "SMHY0": 1056,
+        "FBBO": 7330,
+        "FBHY0": 6902,
+        "SPBO": 2193,
+        "OB": 341,
+        "ÖVRIGT": 711
+      },
+      "state_sum": 38588,
+      "published_total": 38586,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 19985,
+        "SMBO": 1908,
+        "SMHY0": 895,
+        "FBBO": 6701,
+        "FBHY0": 11735,
+        "SPBO": 94,
+        "OB": 415,
+        "ÖVRIGT": 1351
+      },
+      "state_sum": 43084,
+      "published_total": 43087,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 31667,
+        "SMBO": 2284,
+        "SMHY0": 1373,
+        "FBBO": 5607,
+        "FBHY0": 14547,
+        "SPBO": 96,
+        "OB": 533,
+        "ÖVRIGT": 1460
+      },
+      "state_sum": 57567,
+      "published_total": 57557,
+      "sum_minus_total": 10
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 34118,
+        "SMBO": 1987,
+        "SMHY0": 1418,
+        "FBBO": 5519,
+        "FBHY0": 14641,
+        "SPBO": 332,
+        "OB": 541,
+        "ÖVRIGT": 1134
+      },
+      "state_sum": 59690,
+      "published_total": 59695,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 11373,
+        "SMBO": 702,
+        "SMHY0": 788,
+        "FBBO": 7571,
+        "FBHY0": 14933,
+        "SPBO": 5615,
+        "OB": 496,
+        "ÖVRIGT": 908
+      },
+      "state_sum": 42386,
+      "published_total": 42390,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 7922,
+        "SMBO": 798,
+        "SMHY0": 745,
+        "FBBO": 10578,
+        "FBHY0": 17252,
+        "SPBO": 2157,
+        "OB": 679,
+        "ÖVRIGT": 1039
+      },
+      "state_sum": 41170,
+      "published_total": 41175,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 37414,
+        "SMBO": 3587,
+        "SMHY0": 2150,
+        "FBBO": 19432,
+        "FBHY0": 32030,
+        "SPBO": 1278,
+        "OB": 1223,
+        "ÖVRIGT": 3011
+      },
+      "state_sum": 100125,
+      "published_total": 100122,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 45133,
+        "SMBO": 3393,
+        "SMHY0": 2078,
+        "FBBO": 12469,
+        "FBHY0": 23548,
+        "SPBO": 433,
+        "OB": 873,
+        "ÖVRIGT": 2108
+      },
+      "state_sum": 90035,
+      "published_total": 90037,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 47949,
+        "SMBO": 2935,
+        "SMHY0": 1941,
+        "FBBO": 13142,
+        "FBHY0": 20075,
+        "SPBO": 316,
+        "OB": 752,
+        "ÖVRIGT": 1560
+      },
+      "state_sum": 88670,
+      "published_total": 88659,
+      "sum_minus_total": 11
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 21376,
+        "SMBO": 1395,
+        "SMHY0": 963,
+        "FBBO": 7223,
+        "FBHY0": 9467,
+        "SPBO": 181,
+        "OB": 358,
+        "ÖVRIGT": 640
+      },
+      "state_sum": 41603,
+      "published_total": 41603,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 17562,
+        "SMBO": 1338,
+        "SMHY0": 886,
+        "FBBO": 6728,
+        "FBHY0": 8385,
+        "SPBO": 243,
+        "OB": 307,
+        "ÖVRIGT": 558
+      },
+      "state_sum": 36007,
+      "published_total": 36003,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 30737,
+        "SMBO": 2925,
+        "SMHY0": 1914,
+        "FBBO": 14358,
+        "FBHY0": 15253,
+        "SPBO": 1188,
+        "OB": 593,
+        "ÖVRIGT": 981
+      },
+      "state_sum": 67949,
+      "published_total": 67942,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "12",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 17096,
+        "SMBO": 2045,
+        "SMHY0": 1564,
+        "FBBO": 11783,
+        "FBHY0": 11887,
+        "SPBO": 4848,
+        "OB": 576,
+        "ÖVRIGT": 1179
+      },
+      "state_sum": 50978,
+      "published_total": 50982,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 7127,
+        "SMBO": 347,
+        "SMHY0": 308,
+        "FBBO": 555,
+        "FBHY0": 2144,
+        "SPBO": 12,
+        "OB": 49,
+        "ÖVRIGT": 250
+      },
+      "state_sum": 10792,
+      "published_total": 10793,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 10744,
+        "SMBO": 422,
+        "SMHY0": 489,
+        "FBBO": 446,
+        "FBHY0": 2592,
+        "SPBO": 12,
+        "OB": 72,
+        "ÖVRIGT": 265
+      },
+      "state_sum": 15042,
+      "published_total": 15045,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 11334,
+        "SMBO": 292,
+        "SMHY0": 523,
+        "FBBO": 455,
+        "FBHY0": 2690,
+        "SPBO": 47,
+        "OB": 75,
+        "ÖVRIGT": 202
+      },
+      "state_sum": 15618,
+      "published_total": 15611,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 4595,
+        "SMBO": 116,
+        "SMHY0": 322,
+        "FBBO": 690,
+        "FBHY0": 3165,
+        "SPBO": 361,
+        "OB": 149,
+        "ÖVRIGT": 181
+      },
+      "state_sum": 9579,
+      "published_total": 9577,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2738,
+        "SMBO": 126,
+        "SMHY0": 290,
+        "FBBO": 1165,
+        "FBHY0": 3559,
+        "SPBO": 224,
+        "OB": 150,
+        "ÖVRIGT": 225
+      },
+      "state_sum": 8477,
+      "published_total": 8476,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 11530,
+        "SMBO": 617,
+        "SMHY0": 664,
+        "FBBO": 1931,
+        "FBHY0": 6125,
+        "SPBO": 238,
+        "OB": 263,
+        "ÖVRIGT": 580
+      },
+      "state_sum": 21948,
+      "published_total": 21945,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 13798,
+        "SMBO": 470,
+        "SMHY0": 606,
+        "FBBO": 974,
+        "FBHY0": 4029,
+        "SPBO": 117,
+        "OB": 120,
+        "ÖVRIGT": 456
+      },
+      "state_sum": 20570,
+      "published_total": 20571,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 16111,
+        "SMBO": 409,
+        "SMHY0": 559,
+        "FBBO": 1162,
+        "FBHY0": 3508,
+        "SPBO": 134,
+        "OB": 142,
+        "ÖVRIGT": 364
+      },
+      "state_sum": 22389,
+      "published_total": 22383,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 7568,
+        "SMBO": 189,
+        "SMHY0": 277,
+        "FBBO": 663,
+        "FBHY0": 1688,
+        "SPBO": 68,
+        "OB": 72,
+        "ÖVRIGT": 164
+      },
+      "state_sum": 10689,
+      "published_total": 10696,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 6686,
+        "SMBO": 187,
+        "SMHY0": 215,
+        "FBBO": 705,
+        "FBHY0": 1452,
+        "SPBO": 64,
+        "OB": 72,
+        "ÖVRIGT": 163
+      },
+      "state_sum": 9544,
+      "published_total": 9545,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 11890,
+        "SMBO": 389,
+        "SMHY0": 454,
+        "FBBO": 1614,
+        "FBHY0": 2494,
+        "SPBO": 289,
+        "OB": 120,
+        "ÖVRIGT": 230
+      },
+      "state_sum": 17480,
+      "published_total": 17485,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "13",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 6730,
+        "SMBO": 253,
+        "SMHY0": 311,
+        "FBBO": 1201,
+        "FBHY0": 1623,
+        "SPBO": 730,
+        "OB": 98,
+        "ÖVRIGT": 161
+      },
+      "state_sum": 11107,
+      "published_total": 11108,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 6791,
+        "SMBO": 380,
+        "SMHY0": 322,
+        "FBBO": 554,
+        "FBHY0": 2057,
+        "SPBO": 7,
+        "OB": 55,
+        "ÖVRIGT": 238
+      },
+      "state_sum": 10404,
+      "published_total": 10402,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 10045,
+        "SMBO": 413,
+        "SMHY0": 459,
+        "FBBO": 396,
+        "FBHY0": 2422,
+        "SPBO": 7,
+        "OB": 63,
+        "ÖVRIGT": 245
+      },
+      "state_sum": 14050,
+      "published_total": 14052,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 10648,
+        "SMBO": 297,
+        "SMHY0": 497,
+        "FBBO": 434,
+        "FBHY0": 2611,
+        "SPBO": 38,
+        "OB": 90,
+        "ÖVRIGT": 188
+      },
+      "state_sum": 14803,
+      "published_total": 14805,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3629,
+        "SMBO": 102,
+        "SMHY0": 299,
+        "FBBO": 666,
+        "FBHY0": 3186,
+        "SPBO": 339,
+        "OB": 147,
+        "ÖVRIGT": 176
+      },
+      "state_sum": 8544,
+      "published_total": 8544,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2505,
+        "SMBO": 178,
+        "SMHY0": 255,
+        "FBBO": 929,
+        "FBHY0": 2947,
+        "SPBO": 121,
+        "OB": 113,
+        "ÖVRIGT": 150
+      },
+      "state_sum": 7198,
+      "published_total": 7202,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 12512,
+        "SMBO": 645,
+        "SMHY0": 706,
+        "FBBO": 1494,
+        "FBHY0": 5486,
+        "SPBO": 133,
+        "OB": 184,
+        "ÖVRIGT": 514
+      },
+      "state_sum": 21674,
+      "published_total": 21671,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 13642,
+        "SMBO": 536,
+        "SMHY0": 710,
+        "FBBO": 914,
+        "FBHY0": 4011,
+        "SPBO": 75,
+        "OB": 128,
+        "ÖVRIGT": 314
+      },
+      "state_sum": 20330,
+      "published_total": 20330,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 15451,
+        "SMBO": 463,
+        "SMHY0": 642,
+        "FBBO": 1476,
+        "FBHY0": 3875,
+        "SPBO": 88,
+        "OB": 143,
+        "ÖVRIGT": 259
+      },
+      "state_sum": 22397,
+      "published_total": 22391,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 7097,
+        "SMBO": 271,
+        "SMHY0": 298,
+        "FBBO": 895,
+        "FBHY0": 1934,
+        "SPBO": 52,
+        "OB": 74,
+        "ÖVRIGT": 150
+      },
+      "state_sum": 10771,
+      "published_total": 10767,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 6357,
+        "SMBO": 261,
+        "SMHY0": 290,
+        "FBBO": 935,
+        "FBHY0": 1807,
+        "SPBO": 73,
+        "OB": 74,
+        "ÖVRIGT": 136
+      },
+      "state_sum": 9933,
+      "published_total": 9934,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 11054,
+        "SMBO": 511,
+        "SMHY0": 610,
+        "FBBO": 2194,
+        "FBHY0": 3599,
+        "SPBO": 325,
+        "OB": 133,
+        "ÖVRIGT": 186
+      },
+      "state_sum": 18612,
+      "published_total": 18618,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "13",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 6227,
+        "SMBO": 360,
+        "SMHY0": 623,
+        "FBBO": 1886,
+        "FBHY0": 2940,
+        "SPBO": 1647,
+        "OB": 219,
+        "ÖVRIGT": 240
+      },
+      "state_sum": 14142,
+      "published_total": 14144,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 27379,
+        "SMBO": 1899,
+        "SMHY0": 731,
+        "FBBO": 7991,
+        "FBHY0": 15971,
+        "SPBO": 143,
+        "OB": 502,
+        "ÖVRIGT": 1672
+      },
+      "state_sum": 56288,
+      "published_total": 56289,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 41987,
+        "SMBO": 2039,
+        "SMHY0": 1298,
+        "FBBO": 5918,
+        "FBHY0": 19090,
+        "SPBO": 104,
+        "OB": 577,
+        "ÖVRIGT": 1868
+      },
+      "state_sum": 72881,
+      "published_total": 72877,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 45813,
+        "SMBO": 1752,
+        "SMHY0": 1336,
+        "FBBO": 5677,
+        "FBHY0": 18670,
+        "SPBO": 282,
+        "OB": 666,
+        "ÖVRIGT": 1378
+      },
+      "state_sum": 75574,
+      "published_total": 75573,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 18521,
+        "SMBO": 670,
+        "SMHY0": 858,
+        "FBBO": 8055,
+        "FBHY0": 18275,
+        "SPBO": 4484,
+        "OB": 742,
+        "ÖVRIGT": 1142
+      },
+      "state_sum": 52747,
+      "published_total": 52735,
+      "sum_minus_total": 12
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 11343,
+        "SMBO": 592,
+        "SMHY0": 707,
+        "FBBO": 13237,
+        "FBHY0": 25861,
+        "SPBO": 3299,
+        "OB": 842,
+        "ÖVRIGT": 1586
+      },
+      "state_sum": 57467,
+      "published_total": 57478,
+      "sum_minus_total": -11
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 45929,
+        "SMBO": 3015,
+        "SMHY0": 1858,
+        "FBBO": 27485,
+        "FBHY0": 47760,
+        "SPBO": 2088,
+        "OB": 1621,
+        "ÖVRIGT": 4114
+      },
+      "state_sum": 133870,
+      "published_total": 133865,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 55932,
+        "SMBO": 2595,
+        "SMHY0": 1676,
+        "FBBO": 14378,
+        "FBHY0": 32131,
+        "SPBO": 787,
+        "OB": 1124,
+        "ÖVRIGT": 3159
+      },
+      "state_sum": 111782,
+      "published_total": 111775,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 64291,
+        "SMBO": 2127,
+        "SMHY0": 1574,
+        "FBBO": 13102,
+        "FBHY0": 25718,
+        "SPBO": 585,
+        "OB": 1087,
+        "ÖVRIGT": 2547
+      },
+      "state_sum": 111031,
+      "published_total": 111043,
+      "sum_minus_total": -12
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 30518,
+        "SMBO": 991,
+        "SMHY0": 770,
+        "FBBO": 6813,
+        "FBHY0": 11883,
+        "SPBO": 361,
+        "OB": 497,
+        "ÖVRIGT": 1134
+      },
+      "state_sum": 52967,
+      "published_total": 52970,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 25914,
+        "SMBO": 949,
+        "SMHY0": 587,
+        "FBBO": 6378,
+        "FBHY0": 9841,
+        "SPBO": 412,
+        "OB": 447,
+        "ÖVRIGT": 925
+      },
+      "state_sum": 45453,
+      "published_total": 45450,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 45072,
+        "SMBO": 1743,
+        "SMHY0": 1049,
+        "FBBO": 12053,
+        "FBHY0": 15290,
+        "SPBO": 1392,
+        "OB": 806,
+        "ÖVRIGT": 1359
+      },
+      "state_sum": 78764,
+      "published_total": 78766,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "14",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 24707,
+        "SMBO": 1084,
+        "SMHY0": 630,
+        "FBBO": 8212,
+        "FBHY0": 8639,
+        "SPBO": 2537,
+        "OB": 679,
+        "ÖVRIGT": 812
+      },
+      "state_sum": 47300,
+      "published_total": 47298,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 25744,
+        "SMBO": 1862,
+        "SMHY0": 749,
+        "FBBO": 7613,
+        "FBHY0": 14923,
+        "SPBO": 129,
+        "OB": 458,
+        "ÖVRIGT": 1567
+      },
+      "state_sum": 53045,
+      "published_total": 53045,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 39634,
+        "SMBO": 1978,
+        "SMHY0": 1186,
+        "FBBO": 5529,
+        "FBHY0": 17842,
+        "SPBO": 111,
+        "OB": 568,
+        "ÖVRIGT": 1707
+      },
+      "state_sum": 68555,
+      "published_total": 68547,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 42266,
+        "SMBO": 1693,
+        "SMHY0": 1225,
+        "FBBO": 5411,
+        "FBHY0": 17950,
+        "SPBO": 267,
+        "OB": 681,
+        "ÖVRIGT": 1357
+      },
+      "state_sum": 70850,
+      "published_total": 70847,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 14616,
+        "SMBO": 586,
+        "SMHY0": 681,
+        "FBBO": 8322,
+        "FBHY0": 19328,
+        "SPBO": 4569,
+        "OB": 728,
+        "ÖVRIGT": 1055
+      },
+      "state_sum": 49885,
+      "published_total": 49888,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 10531,
+        "SMBO": 677,
+        "SMHY0": 607,
+        "FBBO": 12240,
+        "FBHY0": 23695,
+        "SPBO": 2433,
+        "OB": 697,
+        "ÖVRIGT": 1215
+      },
+      "state_sum": 52095,
+      "published_total": 52101,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 49141,
+        "SMBO": 3347,
+        "SMHY0": 1813,
+        "FBBO": 22959,
+        "FBHY0": 43211,
+        "SPBO": 1360,
+        "OB": 1381,
+        "ÖVRIGT": 3556
+      },
+      "state_sum": 126768,
+      "published_total": 126772,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 55253,
+        "SMBO": 2855,
+        "SMHY0": 1722,
+        "FBBO": 12668,
+        "FBHY0": 30281,
+        "SPBO": 478,
+        "OB": 1052,
+        "ÖVRIGT": 2421
+      },
+      "state_sum": 106730,
+      "published_total": 106732,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 60577,
+        "SMBO": 2377,
+        "SMHY0": 1638,
+        "FBBO": 13924,
+        "FBHY0": 26871,
+        "SPBO": 457,
+        "OB": 1039,
+        "ÖVRIGT": 1875
+      },
+      "state_sum": 108758,
+      "published_total": 108762,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 27734,
+        "SMBO": 1142,
+        "SMHY0": 833,
+        "FBBO": 7932,
+        "FBHY0": 12790,
+        "SPBO": 258,
+        "OB": 505,
+        "ÖVRIGT": 867
+      },
+      "state_sum": 52061,
+      "published_total": 52068,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 23611,
+        "SMBO": 1121,
+        "SMHY0": 644,
+        "FBBO": 7624,
+        "FBHY0": 11277,
+        "SPBO": 360,
+        "OB": 449,
+        "ÖVRIGT": 747
+      },
+      "state_sum": 45833,
+      "published_total": 45828,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 40961,
+        "SMBO": 2207,
+        "SMHY0": 1357,
+        "FBBO": 15667,
+        "FBHY0": 20496,
+        "SPBO": 1502,
+        "OB": 926,
+        "ÖVRIGT": 1312
+      },
+      "state_sum": 84428,
+      "published_total": 84426,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "14",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 23171,
+        "SMBO": 1520,
+        "SMHY0": 1106,
+        "FBBO": 13203,
+        "FBHY0": 15041,
+        "SPBO": 6139,
+        "OB": 1129,
+        "ÖVRIGT": 1341
+      },
+      "state_sum": 62650,
+      "published_total": 62660,
+      "sum_minus_total": -10
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 5077,
+        "SMBO": 298,
+        "SMHY0": 119,
+        "FBBO": 434,
+        "FBHY0": 1568,
+        "SPBO": 4,
+        "OB": 29,
+        "ÖVRIGT": 230
+      },
+      "state_sum": 7759,
+      "published_total": 7764,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 8036,
+        "SMBO": 248,
+        "SMHY0": 157,
+        "FBBO": 422,
+        "FBHY0": 2037,
+        "SPBO": 3,
+        "OB": 67,
+        "ÖVRIGT": 307
+      },
+      "state_sum": 11277,
+      "published_total": 11268,
+      "sum_minus_total": 9
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 8104,
+        "SMBO": 195,
+        "SMHY0": 154,
+        "FBBO": 528,
+        "FBHY0": 2205,
+        "SPBO": 97,
+        "OB": 59,
+        "ÖVRIGT": 240
+      },
+      "state_sum": 11582,
+      "published_total": 11579,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2881,
+        "SMBO": 54,
+        "SMHY0": 113,
+        "FBBO": 968,
+        "FBHY0": 3013,
+        "SPBO": 780,
+        "OB": 95,
+        "ÖVRIGT": 193
+      },
+      "state_sum": 8097,
+      "published_total": 8097,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2374,
+        "SMBO": 101,
+        "SMHY0": 97,
+        "FBBO": 1379,
+        "FBHY0": 3356,
+        "SPBO": 283,
+        "OB": 99,
+        "ÖVRIGT": 225
+      },
+      "state_sum": 7914,
+      "published_total": 7912,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 9614,
+        "SMBO": 453,
+        "SMHY0": 229,
+        "FBBO": 2414,
+        "FBHY0": 5081,
+        "SPBO": 153,
+        "OB": 148,
+        "ÖVRIGT": 563
+      },
+      "state_sum": 18655,
+      "published_total": 18649,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 10209,
+        "SMBO": 298,
+        "SMHY0": 187,
+        "FBBO": 1325,
+        "FBHY0": 3214,
+        "SPBO": 74,
+        "OB": 108,
+        "ÖVRIGT": 489
+      },
+      "state_sum": 15904,
+      "published_total": 15909,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 12700,
+        "SMBO": 265,
+        "SMHY0": 173,
+        "FBBO": 1565,
+        "FBHY0": 2916,
+        "SPBO": 89,
+        "OB": 119,
+        "ÖVRIGT": 435
+      },
+      "state_sum": 18262,
+      "published_total": 18268,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 6498,
+        "SMBO": 107,
+        "SMHY0": 88,
+        "FBBO": 932,
+        "FBHY0": 1355,
+        "SPBO": 57,
+        "OB": 61,
+        "ÖVRIGT": 207
+      },
+      "state_sum": 9305,
+      "published_total": 9303,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5890,
+        "SMBO": 113,
+        "SMHY0": 80,
+        "FBBO": 953,
+        "FBHY0": 1160,
+        "SPBO": 67,
+        "OB": 74,
+        "ÖVRIGT": 185
+      },
+      "state_sum": 8522,
+      "published_total": 8530,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 10494,
+        "SMBO": 266,
+        "SMHY0": 155,
+        "FBBO": 1963,
+        "FBHY0": 2235,
+        "SPBO": 218,
+        "OB": 134,
+        "ÖVRIGT": 287
+      },
+      "state_sum": 15752,
+      "published_total": 15748,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "17",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5553,
+        "SMBO": 161,
+        "SMHY0": 94,
+        "FBBO": 1363,
+        "FBHY0": 1507,
+        "SPBO": 438,
+        "OB": 120,
+        "ÖVRIGT": 173
+      },
+      "state_sum": 9409,
+      "published_total": 9409,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4771,
+        "SMBO": 271,
+        "SMHY0": 91,
+        "FBBO": 416,
+        "FBHY0": 1545,
+        "SPBO": 4,
+        "OB": 32,
+        "ÖVRIGT": 208
+      },
+      "state_sum": 7338,
+      "published_total": 7336,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7505,
+        "SMBO": 254,
+        "SMHY0": 172,
+        "FBBO": 398,
+        "FBHY0": 1984,
+        "SPBO": 3,
+        "OB": 59,
+        "ÖVRIGT": 300
+      },
+      "state_sum": 10675,
+      "published_total": 10677,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7418,
+        "SMBO": 180,
+        "SMHY0": 165,
+        "FBBO": 502,
+        "FBHY0": 2093,
+        "SPBO": 116,
+        "OB": 70,
+        "ÖVRIGT": 212
+      },
+      "state_sum": 10756,
+      "published_total": 10755,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2174,
+        "SMBO": 54,
+        "SMHY0": 90,
+        "FBBO": 898,
+        "FBHY0": 3351,
+        "SPBO": 687,
+        "OB": 91,
+        "ÖVRIGT": 170
+      },
+      "state_sum": 7515,
+      "published_total": 7512,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2384,
+        "SMBO": 121,
+        "SMHY0": 80,
+        "FBBO": 1119,
+        "FBHY0": 2803,
+        "SPBO": 150,
+        "OB": 54,
+        "ÖVRIGT": 181
+      },
+      "state_sum": 6892,
+      "published_total": 6891,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 9710,
+        "SMBO": 508,
+        "SMHY0": 252,
+        "FBBO": 1619,
+        "FBHY0": 4552,
+        "SPBO": 102,
+        "OB": 116,
+        "ÖVRIGT": 497
+      },
+      "state_sum": 17356,
+      "published_total": 17350,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9806,
+        "SMBO": 371,
+        "SMHY0": 224,
+        "FBBO": 1117,
+        "FBHY0": 3247,
+        "SPBO": 32,
+        "OB": 104,
+        "ÖVRIGT": 401
+      },
+      "state_sum": 15302,
+      "published_total": 15303,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11777,
+        "SMBO": 273,
+        "SMHY0": 201,
+        "FBBO": 1703,
+        "FBHY0": 3222,
+        "SPBO": 70,
+        "OB": 125,
+        "ÖVRIGT": 350
+      },
+      "state_sum": 17721,
+      "published_total": 17726,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5860,
+        "SMBO": 172,
+        "SMHY0": 110,
+        "FBBO": 1064,
+        "FBHY0": 1570,
+        "SPBO": 48,
+        "OB": 49,
+        "ÖVRIGT": 179
+      },
+      "state_sum": 9052,
+      "published_total": 9051,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5374,
+        "SMBO": 173,
+        "SMHY0": 89,
+        "FBBO": 1155,
+        "FBHY0": 1516,
+        "SPBO": 46,
+        "OB": 58,
+        "ÖVRIGT": 143
+      },
+      "state_sum": 8554,
+      "published_total": 8557,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 9467,
+        "SMBO": 329,
+        "SMHY0": 191,
+        "FBBO": 2587,
+        "FBHY0": 3275,
+        "SPBO": 248,
+        "OB": 151,
+        "ÖVRIGT": 238
+      },
+      "state_sum": 16486,
+      "published_total": 16483,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "17",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5517,
+        "SMBO": 234,
+        "SMHY0": 114,
+        "FBBO": 2330,
+        "FBHY0": 3161,
+        "SPBO": 1096,
+        "OB": 228,
+        "ÖVRIGT": 285
+      },
+      "state_sum": 12965,
+      "published_total": 12958,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4727,
+        "SMBO": 710,
+        "SMHY0": 202,
+        "FBBO": 558,
+        "FBHY0": 2586,
+        "SPBO": 53,
+        "OB": 89,
+        "ÖVRIGT": 281
+      },
+      "state_sum": 9206,
+      "published_total": 9211,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7401,
+        "SMBO": 758,
+        "SMHY0": 279,
+        "FBBO": 454,
+        "FBHY0": 3449,
+        "SPBO": 58,
+        "OB": 108,
+        "ÖVRIGT": 347
+      },
+      "state_sum": 12854,
+      "published_total": 12849,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7877,
+        "SMBO": 604,
+        "SMHY0": 354,
+        "FBBO": 451,
+        "FBHY0": 3637,
+        "SPBO": 81,
+        "OB": 143,
+        "ÖVRIGT": 241
+      },
+      "state_sum": 13388,
+      "published_total": 13393,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2649,
+        "SMBO": 182,
+        "SMHY0": 158,
+        "FBBO": 1031,
+        "FBHY0": 4235,
+        "SPBO": 843,
+        "OB": 197,
+        "ÖVRIGT": 165
+      },
+      "state_sum": 9460,
+      "published_total": 9457,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2200,
+        "SMBO": 260,
+        "SMHY0": 123,
+        "FBBO": 1453,
+        "FBHY0": 4666,
+        "SPBO": 340,
+        "OB": 195,
+        "ÖVRIGT": 277
+      },
+      "state_sum": 9514,
+      "published_total": 9511,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8432,
+        "SMBO": 1050,
+        "SMHY0": 338,
+        "FBBO": 2307,
+        "FBHY0": 7617,
+        "SPBO": 271,
+        "OB": 298,
+        "ÖVRIGT": 629
+      },
+      "state_sum": 20942,
+      "published_total": 20940,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9803,
+        "SMBO": 900,
+        "SMHY0": 386,
+        "FBBO": 1138,
+        "FBHY0": 5166,
+        "SPBO": 161,
+        "OB": 181,
+        "ÖVRIGT": 449
+      },
+      "state_sum": 18184,
+      "published_total": 18183,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11590,
+        "SMBO": 631,
+        "SMHY0": 354,
+        "FBBO": 1377,
+        "FBHY0": 4533,
+        "SPBO": 130,
+        "OB": 230,
+        "ÖVRIGT": 368
+      },
+      "state_sum": 19213,
+      "published_total": 19221,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5509,
+        "SMBO": 284,
+        "SMHY0": 175,
+        "FBBO": 833,
+        "FBHY0": 2041,
+        "SPBO": 80,
+        "OB": 102,
+        "ÖVRIGT": 212
+      },
+      "state_sum": 9236,
+      "published_total": 9229,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4747,
+        "SMBO": 239,
+        "SMHY0": 142,
+        "FBBO": 806,
+        "FBHY0": 1718,
+        "SPBO": 89,
+        "OB": 89,
+        "ÖVRIGT": 136
+      },
+      "state_sum": 7966,
+      "published_total": 7970,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 8516,
+        "SMBO": 484,
+        "SMHY0": 278,
+        "FBBO": 1782,
+        "FBHY0": 3266,
+        "SPBO": 297,
+        "OB": 200,
+        "ÖVRIGT": 218
+      },
+      "state_sum": 15041,
+      "published_total": 15043,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "18",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4623,
+        "SMBO": 274,
+        "SMHY0": 208,
+        "FBBO": 1373,
+        "FBHY0": 2037,
+        "SPBO": 611,
+        "OB": 171,
+        "ÖVRIGT": 141
+      },
+      "state_sum": 9438,
+      "published_total": 9439,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4470,
+        "SMBO": 628,
+        "SMHY0": 175,
+        "FBBO": 530,
+        "FBHY0": 2683,
+        "SPBO": 49,
+        "OB": 73,
+        "ÖVRIGT": 237
+      },
+      "state_sum": 8845,
+      "published_total": 8847,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6955,
+        "SMBO": 685,
+        "SMHY0": 316,
+        "FBBO": 394,
+        "FBHY0": 3232,
+        "SPBO": 53,
+        "OB": 97,
+        "ÖVRIGT": 320
+      },
+      "state_sum": 12052,
+      "published_total": 12042,
+      "sum_minus_total": 10
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7349,
+        "SMBO": 573,
+        "SMHY0": 312,
+        "FBBO": 484,
+        "FBHY0": 3489,
+        "SPBO": 145,
+        "OB": 145,
+        "ÖVRIGT": 243
+      },
+      "state_sum": 12740,
+      "published_total": 12740,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2092,
+        "SMBO": 164,
+        "SMHY0": 129,
+        "FBBO": 1017,
+        "FBHY0": 4763,
+        "SPBO": 1209,
+        "OB": 243,
+        "ÖVRIGT": 179
+      },
+      "state_sum": 9796,
+      "published_total": 9792,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2130,
+        "SMBO": 311,
+        "SMHY0": 116,
+        "FBBO": 1213,
+        "FBHY0": 4216,
+        "SPBO": 287,
+        "OB": 155,
+        "ÖVRIGT": 192
+      },
+      "state_sum": 8620,
+      "published_total": 8621,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8709,
+        "SMBO": 1123,
+        "SMHY0": 413,
+        "FBBO": 1593,
+        "FBHY0": 6837,
+        "SPBO": 189,
+        "OB": 247,
+        "ÖVRIGT": 557
+      },
+      "state_sum": 19668,
+      "published_total": 19674,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9465,
+        "SMBO": 980,
+        "SMHY0": 396,
+        "FBBO": 981,
+        "FBHY0": 5165,
+        "SPBO": 132,
+        "OB": 188,
+        "ÖVRIGT": 356
+      },
+      "state_sum": 17663,
+      "published_total": 17659,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10844,
+        "SMBO": 723,
+        "SMHY0": 386,
+        "FBBO": 1560,
+        "FBHY0": 4757,
+        "SPBO": 108,
+        "OB": 235,
+        "ÖVRIGT": 324
+      },
+      "state_sum": 18937,
+      "published_total": 18930,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4955,
+        "SMBO": 344,
+        "SMHY0": 198,
+        "FBBO": 989,
+        "FBHY0": 2243,
+        "SPBO": 59,
+        "OB": 105,
+        "ÖVRIGT": 140
+      },
+      "state_sum": 9033,
+      "published_total": 9037,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4350,
+        "SMBO": 317,
+        "SMHY0": 177,
+        "FBBO": 962,
+        "FBHY0": 1994,
+        "SPBO": 63,
+        "OB": 101,
+        "ÖVRIGT": 118
+      },
+      "state_sum": 8082,
+      "published_total": 8082,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7710,
+        "SMBO": 595,
+        "SMHY0": 346,
+        "FBBO": 2365,
+        "FBHY0": 4444,
+        "SPBO": 355,
+        "OB": 263,
+        "ÖVRIGT": 195
+      },
+      "state_sum": 16273,
+      "published_total": 16269,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "18",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3999,
+        "SMBO": 348,
+        "SMHY0": 255,
+        "FBBO": 2094,
+        "FBHY0": 3572,
+        "SPBO": 1397,
+        "OB": 319,
+        "ÖVRIGT": 237
+      },
+      "state_sum": 12221,
+      "published_total": 12220,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4267,
+        "SMBO": 220,
+        "SMHY0": 152,
+        "FBBO": 1244,
+        "FBHY0": 2485,
+        "SPBO": 21,
+        "OB": 100,
+        "ÖVRIGT": 229
+      },
+      "state_sum": 8718,
+      "published_total": 8717,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6747,
+        "SMBO": 192,
+        "SMHY0": 317,
+        "FBBO": 1084,
+        "FBHY0": 3328,
+        "SPBO": 20,
+        "OB": 135,
+        "ÖVRIGT": 267
+      },
+      "state_sum": 12090,
+      "published_total": 12090,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7055,
+        "SMBO": 146,
+        "SMHY0": 312,
+        "FBBO": 1122,
+        "FBHY0": 3254,
+        "SPBO": 65,
+        "OB": 143,
+        "ÖVRIGT": 200
+      },
+      "state_sum": 12297,
+      "published_total": 12298,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2449,
+        "SMBO": 45,
+        "SMHY0": 141,
+        "FBBO": 1501,
+        "FBHY0": 2709,
+        "SPBO": 385,
+        "OB": 123,
+        "ÖVRIGT": 119
+      },
+      "state_sum": 7472,
+      "published_total": 7464,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1621,
+        "SMBO": 59,
+        "SMHY0": 92,
+        "FBBO": 2356,
+        "FBHY0": 3363,
+        "SPBO": 272,
+        "OB": 139,
+        "ÖVRIGT": 179
+      },
+      "state_sum": 8081,
+      "published_total": 8086,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 7342,
+        "SMBO": 317,
+        "SMHY0": 323,
+        "FBBO": 4372,
+        "FBHY0": 6239,
+        "SPBO": 321,
+        "OB": 324,
+        "ÖVRIGT": 538
+      },
+      "state_sum": 19776,
+      "published_total": 19771,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 8513,
+        "SMBO": 222,
+        "SMHY0": 283,
+        "FBBO": 2506,
+        "FBHY0": 4317,
+        "SPBO": 162,
+        "OB": 218,
+        "ÖVRIGT": 385
+      },
+      "state_sum": 16606,
+      "published_total": 16603,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10244,
+        "SMBO": 186,
+        "SMHY0": 263,
+        "FBBO": 2838,
+        "FBHY0": 3641,
+        "SPBO": 141,
+        "OB": 229,
+        "ÖVRIGT": 321
+      },
+      "state_sum": 17863,
+      "published_total": 17863,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4917,
+        "SMBO": 86,
+        "SMHY0": 128,
+        "FBBO": 1631,
+        "FBHY0": 1802,
+        "SPBO": 100,
+        "OB": 113,
+        "ÖVRIGT": 135
+      },
+      "state_sum": 8912,
+      "published_total": 8911,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4190,
+        "SMBO": 73,
+        "SMHY0": 94,
+        "FBBO": 1486,
+        "FBHY0": 1385,
+        "SPBO": 78,
+        "OB": 87,
+        "ÖVRIGT": 97
+      },
+      "state_sum": 7490,
+      "published_total": 7490,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7344,
+        "SMBO": 155,
+        "SMHY0": 176,
+        "FBBO": 2835,
+        "FBHY0": 2302,
+        "SPBO": 301,
+        "OB": 172,
+        "ÖVRIGT": 180
+      },
+      "state_sum": 13465,
+      "published_total": 13462,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "19",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4174,
+        "SMBO": 103,
+        "SMHY0": 113,
+        "FBBO": 2089,
+        "FBHY0": 1435,
+        "SPBO": 583,
+        "OB": 92,
+        "ÖVRIGT": 109
+      },
+      "state_sum": 8698,
+      "published_total": 8703,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 3979,
+        "SMBO": 197,
+        "SMHY0": 148,
+        "FBBO": 1124,
+        "FBHY0": 2396,
+        "SPBO": 21,
+        "OB": 90,
+        "ÖVRIGT": 209
+      },
+      "state_sum": 8164,
+      "published_total": 8165,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6217,
+        "SMBO": 199,
+        "SMHY0": 251,
+        "FBBO": 1090,
+        "FBHY0": 3037,
+        "SPBO": 18,
+        "OB": 124,
+        "ÖVRIGT": 271
+      },
+      "state_sum": 11207,
+      "published_total": 11207,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6549,
+        "SMBO": 151,
+        "SMHY0": 265,
+        "FBBO": 1064,
+        "FBHY0": 2916,
+        "SPBO": 69,
+        "OB": 151,
+        "ÖVRIGT": 172
+      },
+      "state_sum": 11337,
+      "published_total": 11336,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1859,
+        "SMBO": 50,
+        "SMHY0": 122,
+        "FBBO": 1353,
+        "FBHY0": 2842,
+        "SPBO": 343,
+        "OB": 144,
+        "ÖVRIGT": 87
+      },
+      "state_sum": 6800,
+      "published_total": 6806,
+      "sum_minus_total": -6
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1604,
+        "SMBO": 71,
+        "SMHY0": 95,
+        "FBBO": 1872,
+        "FBHY0": 3028,
+        "SPBO": 190,
+        "OB": 124,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 7097,
+      "published_total": 7095,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8105,
+        "SMBO": 378,
+        "SMHY0": 342,
+        "FBBO": 3359,
+        "FBHY0": 5946,
+        "SPBO": 181,
+        "OB": 280,
+        "ÖVRIGT": 449
+      },
+      "state_sum": 19040,
+      "published_total": 19042,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 8433,
+        "SMBO": 235,
+        "SMHY0": 333,
+        "FBBO": 2278,
+        "FBHY0": 4279,
+        "SPBO": 116,
+        "OB": 213,
+        "ÖVRIGT": 310
+      },
+      "state_sum": 16197,
+      "published_total": 16194,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 9529,
+        "SMBO": 205,
+        "SMHY0": 250,
+        "FBBO": 2888,
+        "FBHY0": 3902,
+        "SPBO": 93,
+        "OB": 227,
+        "ÖVRIGT": 239
+      },
+      "state_sum": 17333,
+      "published_total": 17333,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4504,
+        "SMBO": 104,
+        "SMHY0": 144,
+        "FBBO": 1751,
+        "FBHY0": 1887,
+        "SPBO": 84,
+        "OB": 120,
+        "ÖVRIGT": 95
+      },
+      "state_sum": 8689,
+      "published_total": 8691,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 3760,
+        "SMBO": 84,
+        "SMHY0": 118,
+        "FBBO": 1618,
+        "FBHY0": 1536,
+        "SPBO": 75,
+        "OB": 69,
+        "ÖVRIGT": 68
+      },
+      "state_sum": 7328,
+      "published_total": 7329,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 6899,
+        "SMBO": 195,
+        "SMHY0": 237,
+        "FBBO": 3628,
+        "FBHY0": 3016,
+        "SPBO": 304,
+        "OB": 188,
+        "ÖVRIGT": 128
+      },
+      "state_sum": 14595,
+      "published_total": 14595,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "19",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3798,
+        "SMBO": 131,
+        "SMHY0": 157,
+        "FBBO": 3360,
+        "FBHY0": 2472,
+        "SPBO": 1239,
+        "OB": 171,
+        "ÖVRIGT": 184
+      },
+      "state_sum": 11512,
+      "published_total": 11513,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 5227,
+        "SMBO": 183,
+        "SMHY0": 126,
+        "FBBO": 383,
+        "FBHY0": 1814,
+        "SPBO": 4,
+        "OB": 86,
+        "ÖVRIGT": 241
+      },
+      "state_sum": 8064,
+      "published_total": 8065,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7919,
+        "SMBO": 229,
+        "SMHY0": 196,
+        "FBBO": 324,
+        "FBHY0": 2452,
+        "SPBO": 13,
+        "OB": 98,
+        "ÖVRIGT": 360
+      },
+      "state_sum": 11591,
+      "published_total": 11582,
+      "sum_minus_total": 9
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 8478,
+        "SMBO": 183,
+        "SMHY0": 227,
+        "FBBO": 371,
+        "FBHY0": 2375,
+        "SPBO": 32,
+        "OB": 109,
+        "ÖVRIGT": 272
+      },
+      "state_sum": 12047,
+      "published_total": 12050,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 3241,
+        "SMBO": 44,
+        "SMHY0": 148,
+        "FBBO": 854,
+        "FBHY0": 2472,
+        "SPBO": 185,
+        "OB": 120,
+        "ÖVRIGT": 181
+      },
+      "state_sum": 7245,
+      "published_total": 7245,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2664,
+        "SMBO": 62,
+        "SMHY0": 121,
+        "FBBO": 1111,
+        "FBHY0": 2988,
+        "SPBO": 147,
+        "OB": 142,
+        "ÖVRIGT": 194
+      },
+      "state_sum": 7429,
+      "published_total": 7429,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 10115,
+        "SMBO": 290,
+        "SMHY0": 265,
+        "FBBO": 1822,
+        "FBHY0": 5204,
+        "SPBO": 160,
+        "OB": 232,
+        "ÖVRIGT": 607
+      },
+      "state_sum": 18695,
+      "published_total": 18688,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 10924,
+        "SMBO": 258,
+        "SMHY0": 261,
+        "FBBO": 974,
+        "FBHY0": 3170,
+        "SPBO": 81,
+        "OB": 162,
+        "ÖVRIGT": 507
+      },
+      "state_sum": 16337,
+      "published_total": 16335,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 12978,
+        "SMBO": 243,
+        "SMHY0": 224,
+        "FBBO": 1130,
+        "FBHY0": 2642,
+        "SPBO": 69,
+        "OB": 187,
+        "ÖVRIGT": 455
+      },
+      "state_sum": 17928,
+      "published_total": 17928,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 6711,
+        "SMBO": 117,
+        "SMHY0": 112,
+        "FBBO": 656,
+        "FBHY0": 1226,
+        "SPBO": 65,
+        "OB": 77,
+        "ÖVRIGT": 206
+      },
+      "state_sum": 9170,
+      "published_total": 9169,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 6406,
+        "SMBO": 139,
+        "SMHY0": 113,
+        "FBBO": 677,
+        "FBHY0": 1110,
+        "SPBO": 83,
+        "OB": 71,
+        "ÖVRIGT": 159
+      },
+      "state_sum": 8758,
+      "published_total": 8762,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 12244,
+        "SMBO": 248,
+        "SMHY0": 226,
+        "FBBO": 1642,
+        "FBHY0": 2091,
+        "SPBO": 326,
+        "OB": 128,
+        "ÖVRIGT": 280
+      },
+      "state_sum": 17185,
+      "published_total": 17184,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "20",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 6694,
+        "SMBO": 159,
+        "SMHY0": 144,
+        "FBBO": 1156,
+        "FBHY0": 1342,
+        "SPBO": 605,
+        "OB": 78,
+        "ÖVRIGT": 159
+      },
+      "state_sum": 10337,
+      "published_total": 10338,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4988,
+        "SMBO": 188,
+        "SMHY0": 112,
+        "FBBO": 358,
+        "FBHY0": 1744,
+        "SPBO": 12,
+        "OB": 56,
+        "ÖVRIGT": 227
+      },
+      "state_sum": 7685,
+      "published_total": 7680,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7683,
+        "SMBO": 180,
+        "SMHY0": 170,
+        "FBBO": 324,
+        "FBHY0": 2369,
+        "SPBO": 14,
+        "OB": 122,
+        "ÖVRIGT": 292
+      },
+      "state_sum": 11154,
+      "published_total": 11146,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7822,
+        "SMBO": 199,
+        "SMHY0": 193,
+        "FBBO": 373,
+        "FBHY0": 2315,
+        "SPBO": 32,
+        "OB": 117,
+        "ÖVRIGT": 267
+      },
+      "state_sum": 11318,
+      "published_total": 11318,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2385,
+        "SMBO": 46,
+        "SMHY0": 121,
+        "FBBO": 714,
+        "FBHY0": 2427,
+        "SPBO": 144,
+        "OB": 98,
+        "ÖVRIGT": 187
+      },
+      "state_sum": 6122,
+      "published_total": 6122,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2402,
+        "SMBO": 75,
+        "SMHY0": 93,
+        "FBBO": 777,
+        "FBHY0": 2374,
+        "SPBO": 76,
+        "OB": 111,
+        "ÖVRIGT": 174
+      },
+      "state_sum": 6082,
+      "published_total": 6083,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 10264,
+        "SMBO": 359,
+        "SMHY0": 316,
+        "FBBO": 1258,
+        "FBHY0": 4578,
+        "SPBO": 110,
+        "OB": 209,
+        "ÖVRIGT": 578
+      },
+      "state_sum": 17672,
+      "published_total": 17674,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 10376,
+        "SMBO": 279,
+        "SMHY0": 268,
+        "FBBO": 868,
+        "FBHY0": 3256,
+        "SPBO": 51,
+        "OB": 164,
+        "ÖVRIGT": 477
+      },
+      "state_sum": 15739,
+      "published_total": 15737,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11992,
+        "SMBO": 283,
+        "SMHY0": 264,
+        "FBBO": 1286,
+        "FBHY0": 2895,
+        "SPBO": 62,
+        "OB": 168,
+        "ÖVRIGT": 400
+      },
+      "state_sum": 17350,
+      "published_total": 17350,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 6187,
+        "SMBO": 140,
+        "SMHY0": 136,
+        "FBBO": 763,
+        "FBHY0": 1535,
+        "SPBO": 45,
+        "OB": 83,
+        "ÖVRIGT": 156
+      },
+      "state_sum": 9045,
+      "published_total": 9044,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5945,
+        "SMBO": 189,
+        "SMHY0": 153,
+        "FBBO": 868,
+        "FBHY0": 1408,
+        "SPBO": 78,
+        "OB": 70,
+        "ÖVRIGT": 152
+      },
+      "state_sum": 8863,
+      "published_total": 8866,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 11038,
+        "SMBO": 292,
+        "SMHY0": 277,
+        "FBBO": 2223,
+        "FBHY0": 2849,
+        "SPBO": 345,
+        "OB": 147,
+        "ÖVRIGT": 252
+      },
+      "state_sum": 17423,
+      "published_total": 17424,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "20",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 6297,
+        "SMBO": 186,
+        "SMHY0": 230,
+        "FBBO": 2036,
+        "FBHY0": 2404,
+        "SPBO": 1240,
+        "OB": 136,
+        "ÖVRIGT": 295
+      },
+      "state_sum": 12824,
+      "published_total": 12826,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4770,
+        "SMBO": 366,
+        "SMHY0": 235,
+        "FBBO": 262,
+        "FBHY0": 1947,
+        "SPBO": 15,
+        "OB": 47,
+        "ÖVRIGT": 78
+      },
+      "state_sum": 7720,
+      "published_total": 7722,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7222,
+        "SMBO": 413,
+        "SMHY0": 452,
+        "FBBO": 212,
+        "FBHY0": 2640,
+        "SPBO": 22,
+        "OB": 84,
+        "ÖVRIGT": 129
+      },
+      "state_sum": 11174,
+      "published_total": 11168,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7645,
+        "SMBO": 451,
+        "SMHY0": 474,
+        "FBBO": 266,
+        "FBHY0": 2666,
+        "SPBO": 60,
+        "OB": 95,
+        "ÖVRIGT": 124
+      },
+      "state_sum": 11781,
+      "published_total": 11779,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2843,
+        "SMBO": 168,
+        "SMHY0": 221,
+        "FBBO": 833,
+        "FBHY0": 2877,
+        "SPBO": 309,
+        "OB": 120,
+        "ÖVRIGT": 210
+      },
+      "state_sum": 7581,
+      "published_total": 7585,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2257,
+        "SMBO": 153,
+        "SMHY0": 206,
+        "FBBO": 1150,
+        "FBHY0": 3199,
+        "SPBO": 146,
+        "OB": 140,
+        "ÖVRIGT": 193
+      },
+      "state_sum": 7444,
+      "published_total": 7447,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8894,
+        "SMBO": 646,
+        "SMHY0": 552,
+        "FBBO": 1802,
+        "FBHY0": 5762,
+        "SPBO": 187,
+        "OB": 212,
+        "ÖVRIGT": 410
+      },
+      "state_sum": 18465,
+      "published_total": 18461,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9479,
+        "SMBO": 589,
+        "SMHY0": 522,
+        "FBBO": 894,
+        "FBHY0": 3815,
+        "SPBO": 97,
+        "OB": 169,
+        "ÖVRIGT": 369
+      },
+      "state_sum": 15934,
+      "published_total": 15931,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 12349,
+        "SMBO": 598,
+        "SMHY0": 467,
+        "FBBO": 1152,
+        "FBHY0": 3432,
+        "SPBO": 114,
+        "OB": 206,
+        "ÖVRIGT": 362
+      },
+      "state_sum": 18680,
+      "published_total": 18684,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 6180,
+        "SMBO": 275,
+        "SMHY0": 205,
+        "FBBO": 750,
+        "FBHY0": 1699,
+        "SPBO": 48,
+        "OB": 116,
+        "ÖVRIGT": 192
+      },
+      "state_sum": 9465,
+      "published_total": 9467,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5431,
+        "SMBO": 304,
+        "SMHY0": 212,
+        "FBBO": 854,
+        "FBHY0": 1479,
+        "SPBO": 105,
+        "OB": 67,
+        "ÖVRIGT": 141
+      },
+      "state_sum": 8593,
+      "published_total": 8588,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 10251,
+        "SMBO": 515,
+        "SMHY0": 329,
+        "FBBO": 1823,
+        "FBHY0": 2807,
+        "SPBO": 338,
+        "OB": 178,
+        "ÖVRIGT": 158
+      },
+      "state_sum": 16399,
+      "published_total": 16399,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "21",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 5038,
+        "SMBO": 318,
+        "SMHY0": 166,
+        "FBBO": 1383,
+        "FBHY0": 1860,
+        "SPBO": 696,
+        "OB": 122,
+        "ÖVRIGT": 108
+      },
+      "state_sum": 9691,
+      "published_total": 9689,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4302,
+        "SMBO": 365,
+        "SMHY0": 249,
+        "FBBO": 250,
+        "FBHY0": 2012,
+        "SPBO": 14,
+        "OB": 55,
+        "ÖVRIGT": 90
+      },
+      "state_sum": 7337,
+      "published_total": 7339,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6876,
+        "SMBO": 440,
+        "SMHY0": 460,
+        "FBBO": 219,
+        "FBHY0": 2531,
+        "SPBO": 15,
+        "OB": 66,
+        "ÖVRIGT": 124
+      },
+      "state_sum": 10731,
+      "published_total": 10732,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7061,
+        "SMBO": 429,
+        "SMHY0": 509,
+        "FBBO": 296,
+        "FBHY0": 2638,
+        "SPBO": 40,
+        "OB": 120,
+        "ÖVRIGT": 116
+      },
+      "state_sum": 11209,
+      "published_total": 11211,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2096,
+        "SMBO": 134,
+        "SMHY0": 184,
+        "FBBO": 726,
+        "FBHY0": 2806,
+        "SPBO": 254,
+        "OB": 117,
+        "ÖVRIGT": 104
+      },
+      "state_sum": 6421,
+      "published_total": 6417,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2141,
+        "SMBO": 172,
+        "SMHY0": 162,
+        "FBBO": 908,
+        "FBHY0": 2719,
+        "SPBO": 98,
+        "OB": 106,
+        "ÖVRIGT": 98
+      },
+      "state_sum": 6404,
+      "published_total": 6398,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 9260,
+        "SMBO": 749,
+        "SMHY0": 583,
+        "FBBO": 1259,
+        "FBHY0": 5181,
+        "SPBO": 109,
+        "OB": 186,
+        "ÖVRIGT": 273
+      },
+      "state_sum": 17600,
+      "published_total": 17603,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9218,
+        "SMBO": 651,
+        "SMHY0": 611,
+        "FBBO": 716,
+        "FBHY0": 3700,
+        "SPBO": 72,
+        "OB": 158,
+        "ÖVRIGT": 210
+      },
+      "state_sum": 15336,
+      "published_total": 15340,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11218,
+        "SMBO": 752,
+        "SMHY0": 513,
+        "FBBO": 1378,
+        "FBHY0": 3831,
+        "SPBO": 97,
+        "OB": 184,
+        "ÖVRIGT": 187
+      },
+      "state_sum": 18160,
+      "published_total": 18158,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5517,
+        "SMBO": 350,
+        "SMHY0": 247,
+        "FBBO": 911,
+        "FBHY0": 1968,
+        "SPBO": 66,
+        "OB": 87,
+        "ÖVRIGT": 108
+      },
+      "state_sum": 9254,
+      "published_total": 9249,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5087,
+        "SMBO": 327,
+        "SMHY0": 220,
+        "FBBO": 973,
+        "FBHY0": 1725,
+        "SPBO": 69,
+        "OB": 83,
+        "ÖVRIGT": 96
+      },
+      "state_sum": 8580,
+      "published_total": 8580,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 8869,
+        "SMBO": 634,
+        "SMHY0": 404,
+        "FBBO": 2473,
+        "FBHY0": 3968,
+        "SPBO": 386,
+        "OB": 183,
+        "ÖVRIGT": 153
+      },
+      "state_sum": 17070,
+      "published_total": 17071,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "21",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4341,
+        "SMBO": 394,
+        "SMHY0": 254,
+        "FBBO": 2235,
+        "FBHY0": 3352,
+        "SPBO": 1502,
+        "OB": 194,
+        "ÖVRIGT": 166
+      },
+      "state_sum": 12438,
+      "published_total": 12439,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4415,
+        "SMBO": 55,
+        "SMHY0": 59,
+        "FBBO": 599,
+        "FBHY0": 1189,
+        "SPBO": 17,
+        "OB": 49,
+        "ÖVRIGT": 130
+      },
+      "state_sum": 6513,
+      "published_total": 6510,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7124,
+        "SMBO": 71,
+        "SMHY0": 87,
+        "FBBO": 579,
+        "FBHY0": 1538,
+        "SPBO": 25,
+        "OB": 42,
+        "ÖVRIGT": 174
+      },
+      "state_sum": 9640,
+      "published_total": 9642,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7398,
+        "SMBO": 67,
+        "SMHY0": 90,
+        "FBBO": 663,
+        "FBHY0": 1625,
+        "SPBO": 70,
+        "OB": 93,
+        "ÖVRIGT": 160
+      },
+      "state_sum": 10166,
+      "published_total": 10167,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2649,
+        "SMBO": 23,
+        "SMHY0": 67,
+        "FBBO": 1042,
+        "FBHY0": 1887,
+        "SPBO": 316,
+        "OB": 119,
+        "ÖVRIGT": 139
+      },
+      "state_sum": 6242,
+      "published_total": 6238,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2148,
+        "SMBO": 18,
+        "SMHY0": 65,
+        "FBBO": 1414,
+        "FBHY0": 2169,
+        "SPBO": 187,
+        "OB": 133,
+        "ÖVRIGT": 135
+      },
+      "state_sum": 6269,
+      "published_total": 6263,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8286,
+        "SMBO": 78,
+        "SMHY0": 155,
+        "FBBO": 2629,
+        "FBHY0": 3677,
+        "SPBO": 203,
+        "OB": 213,
+        "ÖVRIGT": 372
+      },
+      "state_sum": 15613,
+      "published_total": 15615,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9391,
+        "SMBO": 74,
+        "SMHY0": 127,
+        "FBBO": 1554,
+        "FBHY0": 2308,
+        "SPBO": 118,
+        "OB": 154,
+        "ÖVRIGT": 321
+      },
+      "state_sum": 14047,
+      "published_total": 14054,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11175,
+        "SMBO": 63,
+        "SMHY0": 95,
+        "FBBO": 1852,
+        "FBHY0": 2162,
+        "SPBO": 95,
+        "OB": 157,
+        "ÖVRIGT": 288
+      },
+      "state_sum": 15887,
+      "published_total": 15886,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5435,
+        "SMBO": 34,
+        "SMHY0": 51,
+        "FBBO": 1052,
+        "FBHY0": 1015,
+        "SPBO": 56,
+        "OB": 67,
+        "ÖVRIGT": 170
+      },
+      "state_sum": 7880,
+      "published_total": 7877,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4896,
+        "SMBO": 23,
+        "SMHY0": 32,
+        "FBBO": 1142,
+        "FBHY0": 997,
+        "SPBO": 54,
+        "OB": 69,
+        "ÖVRIGT": 128
+      },
+      "state_sum": 7341,
+      "published_total": 7336,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 8956,
+        "SMBO": 37,
+        "SMHY0": 71,
+        "FBBO": 2317,
+        "FBHY0": 1885,
+        "SPBO": 236,
+        "OB": 99,
+        "ÖVRIGT": 215
+      },
+      "state_sum": 13816,
+      "published_total": 13819,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "22",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4429,
+        "SMBO": 19,
+        "SMHY0": 38,
+        "FBBO": 1672,
+        "FBHY0": 1386,
+        "SPBO": 411,
+        "OB": 81,
+        "ÖVRIGT": 137
+      },
+      "state_sum": 8173,
+      "published_total": 8172,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4180,
+        "SMBO": 48,
+        "SMHY0": 56,
+        "FBBO": 549,
+        "FBHY0": 1147,
+        "SPBO": 20,
+        "OB": 49,
+        "ÖVRIGT": 119
+      },
+      "state_sum": 6168,
+      "published_total": 6172,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6536,
+        "SMBO": 58,
+        "SMHY0": 90,
+        "FBBO": 601,
+        "FBHY0": 1552,
+        "SPBO": 31,
+        "OB": 65,
+        "ÖVRIGT": 146
+      },
+      "state_sum": 9079,
+      "published_total": 9079,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6948,
+        "SMBO": 51,
+        "SMHY0": 75,
+        "FBBO": 699,
+        "FBHY0": 1574,
+        "SPBO": 85,
+        "OB": 86,
+        "ÖVRIGT": 135
+      },
+      "state_sum": 9653,
+      "published_total": 9652,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1905,
+        "SMBO": 11,
+        "SMHY0": 56,
+        "FBBO": 1007,
+        "FBHY0": 1865,
+        "SPBO": 287,
+        "OB": 142,
+        "ÖVRIGT": 111
+      },
+      "state_sum": 5384,
+      "published_total": 5383,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1986,
+        "SMBO": 22,
+        "SMHY0": 48,
+        "FBBO": 1039,
+        "FBHY0": 1779,
+        "SPBO": 117,
+        "OB": 144,
+        "ÖVRIGT": 108
+      },
+      "state_sum": 5243,
+      "published_total": 5240,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8620,
+        "SMBO": 97,
+        "SMHY0": 138,
+        "FBBO": 1934,
+        "FBHY0": 3186,
+        "SPBO": 130,
+        "OB": 161,
+        "ÖVRIGT": 307
+      },
+      "state_sum": 14573,
+      "published_total": 14584,
+      "sum_minus_total": -11
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9011,
+        "SMBO": 92,
+        "SMHY0": 113,
+        "FBBO": 1405,
+        "FBHY0": 2407,
+        "SPBO": 72,
+        "OB": 121,
+        "ÖVRIGT": 251
+      },
+      "state_sum": 13472,
+      "published_total": 13476,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10398,
+        "SMBO": 77,
+        "SMHY0": 86,
+        "FBBO": 2145,
+        "FBHY0": 2511,
+        "SPBO": 76,
+        "OB": 142,
+        "ÖVRIGT": 251
+      },
+      "state_sum": 15686,
+      "published_total": 15693,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4760,
+        "SMBO": 35,
+        "SMHY0": 35,
+        "FBBO": 1310,
+        "FBHY0": 1250,
+        "SPBO": 41,
+        "OB": 77,
+        "ÖVRIGT": 101
+      },
+      "state_sum": 7609,
+      "published_total": 7606,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4480,
+        "SMBO": 24,
+        "SMHY0": 34,
+        "FBBO": 1367,
+        "FBHY0": 1207,
+        "SPBO": 53,
+        "OB": 49,
+        "ÖVRIGT": 96
+      },
+      "state_sum": 7310,
+      "published_total": 7309,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7701,
+        "SMBO": 47,
+        "SMHY0": 65,
+        "FBBO": 3162,
+        "FBHY0": 2647,
+        "SPBO": 233,
+        "OB": 100,
+        "ÖVRIGT": 192
+      },
+      "state_sum": 14147,
+      "published_total": 14137,
+      "sum_minus_total": 10
+    },
+    {
+      "region": "22",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3919,
+        "SMBO": 18,
+        "SMHY0": 57,
+        "FBBO": 2757,
+        "FBHY0": 2591,
+        "SPBO": 1033,
+        "OB": 116,
+        "ÖVRIGT": 256
+      },
+      "state_sum": 10747,
+      "published_total": 10748,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 2416,
+        "SMBO": 127,
+        "SMHY0": 86,
+        "FBBO": 292,
+        "FBHY0": 734,
+        "SPBO": 12,
+        "OB": 23,
+        "ÖVRIGT": 110
+      },
+      "state_sum": 3800,
+      "published_total": 3801,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 3881,
+        "SMBO": 164,
+        "SMHY0": 127,
+        "FBBO": 318,
+        "FBHY0": 907,
+        "SPBO": 12,
+        "OB": 42,
+        "ÖVRIGT": 183
+      },
+      "state_sum": 5634,
+      "published_total": 5638,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 3849,
+        "SMBO": 125,
+        "SMHY0": 138,
+        "FBBO": 348,
+        "FBHY0": 884,
+        "SPBO": 18,
+        "OB": 36,
+        "ÖVRIGT": 131
+      },
+      "state_sum": 5529,
+      "published_total": 5530,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1454,
+        "SMBO": 35,
+        "SMHY0": 113,
+        "FBBO": 453,
+        "FBHY0": 1070,
+        "SPBO": 132,
+        "OB": 68,
+        "ÖVRIGT": 101
+      },
+      "state_sum": 3426,
+      "published_total": 3422,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1196,
+        "SMBO": 23,
+        "SMHY0": 113,
+        "FBBO": 565,
+        "FBHY0": 1310,
+        "SPBO": 70,
+        "OB": 86,
+        "ÖVRIGT": 115
+      },
+      "state_sum": 3478,
+      "published_total": 3476,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 4582,
+        "SMBO": 200,
+        "SMHY0": 204,
+        "FBBO": 1277,
+        "FBHY0": 2265,
+        "SPBO": 86,
+        "OB": 124,
+        "ÖVRIGT": 345
+      },
+      "state_sum": 9083,
+      "published_total": 9085,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 5005,
+        "SMBO": 187,
+        "SMHY0": 166,
+        "FBBO": 694,
+        "FBHY0": 1399,
+        "SPBO": 50,
+        "OB": 83,
+        "ÖVRIGT": 276
+      },
+      "state_sum": 7860,
+      "published_total": 7860,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 5860,
+        "SMBO": 131,
+        "SMHY0": 156,
+        "FBBO": 757,
+        "FBHY0": 1137,
+        "SPBO": 39,
+        "OB": 101,
+        "ÖVRIGT": 205
+      },
+      "state_sum": 8386,
+      "published_total": 8379,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 3000,
+        "SMBO": 43,
+        "SMHY0": 70,
+        "FBBO": 399,
+        "FBHY0": 540,
+        "SPBO": 31,
+        "OB": 36,
+        "ÖVRIGT": 76
+      },
+      "state_sum": 4195,
+      "published_total": 4207,
+      "sum_minus_total": -12
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 2779,
+        "SMBO": 56,
+        "SMHY0": 69,
+        "FBBO": 419,
+        "FBHY0": 453,
+        "SPBO": 31,
+        "OB": 36,
+        "ÖVRIGT": 76
+      },
+      "state_sum": 3919,
+      "published_total": 3915,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 5121,
+        "SMBO": 96,
+        "SMHY0": 135,
+        "FBBO": 955,
+        "FBHY0": 916,
+        "SPBO": 138,
+        "OB": 74,
+        "ÖVRIGT": 137
+      },
+      "state_sum": 7572,
+      "published_total": 7575,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "23",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 2639,
+        "SMBO": 43,
+        "SMHY0": 100,
+        "FBBO": 599,
+        "FBHY0": 601,
+        "SPBO": 261,
+        "OB": 41,
+        "ÖVRIGT": 76
+      },
+      "state_sum": 4360,
+      "published_total": 4352,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 2282,
+        "SMBO": 127,
+        "SMHY0": 63,
+        "FBBO": 306,
+        "FBHY0": 682,
+        "SPBO": 11,
+        "OB": 36,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 3620,
+      "published_total": 3622,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 3577,
+        "SMBO": 133,
+        "SMHY0": 104,
+        "FBBO": 287,
+        "FBHY0": 787,
+        "SPBO": 9,
+        "OB": 22,
+        "ÖVRIGT": 149
+      },
+      "state_sum": 5068,
+      "published_total": 5064,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 3582,
+        "SMBO": 106,
+        "SMHY0": 113,
+        "FBBO": 352,
+        "FBHY0": 935,
+        "SPBO": 24,
+        "OB": 46,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 5271,
+      "published_total": 5270,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1198,
+        "SMBO": 28,
+        "SMHY0": 96,
+        "FBBO": 460,
+        "FBHY0": 1107,
+        "SPBO": 231,
+        "OB": 68,
+        "ÖVRIGT": 91
+      },
+      "state_sum": 3279,
+      "published_total": 3278,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 1040,
+        "SMBO": 45,
+        "SMHY0": 71,
+        "FBBO": 493,
+        "FBHY0": 1068,
+        "SPBO": 117,
+        "OB": 61,
+        "ÖVRIGT": 89
+      },
+      "state_sum": 2984,
+      "published_total": 2995,
+      "sum_minus_total": -11
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 4720,
+        "SMBO": 242,
+        "SMHY0": 228,
+        "FBBO": 1037,
+        "FBHY0": 2087,
+        "SPBO": 74,
+        "OB": 93,
+        "ÖVRIGT": 314
+      },
+      "state_sum": 8795,
+      "published_total": 8796,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 4730,
+        "SMBO": 196,
+        "SMHY0": 174,
+        "FBBO": 713,
+        "FBHY0": 1385,
+        "SPBO": 26,
+        "OB": 78,
+        "ÖVRIGT": 240
+      },
+      "state_sum": 7542,
+      "published_total": 7543,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 5348,
+        "SMBO": 122,
+        "SMHY0": 170,
+        "FBBO": 870,
+        "FBHY0": 1282,
+        "SPBO": 41,
+        "OB": 90,
+        "ÖVRIGT": 159
+      },
+      "state_sum": 8082,
+      "published_total": 8082,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 2669,
+        "SMBO": 54,
+        "SMHY0": 97,
+        "FBBO": 498,
+        "FBHY0": 664,
+        "SPBO": 14,
+        "OB": 41,
+        "ÖVRIGT": 47
+      },
+      "state_sum": 4084,
+      "published_total": 4078,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 2440,
+        "SMBO": 71,
+        "SMHY0": 63,
+        "FBBO": 599,
+        "FBHY0": 643,
+        "SPBO": 24,
+        "OB": 41,
+        "ÖVRIGT": 52
+      },
+      "state_sum": 3933,
+      "published_total": 3937,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 4289,
+        "SMBO": 107,
+        "SMHY0": 170,
+        "FBBO": 1332,
+        "FBHY0": 1283,
+        "SPBO": 151,
+        "OB": 73,
+        "ÖVRIGT": 91
+      },
+      "state_sum": 7496,
+      "published_total": 7495,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "23",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 2255,
+        "SMBO": 37,
+        "SMHY0": 203,
+        "FBBO": 989,
+        "FBHY0": 1041,
+        "SPBO": 625,
+        "OB": 61,
+        "ÖVRIGT": 139
+      },
+      "state_sum": 5350,
+      "published_total": 5349,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 5231,
+        "SMBO": 153,
+        "SMHY0": 87,
+        "FBBO": 721,
+        "FBHY0": 1629,
+        "SPBO": 67,
+        "OB": 52,
+        "ÖVRIGT": 194
+      },
+      "state_sum": 8134,
+      "published_total": 8132,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 8036,
+        "SMBO": 181,
+        "SMHY0": 143,
+        "FBBO": 625,
+        "FBHY0": 1931,
+        "SPBO": 66,
+        "OB": 73,
+        "ÖVRIGT": 282
+      },
+      "state_sum": 11337,
+      "published_total": 11334,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 8268,
+        "SMBO": 189,
+        "SMHY0": 139,
+        "FBBO": 731,
+        "FBHY0": 1812,
+        "SPBO": 157,
+        "OB": 95,
+        "ÖVRIGT": 164
+      },
+      "state_sum": 11555,
+      "published_total": 11556,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2598,
+        "SMBO": 61,
+        "SMHY0": 92,
+        "FBBO": 1451,
+        "FBHY0": 3087,
+        "SPBO": 1959,
+        "OB": 127,
+        "ÖVRIGT": 173
+      },
+      "state_sum": 9548,
+      "published_total": 9548,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2061,
+        "SMBO": 51,
+        "SMHY0": 105,
+        "FBBO": 1952,
+        "FBHY0": 3745,
+        "SPBO": 1167,
+        "OB": 157,
+        "ÖVRIGT": 275
+      },
+      "state_sum": 9513,
+      "published_total": 9513,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 9250,
+        "SMBO": 252,
+        "SMHY0": 240,
+        "FBBO": 3192,
+        "FBHY0": 6156,
+        "SPBO": 765,
+        "OB": 239,
+        "ÖVRIGT": 663
+      },
+      "state_sum": 20757,
+      "published_total": 20754,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 10576,
+        "SMBO": 233,
+        "SMHY0": 203,
+        "FBBO": 1750,
+        "FBHY0": 3457,
+        "SPBO": 264,
+        "OB": 165,
+        "ÖVRIGT": 433
+      },
+      "state_sum": 17081,
+      "published_total": 17077,
+      "sum_minus_total": 4
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 11218,
+        "SMBO": 204,
+        "SMHY0": 176,
+        "FBBO": 1887,
+        "FBHY0": 2485,
+        "SPBO": 101,
+        "OB": 165,
+        "ÖVRIGT": 338
+      },
+      "state_sum": 16574,
+      "published_total": 16568,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5132,
+        "SMBO": 104,
+        "SMHY0": 76,
+        "FBBO": 1082,
+        "FBHY0": 1205,
+        "SPBO": 54,
+        "OB": 80,
+        "ÖVRIGT": 152
+      },
+      "state_sum": 7885,
+      "published_total": 7882,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4920,
+        "SMBO": 116,
+        "SMHY0": 68,
+        "FBBO": 1076,
+        "FBHY0": 1165,
+        "SPBO": 82,
+        "OB": 82,
+        "ÖVRIGT": 142
+      },
+      "state_sum": 7651,
+      "published_total": 7658,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 8715,
+        "SMBO": 177,
+        "SMHY0": 132,
+        "FBBO": 2147,
+        "FBHY0": 2145,
+        "SPBO": 277,
+        "OB": 159,
+        "ÖVRIGT": 158
+      },
+      "state_sum": 13910,
+      "published_total": 13917,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "24",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3977,
+        "SMBO": 70,
+        "SMHY0": 70,
+        "FBBO": 1313,
+        "FBHY0": 1545,
+        "SPBO": 532,
+        "OB": 141,
+        "ÖVRIGT": 118
+      },
+      "state_sum": 7766,
+      "published_total": 7769,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4820,
+        "SMBO": 134,
+        "SMHY0": 61,
+        "FBBO": 691,
+        "FBHY0": 1594,
+        "SPBO": 90,
+        "OB": 46,
+        "ÖVRIGT": 205
+      },
+      "state_sum": 7641,
+      "published_total": 7640,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 7566,
+        "SMBO": 181,
+        "SMHY0": 131,
+        "FBBO": 573,
+        "FBHY0": 1717,
+        "SPBO": 48,
+        "OB": 65,
+        "ÖVRIGT": 239
+      },
+      "state_sum": 10520,
+      "published_total": 10525,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 7563,
+        "SMBO": 135,
+        "SMHY0": 158,
+        "FBBO": 753,
+        "FBHY0": 1810,
+        "SPBO": 134,
+        "OB": 78,
+        "ÖVRIGT": 183
+      },
+      "state_sum": 10814,
+      "published_total": 10811,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1927,
+        "SMBO": 58,
+        "SMHY0": 85,
+        "FBBO": 1550,
+        "FBHY0": 3350,
+        "SPBO": 2555,
+        "OB": 141,
+        "ÖVRIGT": 173
+      },
+      "state_sum": 9839,
+      "published_total": 9844,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2059,
+        "SMBO": 57,
+        "SMHY0": 82,
+        "FBBO": 1566,
+        "FBHY0": 3086,
+        "SPBO": 957,
+        "OB": 126,
+        "ÖVRIGT": 164
+      },
+      "state_sum": 8097,
+      "published_total": 8106,
+      "sum_minus_total": -9
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 9529,
+        "SMBO": 301,
+        "SMHY0": 198,
+        "FBBO": 2305,
+        "FBHY0": 5134,
+        "SPBO": 556,
+        "OB": 184,
+        "ÖVRIGT": 470
+      },
+      "state_sum": 18677,
+      "published_total": 18685,
+      "sum_minus_total": -8
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 10203,
+        "SMBO": 253,
+        "SMHY0": 176,
+        "FBBO": 1545,
+        "FBHY0": 3135,
+        "SPBO": 152,
+        "OB": 136,
+        "ÖVRIGT": 289
+      },
+      "state_sum": 15889,
+      "published_total": 15891,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10144,
+        "SMBO": 230,
+        "SMHY0": 163,
+        "FBBO": 2091,
+        "FBHY0": 2732,
+        "SPBO": 98,
+        "OB": 160,
+        "ÖVRIGT": 283
+      },
+      "state_sum": 15901,
+      "published_total": 15898,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4603,
+        "SMBO": 129,
+        "SMHY0": 85,
+        "FBBO": 1229,
+        "FBHY0": 1439,
+        "SPBO": 46,
+        "OB": 86,
+        "ÖVRIGT": 134
+      },
+      "state_sum": 7751,
+      "published_total": 7755,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4371,
+        "SMBO": 117,
+        "SMHY0": 65,
+        "FBBO": 1298,
+        "FBHY0": 1482,
+        "SPBO": 54,
+        "OB": 79,
+        "ÖVRIGT": 113
+      },
+      "state_sum": 7579,
+      "published_total": 7577,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7353,
+        "SMBO": 180,
+        "SMHY0": 182,
+        "FBBO": 2778,
+        "FBHY0": 3103,
+        "SPBO": 330,
+        "OB": 216,
+        "ÖVRIGT": 160
+      },
+      "state_sum": 14302,
+      "published_total": 14301,
+      "sum_minus_total": 1
+    },
+    {
+      "region": "24",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 3476,
+        "SMBO": 95,
+        "SMHY0": 116,
+        "FBBO": 1969,
+        "FBHY0": 2888,
+        "SPBO": 1211,
+        "OB": 250,
+        "ÖVRIGT": 275
+      },
+      "state_sum": 10280,
+      "published_total": 10275,
+      "sum_minus_total": 5
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4719,
+        "SMBO": 89,
+        "SMHY0": 48,
+        "FBBO": 290,
+        "FBHY0": 1374,
+        "SPBO": 27,
+        "OB": 56,
+        "ÖVRIGT": 345
+      },
+      "state_sum": 6948,
+      "published_total": 6951,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6788,
+        "SMBO": 92,
+        "SMHY0": 78,
+        "FBBO": 271,
+        "FBHY0": 1577,
+        "SPBO": 11,
+        "OB": 45,
+        "ÖVRIGT": 438
+      },
+      "state_sum": 9300,
+      "published_total": 9300,
+      "sum_minus_total": 0
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6989,
+        "SMBO": 97,
+        "SMHY0": 80,
+        "FBBO": 334,
+        "FBHY0": 1773,
+        "SPBO": 70,
+        "OB": 71,
+        "ÖVRIGT": 279
+      },
+      "state_sum": 9693,
+      "published_total": 9695,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 2599,
+        "SMBO": 59,
+        "SMHY0": 86,
+        "FBBO": 705,
+        "FBHY0": 3036,
+        "SPBO": 925,
+        "OB": 76,
+        "ÖVRIGT": 185
+      },
+      "state_sum": 7671,
+      "published_total": 7669,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2457,
+        "SMBO": 52,
+        "SMHY0": 82,
+        "FBBO": 1042,
+        "FBHY0": 3493,
+        "SPBO": 540,
+        "OB": 102,
+        "ÖVRIGT": 256
+      },
+      "state_sum": 8024,
+      "published_total": 8021,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8871,
+        "SMBO": 169,
+        "SMHY0": 235,
+        "FBBO": 1702,
+        "FBHY0": 5313,
+        "SPBO": 425,
+        "OB": 168,
+        "ÖVRIGT": 860
+      },
+      "state_sum": 17743,
+      "published_total": 17740,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 9088,
+        "SMBO": 122,
+        "SMHY0": 189,
+        "FBBO": 857,
+        "FBHY0": 3054,
+        "SPBO": 160,
+        "OB": 113,
+        "ÖVRIGT": 758
+      },
+      "state_sum": 14341,
+      "published_total": 14345,
+      "sum_minus_total": -4
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 10918,
+        "SMBO": 135,
+        "SMHY0": 167,
+        "FBBO": 1165,
+        "FBHY0": 2810,
+        "SPBO": 120,
+        "OB": 136,
+        "ÖVRIGT": 537
+      },
+      "state_sum": 15988,
+      "published_total": 15999,
+      "sum_minus_total": -11
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 5573,
+        "SMBO": 49,
+        "SMHY0": 63,
+        "FBBO": 731,
+        "FBHY0": 1460,
+        "SPBO": 78,
+        "OB": 75,
+        "ÖVRIGT": 224
+      },
+      "state_sum": 8253,
+      "published_total": 8251,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 5216,
+        "SMBO": 69,
+        "SMHY0": 77,
+        "FBBO": 721,
+        "FBHY0": 1260,
+        "SPBO": 80,
+        "OB": 72,
+        "ÖVRIGT": 188
+      },
+      "state_sum": 7683,
+      "published_total": 7674,
+      "sum_minus_total": 9
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 9313,
+        "SMBO": 139,
+        "SMHY0": 144,
+        "FBBO": 1493,
+        "FBHY0": 2559,
+        "SPBO": 283,
+        "OB": 116,
+        "ÖVRIGT": 298
+      },
+      "state_sum": 14345,
+      "published_total": 14352,
+      "sum_minus_total": -7
+    },
+    {
+      "region": "25",
+      "sex": "1",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4543,
+        "SMBO": 66,
+        "SMHY0": 83,
+        "FBBO": 987,
+        "FBHY0": 1678,
+        "SPBO": 609,
+        "OB": 64,
+        "ÖVRIGT": 174
+      },
+      "state_sum": 8204,
+      "published_total": 8209,
+      "sum_minus_total": -5
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "-5",
+      "state_counts": {
+        "SMAG": 4264,
+        "SMBO": 76,
+        "SMHY0": 53,
+        "FBBO": 283,
+        "FBHY0": 1286,
+        "SPBO": 23,
+        "OB": 42,
+        "ÖVRIGT": 319
+      },
+      "state_sum": 6346,
+      "published_total": 6339,
+      "sum_minus_total": 7
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "6-12",
+      "state_counts": {
+        "SMAG": 6431,
+        "SMBO": 100,
+        "SMHY0": 64,
+        "FBBO": 241,
+        "FBHY0": 1537,
+        "SPBO": 10,
+        "OB": 66,
+        "ÖVRIGT": 425
+      },
+      "state_sum": 8874,
+      "published_total": 8877,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "13-19",
+      "state_counts": {
+        "SMAG": 6296,
+        "SMBO": 82,
+        "SMHY0": 64,
+        "FBBO": 363,
+        "FBHY0": 1716,
+        "SPBO": 40,
+        "OB": 76,
+        "ÖVRIGT": 257
+      },
+      "state_sum": 8894,
+      "published_total": 8886,
+      "sum_minus_total": 8
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "20-24",
+      "state_counts": {
+        "SMAG": 1939,
+        "SMBO": 41,
+        "SMHY0": 52,
+        "FBBO": 646,
+        "FBHY0": 2688,
+        "SPBO": 575,
+        "OB": 65,
+        "ÖVRIGT": 152
+      },
+      "state_sum": 6158,
+      "published_total": 6152,
+      "sum_minus_total": 6
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "25-29",
+      "state_counts": {
+        "SMAG": 2149,
+        "SMBO": 42,
+        "SMHY0": 64,
+        "FBBO": 745,
+        "FBHY0": 2460,
+        "SPBO": 260,
+        "OB": 63,
+        "ÖVRIGT": 197
+      },
+      "state_sum": 5980,
+      "published_total": 5978,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "30-39",
+      "state_counts": {
+        "SMAG": 8716,
+        "SMBO": 164,
+        "SMHY0": 157,
+        "FBBO": 1115,
+        "FBHY0": 4297,
+        "SPBO": 200,
+        "OB": 122,
+        "ÖVRIGT": 658
+      },
+      "state_sum": 15429,
+      "published_total": 15432,
+      "sum_minus_total": -3
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "40-49",
+      "state_counts": {
+        "SMAG": 8362,
+        "SMBO": 131,
+        "SMHY0": 137,
+        "FBBO": 770,
+        "FBHY0": 2930,
+        "SPBO": 70,
+        "OB": 103,
+        "ÖVRIGT": 485
+      },
+      "state_sum": 12988,
+      "published_total": 12986,
+      "sum_minus_total": 2
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "50-59",
+      "state_counts": {
+        "SMAG": 9912,
+        "SMBO": 186,
+        "SMHY0": 128,
+        "FBBO": 1363,
+        "FBHY0": 3229,
+        "SPBO": 76,
+        "OB": 140,
+        "ÖVRIGT": 366
+      },
+      "state_sum": 15400,
+      "published_total": 15402,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "060-64",
+      "state_counts": {
+        "SMAG": 4834,
+        "SMBO": 104,
+        "SMHY0": 75,
+        "FBBO": 834,
+        "FBHY0": 1702,
+        "SPBO": 55,
+        "OB": 63,
+        "ÖVRIGT": 167
+      },
+      "state_sum": 7834,
+      "published_total": 7835,
+      "sum_minus_total": -1
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "065-69",
+      "state_counts": {
+        "SMAG": 4623,
+        "SMBO": 83,
+        "SMHY0": 82,
+        "FBBO": 940,
+        "FBHY0": 1774,
+        "SPBO": 60,
+        "OB": 71,
+        "ÖVRIGT": 146
+      },
+      "state_sum": 7779,
+      "published_total": 7776,
+      "sum_minus_total": 3
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "70-79",
+      "state_counts": {
+        "SMAG": 7944,
+        "SMBO": 145,
+        "SMHY0": 153,
+        "FBBO": 2003,
+        "FBHY0": 3564,
+        "SPBO": 359,
+        "OB": 141,
+        "ÖVRIGT": 217
+      },
+      "state_sum": 14526,
+      "published_total": 14528,
+      "sum_minus_total": -2
+    },
+    {
+      "region": "25",
+      "sex": "2",
+      "age": "80+",
+      "state_counts": {
+        "SMAG": 4111,
+        "SMBO": 84,
+        "SMHY0": 115,
+        "FBBO": 1556,
+        "FBHY0": 2960,
+        "SPBO": 1359,
+        "OB": 112,
+        "ÖVRIGT": 241
+      },
+      "state_sum": 10538,
+      "published_total": 10535,
+      "sum_minus_total": 3
+    }
+  ]
+}

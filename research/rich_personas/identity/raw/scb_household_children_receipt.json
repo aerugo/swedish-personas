@@ -1,0 +1,25 @@
+{
+  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101S/HushallT04konCKM",
+  "retrieved_on": "2026-11-28",
+  "query_sha256": "14f5092397ea7c6a23f16898d4d51c4e43f092108960c3842b8aebbc49eda9e0",
+  "response_sha256": "e044daee0173c3214141671cf0dd6e81c1114dcf2a330b8eebb6f44c35703250",
+  "cells": 26532,
+  "id": [
+    "Region",
+    "Hushallstyp",
+    "Alder",
+    "Barn",
+    "Kon",
+    "ContentsCode",
+    "Tid"
+  ],
+  "size": [
+    1,
+    11,
+    134,
+    6,
+    3,
+    1,
+    1
+  ]
+}

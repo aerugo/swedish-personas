@@ -1,0 +1,1665 @@
+{
+  "schema_version": "active-coverage-2",
+  "verified_on": "2026-12-01",
+  "recipe_in_inspected_pipeline": "rich-swedish-development-0.30",
+  "scope": "Current populated outputs only. Original research inventories are historical evidence. Conditional missingness does not retire an active field.",
+  "counts": {
+    "catalog_entries": 235,
+    "statistical_properties": 231,
+    "active_component_roots": 164
+  },
+  "components": [
+    {
+      "id": "alcohol_use_and_screen",
+      "family_id": "alcohol_use_and_screen",
+      "label": "Alkoholvanor och självrapporterade kriterier",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "belief_in_god",
+      "family_id": "belief_in_god",
+      "label": "Tror på Gud",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "boat_club_household",
+      "family_id": "boat_ownership_access",
+      "label": "Någon i båthushållet är medlem i båtklubb",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "boat_ownership_use_relationship",
+      "family_id": "boat_ownership_access",
+      "label": "Hushållets båtägande och personens användning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "boating_participation",
+      "family_id": "boat_ownership_access",
+      "label": "Vistats i fritidsbåt i Sverige",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_adult_led_activity",
+      "family_id": "child_adult_led_activity",
+      "label": "Annan vuxenledd aktivitet minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_book_reading",
+      "family_id": "book_reading",
+      "label": "Bokläsning minst en dag per vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_cinema",
+      "family_id": "cinema_visits",
+      "label": "Biobesök",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_club_sport",
+      "family_id": "sport_outdoor_association",
+      "label": "Idrott i förening eller klubb",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_concert",
+      "family_id": "concerts_performances",
+      "label": "Konsertbesök",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_exercise",
+      "family_id": "exercise",
+      "label": "Tränar sig andfådd/svettig minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_hosts_friends",
+      "family_id": "friend_contact",
+      "label": "Kompisar hemma minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_library",
+      "family_id": "library_visits",
+      "label": "Biblioteksbesök",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_meets_friends_elsewhere",
+      "family_id": "friend_contact",
+      "label": "Kompisar på annan plats minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_museum",
+      "family_id": "museum_visits",
+      "label": "Museibesök",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_news",
+      "family_id": "child_news",
+      "label": "Tar del av nyheter minst en dag per vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_online_friends",
+      "family_id": "friend_contact",
+      "label": "Umgås med kompisar på nätet minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_phone_text_friends",
+      "family_id": "friend_contact",
+      "label": "Daglig telefon-ellerSMSkontakt med kompisar",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_registered_family_type",
+      "family_id": "family_adoptive_step_shared_custody",
+      "label": "Barnets registrerade familjetyp",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_selfrated_general_health",
+      "family_id": "child_selfrated_general_health",
+      "label": "Barnets självskattade allmänna hälsa",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_theatre",
+      "family_id": "theatre_visits",
+      "label": "Teaterbesök",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_visits_friends",
+      "family_id": "friend_contact",
+      "label": "Hemma hos kompisar minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_weekday_gaming",
+      "family_id": "digital_gaming",
+      "label": "Minst3timmar dataspel per vardag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_weekday_internet",
+      "family_id": "internet_time",
+      "label": "Minst3timmar internet per vardag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_weekday_tv_film",
+      "family_id": "film_tv_consumption",
+      "label": "Minst3timmar tv/film per vardag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_weekend_gaming",
+      "family_id": "digital_gaming",
+      "label": "Minst3timmar dataspel per helgdag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_weekend_internet",
+      "family_id": "internet_time",
+      "label": "Minst3timmar internet per helgdag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "child_weekend_tv_film",
+      "family_id": "film_tv_consumption",
+      "label": "Minst3timmar tv/film per helgdag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "childlessness_by_age",
+      "family_id": "own_child_parity",
+      "label": "Har inga registrerade barn",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "church_of_sweden_membership",
+      "family_id": "church_of_sweden_membership",
+      "label": "Medlem i Svenska kyrkan",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "crime_person_victimization",
+      "family_id": "crime_person_victimization",
+      "label": "Självrapporterad utsatthet för personbrott",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "crime_recorded_fraud_history",
+      "family_id": "financial_wrongdoing_history",
+      "label": "Registrerad lagföring för bedrägeri eller bidragsbrott till angiven ålder",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "crime_recorded_lagforing_history",
+      "family_id": "recorded_legal_history",
+      "label": "Registrerad lagföringshistorik till angiven ålder",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "drug_use_and_screen",
+      "family_id": "drug_use_and_screen",
+      "label": "Narkotikaklassade preparat och självrapporterade kriterier",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "enforcement_debt",
+      "family_id": "enforcement_debt",
+      "label": "Aktuell skuld hos Kronofogden",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "foreign_birth_country",
+      "family_id": "birthplace_parental_origin",
+      "label": "Födelseland",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "gambling_participation_and_risk",
+      "family_id": "gambling_participation_and_risk",
+      "label": "Spel om pengar och PGSI-svar",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "gender_identity_self_description",
+      "family_id": "gender_identity_self_description",
+      "label": "Självbeskriven könsidentitet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "grounded_education_code",
+      "family_id": "grounded_education_code",
+      "label": "Registrerad utbildningskod",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "grounded_employee_register_member",
+      "family_id": "grounded_employee_register_member",
+      "label": "Ingår i anställningsregistret",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "grounded_health_self_report",
+      "family_id": "grounded_health_self_report",
+      "label": "Vald självrapporterad hälsoindikator",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "grounded_industry_register_code",
+      "family_id": "grounded_industry_register_code",
+      "label": "Registrerad näringsgrenskod",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "grounded_occupation_register_code",
+      "family_id": "grounded_occupation_register_code",
+      "label": "Registrerad yrkeskod",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_anxiety_severity",
+      "family_id": "health_anxiety",
+      "label": "Ängslan, oro eller ångest enligt självrapport",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_depression_doctor_history",
+      "family_id": "health_depression_diagnosis",
+      "label": "Uppgiven depressionsdiagnos av läkare senaste året",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_disability_status",
+      "family_id": "health_disability_function",
+      "label": "Självupplevd funktionsnedsättning och arbetsförmåga",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_good_general_health",
+      "family_id": "health_good_general_health",
+      "label": "Självskattat allmänt hälsotillstånd",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_good_mental_wellbeing",
+      "family_id": "health_good_mental_wellbeing",
+      "label": "Självskattat psykiskt välbefinnande",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_sleep_severity",
+      "family_id": "health_sleep",
+      "label": "Sömn enligt självrapport",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "health_stress_severity",
+      "family_id": "health_stress",
+      "label": "Stress enligt självrapport",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_boat",
+      "family_id": "boat_ownership_access",
+      "label": "Hushållet äger eller deläger fritidsbåt",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_boat_count_group",
+      "family_id": "boat_ownership_access",
+      "label": "Antal fritidsbåtar som hushållet äger eller deläger",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_boat_inventory",
+      "family_id": "boat_ownership_access",
+      "label": "Modellerat bestånd av fritidsbåtar i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_cat_count_group",
+      "family_id": "household_pets",
+      "label": "Antal katter i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_dog_count_group",
+      "family_id": "household_pets",
+      "label": "Antal hundar i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_person_position",
+      "family_id": "household_composition",
+      "label": "Registrerat hushåll och personens ställning i det",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_pet_any",
+      "family_id": "household_pets",
+      "label": "Husdjur i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_pet_cat",
+      "family_id": "household_pets",
+      "label": "Katt i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_pet_dog",
+      "family_id": "household_pets",
+      "label": "Hund i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_pet_small",
+      "family_id": "household_pets",
+      "label": "Smådjur i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_resident_child_count_group",
+      "family_id": "household_resident_children",
+      "label": "Antal personer i barnställning i hushållet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "household_sailboat",
+      "family_id": "boat_ownership_access",
+      "label": "Segelbåt i hushållets modellerade båtbestånd",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "intersex_variation_self_report",
+      "family_id": "intersex_variation_self_report",
+      "label": "Självrapporterad intersexvariation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "migration_residence_history",
+      "family_id": "migration_residence_history",
+      "label": "Sammanlagd folkbokförd tid i Sverige och senaste grund för bosättning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "monthly_religious_attendance",
+      "family_id": "monthly_religious_attendance",
+      "label": "Besökt gudstjänst eller religiöst möte minst varje månad",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "orientation_disclosure",
+      "family_id": "orientation_disclosure",
+      "label": "Öppenhet om sexuell läggning enligt egen önskan",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "parental_education_background",
+      "family_id": "parental_education_background",
+      "label": "Föräldrarnas utbildning enligt eget svar",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "parental_loss_by_age18",
+      "family_id": "parental_loss",
+      "label": "Föräldraförlust vid eller före18 års ålder",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "parental_loss_by_current_age",
+      "family_id": "parental_loss",
+      "label": "Föräldraförlust under livet hittills",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "person_registered_housing_form",
+      "family_id": "household_housing_form",
+      "label": "Registrerad boendeform",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "personal_religious_affiliation",
+      "family_id": "religious_affiliation",
+      "label": "Egen religiös tillhörighet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "personality_bfas_aspects",
+      "family_id": "personality_bfas_aspects",
+      "label": "Tio modellerade BFAS-aspekter",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "personality_big_five",
+      "family_id": "personality_big_five",
+      "label": "Fem breda personlighetsdimensioner",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "registered_own_child_count_group",
+      "family_id": "own_child_parity",
+      "label": "Antal registrerade egna barn hittills",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "religion_personal_importance",
+      "family_id": "religious_importance",
+      "label": "Religionens betydelse i det egna livet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "religious_service_attendance_frequency",
+      "family_id": "religious_service_attendance_frequency",
+      "label": "Besök av gudstjänst eller religiöst möte",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "scouts_membership_youth_prior",
+      "family_id": "scouts_membership",
+      "label": "Medlem eller ansluten till Scouterna",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "sexual_orientation_self_description",
+      "family_id": "sexual_orientation_self_description",
+      "label": "Självbeskriven sexuell läggning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "smoking_current",
+      "family_id": "smoking",
+      "label": "Nuvarande rökvanor",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "snus_current",
+      "family_id": "snus",
+      "label": "Nuvarande snusvanor",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_ancient_monument",
+      "family_id": "som_ancient_monument",
+      "label": "Besökt fornminne",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_archive",
+      "family_id": "som_archive",
+      "label": "Besökt arkiv",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_art_exhibition",
+      "family_id": "som_art_exhibition",
+      "label": "Gått på konstutställning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_audiobook",
+      "family_id": "som_audiobook",
+      "label": "Lyssnat på ljudbok/talbok",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_board_games",
+      "family_id": "som_board_games",
+      "label": "Spelat brädspel/sällskapsspel",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_book_reading",
+      "family_id": "book_reading",
+      "label": "Läst någon bok",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_choir",
+      "family_id": "som_choir",
+      "label": "Sjungit i kör",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_cinema",
+      "family_id": "cinema_visits",
+      "label": "Gått på bio",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_classical_opera",
+      "family_id": "concerts_performances",
+      "label": "Gått på klassisk konsert/opera",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_crafts",
+      "family_id": "som_crafts",
+      "label": "Sysslat med handarbete/hantverk",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_culture_membership",
+      "family_id": "som_culture_membership",
+      "label": "Medlem i kulturförening",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_dance_performance",
+      "family_id": "som_dance_performance",
+      "label": "Gått på dansföreställning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_dancing",
+      "family_id": "som_dancing",
+      "label": "Dansat",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_demonstration",
+      "family_id": "som_demonstration",
+      "label": "Deltagit i demonstration",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_diary_poetry",
+      "family_id": "som_diary_poetry",
+      "label": "Skrivit dagbok/poesi",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_digital_games",
+      "family_id": "digital_gaming",
+      "label": "Spelat dator-/mobil-/tv-spel",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_documentary",
+      "family_id": "film_tv_consumption",
+      "label": "Sett på dokumentär",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_drawing_painting",
+      "family_id": "som_drawing_painting",
+      "label": "Tecknat/målat",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_environment_membership",
+      "family_id": "som_environment_membership",
+      "label": "Medlem i miljöorganisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_exercise",
+      "family_id": "exercise",
+      "label": "Motionerat/tränat",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_film",
+      "family_id": "film_tv_consumption",
+      "label": "Sett på film",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_friends_socialising",
+      "family_id": "friend_contact",
+      "label": "Umgåtts med vänner",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_historic_site",
+      "family_id": "som_historic_site",
+      "label": "Besökt historisk sevärdhet/byggnad",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_advent_church",
+      "family_id": "holiday_customs",
+      "label": "Varit i kyrkan på första advent",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_eurovision",
+      "family_id": "holiday_customs",
+      "label": "Sett Eurovisionfinalen",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_halloween",
+      "family_id": "holiday_customs",
+      "label": "Firat halloween",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_may_day",
+      "family_id": "holiday_customs",
+      "label": "Deltagit i första maj-demonstration",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_midsummer",
+      "family_id": "holiday_customs",
+      "label": "Firat midsommar",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_national_day",
+      "family_id": "holiday_customs",
+      "label": "Firat nationaldagen",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_ramadan_end",
+      "family_id": "holiday_customs",
+      "label": "Firat ramadans avslutning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_school_ending",
+      "family_id": "holiday_customs",
+      "label": "Firat skolavslutning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_holiday_valentines",
+      "family_id": "holiday_customs",
+      "label": "Firat alla hjärtans dag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_instrument",
+      "family_id": "som_instrument",
+      "label": "Spelat musikinstrument",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_library",
+      "family_id": "library_visits",
+      "label": "Besökt bibliotek",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_museum",
+      "family_id": "museum_visits",
+      "label": "Gått på museum",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_music_listening",
+      "family_id": "som_music_listening",
+      "label": "Lyssnat på musik",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_nature_reserve",
+      "family_id": "som_nature_reserve",
+      "label": "Besökt naturreservat/nationalpark",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_outdoors",
+      "family_id": "som_outdoors",
+      "label": "Varit ute i naturen/friluftsliv",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_photography_filming",
+      "family_id": "som_photography_filming",
+      "label": "Fotograferat/filmat",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_political_discussion",
+      "family_id": "som_political_discussion",
+      "label": "Diskuterat politik",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_political_interest",
+      "family_id": "som_political_interest",
+      "label": "Mycket eller ganska intresserad av politik",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_political_party_member",
+      "family_id": "som_political_party_member",
+      "label": "Medlem i politiskt parti eller förbund",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_pop_rock_concert",
+      "family_id": "concerts_performances",
+      "label": "Gått på rock-/popkonsert",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_reading_to_child",
+      "family_id": "som_reading_to_child",
+      "label": "Läst bok för något barn",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_restaurant_bar_pub",
+      "family_id": "som_restaurant_bar_pub",
+      "label": "Besökt restaurang/bar/pub",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_sports_event",
+      "family_id": "som_sports_event",
+      "label": "Besökt idrottsevenemang",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_sports_outdoors_membership",
+      "family_id": "sport_outdoor_association",
+      "label": "Medlem i idrotts- eller friluftsförening",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_streamed_concert",
+      "family_id": "concerts_performances",
+      "label": "Streamat konsert",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_study_circle",
+      "family_id": "som_study_circle",
+      "label": "Deltagit i studiecirkel/kursverksamhet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_swedish_film",
+      "family_id": "film_tv_consumption",
+      "label": "Sett på svensk film",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_theatre",
+      "family_id": "theatre_visits",
+      "label": "Gått på teater",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_theatre_larp",
+      "family_id": "som_theatre_larp",
+      "label": "Spelat teater, deltagit i lajv etc.",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_tv_series",
+      "family_id": "film_tv_consumption",
+      "label": "Sett på tv-serier",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "som_union_membership",
+      "family_id": "som_union_membership",
+      "label": "Medlem i facklig organisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "trans_experience_self_report",
+      "family_id": "trans_experience_self_report",
+      "label": "Självrapporterad transerfarenhet",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E212",
+      "family_id": "ulf_E212",
+      "label": "Har kommit efter med betalningar ",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E213",
+      "family_id": "ulf_E213",
+      "label": "Har inte råd att ha det tillräckligt varmt i bostaden",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E214",
+      "family_id": "ulf_E214",
+      "label": "Har inte råd med internet i bostaden",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E215",
+      "family_id": "ulf_E215",
+      "label": "Har inte råd med dator",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E216",
+      "family_id": "ulf_E216",
+      "label": "Har inte råd att laga en måltid med kött, kyckling, fisk eller vegetariskt alternativ varannan dag",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E217",
+      "family_id": "ulf_E217",
+      "label": "Har inte råd med två par skor, inkl. vinterskor",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E218",
+      "family_id": "ulf_E218",
+      "label": "Har inte råd med nya kläder",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E219",
+      "family_id": "ulf_E219",
+      "label": "Har inte råd att ersätta utslitna möbler",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E220",
+      "family_id": "ulf_E220",
+      "label": "Har inte råd att träffa vänner/släkt för att fika eller äta middag minst en gång i månaden",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E222",
+      "family_id": "ulf_E222",
+      "label": "Har inte råd att varje vecka spendera en mindre summa på sig själv",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E223",
+      "family_id": "ulf_E223",
+      "label": "Har inte råd att åka på en veckas semester per år",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E224",
+      "family_id": "ulf_E224",
+      "label": "Har inte råd med bil",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_E640",
+      "family_id": "ulf_E640",
+      "label": "Saknar kontantmarginal",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_F556",
+      "family_id": "ulf_F556",
+      "label": "Semesterresa minst en vecka under de senaste 12 månaderna",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_economic_ease",
+      "family_id": "economic_ease",
+      "label": "Hur hushållsekonomin går ihop",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "ulf_paid_leisure",
+      "family_id": "paid_leisure",
+      "label": "Regelbunden fritidsaktivitet som kostar pengar",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "vaping_current",
+      "family_id": "vaping",
+      "label": "Nuvarande vejpvanor",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering",
+      "family_id": "volunteering",
+      "label": "Arbetat ideellt",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_cooperative",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Kooperativ",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_culture",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Kulturorganisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_housing",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Organisation för boende",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_interest_union",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Intresseorganisation eller fackförening",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_leisure",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Fritidsorganisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_movement_political",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Social rörelse eller politisk organisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_religious",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Religiös organisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_social",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Organisation med social inriktning",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "volunteering_sport",
+      "family_id": "volunteering",
+      "label": "Ideellt arbete: Idrottsorganisation",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "weekly_prayer",
+      "family_id": "weekly_prayer",
+      "label": "Bett till Gud minst varje vecka",
+      "status": "active_with_scope"
+    },
+    {
+      "id": "young_adult_relationship_status",
+      "family_id": "young_adult_relationship_status",
+      "label": "Självbeskriven relationsstatus",
+      "status": "active_with_scope"
+    }
+  ],
+  "named_examples": [
+    {
+      "label": "alcohol use and screen",
+      "families": [
+        "alcohol_use_and_screen"
+      ]
+    },
+    {
+      "label": "belief in god",
+      "families": [
+        "belief_in_god"
+      ]
+    },
+    {
+      "label": "birthplace parental origin",
+      "families": [
+        "birthplace_parental_origin"
+      ]
+    },
+    {
+      "label": "boat ownership access",
+      "families": [
+        "boat_ownership_access"
+      ]
+    },
+    {
+      "label": "book reading",
+      "families": [
+        "book_reading"
+      ]
+    },
+    {
+      "label": "child adult led activity",
+      "families": [
+        "child_adult_led_activity"
+      ]
+    },
+    {
+      "label": "child news",
+      "families": [
+        "child_news"
+      ]
+    },
+    {
+      "label": "child selfrated general health",
+      "families": [
+        "child_selfrated_general_health"
+      ]
+    },
+    {
+      "label": "church of sweden membership",
+      "families": [
+        "church_of_sweden_membership"
+      ]
+    },
+    {
+      "label": "cinema visits",
+      "families": [
+        "cinema_visits"
+      ]
+    },
+    {
+      "label": "concerts performances",
+      "families": [
+        "concerts_performances"
+      ]
+    },
+    {
+      "label": "crime person victimization",
+      "families": [
+        "crime_person_victimization"
+      ]
+    },
+    {
+      "label": "digital gaming",
+      "families": [
+        "digital_gaming"
+      ]
+    },
+    {
+      "label": "drug use and screen",
+      "families": [
+        "drug_use_and_screen"
+      ]
+    },
+    {
+      "label": "economic ease",
+      "families": [
+        "economic_ease"
+      ]
+    },
+    {
+      "label": "enforcement debt",
+      "families": [
+        "enforcement_debt"
+      ]
+    },
+    {
+      "label": "exercise",
+      "families": [
+        "exercise"
+      ]
+    },
+    {
+      "label": "family adoptive step shared custody",
+      "families": [
+        "family_adoptive_step_shared_custody"
+      ]
+    },
+    {
+      "label": "film tv consumption",
+      "families": [
+        "film_tv_consumption"
+      ]
+    },
+    {
+      "label": "financial wrongdoing history",
+      "families": [
+        "financial_wrongdoing_history"
+      ]
+    },
+    {
+      "label": "friend contact",
+      "families": [
+        "friend_contact"
+      ]
+    },
+    {
+      "label": "gambling participation and risk",
+      "families": [
+        "gambling_participation_and_risk"
+      ]
+    },
+    {
+      "label": "gender identity self description",
+      "families": [
+        "gender_identity_self_description"
+      ]
+    },
+    {
+      "label": "grounded education code",
+      "families": [
+        "grounded_education_code"
+      ]
+    },
+    {
+      "label": "grounded employee register member",
+      "families": [
+        "grounded_employee_register_member"
+      ]
+    },
+    {
+      "label": "grounded health self report",
+      "families": [
+        "grounded_health_self_report"
+      ]
+    },
+    {
+      "label": "grounded industry register code",
+      "families": [
+        "grounded_industry_register_code"
+      ]
+    },
+    {
+      "label": "grounded occupation register code",
+      "families": [
+        "grounded_occupation_register_code"
+      ]
+    },
+    {
+      "label": "health anxiety",
+      "families": [
+        "health_anxiety"
+      ]
+    },
+    {
+      "label": "health depression diagnosis",
+      "families": [
+        "health_depression_diagnosis"
+      ]
+    },
+    {
+      "label": "health disability function",
+      "families": [
+        "health_disability_function"
+      ]
+    },
+    {
+      "label": "health good general health",
+      "families": [
+        "health_good_general_health"
+      ]
+    },
+    {
+      "label": "health good mental wellbeing",
+      "families": [
+        "health_good_mental_wellbeing"
+      ]
+    },
+    {
+      "label": "health sleep",
+      "families": [
+        "health_sleep"
+      ]
+    },
+    {
+      "label": "health stress",
+      "families": [
+        "health_stress"
+      ]
+    },
+    {
+      "label": "holiday customs",
+      "families": [
+        "holiday_customs"
+      ]
+    },
+    {
+      "label": "household composition",
+      "families": [
+        "household_composition"
+      ]
+    },
+    {
+      "label": "household housing form",
+      "families": [
+        "household_housing_form"
+      ]
+    },
+    {
+      "label": "household pets",
+      "families": [
+        "household_pets"
+      ]
+    },
+    {
+      "label": "household resident children",
+      "families": [
+        "household_resident_children"
+      ]
+    },
+    {
+      "label": "internet time",
+      "families": [
+        "internet_time"
+      ]
+    },
+    {
+      "label": "intersex variation self report",
+      "families": [
+        "intersex_variation_self_report"
+      ]
+    },
+    {
+      "label": "library visits",
+      "families": [
+        "library_visits"
+      ]
+    },
+    {
+      "label": "migration residence history",
+      "families": [
+        "migration_residence_history"
+      ]
+    },
+    {
+      "label": "monthly religious attendance",
+      "families": [
+        "monthly_religious_attendance"
+      ]
+    },
+    {
+      "label": "museum visits",
+      "families": [
+        "museum_visits"
+      ]
+    },
+    {
+      "label": "orientation disclosure",
+      "families": [
+        "orientation_disclosure"
+      ]
+    },
+    {
+      "label": "own child parity",
+      "families": [
+        "own_child_parity"
+      ]
+    },
+    {
+      "label": "paid leisure",
+      "families": [
+        "paid_leisure"
+      ]
+    },
+    {
+      "label": "parental education background",
+      "families": [
+        "parental_education_background"
+      ]
+    },
+    {
+      "label": "parental loss",
+      "families": [
+        "parental_loss"
+      ]
+    },
+    {
+      "label": "personality bfas aspects",
+      "families": [
+        "personality_bfas_aspects"
+      ]
+    },
+    {
+      "label": "personality big five",
+      "families": [
+        "personality_big_five"
+      ]
+    },
+    {
+      "label": "recorded legal history",
+      "families": [
+        "recorded_legal_history"
+      ]
+    },
+    {
+      "label": "religious affiliation",
+      "families": [
+        "religious_affiliation"
+      ]
+    },
+    {
+      "label": "religious importance",
+      "families": [
+        "religious_importance"
+      ]
+    },
+    {
+      "label": "religious service attendance frequency",
+      "families": [
+        "religious_service_attendance_frequency"
+      ]
+    },
+    {
+      "label": "scouts membership",
+      "families": [
+        "scouts_membership"
+      ]
+    },
+    {
+      "label": "sexual orientation self description",
+      "families": [
+        "sexual_orientation_self_description"
+      ]
+    },
+    {
+      "label": "smoking",
+      "families": [
+        "smoking"
+      ]
+    },
+    {
+      "label": "snus",
+      "families": [
+        "snus"
+      ]
+    },
+    {
+      "label": "som ancient monument",
+      "families": [
+        "som_ancient_monument"
+      ]
+    },
+    {
+      "label": "som archive",
+      "families": [
+        "som_archive"
+      ]
+    },
+    {
+      "label": "som art exhibition",
+      "families": [
+        "som_art_exhibition"
+      ]
+    },
+    {
+      "label": "som audiobook",
+      "families": [
+        "som_audiobook"
+      ]
+    },
+    {
+      "label": "som board games",
+      "families": [
+        "som_board_games"
+      ]
+    },
+    {
+      "label": "som choir",
+      "families": [
+        "som_choir"
+      ]
+    },
+    {
+      "label": "som crafts",
+      "families": [
+        "som_crafts"
+      ]
+    },
+    {
+      "label": "som culture membership",
+      "families": [
+        "som_culture_membership"
+      ]
+    },
+    {
+      "label": "som dance performance",
+      "families": [
+        "som_dance_performance"
+      ]
+    },
+    {
+      "label": "som dancing",
+      "families": [
+        "som_dancing"
+      ]
+    },
+    {
+      "label": "som demonstration",
+      "families": [
+        "som_demonstration"
+      ]
+    },
+    {
+      "label": "som diary poetry",
+      "families": [
+        "som_diary_poetry"
+      ]
+    },
+    {
+      "label": "som drawing painting",
+      "families": [
+        "som_drawing_painting"
+      ]
+    },
+    {
+      "label": "som environment membership",
+      "families": [
+        "som_environment_membership"
+      ]
+    },
+    {
+      "label": "som historic site",
+      "families": [
+        "som_historic_site"
+      ]
+    },
+    {
+      "label": "som instrument",
+      "families": [
+        "som_instrument"
+      ]
+    },
+    {
+      "label": "som music listening",
+      "families": [
+        "som_music_listening"
+      ]
+    },
+    {
+      "label": "som nature reserve",
+      "families": [
+        "som_nature_reserve"
+      ]
+    },
+    {
+      "label": "som outdoors",
+      "families": [
+        "som_outdoors"
+      ]
+    },
+    {
+      "label": "som photography filming",
+      "families": [
+        "som_photography_filming"
+      ]
+    },
+    {
+      "label": "som political discussion",
+      "families": [
+        "som_political_discussion"
+      ]
+    },
+    {
+      "label": "som political interest",
+      "families": [
+        "som_political_interest"
+      ]
+    },
+    {
+      "label": "som political party member",
+      "families": [
+        "som_political_party_member"
+      ]
+    },
+    {
+      "label": "som reading to child",
+      "families": [
+        "som_reading_to_child"
+      ]
+    },
+    {
+      "label": "som restaurant bar pub",
+      "families": [
+        "som_restaurant_bar_pub"
+      ]
+    },
+    {
+      "label": "som sports event",
+      "families": [
+        "som_sports_event"
+      ]
+    },
+    {
+      "label": "som study circle",
+      "families": [
+        "som_study_circle"
+      ]
+    },
+    {
+      "label": "som theatre larp",
+      "families": [
+        "som_theatre_larp"
+      ]
+    },
+    {
+      "label": "som union membership",
+      "families": [
+        "som_union_membership"
+      ]
+    },
+    {
+      "label": "sport outdoor association",
+      "families": [
+        "sport_outdoor_association"
+      ]
+    },
+    {
+      "label": "theatre visits",
+      "families": [
+        "theatre_visits"
+      ]
+    },
+    {
+      "label": "trans experience self report",
+      "families": [
+        "trans_experience_self_report"
+      ]
+    },
+    {
+      "label": "ulf E212",
+      "families": [
+        "ulf_E212"
+      ]
+    },
+    {
+      "label": "ulf E213",
+      "families": [
+        "ulf_E213"
+      ]
+    },
+    {
+      "label": "ulf E214",
+      "families": [
+        "ulf_E214"
+      ]
+    },
+    {
+      "label": "ulf E215",
+      "families": [
+        "ulf_E215"
+      ]
+    },
+    {
+      "label": "ulf E216",
+      "families": [
+        "ulf_E216"
+      ]
+    },
+    {
+      "label": "ulf E217",
+      "families": [
+        "ulf_E217"
+      ]
+    },
+    {
+      "label": "ulf E218",
+      "families": [
+        "ulf_E218"
+      ]
+    },
+    {
+      "label": "ulf E219",
+      "families": [
+        "ulf_E219"
+      ]
+    },
+    {
+      "label": "ulf E220",
+      "families": [
+        "ulf_E220"
+      ]
+    },
+    {
+      "label": "ulf E222",
+      "families": [
+        "ulf_E222"
+      ]
+    },
+    {
+      "label": "ulf E223",
+      "families": [
+        "ulf_E223"
+      ]
+    },
+    {
+      "label": "ulf E224",
+      "families": [
+        "ulf_E224"
+      ]
+    },
+    {
+      "label": "ulf E640",
+      "families": [
+        "ulf_E640"
+      ]
+    },
+    {
+      "label": "ulf F556",
+      "families": [
+        "ulf_F556"
+      ]
+    },
+    {
+      "label": "vaping",
+      "families": [
+        "vaping"
+      ]
+    },
+    {
+      "label": "volunteering",
+      "families": [
+        "volunteering"
+      ]
+    },
+    {
+      "label": "weekly prayer",
+      "families": [
+        "weekly_prayer"
+      ]
+    },
+    {
+      "label": "young adult relationship status",
+      "families": [
+        "young_adult_relationship_status"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2366 @@
+{
+  "description": "Exact Asha fresh8 life record and plans: useful shoe action was excluded because its only anchor is a negative parental-loss assignment. All values are synthetic. No repaired output.",
+  "source_files": {
+    "profile": {
+      "path": "artifacts/rich/gemma_styleguide_v3_fresh8/profiles/efb5ebbcacb7983850909e61fd81a7e4.json",
+      "sha256": "0d65dfcf31f51d8ae3691f7b0ed3f23725c02e6f348f8e3f71b024d42e2cc378"
+    },
+    "anchors": {
+      "path": "artifacts/rich/gemma_styleguide_v3_fresh8/stages/efb5ebbcacb7983850909e61fd81a7e4/narrative_anchors.json",
+      "sha256": "39b94963183a79e6d2bbdec1b92faff90cecaec678849f70dd2b3f71a978f139"
+    },
+    "passages": {
+      "path": "artifacts/rich/gemma_styleguide_v3_fresh8/stages/efb5ebbcacb7983850909e61fd81a7e4/narrative_passages.json",
+      "sha256": "92d70851f79c6619d59409ee4a5e744ff4c218cb9d22da866171b443ce810e20"
+    }
+  },
+  "row": {
+    "id": "efb5ebbcacb7983850909e61fd81a7e4",
+    "base": {
+      "uuid": "efb5ebbcacb7983850909e61fd81a7e4",
+      "name": "Asha Persson",
+      "first_name": "Asha",
+      "last_name": "Persson",
+      "age": 3,
+      "age_is_lower_bound": false,
+      "sex": "Kvinna",
+      "registered_sex_code": "2",
+      "marital_status": "ogift",
+      "household_type": null,
+      "education_level": null,
+      "occupation": null,
+      "occupation_code": null,
+      "industry": null,
+      "employment_status": null,
+      "country_of_birth": "Sverige",
+      "background": "inrikes född med två inrikes födda föräldrar",
+      "kommun": "Malmö",
+      "lan": "Skåne",
+      "country": "Sverige",
+      "kommun_code": "1280",
+      "county_code": "12",
+      "pronouns": null,
+      "gender_identity": null,
+      "sexual_orientation": null,
+      "partner_gender": null,
+      "disability": null,
+      "conditions": null,
+      "personality": null,
+      "health_contact": null,
+      "grounded_dossier": {
+        "schema_version": "1.0",
+        "identity": {
+          "name": "Asha Persson",
+          "age": 3,
+          "age_label": "3 år",
+          "age_is_lower_bound": false,
+          "kommun": "Malmö",
+          "pronouns": null
+        },
+        "facts": [
+          {
+            "id": "f001",
+            "text": "Asha Persson är 3 år.",
+            "fields": [
+              "persona"
+            ],
+            "source_ids": [
+              "scb_population_2025"
+            ],
+            "provenance": {
+              "attribute": "demographic_joint",
+              "value": {
+                "county_code": "12",
+                "age": "3",
+                "registered_sex": "2",
+                "marital_code": "OG"
+              },
+              "source_ids": [
+                "scb_population_2025"
+              ],
+              "cell": {
+                "county_code": "12",
+                "county": "Skåne",
+                "marital_code": "OG",
+                "age": "3",
+                "sex_code": "2",
+                "year": "2025",
+                "population": "7160"
+              },
+              "numerator": 7160.0,
+              "denominator": 10605545.0,
+              "probability": 0.0006751185346910508,
+              "uniform_draw": 0.44880141600286494
+            }
+          },
+          {
+            "id": "f002",
+            "text": "Asha Persson bor i Malmö kommun.",
+            "fields": [
+              "persona"
+            ],
+            "source_ids": [
+              "scb_municipalities_2025"
+            ],
+            "provenance": {
+              "attribute": "municipality",
+              "value": "1280",
+              "source_ids": [
+                "scb_municipalities_2025"
+              ],
+              "cell": {
+                "municipality_code": "1280",
+                "municipality": "Malmö",
+                "county_code": "12",
+                "population": "367924"
+              },
+              "numerator": 367924.0,
+              "denominator": 1433082.0,
+              "probability": 0.2567361811815374,
+              "uniform_draw": 0.4539994655307156,
+              "conditional_on": {
+                "county_code": "12"
+              },
+              "approximation": "Independent of age, registered sex and marital status within county"
+            }
+          },
+          {
+            "id": "f003",
+            "text": "Asha Persson är född i Sverige och har två föräldrar som är födda i Sverige.",
+            "fields": [
+              "cultural_background"
+            ],
+            "source_ids": [
+              "scb_background_2025"
+            ],
+            "provenance": {
+              "attribute": "background",
+              "value": "6",
+              "source_ids": [
+                "scb_background_2025"
+              ],
+              "cell": {
+                "Region": "12",
+                "Region_text": "Skåne län",
+                "UtlBakgrund": "6",
+                "UtlBakgrund_text": "inrikes födda med två inrikes födda föräldrar",
+                "Alder": "3",
+                "Alder_text": "3 år",
+                "Kon": "2",
+                "Kon_text": "kvinnor",
+                "Tid": "2025",
+                "Tid_text": "2025",
+                "count": "3949"
+              },
+              "numerator": 3949.0,
+              "denominator": 7166.0,
+              "probability": 0.551074518559866,
+              "uniform_draw": 0.8287682495838687,
+              "conditional_on": {
+                "county": "12",
+                "age": "3",
+                "registered_sex": "2"
+              }
+            }
+          }
+        ],
+        "field_states": {
+          "persona": "known",
+          "cultural_background": "known",
+          "professional_persona": "undisclosed",
+          "skills_and_expertise": "undisclosed",
+          "hobbies_and_interests": "undisclosed",
+          "career_goals_and_ambitions": "undisclosed",
+          "sports_persona": "undisclosed",
+          "arts_persona": "undisclosed",
+          "travel_persona": "undisclosed",
+          "culinary_persona": "undisclosed",
+          "healthcare_persona": "undisclosed"
+        },
+        "assignments": [
+          {
+            "attribute": "demographic_joint",
+            "value": {
+              "county_code": "12",
+              "age": "3",
+              "registered_sex": "2",
+              "marital_code": "OG"
+            },
+            "source_ids": [
+              "scb_population_2025"
+            ],
+            "cell": {
+              "county_code": "12",
+              "county": "Skåne",
+              "marital_code": "OG",
+              "age": "3",
+              "sex_code": "2",
+              "year": "2025",
+              "population": "7160"
+            },
+            "numerator": 7160.0,
+            "denominator": 10605545.0,
+            "probability": 0.0006751185346910508,
+            "uniform_draw": 0.44880141600286494
+          },
+          {
+            "attribute": "municipality",
+            "value": "1280",
+            "source_ids": [
+              "scb_municipalities_2025"
+            ],
+            "cell": {
+              "municipality_code": "1280",
+              "municipality": "Malmö",
+              "county_code": "12",
+              "population": "367924"
+            },
+            "numerator": 367924.0,
+            "denominator": 1433082.0,
+            "probability": 0.2567361811815374,
+            "uniform_draw": 0.4539994655307156,
+            "conditional_on": {
+              "county_code": "12"
+            },
+            "approximation": "Independent of age, registered sex and marital status within county"
+          },
+          {
+            "attribute": "fictional_given_name",
+            "value": "Asha",
+            "source_ids": [
+              "scb_given_names_2020"
+            ],
+            "cell": {
+              "Tilltalsnamn": "AshaK",
+              "Tilltalsnamn_text": "Asha",
+              "Tid": "2020",
+              "Tid_text": "2020",
+              "count": "631",
+              "registered_sex": "2"
+            },
+            "numerator": 631.0,
+            "denominator": 4891548.0,
+            "probability": 0.00012899801862314343,
+            "uniform_draw": 0.12162771725471155,
+            "interpretation": "Fictional identifier from a historical truncated name list; not a calibrated identity, heritage or pronoun assignment"
+          },
+          {
+            "attribute": "fictional_surname",
+            "value": "Persson",
+            "source_ids": [
+              "scb_surnames_2020"
+            ],
+            "cell": {
+              "Efternamn": "Persson",
+              "Efternamn_text": "Persson",
+              "Tid": "2020",
+              "Tid_text": "2020",
+              "count": "94803"
+            },
+            "numerator": 94803.0,
+            "denominator": 8882260.0,
+            "probability": 0.010673297111320767,
+            "uniform_draw": 0.7338552074050865,
+            "interpretation": "Fictional identifier independent of birthplace and given name; no heritage inference"
+          },
+          {
+            "attribute": "background",
+            "value": "6",
+            "source_ids": [
+              "scb_background_2025"
+            ],
+            "cell": {
+              "Region": "12",
+              "Region_text": "Skåne län",
+              "UtlBakgrund": "6",
+              "UtlBakgrund_text": "inrikes födda med två inrikes födda föräldrar",
+              "Alder": "3",
+              "Alder_text": "3 år",
+              "Kon": "2",
+              "Kon_text": "kvinnor",
+              "Tid": "2025",
+              "Tid_text": "2025",
+              "count": "3949"
+            },
+            "numerator": 3949.0,
+            "denominator": 7166.0,
+            "probability": 0.551074518559866,
+            "uniform_draw": 0.8287682495838687,
+            "conditional_on": {
+              "county": "12",
+              "age": "3",
+              "registered_sex": "2"
+            }
+          }
+        ],
+        "sources": {
+          "scb_background_2025": {
+            "publisher": "Statistics Sweden (SCB)",
+            "title": "Antal personer efter region, utländsk/svensk bakgrund, ålder, kön, tabellinnehåll och år",
+            "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0101/BE0101Q/UtlSvBakgFinCKM",
+            "reference_year": 2025,
+            "cache_path": "data/scb/background_by_county_age_sex_2025.csv",
+            "cache_sha256": "ec5ed7f7f6247f7bb03ac32d06e98d8f879e00b12c959f894e127d059d46928e",
+            "measure": "Count in published cell",
+            "population": "Registered population by county, age and registered sex",
+            "uncertainty": "2025 Cell Key Method",
+            "query_selection": {
+              "Region": [
+                "01",
+                "03",
+                "04",
+                "05",
+                "06",
+                "07",
+                "08",
+                "09",
+                "10",
+                "12",
+                "13",
+                "14",
+                "17",
+                "18",
+                "19",
+                "20",
+                "21",
+                "22",
+                "23",
+                "24",
+                "25"
+              ],
+              "UtlBakgrund": [
+                "08",
+                "4",
+                "5",
+                "6"
+              ],
+              "Alder": [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "20",
+                "21",
+                "22",
+                "23",
+                "24",
+                "25",
+                "26",
+                "27",
+                "28",
+                "29",
+                "30",
+                "31",
+                "32",
+                "33",
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46",
+                "47",
+                "48",
+                "49",
+                "50",
+                "51",
+                "52",
+                "53",
+                "54",
+                "55",
+                "56",
+                "57",
+                "58",
+                "59",
+                "60",
+                "61",
+                "62",
+                "63",
+                "64",
+                "65",
+                "66",
+                "67",
+                "68",
+                "69",
+                "70",
+                "71",
+                "72",
+                "73",
+                "74",
+                "75",
+                "76",
+                "77",
+                "78",
+                "79",
+                "80",
+                "81",
+                "82",
+                "83",
+                "84",
+                "85",
+                "86",
+                "87",
+                "88",
+                "89",
+                "90",
+                "91",
+                "92",
+                "93",
+                "94",
+                "95",
+                "96",
+                "97",
+                "98",
+                "99",
+                "100+1"
+              ],
+              "Kon": [
+                "1",
+                "2"
+              ],
+              "Tid": [
+                "2025"
+              ]
+            },
+            "query_code": "src/fetch_scb_v2.py",
+            "accessed": "2026-11-19"
+          },
+          "scb_given_names_2020": {
+            "publisher": "Statistics Sweden (SCB)",
+            "title": "given_names_2020",
+            "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0001/BE0001G/BE0001TNamn10",
+            "reference_year": 2020,
+            "cache_path": "data/scb/given_names_2020.csv",
+            "cache_sha256": "0aa35d477eaca8ef17d0a434152b6d85bc3557bf3cf5caab256d7d03aa812698",
+            "measure": "Count in published cell",
+            "population": "Historical name bearers; truncated published list, not all names",
+            "uncertainty": "Name list truncation; surname and given-name joint distribution not calibrated; no identity inference",
+            "query_selection": {
+              "Tilltalsnamn": "*",
+              "Tid": [
+                "2020"
+              ]
+            },
+            "query_code": "src/fetch_scb_v2.py",
+            "accessed": "2026-11-19"
+          },
+          "scb_municipalities_2025": {
+            "publisher": "Statistics Sweden (SCB)",
+            "title": "Population by region, marital status, age, sex, observations and year",
+            "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningCKM",
+            "reference_year": 2025,
+            "cache_path": "data/scb_municipality_2025.csv",
+            "cache_sha256": "22019eb7bd419e550face85e00de8e9fd84d88d81341d267b772359e83e05b1a",
+            "measure": "Registered population count by municipality, all ages, sexes and civil statuses",
+            "population": "Registered population of Sweden, all ages",
+            "uncertainty": "Cell Key Method; municipality split is not conditional on age/sex/civil status",
+            "query_code": "src/fetch_scb.py",
+            "accessed": "2026-10-05"
+          },
+          "scb_population_2025": {
+            "publisher": "Statistics Sweden (SCB)",
+            "title": "Population by region, marital status, age, sex, observations and year",
+            "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningCKM",
+            "reference_year": 2025,
+            "cache_path": "data/scb_county_age_sex_marital_2025.csv",
+            "cache_sha256": "b79588d6ab6a7e9366f7a99bb328db81922a2ab4705c4ccab6645cc16e643f2d",
+            "measure": "Registered population count by county, exact age (100+ open), registered sex and civil status",
+            "population": "Registered population of Sweden, all ages",
+            "uncertainty": "2025 Cell Key Method disclosure control perturbs cells; municipality/county totals differ slightly",
+            "query_code": "src/fetch_scb.py",
+            "accessed": "2026-10-05"
+          },
+          "scb_surnames_2020": {
+            "publisher": "Statistics Sweden (SCB)",
+            "title": "surnames_2020",
+            "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/BE/BE0001/BE0001G/BE0001ENamn10",
+            "reference_year": 2020,
+            "cache_path": "data/scb/surnames_2020.csv",
+            "cache_sha256": "28377a9f7b03e08cce8faf896b31a3e79bf7f0c912e848dd47ae813e152412b1",
+            "measure": "Count in published cell",
+            "population": "Historical name bearers; truncated published list, not all names",
+            "uncertainty": "Name list truncation; surname and given-name joint distribution not calibrated; no identity inference",
+            "query_selection": {
+              "Efternamn": "*",
+              "Tid": [
+                "2020"
+              ]
+            },
+            "query_code": "src/fetch_scb_v2.py",
+            "accessed": "2026-11-19"
+          }
+        },
+        "limitations": [
+          "The base population is Sweden's registered population in 2025; cells are aggregate counts, not individual records.",
+          "Municipality is sampled by its population share within county, independently of age, registered sex and marital status. Municipality-specific conditional distributions are not established.",
+          "Background and education are drawn independently conditional on county, age and registered sex; their unobserved joint distribution is not reconstructed.",
+          "National 2024 employee rates conditional on age band, registered sex and education are transported to the 2025 base. Geographic, background and within-band age employment differences are not reconstructed.",
+          "Industry is conditional on occupation, age band and registered sex; its remaining relationship with education and geography is not established.",
+          "2024 national health-survey rates are transported to 2025. One available health indicator is randomly selected per adult independently of its outcome. This observation policy is not a population prevalence or disclosure estimate. No health comorbidity distribution is asserted.",
+          "Fictional names use truncated historical name tables as a naming aid. Their joint distribution with age, origin, municipality and marital status is not calibrated; no identity or heritage is inferred from a name.",
+          "Pronouns, gender identity, sexual orientation, partner gender, household composition, income, religion, politics, disability and criminal history remain unknown unless separately sourced. Unknown never means absent.",
+          "An unselected health condition is unknown; a negative selected indicator is not evidence of general good health. No care access, treatments, disability or daily impact is inferred.",
+          "Survey confidence intervals and register disclosure-control limits are retained. This sampler does not claim a validated full joint population model or production release approval."
+        ],
+        "population_reference_year": 2025,
+        "narrative_allocation_policy": "grounded-field-allocation-v2",
+        "sampling": {
+          "algorithm": "grounded-population-v1",
+          "seed": 2026112901,
+          "index": 2,
+          "code_sha256": "8d2c087863dd8526bde39718ed978d559709cc62a2e99229484ce7a5f1f4a8ea",
+          "source_manifest_sha256": "10d5c09561c947c6437fa3e3f2c5effc6197cf4431334452cf7f532c9e84adf0"
+        }
+      }
+    }
+  },
+  "assignments": [
+    {
+      "id": "church_of_sweden_membership",
+      "label_sv": "Medlem i Svenska kyrkan",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "empirical_assignment",
+      "source_ids": [
+        "church_members_2025"
+      ],
+      "unit": "person",
+      "reference_period": "year-end 2025",
+      "reference_year": 2025,
+      "distribution": {
+        "kind": "categorical",
+        "conditioning": {},
+        "source_locator": "p1",
+        "raw_percent": {
+          "yes": 50.7,
+          "no": 49.3
+        },
+        "target_probabilities": {
+          "yes": 0.507,
+          "no": 0.493
+        },
+        "probabilities": {
+          "yes": 0.507,
+          "no": 0.493
+        }
+      },
+      "draw": 0.9898501784460612,
+      "notes": [
+        "Membership, belief and observance are separate axes",
+        "All-resident membership marginal; age/origin dependencies are unmeasured here.",
+        "Membership does not establish belief, attendance or exclusive affiliation"
+      ],
+      "domain": "religion",
+      "eligible_population": {
+        "minimum_age": 0,
+        "maximum_age": null
+      },
+      "narrative_policy": "A measured state/frequency is an anchor, not a mandatory topic or a personality/skill/motive claim."
+    },
+    {
+      "id": "enforcement_debt",
+      "label_sv": "Aktuell skuld hos Kronofogden",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "empirical_assignment",
+      "source_ids": [
+        "kronofogden_residents_2025"
+      ],
+      "unit": "person",
+      "reference_period": "2025-12-31",
+      "reference_year": 2025,
+      "distribution": {
+        "kind": "categorical",
+        "conditioning": {
+          "cell_kind": "joint_cells",
+          "cell": {
+            "age_min": 0,
+            "age_max": 17,
+            "registered_sex": "female",
+            "count": 148,
+            "denominator_count": 1034168,
+            "percent": 0.014311021033333076,
+            "source_keys": [
+              "0-17",
+              "female"
+            ],
+            "margin_percent_points": null,
+            "derivation": "100 * resident debtors / summed2025SCB cells for matching age/registered sex"
+          }
+        },
+        "source_locator": {
+          "section": "Så skuldsatta är olika åldersgrupper"
+        },
+        "raw_percent": {},
+        "target_probabilities": {
+          "yes": 0.00014311021033333075,
+          "no": 0.9998568897896667
+        },
+        "probabilities": {
+          "yes": 0.00014311021033333075,
+          "no": 0.9998568897896667
+        }
+      },
+      "draw": 0.4254221373134984,
+      "notes": [
+        "Derived rate denominator provenance: {\"url\": \"https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningCKM\", \"cache_path\": \"data/scb_county_age_sex_marital_2025.csv\", \"sha256\": \"b79588d6ab6a7e9366f7a99bb328db81922a2ab4705c4ccab6645cc16e643f2d\", \"year\": 2025}",
+        "Debt registration is not criminal history, ordinary mortgage debt, insolvency or lifetime debt exposure.",
+        "Headline342135 includes569children but describes4.03% with adult denominator. Prefer age/sex count-derived rates below.",
+        "All-register headline449703 includes people not in resident frame; not interchangeable.",
+        "Denominators sum SCB county/age/registered-sex/civil-status cells; disclosure control makes these approximate, not exact national totals."
+      ],
+      "domain": "economy",
+      "eligible_population": {
+        "country": "Sweden",
+        "minimum_age": 0,
+        "maximum_age": null
+      },
+      "narrative_policy": "A measured state/frequency is an anchor, not a mandatory topic or a personality/skill/motive claim."
+    },
+    {
+      "id": "household_person_position",
+      "label_sv": "Registrerat hushåll och personens ställning i det",
+      "value": {
+        "household_type": "ÖMB25",
+        "position": "BBarn"
+      },
+      "value_sv": {
+        "household_type": "övriga hushåll med barn 0–24 år",
+        "position": "barn"
+      },
+      "value_labels": {
+        "household_type": {
+          "E90": "samtliga hushåll",
+          "ESUB": "ensamstående utan barn",
+          "ESMB25": "ensamstående med barn 0–24 år",
+          "ESMB24": "ensamstående med barn  25+ år",
+          "SMUB": "sammanboende utan barn",
+          "SBMB25": "sammanboende med barn 0–24 år",
+          "SBMB24": "sammanboende med barn 25+ år",
+          "OVRIUB": "övriga hushåll utan barn",
+          "ÖMB25": "övriga hushåll med barn 0–24 år",
+          "ÖMB24": "övriga hushåll med barn 25+ år",
+          "SAKNAS": "uppgift saknas"
+        },
+        "position": {
+          "SAMTLH": "samtliga hushåll",
+          "BBarn": "barn",
+          "Bensf": "ensamstående föräldrar",
+          "Bensm": "ensamboende personer",
+          "Bsamm": "personer i samboförhållande",
+          "Bgift": "personer i gift par/ registrerad partner",
+          "Bbild": "ej ensamboende personer, övriga",
+          "Bovri": "uppgift saknas"
+        }
+      },
+      "origin": "empirical_assignment",
+      "source_ids": [
+        "scb_household_position"
+      ],
+      "unit": "person",
+      "reference_period": "31 December 2025",
+      "distribution": {
+        "states": [
+          {
+            "household_type": "ESMB25",
+            "position": "BBarn"
+          },
+          {
+            "household_type": "SBMB25",
+            "position": "BBarn"
+          },
+          {
+            "household_type": "OVRIUB",
+            "position": "Bbild"
+          },
+          {
+            "household_type": "ÖMB25",
+            "position": "BBarn"
+          },
+          {
+            "household_type": "ÖMB25",
+            "position": "Bbild"
+          },
+          {
+            "household_type": "ÖMB24",
+            "position": "Bbild"
+          },
+          {
+            "household_type": "SAKNAS",
+            "position": "Bovri"
+          }
+        ],
+        "state_counts": [
+          {
+            "value": {
+              "household_type": "ESMB25",
+              "position": "BBarn"
+            },
+            "count": 4975
+          },
+          {
+            "value": {
+              "household_type": "SBMB25",
+              "position": "BBarn"
+            },
+            "count": 41682
+          },
+          {
+            "value": {
+              "household_type": "OVRIUB",
+              "position": "Bbild"
+            },
+            "count": 15
+          },
+          {
+            "value": {
+              "household_type": "ÖMB25",
+              "position": "BBarn"
+            },
+            "count": 4868
+          },
+          {
+            "value": {
+              "household_type": "ÖMB25",
+              "position": "Bbild"
+            },
+            "count": 29
+          },
+          {
+            "value": {
+              "household_type": "ÖMB24",
+              "position": "Bbild"
+            },
+            "count": 5
+          },
+          {
+            "value": {
+              "household_type": "SAKNAS",
+              "position": "Bovri"
+            },
+            "count": 175
+          }
+        ],
+        "denominator": 51749,
+        "selected_count": 4868,
+        "selected_probability": 0.09406945061740324
+      },
+      "draw": 0.9681095891457479,
+      "notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "conditioning": {
+        "age": "3",
+        "registered_sex": "2",
+        "legal_civil_status_restriction": "ogift"
+      }
+    },
+    {
+      "id": "household_resident_child_count_group",
+      "label_sv": "Antal personer i barnställning i hushållet",
+      "value": "M2B",
+      "value_sv": "2 barn",
+      "value_labels": {
+        "E90": "samtliga hushåll",
+        "UB": "0 barn",
+        "M1B": "1 barn",
+        "M2B": "2 barn",
+        "M3+B": "3+ barn",
+        "SAKNAS": "uppgift saknas"
+      },
+      "origin": "empirical_assignment",
+      "source_ids": [
+        "scb_household_children"
+      ],
+      "unit": "person_in_household",
+      "reference_period": "31 December 2025",
+      "distribution": {
+        "states": [
+          "M1B",
+          "M2B",
+          "M3+B"
+        ],
+        "state_counts": [
+          {
+            "value": "M1B",
+            "count": 947
+          },
+          {
+            "value": "M2B",
+            "count": 1942
+          },
+          {
+            "value": "M3+B",
+            "count": 2005
+          }
+        ],
+        "denominator": 4894,
+        "selected_count": 1942,
+        "selected_probability": 0.39681242337556194
+      },
+      "draw": 0.37196151183021997,
+      "notes": [
+        "Not own lifetime children. A focal child is included in the count. 3+ remains a group until an explicit fictional/model-prior count is chosen.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved."
+      ],
+      "conditioning": {
+        "household_type": "ÖMB25",
+        "age": 3,
+        "registered_sex": "2"
+      }
+    },
+    {
+      "id": "household_pet_any",
+      "label_sv": "Husdjur i hushållet",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "model_prior_assignment",
+      "source_ids": [
+        "agria_pets_2024"
+      ],
+      "unit": "household",
+      "reference_period": "2024",
+      "distribution": {
+        "probabilities": {
+          "yes": 0.34,
+          "no": 0.6599999999999999
+        }
+      },
+      "draw": 0.268376230926042,
+      "notes": [
+        "Assigned once per household ID. Source rates are household rates, not measured person prevalence.",
+        "Inverse-size weights project person samples back to households; errors in modeled household size affect that projection.",
+        "2024 survey respondents were18–89; transport to current households retains the old reference year.",
+        "Dog, cat and small-pet overlap is maximum entropy under the published union/marginals. The three surveyed categories are assumed to cover survey pets; no cross-species joint is claimed measured.",
+        "Pet ownership is modeled independent of household size and other traits absent compatible numerical conditionals. Other small-animal species/breeds are fictional elaboration."
+      ],
+      "joint_state": "none",
+      "joint_distribution": {
+        "none": 0.6599999999999999,
+        "small": 0.032268028515803564,
+        "cat": 0.15806700712877664,
+        "cat+small": 0.009664964355171588,
+        "dog": 0.10152429589853143,
+        "dog+small": 0.006207675585606523,
+        "dog+cat": 0.03040869697269024,
+        "dog+cat+small": 0.001859331543418334
+      },
+      "dependency_group": "household_pets"
+    },
+    {
+      "id": "household_pet_dog",
+      "label_sv": "Hund i hushållet",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "model_prior_assignment",
+      "source_ids": [
+        "agria_pets_2024"
+      ],
+      "unit": "household",
+      "reference_period": "2024",
+      "distribution": {
+        "probabilities": {
+          "yes": 0.14,
+          "no": 0.86
+        }
+      },
+      "draw": 0.268376230926042,
+      "notes": [
+        "Assigned once per household ID. Source rates are household rates, not measured person prevalence.",
+        "Inverse-size weights project person samples back to households; errors in modeled household size affect that projection.",
+        "2024 survey respondents were18–89; transport to current households retains the old reference year.",
+        "Dog, cat and small-pet overlap is maximum entropy under the published union/marginals. The three surveyed categories are assumed to cover survey pets; no cross-species joint is claimed measured.",
+        "Pet ownership is modeled independent of household size and other traits absent compatible numerical conditionals. Other small-animal species/breeds are fictional elaboration."
+      ],
+      "joint_state": "none",
+      "joint_distribution": {
+        "none": 0.6599999999999999,
+        "small": 0.032268028515803564,
+        "cat": 0.15806700712877664,
+        "cat+small": 0.009664964355171588,
+        "dog": 0.10152429589853143,
+        "dog+small": 0.006207675585606523,
+        "dog+cat": 0.03040869697269024,
+        "dog+cat+small": 0.001859331543418334
+      },
+      "dependency_group": "household_pets"
+    },
+    {
+      "id": "household_pet_cat",
+      "label_sv": "Katt i hushållet",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "model_prior_assignment",
+      "source_ids": [
+        "agria_pets_2024"
+      ],
+      "unit": "household",
+      "reference_period": "2024",
+      "distribution": {
+        "probabilities": {
+          "yes": 0.2,
+          "no": 0.8
+        }
+      },
+      "draw": 0.268376230926042,
+      "notes": [
+        "Assigned once per household ID. Source rates are household rates, not measured person prevalence.",
+        "Inverse-size weights project person samples back to households; errors in modeled household size affect that projection.",
+        "2024 survey respondents were18–89; transport to current households retains the old reference year.",
+        "Dog, cat and small-pet overlap is maximum entropy under the published union/marginals. The three surveyed categories are assumed to cover survey pets; no cross-species joint is claimed measured.",
+        "Pet ownership is modeled independent of household size and other traits absent compatible numerical conditionals. Other small-animal species/breeds are fictional elaboration."
+      ],
+      "joint_state": "none",
+      "joint_distribution": {
+        "none": 0.6599999999999999,
+        "small": 0.032268028515803564,
+        "cat": 0.15806700712877664,
+        "cat+small": 0.009664964355171588,
+        "dog": 0.10152429589853143,
+        "dog+small": 0.006207675585606523,
+        "dog+cat": 0.03040869697269024,
+        "dog+cat+small": 0.001859331543418334
+      },
+      "dependency_group": "household_pets"
+    },
+    {
+      "id": "household_pet_small",
+      "label_sv": "Smådjur i hushållet",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "model_prior_assignment",
+      "source_ids": [
+        "agria_pets_2024"
+      ],
+      "unit": "household",
+      "reference_period": "2024",
+      "distribution": {
+        "probabilities": {
+          "yes": 0.05,
+          "no": 0.95
+        }
+      },
+      "draw": 0.268376230926042,
+      "notes": [
+        "Assigned once per household ID. Source rates are household rates, not measured person prevalence.",
+        "Inverse-size weights project person samples back to households; errors in modeled household size affect that projection.",
+        "2024 survey respondents were18–89; transport to current households retains the old reference year.",
+        "Dog, cat and small-pet overlap is maximum entropy under the published union/marginals. The three surveyed categories are assumed to cover survey pets; no cross-species joint is claimed measured.",
+        "Pet ownership is modeled independent of household size and other traits absent compatible numerical conditionals. Other small-animal species/breeds are fictional elaboration."
+      ],
+      "joint_state": "none",
+      "joint_distribution": {
+        "none": 0.6599999999999999,
+        "small": 0.032268028515803564,
+        "cat": 0.15806700712877664,
+        "cat+small": 0.009664964355171588,
+        "dog": 0.10152429589853143,
+        "dog+small": 0.006207675585606523,
+        "dog+cat": 0.03040869697269024,
+        "dog+cat+small": 0.001859331543418334
+      },
+      "dependency_group": "household_pets"
+    },
+    {
+      "id": "household_boat",
+      "label_sv": "Hushållet äger eller deläger fritidsbåt",
+      "value": "no",
+      "value_sv": "nej",
+      "origin": "model_prior_assignment",
+      "source_ids": [
+        "boating_2025"
+      ],
+      "unit": "household",
+      "reference_period": "2025",
+      "distribution": {
+        "probabilities": {
+          "yes": 0.19,
+          "no": 0.81
+        }
+      },
+      "draw": 0.582609725378701,
+      "notes": [
+        "Assigned once per household ID. Source rates are household rates, not measured person prevalence.",
+        "Inverse-size weights project person samples back to households; errors in modeled household size affect that projection.",
+        "Source household frame requires at least one member aged20–74. Includes full/partial ownership and boat pools, plus canoes and boards.",
+        "Single-record mode uses the source household rate with size independence; no cohort calibration is claimed."
+      ],
+      "source_target_percent": 19.0
+    },
+    {
+      "id": "parental_loss_by_current_age",
+      "label_sv": "Föräldraförlust under livet hittills",
+      "value": "none",
+      "value_sv": "ingen registrerad föräldraförlust under den angivna tiden",
+      "origin": "model_prior_assignment",
+      "source_ids": [
+        "scb_parent_loss_stock_2025"
+      ],
+      "unit": "person",
+      "reference_period": "2025",
+      "source_reference_periods": {
+        "scb_parent_loss_stock_2025": 2025
+      },
+      "distribution": {
+        "states": [
+          "none",
+          "mother_only",
+          "father_only",
+          "both"
+        ],
+        "probabilities": {
+          "none": 0.9983000000000001,
+          "mother_only": 0.0004957666980244592,
+          "father_only": 0.0011978363123236126,
+          "both": 6.3969896519285046e-06
+        }
+      },
+      "draw": 0.5732547731425965,
+      "notes": [
+        "Current-age lifetime-to-date stock in an age band, not annual risk. No cause, exact date, trauma, or present impairment is inferred.",
+        "The measured mother/father count columns form an exclusive partition with both-parent loss; both is not subtracted twice.",
+        "Suppressed girl0–5 both-parent cell: pooled-sex conditional partition used as model fallback; null was not treated as zero."
+      ],
+      "conditioning": {
+        "age_band": "0-5",
+        "registered_sex_code": "6",
+        "partition_sex_code": "5+6"
+      },
+      "editable": true,
+      "event_age_window": [
+        0,
+        3
+      ],
+      "source_any_probability": 0.0017,
+      "value_labels": {
+        "none": "ingen registrerad föräldraförlust under den angivna tiden",
+        "mother_only": "modern avled under den angivna tiden",
+        "father_only": "fadern avled under den angivna tiden",
+        "both": "båda föräldrarna avled under den angivna tiden"
+      }
+    }
+  ],
+  "life_record": {
+    "preferred_name": "Asha",
+    "pronouns": "hon",
+    "current_activity": "Går på förskola och leker med sitt syskon",
+    "household": {
+      "description": "En lägenhet i Malmö där Asha bor tillsammans med sina två föräldrar och ett syskon.",
+      "members": [
+        {
+          "name": "Asha",
+          "relation": "fokal person",
+          "age": 3,
+          "co_resident": true
+        },
+        {
+          "name": "Syskon",
+          "relation": "syskon",
+          "age": 5,
+          "co_resident": true
+        },
+        {
+          "name": "Mamma",
+          "relation": "förälder",
+          "age": 32,
+          "co_resident": true
+        },
+        {
+          "name": "Pappa",
+          "relation": "förälder",
+          "age": 34,
+          "co_resident": true
+        }
+      ]
+    },
+    "timeline": [
+      {
+        "age": 0,
+        "event": "Föds i Sverige av två inrikes födda föräldrar."
+      }
+    ],
+    "major_attributes": [
+      {
+        "attribute": "Bakgrund",
+        "value": "Inrikes född med två inrikes födda föräldrar",
+        "origin": "empirical_assignment",
+        "component_ids": [
+          "base:background"
+        ],
+        "reason": "Enligt base-data"
+      },
+      {
+        "attribute": "Hushållsposition",
+        "value": "Barn i hushåll med barn 0-24 år",
+        "origin": "empirical_assignment",
+        "component_ids": [
+          "household_person_position"
+        ],
+        "reason": "Enligt komponenter"
+      }
+    ],
+    "details": [
+      {
+        "id": "d01",
+        "text": "Asha lever ett liv präglat av förskolans rutiner i Malmö, där dagarna fylls av lek med plastklossar och gemensamma raster på utegården. Hon är det yngre av två barn i hemmet och har en nära, om än ibland tjafrig, relation till sitt äldre syskon. De två spenderar mycket tid tillsammans, antingen med att bygga höga torn som sedan välts omkull eller genom att bråka om vem som ska få sitta på vilken plats i bilen på väg till lekparken.",
+        "anchor_ids": [
+          "household_person_position",
+          "household_resident_child_count_group"
+        ],
+        "origin": "fictional_elaboration",
+        "significance": "central"
+      },
+      {
+        "id": "d02",
+        "text": "Hennes uppväxt sker i en familj där båda föräldrarna är födda i Sverige, vilket återspeglas i ett vardagsliv med etablerade traditioner och ett naturligt nätverk av släktingar i landet. Hemmet är fritt från husdjur, vilket innebär att Ashas interaktioner med djur främst sker genom bilderböcker eller när hon ser hundar under promenader i bostadsområdet.",
+        "anchor_ids": [
+          "base:background",
+          "household_pet_any"
+        ],
+        "origin": "fictional_elaboration",
+        "significance": "supporting"
+      },
+      {
+        "id": "d03",
+        "text": "I vardagen är Asha nyfiken och rörlig. Hon har precis börjat bemästra konsten att ta på sig sina egna skor, även om hon ofta råkar byta höger och vänster, något som alltid leder till ett skratt från föräldrarna innan de hjälper henne att rätta till dem. Hon har inte upplevt någon förlust av föräldrar och känner sig trygg i den stabila miljö som hennes föräldrar skapat åt henne och hennes syskon.",
+        "anchor_ids": [
+          "parental_loss_by_current_age"
+        ],
+        "origin": "fictional_elaboration",
+        "significance": "supporting"
+      }
+    ]
+  },
+  "archived_anchors": {
+    "version": "rich-narrative-salience-0.2",
+    "kind": "anchors",
+    "person_id": "efb5ebbcacb7983850909e61fd81a7e4",
+    "variant_seed": 0,
+    "policy": {
+      "version": "rich-narrative-salience-0.2",
+      "draw_stream_version": "rich-narrative-salience-0.1",
+      "common_probability": 0.4,
+      "rarity_increment": 0.55,
+      "rarity_scale": 0.16,
+      "negative_probability": 0.0,
+      "person_jitter": 0.025,
+      "candidate_jitter": 0.015,
+      "maximum_probability": 0.96,
+      "passage_probabilities": {
+        "central": 0.9,
+        "supporting": 0.62,
+        "incidental": 0.2,
+        "unspecified": 0.52
+      },
+      "overload_warning_count": 30,
+      "meaning": "Editorial inclusion probabilities, not population statistics or achieved prose retention.",
+      "rarity_rule": "q = .40 + .55 * exp(-(p/.16)^2), then salience floor and bounded hash jitter",
+      "unknown_rule": "No rarity bonus; ordinary salience remains possible.",
+      "absence_rule": "Explicit absence and missing states remain constraints, never narration priorities.",
+      "passage_absence_rule": "Passages linked only to constraint-only anchors cannot be promoted by significance or dependencies."
+    },
+    "candidates": [
+      {
+        "id": "base:background",
+        "anchor_ids": [
+          "base:background"
+        ],
+        "detail_ids": [],
+        "content": "Registrerad bakgrund: inrikes född med två inrikes födda föräldrar; enhet: person",
+        "value": "inrikes född med två inrikes födda föräldrar",
+        "origin": "base_record",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Base joint-cell probabilities are not trait prevalence",
+          "source_ids": [],
+          "unit": "person",
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "base_record"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.42304992371247235,
+        "draw": 0.04396010894057123,
+        "selected": true,
+        "reasons": [
+          "Base joint-cell probabilities are not trait prevalence",
+          "no_extra_salience_assignment"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "base:background": "cc10fe970a9391e85e831db6ff9241defa99ec891e9c21949dad8f3fe1370edc"
+        }
+      },
+      {
+        "id": "base:country_of_birth",
+        "anchor_ids": [
+          "base:country_of_birth"
+        ],
+        "detail_ids": [],
+        "content": "Födelseland: Sverige; enhet: person",
+        "value": "Sverige",
+        "origin": "base_record",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Base joint-cell probabilities are not trait prevalence",
+          "source_ids": [],
+          "unit": "person",
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "base_record"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.4095559647969176,
+        "draw": 0.49671599624443163,
+        "selected": false,
+        "reasons": [
+          "Base joint-cell probabilities are not trait prevalence",
+          "no_extra_salience_assignment"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "base:country_of_birth": "8cd8f7950b36d3da3700b3c70b3bcaf666f20897597b5c51eb2be0615ff77c69"
+        }
+      },
+      {
+        "id": "base:marital_status",
+        "anchor_ids": [
+          "base:marital_status"
+        ],
+        "detail_ids": [],
+        "content": "Civilstånd: ogift; enhet: person",
+        "value": "ogift",
+        "origin": "base_record",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Base joint-cell probabilities are not trait prevalence",
+          "source_ids": [],
+          "unit": "person",
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "base_record"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "unmarried_minor_is_structurally_inapplicable_as_marital_history"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.6979277204550915,
+        "selected": false,
+        "reasons": [
+          "Base joint-cell probabilities are not trait prevalence",
+          "unmarried_minor_is_structurally_inapplicable_as_marital_history"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "base:marital_status": "b15125c503352886ae4fda0092de1e138ab2fa334b2cb44f5e4f99fbc4679b28"
+        }
+      },
+      {
+        "id": "church_of_sweden_membership",
+        "anchor_ids": [
+          "church_of_sweden_membership"
+        ],
+        "detail_ids": [],
+        "content": "Medlem i Svenska kyrkan: nej; måttets period: year-end 2025; enhet: person",
+        "value": "no",
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Absence/nonresponse receives no automatic rarity bonus",
+          "source_ids": [
+            "church_members_2025"
+          ],
+          "unit": "person",
+          "reference_period": "year-end 2025",
+          "population": {
+            "minimum_age": 0,
+            "maximum_age": null
+          },
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.18039161731098097,
+        "selected": false,
+        "reasons": [
+          "Absence/nonresponse receives no automatic rarity bonus",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "church_of_sweden_membership": "7792e9dc1bf097254340548e1f6ffb175d5532c893d0d6608e5caf5f2b797b87"
+        }
+      },
+      {
+        "id": "enforcement_debt",
+        "anchor_ids": [
+          "enforcement_debt"
+        ],
+        "detail_ids": [],
+        "content": "Aktuell skuld hos Kronofogden: nej; måttets period: 2025-12-31; enhet: person",
+        "value": "no",
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Absence/nonresponse receives no automatic rarity bonus",
+          "source_ids": [
+            "kronofogden_residents_2025"
+          ],
+          "unit": "person",
+          "reference_period": "2025-12-31",
+          "population": {
+            "country": "Sweden",
+            "minimum_age": 0,
+            "maximum_age": null
+          },
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.6628035693929228,
+        "selected": false,
+        "reasons": [
+          "Absence/nonresponse receives no automatic rarity bonus",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "enforcement_debt": "05241ba8eb14ac5a05b64e9291cbc3431b923ae7ecb338af9b331b1600af8f0f"
+        }
+      },
+      {
+        "id": "household_boat",
+        "anchor_ids": [
+          "household_boat"
+        ],
+        "detail_ids": [],
+        "content": "Hushållet äger eller deläger fritidsbåt: nej; måttets period: 2025; enhet: household",
+        "value": "no",
+        "origin": "model_prior_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "boating_2025"
+          ],
+          "unit": "household",
+          "reference_period": "2025",
+          "population": null,
+          "evidence_status": "model_prior_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.270365287337331,
+        "selected": false,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "household_boat": "1c6f85b74eadea47785942da36a7e8571be46d37fbb3cd7b5e15921fe45e48a7"
+        }
+      },
+      {
+        "id": "household_person_position",
+        "anchor_ids": [
+          "household_person_position"
+        ],
+        "detail_ids": [],
+        "content": "Registrerat hushåll och personens ställning i det: {\"household_type\":\"övriga hushåll med barn 0–24 år\",\"position\":\"barn\"}; måttets period: 31 December 2025; enhet: person",
+        "value": {
+          "household_type": "ÖMB25",
+          "position": "BBarn"
+        },
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Composite value: no exact-conjunction rarity bonus",
+          "source_ids": [
+            "scb_household_position"
+          ],
+          "unit": "person",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7322339739008502,
+        "draw": 0.14934451443346308,
+        "selected": true,
+        "reasons": [
+          "Composite value: no exact-conjunction rarity bonus",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_person_position": "8c0258982f783174434ac4c7de2b1a4cd96349926dd08011d384a282f1f8ea1e"
+        }
+      },
+      {
+        "id": "household_pet_any",
+        "anchor_ids": [
+          "household_pet_any"
+        ],
+        "detail_ids": [],
+        "content": "Husdjur i hushållet: nej; måttets period: 2024; enhet: household",
+        "value": "no",
+        "origin": "model_prior_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "agria_pets_2024"
+          ],
+          "unit": "household",
+          "reference_period": "2024",
+          "population": null,
+          "evidence_status": "model_prior_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.28307489220568915,
+        "selected": false,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "household_pet_any": "6ad45f5c62d166066a09e8a8d11c7ddcf8e7414747cb453dca6da9f4f9187e46"
+        }
+      },
+      {
+        "id": "household_pet_cat",
+        "anchor_ids": [
+          "household_pet_cat"
+        ],
+        "detail_ids": [],
+        "content": "Katt i hushållet: nej; måttets period: 2024; enhet: household",
+        "value": "no",
+        "origin": "model_prior_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "agria_pets_2024"
+          ],
+          "unit": "household",
+          "reference_period": "2024",
+          "population": null,
+          "evidence_status": "model_prior_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.18515489418968545,
+        "selected": false,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "household_pet_cat": "824c0984b0a24d37f52c73a4f5b263e0d3ed90b734a710e16354b45b40949663"
+        }
+      },
+      {
+        "id": "household_pet_dog",
+        "anchor_ids": [
+          "household_pet_dog"
+        ],
+        "detail_ids": [],
+        "content": "Hund i hushållet: nej; måttets period: 2024; enhet: household",
+        "value": "no",
+        "origin": "model_prior_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "agria_pets_2024"
+          ],
+          "unit": "household",
+          "reference_period": "2024",
+          "population": null,
+          "evidence_status": "model_prior_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.3630297527575328,
+        "selected": false,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "household_pet_dog": "cda91d4add79119a7d6ed57904dc551d68fc654add0686ebcbb35f3a2c195f13"
+        }
+      },
+      {
+        "id": "household_pet_small",
+        "anchor_ids": [
+          "household_pet_small"
+        ],
+        "detail_ids": [],
+        "content": "Smådjur i hushållet: nej; måttets period: 2024; enhet: household",
+        "value": "no",
+        "origin": "model_prior_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "agria_pets_2024"
+          ],
+          "unit": "household",
+          "reference_period": "2024",
+          "population": null,
+          "evidence_status": "model_prior_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.6040235870367132,
+        "selected": false,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "household_pet_small": "8b09b186cdac5a19d76746f6bb35db2161e4d556def38a385171373bdc6b71c1"
+        }
+      },
+      {
+        "id": "household_resident_child_count_group",
+        "anchor_ids": [
+          "household_resident_child_count_group"
+        ],
+        "detail_ids": [],
+        "content": "Antal personer i barnställning i hushållet: 2 barn; måttets period: 31 December 2025; enhet: person_in_household",
+        "value": "M2B",
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "scb_household_children"
+          ],
+          "unit": "person_in_household",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7359879140530637,
+        "draw": 0.13091312718435555,
+        "selected": true,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_resident_child_count_group": "e18375e633527fc318716b4b745f3d2150f4a80684cf683772e4fde0544a66a9"
+        }
+      },
+      {
+        "id": "parental_loss_by_current_age",
+        "anchor_ids": [
+          "parental_loss_by_current_age"
+        ],
+        "detail_ids": [],
+        "content": "Föräldraförlust under livet hittills: ingen registrerad föräldraförlust under den angivna tiden; måttets period: 2025; enhet: person",
+        "value": "none",
+        "origin": "model_prior_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Absence/nonresponse receives no automatic rarity bonus",
+          "source_ids": [
+            "scb_parent_loss_stock_2025"
+          ],
+          "unit": "person",
+          "reference_period": "2025",
+          "population": null,
+          "evidence_status": "model_prior_assignment"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.2723087103126376,
+        "selected": false,
+        "reasons": [
+          "Absence/nonresponse receives no automatic rarity bonus",
+          "no_extra_salience_assignment",
+          "explicit_absence_is_constraint_only"
+        ],
+        "narrative_exclusion_reason": "explicit_absence_is_constraint_only",
+        "assignment_hashes": {
+          "parental_loss_by_current_age": "3c71b7d6cd88da059dc663b1a89916177a86438350be7d9c79d6b7682c829c9a"
+        }
+      }
+    ],
+    "selected": [
+      {
+        "id": "base:background",
+        "anchor_ids": [
+          "base:background"
+        ],
+        "detail_ids": [],
+        "content": "Registrerad bakgrund: inrikes född med två inrikes födda föräldrar; enhet: person",
+        "value": "inrikes född med två inrikes födda föräldrar",
+        "origin": "base_record",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Base joint-cell probabilities are not trait prevalence",
+          "source_ids": [],
+          "unit": "person",
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "base_record"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.42304992371247235,
+        "draw": 0.04396010894057123,
+        "selected": true,
+        "reasons": [
+          "Base joint-cell probabilities are not trait prevalence",
+          "no_extra_salience_assignment"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "base:background": "cc10fe970a9391e85e831db6ff9241defa99ec891e9c21949dad8f3fe1370edc"
+        }
+      },
+      {
+        "id": "household_person_position",
+        "anchor_ids": [
+          "household_person_position"
+        ],
+        "detail_ids": [],
+        "content": "Registrerat hushåll och personens ställning i det: {\"household_type\":\"övriga hushåll med barn 0–24 år\",\"position\":\"barn\"}; måttets period: 31 December 2025; enhet: person",
+        "value": {
+          "household_type": "ÖMB25",
+          "position": "BBarn"
+        },
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Composite value: no exact-conjunction rarity bonus",
+          "source_ids": [
+            "scb_household_position"
+          ],
+          "unit": "person",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7322339739008502,
+        "draw": 0.14934451443346308,
+        "selected": true,
+        "reasons": [
+          "Composite value: no exact-conjunction rarity bonus",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_person_position": "8c0258982f783174434ac4c7de2b1a4cd96349926dd08011d384a282f1f8ea1e"
+        }
+      },
+      {
+        "id": "household_resident_child_count_group",
+        "anchor_ids": [
+          "household_resident_child_count_group"
+        ],
+        "detail_ids": [],
+        "content": "Antal personer i barnställning i hushållet: 2 barn; måttets period: 31 December 2025; enhet: person_in_household",
+        "value": "M2B",
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "scb_household_children"
+          ],
+          "unit": "person_in_household",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7359879140530637,
+        "draw": 0.13091312718435555,
+        "selected": true,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_resident_child_count_group": "e18375e633527fc318716b4b745f3d2150f4a80684cf683772e4fde0544a66a9"
+        }
+      }
+    ],
+    "diagnostics": {
+      "candidate_count": 13,
+      "selected_count": 3,
+      "unknown_prevalence_count": 13,
+      "constraint_only_count": 8,
+      "overloaded": false,
+      "facts_changed": false,
+      "selection_is_not_achieved_mention": true
+    },
+    "input_assignment_ids": [
+      "base:background",
+      "base:country_of_birth",
+      "base:marital_status",
+      "church_of_sweden_membership",
+      "enforcement_debt",
+      "household_boat",
+      "household_person_position",
+      "household_pet_any",
+      "household_pet_cat",
+      "household_pet_dog",
+      "household_pet_small",
+      "household_resident_child_count_group",
+      "parental_loss_by_current_age"
+    ],
+    "constraints_policy": "All original facts remain available independently of selection"
+  },
+  "archived_passages": {
+    "version": "rich-narrative-salience-0.2",
+    "kind": "passages",
+    "person_id": "efb5ebbcacb7983850909e61fd81a7e4",
+    "variant_seed": 0,
+    "policy": {
+      "version": "rich-narrative-salience-0.2",
+      "draw_stream_version": "rich-narrative-salience-0.1",
+      "common_probability": 0.4,
+      "rarity_increment": 0.55,
+      "rarity_scale": 0.16,
+      "negative_probability": 0.0,
+      "person_jitter": 0.025,
+      "candidate_jitter": 0.015,
+      "maximum_probability": 0.96,
+      "passage_probabilities": {
+        "central": 0.9,
+        "supporting": 0.62,
+        "incidental": 0.2,
+        "unspecified": 0.52
+      },
+      "overload_warning_count": 30,
+      "meaning": "Editorial inclusion probabilities, not population statistics or achieved prose retention.",
+      "rarity_rule": "q = .40 + .55 * exp(-(p/.16)^2), then salience floor and bounded hash jitter",
+      "unknown_rule": "No rarity bonus; ordinary salience remains possible.",
+      "absence_rule": "Explicit absence and missing states remain constraints, never narration priorities.",
+      "passage_absence_rule": "Passages linked only to constraint-only anchors cannot be promoted by significance or dependencies."
+    },
+    "candidates": [
+      {
+        "id": "base:background",
+        "anchor_ids": [
+          "base:background"
+        ],
+        "detail_ids": [],
+        "content": "Registrerad bakgrund: inrikes född med två inrikes födda föräldrar; enhet: person",
+        "value": "inrikes född med två inrikes födda föräldrar",
+        "origin": "base_record",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Base joint-cell probabilities are not trait prevalence",
+          "source_ids": [],
+          "unit": "person",
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "base_record"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.42304992371247235,
+        "draw": 0.04396010894057123,
+        "selected": true,
+        "reasons": [
+          "Base joint-cell probabilities are not trait prevalence",
+          "no_extra_salience_assignment"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "base:background": "cc10fe970a9391e85e831db6ff9241defa99ec891e9c21949dad8f3fe1370edc"
+        }
+      },
+      {
+        "id": "detail:d01",
+        "anchor_ids": [
+          "household_person_position",
+          "household_resident_child_count_group"
+        ],
+        "detail_ids": [
+          "d01"
+        ],
+        "content": "Asha lever ett liv präglat av förskolans rutiner i Malmö, där dagarna fylls av lek med plastklossar och gemensamma raster på utegården. Hon är det yngre av två barn i hemmet och har en nära, om än ibland tjafrig, relation till sitt äldre syskon. De två spenderar mycket tid tillsammans, antingen med att bygga höga torn som sedan välts omkull eller genom att bråka om vem som ska få sitta på vilken plats i bilen på väg till lekparken.",
+        "origin": "fictional_elaboration",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Passage significance is not population prevalence",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "declared_life_significance",
+          "significance": "central"
+        },
+        "inclusion_probability": 1.0,
+        "draw": 0.964976540317201,
+        "selected": true,
+        "reasons": [
+          "protected_anchor_bridge"
+        ],
+        "narrative_exclusion_reason": null,
+        "dependency_detail_ids": [],
+        "unresolved_anchor_ids": [],
+        "detail_hash": "a4710ce6a3b7a6b34986eaa1fb06a913dda3d88fe0c3fd2de833f0dcb4ff3914"
+      },
+      {
+        "id": "detail:d02",
+        "anchor_ids": [
+          "base:background",
+          "household_pet_any"
+        ],
+        "detail_ids": [
+          "d02"
+        ],
+        "content": "Hennes uppväxt sker i en familj där båda föräldrarna är födda i Sverige, vilket återspeglas i ett vardagsliv med etablerade traditioner och ett naturligt nätverk av släktingar i landet. Hemmet är fritt från husdjur, vilket innebär att Ashas interaktioner med djur främst sker genom bilderböcker eller när hon ser hundar under promenader i bostadsområdet.",
+        "origin": "fictional_elaboration",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Passage significance is not population prevalence",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "declared_life_significance",
+          "significance": "supporting"
+        },
+        "inclusion_probability": 1.0,
+        "draw": 0.579701735166311,
+        "selected": true,
+        "reasons": [
+          "protected_anchor_bridge"
+        ],
+        "narrative_exclusion_reason": null,
+        "dependency_detail_ids": [],
+        "unresolved_anchor_ids": [],
+        "detail_hash": "bef395ac50681ff425243cf71a8e4f8e33b0da7d036b5059965f6397650d8062"
+      },
+      {
+        "id": "detail:d03",
+        "anchor_ids": [
+          "parental_loss_by_current_age"
+        ],
+        "detail_ids": [
+          "d03"
+        ],
+        "content": "I vardagen är Asha nyfiken och rörlig. Hon har precis börjat bemästra konsten att ta på sig sina egna skor, även om hon ofta råkar byta höger och vänster, något som alltid leder till ett skratt från föräldrarna innan de hjälper henne att rätta till dem. Hon har inte upplevt någon förlust av föräldrar och känner sig trygg i den stabila miljö som hennes föräldrar skapat åt henne och hennes syskon.",
+        "origin": "fictional_elaboration",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Passage significance is not population prevalence",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "declared_life_significance",
+          "significance": "supporting"
+        },
+        "inclusion_probability": 0.0,
+        "draw": 0.709002028994175,
+        "selected": false,
+        "reasons": [
+          "whole_passage_draw",
+          "only_constraint_anchors_no_affirmative_material_anchor"
+        ],
+        "narrative_exclusion_reason": "only_constraint_anchors_no_affirmative_material_anchor",
+        "dependency_detail_ids": [],
+        "unresolved_anchor_ids": [],
+        "detail_hash": "01cb507edfbbc1bfada3ca999719f5d93ff3d490e1e08a284391446a4434360c"
+      },
+      {
+        "id": "household_person_position",
+        "anchor_ids": [
+          "household_person_position"
+        ],
+        "detail_ids": [],
+        "content": "Registrerat hushåll och personens ställning i det: {\"household_type\":\"övriga hushåll med barn 0–24 år\",\"position\":\"barn\"}; måttets period: 31 December 2025; enhet: person",
+        "value": {
+          "household_type": "ÖMB25",
+          "position": "BBarn"
+        },
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Composite value: no exact-conjunction rarity bonus",
+          "source_ids": [
+            "scb_household_position"
+          ],
+          "unit": "person",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7322339739008502,
+        "draw": 0.14934451443346308,
+        "selected": true,
+        "reasons": [
+          "Composite value: no exact-conjunction rarity bonus",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_person_position": "8c0258982f783174434ac4c7de2b1a4cd96349926dd08011d384a282f1f8ea1e"
+        }
+      },
+      {
+        "id": "household_resident_child_count_group",
+        "anchor_ids": [
+          "household_resident_child_count_group"
+        ],
+        "detail_ids": [],
+        "content": "Antal personer i barnställning i hushållet: 2 barn; måttets period: 31 December 2025; enhet: person_in_household",
+        "value": "M2B",
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "scb_household_children"
+          ],
+          "unit": "person_in_household",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7359879140530637,
+        "draw": 0.13091312718435555,
+        "selected": true,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_resident_child_count_group": "e18375e633527fc318716b4b745f3d2150f4a80684cf683772e4fde0544a66a9"
+        }
+      },
+      {
+        "id": "life:history",
+        "anchor_ids": [],
+        "detail_ids": [],
+        "content": "[{\"age\":0,\"event\":\"Föds i Sverige av två inrikes födda föräldrar.\"}]",
+        "origin": "life_record_timeline",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Timeline significance, not rarity",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "established_history",
+          "significance": "central"
+        },
+        "inclusion_probability": 0.86,
+        "draw": 0.4734629540418107,
+        "selected": true,
+        "reasons": [
+          "preserve_history_without_inferred_trauma"
+        ],
+        "detail_hash": "e5a2947670979cfe62086750cb290bb5f583ad7148e67e97c4c393d204341dd8"
+      }
+    ],
+    "selected": [
+      {
+        "id": "base:background",
+        "anchor_ids": [
+          "base:background"
+        ],
+        "detail_ids": [],
+        "content": "Registrerad bakgrund: inrikes född med två inrikes födda föräldrar; enhet: person",
+        "value": "inrikes född med två inrikes födda föräldrar",
+        "origin": "base_record",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Base joint-cell probabilities are not trait prevalence",
+          "source_ids": [],
+          "unit": "person",
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "base_record"
+        },
+        "salience": {
+          "floor": 0.0,
+          "basis": "no_extra_salience_assignment"
+        },
+        "inclusion_probability": 0.42304992371247235,
+        "draw": 0.04396010894057123,
+        "selected": true,
+        "reasons": [
+          "Base joint-cell probabilities are not trait prevalence",
+          "no_extra_salience_assignment"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "base:background": "cc10fe970a9391e85e831db6ff9241defa99ec891e9c21949dad8f3fe1370edc"
+        }
+      },
+      {
+        "id": "detail:d01",
+        "anchor_ids": [
+          "household_person_position",
+          "household_resident_child_count_group"
+        ],
+        "detail_ids": [
+          "d01"
+        ],
+        "content": "Asha lever ett liv präglat av förskolans rutiner i Malmö, där dagarna fylls av lek med plastklossar och gemensamma raster på utegården. Hon är det yngre av två barn i hemmet och har en nära, om än ibland tjafrig, relation till sitt äldre syskon. De två spenderar mycket tid tillsammans, antingen med att bygga höga torn som sedan välts omkull eller genom att bråka om vem som ska få sitta på vilken plats i bilen på väg till lekparken.",
+        "origin": "fictional_elaboration",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Passage significance is not population prevalence",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "declared_life_significance",
+          "significance": "central"
+        },
+        "inclusion_probability": 1.0,
+        "draw": 0.964976540317201,
+        "selected": true,
+        "reasons": [
+          "protected_anchor_bridge"
+        ],
+        "narrative_exclusion_reason": null,
+        "dependency_detail_ids": [],
+        "unresolved_anchor_ids": [],
+        "detail_hash": "a4710ce6a3b7a6b34986eaa1fb06a913dda3d88fe0c3fd2de833f0dcb4ff3914"
+      },
+      {
+        "id": "detail:d02",
+        "anchor_ids": [
+          "base:background",
+          "household_pet_any"
+        ],
+        "detail_ids": [
+          "d02"
+        ],
+        "content": "Hennes uppväxt sker i en familj där båda föräldrarna är födda i Sverige, vilket återspeglas i ett vardagsliv med etablerade traditioner och ett naturligt nätverk av släktingar i landet. Hemmet är fritt från husdjur, vilket innebär att Ashas interaktioner med djur främst sker genom bilderböcker eller när hon ser hundar under promenader i bostadsområdet.",
+        "origin": "fictional_elaboration",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Passage significance is not population prevalence",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "declared_life_significance",
+          "significance": "supporting"
+        },
+        "inclusion_probability": 1.0,
+        "draw": 0.579701735166311,
+        "selected": true,
+        "reasons": [
+          "protected_anchor_bridge"
+        ],
+        "narrative_exclusion_reason": null,
+        "dependency_detail_ids": [],
+        "unresolved_anchor_ids": [],
+        "detail_hash": "bef395ac50681ff425243cf71a8e4f8e33b0da7d036b5059965f6397650d8062"
+      },
+      {
+        "id": "household_person_position",
+        "anchor_ids": [
+          "household_person_position"
+        ],
+        "detail_ids": [],
+        "content": "Registrerat hushåll och personens ställning i det: {\"household_type\":\"övriga hushåll med barn 0–24 år\",\"position\":\"barn\"}; måttets period: 31 December 2025; enhet: person",
+        "value": {
+          "household_type": "ÖMB25",
+          "position": "BBarn"
+        },
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Composite value: no exact-conjunction rarity bonus",
+          "source_ids": [
+            "scb_household_position"
+          ],
+          "unit": "person",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7322339739008502,
+        "draw": 0.14934451443346308,
+        "selected": true,
+        "reasons": [
+          "Composite value: no exact-conjunction rarity bonus",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_person_position": "8c0258982f783174434ac4c7de2b1a4cd96349926dd08011d384a282f1f8ea1e"
+        }
+      },
+      {
+        "id": "household_resident_child_count_group",
+        "anchor_ids": [
+          "household_resident_child_count_group"
+        ],
+        "detail_ids": [],
+        "content": "Antal personer i barnställning i hushållet: 2 barn; måttets period: 31 December 2025; enhet: person_in_household",
+        "value": "M2B",
+        "origin": "empirical_assignment",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "No reviewed person-prevalence conversion for this unit",
+          "source_ids": [
+            "scb_household_children"
+          ],
+          "unit": "person_in_household",
+          "reference_period": "31 December 2025",
+          "population": null,
+          "evidence_status": "empirical_assignment"
+        },
+        "salience": {
+          "floor": 0.72,
+          "basis": "family_or_life_context"
+        },
+        "inclusion_probability": 0.7359879140530637,
+        "draw": 0.13091312718435555,
+        "selected": true,
+        "reasons": [
+          "No reviewed person-prevalence conversion for this unit",
+          "family_or_life_context"
+        ],
+        "narrative_exclusion_reason": null,
+        "assignment_hashes": {
+          "household_resident_child_count_group": "e18375e633527fc318716b4b745f3d2150f4a80684cf683772e4fde0544a66a9"
+        }
+      },
+      {
+        "id": "life:history",
+        "anchor_ids": [],
+        "detail_ids": [],
+        "content": "[{\"age\":0,\"event\":\"Föds i Sverige av två inrikes födda föräldrar.\"}]",
+        "origin": "life_record_timeline",
+        "prevalence": {
+          "probability": null,
+          "basis": "unknown",
+          "event": null,
+          "reason": "Timeline significance, not rarity",
+          "source_ids": [],
+          "unit": null,
+          "reference_period": null,
+          "population": null,
+          "evidence_status": "unknown"
+        },
+        "salience": {
+          "basis": "established_history",
+          "significance": "central"
+        },
+        "inclusion_probability": 0.86,
+        "draw": 0.4734629540418107,
+        "selected": true,
+        "reasons": [
+          "preserve_history_without_inferred_trauma"
+        ],
+        "detail_hash": "e5a2947670979cfe62086750cb290bb5f583ad7148e67e97c4c393d204341dd8"
+      }
+    ],
+    "diagnostics": {
+      "candidate_count": 7,
+      "selected_count": 6,
+      "unknown_prevalence_count": 7,
+      "constraint_only_count": 1,
+      "overloaded": false,
+      "facts_changed": false,
+      "selection_is_not_achieved_mention": true
+    },
+    "anchor_plan_sha256": "0cc30979221c7266e3dec08ad9c17960468ef497dc94bfc2d3d2853b18f8bdcd",
+    "selected_anchor_ids": [
+      "base:background",
+      "household_person_position",
+      "household_resident_child_count_group"
+    ],
+    "unbridged_selected_anchor_ids": [],
+    "unresolved_anchor_ids": [],
+    "anchors_rerolled": false
+  },
+  "target_detail_id": "d03"
+}

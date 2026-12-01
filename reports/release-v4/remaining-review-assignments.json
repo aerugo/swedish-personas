@@ -1,0 +1,367 @@
+{
+  "scope": "Disjoint reviewer ownership for the remaining45 fixed sample IDs. Assignment is not completed generation or review.",
+  "sample_file_sha256": "02dde6a0a52fe0b67855d9a4f171e9fb5191f58f9ff991e02f9ec5764bc73e67",
+  "created_utc": "2026-12-01T02:21:29.305882+00:00",
+  "assignments": [
+    {
+      "id": "76f978595d79b1f256d3be048b198a66",
+      "name": "Tobias Peci",
+      "age": 17,
+      "index": 217925,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/76f978595d79b1f256d3be048b198a66.json"
+    },
+    {
+      "id": "8c366bb32081b73d6e9c838de2f977e2",
+      "name": "Jarl-Erik Einarsson",
+      "age": 85,
+      "index": 1268695,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/8c366bb32081b73d6e9c838de2f977e2.json"
+    },
+    {
+      "id": "622d94e4ca79b3e133fb2cb07f311e24",
+      "name": "Bodil Paulsson",
+      "age": 78,
+      "index": 1536611,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/622d94e4ca79b3e133fb2cb07f311e24.json"
+    },
+    {
+      "id": "ae39f31aeab56616ef4c7a6796cbb940",
+      "name": "Oscar Anjert",
+      "age": 41,
+      "index": 1536941,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/ae39f31aeab56616ef4c7a6796cbb940.json"
+    },
+    {
+      "id": "9161a2977fa86ccd736f10dfdffb0d71",
+      "name": "Lena Yang",
+      "age": 60,
+      "index": 1571764,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/9161a2977fa86ccd736f10dfdffb0d71.json"
+    },
+    {
+      "id": "af33fd667fe10d28a401c8b5f285e6e4",
+      "name": "Davina Olsson",
+      "age": 4,
+      "index": 1709583,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/af33fd667fe10d28a401c8b5f285e6e4.json"
+    },
+    {
+      "id": "09cc54642bc4b165053ca996b33aac00",
+      "name": "Hanna Hammade",
+      "age": 35,
+      "index": 2450818,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/09cc54642bc4b165053ca996b33aac00.json"
+    },
+    {
+      "id": "1320efbe86fd8e60b923e57eec466b50",
+      "name": "Victor Mårtensson",
+      "age": 18,
+      "index": 2772061,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/1320efbe86fd8e60b923e57eec466b50.json"
+    },
+    {
+      "id": "028431e4a161372a8d7ba27b683cd90d",
+      "name": "Tin-Tin Åhman",
+      "age": 20,
+      "index": 3470803,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/028431e4a161372a8d7ba27b683cd90d.json"
+    },
+    {
+      "id": "c5ce98b12cd0da7eb3aae93b2c49312f",
+      "name": "Siv Ekström",
+      "age": 80,
+      "index": 3508955,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c5ce98b12cd0da7eb3aae93b2c49312f.json"
+    },
+    {
+      "id": "a40543c3f03a985e23019e1e7226e974",
+      "name": "Charlie Alström",
+      "age": 4,
+      "index": 3533288,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/a40543c3f03a985e23019e1e7226e974.json"
+    },
+    {
+      "id": "b89205202ffd33bb17b311fdd1b2cc01",
+      "name": "Felix Paradis",
+      "age": 21,
+      "index": 3566052,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/b89205202ffd33bb17b311fdd1b2cc01.json"
+    },
+    {
+      "id": "828180a6b9e2568d0fae13335bac150c",
+      "name": "Tone Trygg",
+      "age": 64,
+      "index": 3671884,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/828180a6b9e2568d0fae13335bac150c.json"
+    },
+    {
+      "id": "68ac54b5eb83780a4a26b215f44622ee",
+      "name": "Jessica Wik",
+      "age": 24,
+      "index": 3819930,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/68ac54b5eb83780a4a26b215f44622ee.json"
+    },
+    {
+      "id": "b3f60a49c0a3b682e06d62a94493614c",
+      "name": "Noah Bloch",
+      "age": 18,
+      "index": 4078798,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/b3f60a49c0a3b682e06d62a94493614c.json"
+    },
+    {
+      "id": "108aba6928e78bdf111dedbde75f037d",
+      "name": "Elisabeth Alsalloum",
+      "age": 79,
+      "index": 4215166,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/108aba6928e78bdf111dedbde75f037d.json"
+    },
+    {
+      "id": "f0e6cbbb8cb0fe8a30edf1c2e4eb6e9e",
+      "name": "Gry Blom",
+      "age": 26,
+      "index": 4930929,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/f0e6cbbb8cb0fe8a30edf1c2e4eb6e9e.json"
+    },
+    {
+      "id": "0b1c9e1a0aa1b786a81e0145d3d4a8ae",
+      "name": "Ulf Pettersson",
+      "age": 67,
+      "index": 5244516,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/0b1c9e1a0aa1b786a81e0145d3d4a8ae.json"
+    },
+    {
+      "id": "cb510175533922091d1cf720eeffe636",
+      "name": "Carl-Otto Rahimi",
+      "age": 43,
+      "index": 5720574,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/cb510175533922091d1cf720eeffe636.json"
+    },
+    {
+      "id": "c513657be03c7317fa0aab5f4a356a81",
+      "name": "William Ozolins",
+      "age": 26,
+      "index": 5746938,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c513657be03c7317fa0aab5f4a356a81.json"
+    },
+    {
+      "id": "69097d01d42bb7623b07663090739e06",
+      "name": "Kerstin Janson",
+      "age": 82,
+      "index": 6006650,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/69097d01d42bb7623b07663090739e06.json"
+    },
+    {
+      "id": "5e039ebb9175e63da9311c77946be30f",
+      "name": "Ildiko Thulin",
+      "age": 64,
+      "index": 6309031,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/5e039ebb9175e63da9311c77946be30f.json"
+    },
+    {
+      "id": "a26a69af27655037dd2a725e54d1fd5b",
+      "name": "Ture Jönsson",
+      "age": 52,
+      "index": 6327076,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/a26a69af27655037dd2a725e54d1fd5b.json"
+    },
+    {
+      "id": "d5cdc02fb3992db7f028b8de859a016c",
+      "name": "Susanna Andersson",
+      "age": 39,
+      "index": 6354679,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/d5cdc02fb3992db7f028b8de859a016c.json"
+    },
+    {
+      "id": "a1859ea2bcbf57b67bcc14cecc3ae109",
+      "name": "Kent Burghauser",
+      "age": 69,
+      "index": 6363272,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/a1859ea2bcbf57b67bcc14cecc3ae109.json"
+    },
+    {
+      "id": "77c81070e32ee296d97000644a5af118",
+      "name": "Sophie Larsson",
+      "age": 36,
+      "index": 6487062,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/77c81070e32ee296d97000644a5af118.json"
+    },
+    {
+      "id": "eb062328fda7f4840efc2cc9defd5b1d",
+      "name": "Malak Sandström",
+      "age": 10,
+      "index": 6661385,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/eb062328fda7f4840efc2cc9defd5b1d.json"
+    },
+    {
+      "id": "4be65e8e9832e4b8e5c28bdd0fc14a5d",
+      "name": "Mats Davidsson",
+      "age": 72,
+      "index": 6753841,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/4be65e8e9832e4b8e5c28bdd0fc14a5d.json"
+    },
+    {
+      "id": "42acd7eee8eec51c2915871092e7e28e",
+      "name": "Anton Karlsson",
+      "age": 23,
+      "index": 6779012,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/42acd7eee8eec51c2915871092e7e28e.json"
+    },
+    {
+      "id": "5e1be63de496b8ac0a71f34ea420a9ff",
+      "name": "Molly Höglund",
+      "age": 10,
+      "index": 7171462,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/5e1be63de496b8ac0a71f34ea420a9ff.json"
+    },
+    {
+      "id": "9f62b9823e5202b48e3a55c140a6178a",
+      "name": "Robin Nilsson",
+      "age": 31,
+      "index": 7702005,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/9f62b9823e5202b48e3a55c140a6178a.json"
+    },
+    {
+      "id": "0e59985273c788ce8860952b3e6964a8",
+      "name": "Anders Payne",
+      "age": 59,
+      "index": 7843357,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/0e59985273c788ce8860952b3e6964a8.json"
+    },
+    {
+      "id": "ac202eed9e1c361aa44af134a704d03f",
+      "name": "Cecilia Lidholm",
+      "age": 43,
+      "index": 8023341,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/ac202eed9e1c361aa44af134a704d03f.json"
+    },
+    {
+      "id": "e051d75ec60a1c521a27fcd8b8f71980",
+      "name": "Agnes Granath",
+      "age": 7,
+      "index": 8257232,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/e051d75ec60a1c521a27fcd8b8f71980.json"
+    },
+    {
+      "id": "5c80f04ad9a008f810a9ae086705a1bd",
+      "name": "Lars-Ove Rundström",
+      "age": 76,
+      "index": 8495510,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/5c80f04ad9a008f810a9ae086705a1bd.json"
+    },
+    {
+      "id": "43ed77481fa59a3fb652252adf035f8c",
+      "name": "Olivia Dube",
+      "age": 9,
+      "index": 8531450,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/43ed77481fa59a3fb652252adf035f8c.json"
+    },
+    {
+      "id": "728078521ddc54fa050288e6f42cc387",
+      "name": "Daniel Sjöström",
+      "age": 37,
+      "index": 8733952,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/728078521ddc54fa050288e6f42cc387.json"
+    },
+    {
+      "id": "4006f655515fe8a2cdcecda5930e56a3",
+      "name": "Daniel Svedin",
+      "age": 28,
+      "index": 8921847,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/4006f655515fe8a2cdcecda5930e56a3.json"
+    },
+    {
+      "id": "38d2476f2d4f2c7bb30fe66e92211667",
+      "name": "Carina Gunnarsson",
+      "age": 61,
+      "index": 9364422,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/38d2476f2d4f2c7bb30fe66e92211667.json"
+    },
+    {
+      "id": "6bbd068355b4aba82e3de92fc4d136d8",
+      "name": "Fred Lagström",
+      "age": 51,
+      "index": 9525340,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/6bbd068355b4aba82e3de92fc4d136d8.json"
+    },
+    {
+      "id": "cad42e521100c5cb23f84f83d1c3c1a2",
+      "name": "Yusra Egenaes",
+      "age": 29,
+      "index": 9648940,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/cad42e521100c5cb23f84f83d1c3c1a2.json"
+    },
+    {
+      "id": "2163f9057912aa28038cc18ed327615e",
+      "name": "Kerstin Vestlin",
+      "age": 81,
+      "index": 9650290,
+      "owner": "code_audit",
+      "source_path": "artifacts/releases/v4/biographies/profiles/2163f9057912aa28038cc18ed327615e.json"
+    },
+    {
+      "id": "edc5d98747a390ff871a39a1f0e32204",
+      "name": "Srboljub Bylund",
+      "age": 67,
+      "index": 9783108,
+      "owner": "pipeline_docs",
+      "source_path": "artifacts/releases/v4/biographies/profiles/edc5d98747a390ff871a39a1f0e32204.json"
+    },
+    {
+      "id": "1f65d0937d2cb7587af21458704aebff",
+      "name": "Jari Rzeppa",
+      "age": 74,
+      "index": 9836417,
+      "owner": "population_design",
+      "source_path": "artifacts/releases/v4/biographies/profiles/1f65d0937d2cb7587af21458704aebff.json"
+    },
+    {
+      "id": "e46edf2c5796683e8f451dfd4a5bfb39",
+      "name": "Robert Fredriksson",
+      "age": 60,
+      "index": 9931893,
+      "owner": "root",
+      "source_path": "artifacts/releases/v4/biographies/profiles/e46edf2c5796683e8f451dfd4a5bfb39.json"
+    }
+  ]
+}

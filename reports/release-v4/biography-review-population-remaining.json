@@ -1,0 +1,1533 @@
+{
+  "schema_version": 1,
+  "status": "assigned_original_readings_complete_revisions_separate",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex population editorial review",
+    "human_review_claimed": false
+  },
+  "recorded_utc": "2026-12-01T07:16:17.274937+00:00",
+  "scope": "All eleven canonical originals in the population reviewer remaining assignment have received complete original readings and exact proposed narrative corrections. Completion is scoped to these original readings; this register does not certify all derived biographies or completion of the 100-person cohort.",
+  "assignment_file": "reports/release-v4/remaining-review-assignments.json",
+  "assigned_count": 11,
+  "reviewed_count": 11,
+  "remaining_assigned_count": 0,
+  "canonical_materialization_context": {
+    "profiles_at_assignment": 71,
+    "prior_accepted_checkpoint": 55,
+    "promotion_receipt": "artifacts/releases/v4/offline-validation-01/promotion/receipt.json",
+    "promotion_receipt_sha256": "5eed1ac557cdccb994874dc5f28824cde08c6774b1ac7b53606cfe1403e6e9da",
+    "scope": "Historical materialization checkpoint at the initial three-person assignment; not a current completion count."
+  },
+  "profiles": [
+    {
+      "id": "108aba6928e78bdf111dedbde75f037d",
+      "name": "Elisabeth Alsalloum",
+      "source_path": "artifacts/releases/v4/biographies/profiles/108aba6928e78bdf111dedbde75f037d.json",
+      "source_profile_sha256": "faf1724b753200cd54172f93f1d3495d705e5be3980a534136d529d320b97426",
+      "source_file_sha256": "9e0d20231b95e10ba561044e7a35c8cdf5878651a15757108da22c7fb16a80a6",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": true,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "elisabeth-egen-regi",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "i eget regi",
+          "replacement": "i egen regi",
+          "finding": "The noun regi takes egen, not eget.",
+          "evidence": [
+            "texts.persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-divorce-children-ages",
+          "severity": "minor",
+          "category": "chronology",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "Då var Ingrid och Mats nästan vuxna",
+          "replacement": "Då var Ingrid och Mats vuxna",
+          "finding": "At her divorce at age46 the children were21 and18 (now54 and51 while she is79); neither was merely almost adult. Preserve the established dates and ages.",
+          "evidence": [
+            "base.age",
+            "life_record.timeline[age=46]",
+            "life_record.household.members[id=r2]",
+            "life_record.household.members[id=r3]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-vaninnan",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "vänninnan Marianne",
+          "replacement": "väninnan Marianne",
+          "finding": "Correct the spelling of väninnan.",
+          "evidence": [
+            "texts.cultural_background",
+            "life_record.details[id=d13]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-mats-family-sentence",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Sonen Mats bor i Grums med sin nioåriga dotter Elsa i sitt liv.",
+          "replacement": "Sonen Mats bor i Grums och har den nioåriga dottern Elsa.",
+          "finding": "Replace the malformed locative phrase while retaining Mats residence and parenthood, without specifying Elsa custody or residence.",
+          "evidence": [
+            "life_record.household.members[id=r3]",
+            "life_record.household.members[id=r5]",
+            "life_record.details[id=d07]",
+            "life_record.details[id=d08]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-cash-margin-threshold",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "Ekonomin ger marginal för en oväntad utgift och även för en vecka borta",
+          "replacement": "Hon kan klara en oväntad utgift på 14 000 kronor inom en månad utan att låna eller be om hjälp, och hon har råd med en veckas semester om året",
+          "finding": "Retain the defined cash-margin amount, one-month window and no-borrowing/help condition; the vacation indicator concerns one annual week, not unrestricted financial means.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes",
+            "selected_components[id=ulf_E640].value=no",
+            "selected_components[id=ulf_E223].notes",
+            "selected_components[id=ulf_E223].value=no"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-coffee-price",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "när kaffet höjs i butiken",
+          "replacement": "när priset på kaffe höjs i butiken",
+          "finding": "The intended increase is the coffee price; make that explicit in ordinary Swedish.",
+          "evidence": [
+            "life_record.details[id=d28]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-coffee-cups",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "kaffe på riktiga koppar",
+          "replacement": "kaffe i riktiga koppar",
+          "finding": "Use the preposition for coffee served in cups.",
+          "evidence": [
+            "texts.culinary_persona",
+            "life_record.details[id=d12]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-malformed-cake",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "egenbakad jordgårdstårta",
+          "replacement": "en egenbakad tårta",
+          "finding": "Jordgårdstårta is an uninterpretable compound repeated from the life note. Keep the established homemade cake without inventing a flavor such as strawberry.",
+          "evidence": [
+            "life_record.details[id=d09]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-pain-self-report",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "har ingen svår värk i rörelseorganen",
+          "replacement": "uppger ingen svår värk i rörelseorganen",
+          "finding": "The retained negative health indicator is a self-report, not an independently established absence of pain or diagnosis.",
+          "evidence": [
+            "base.grounded_dossier.assignments[attribute=health_self_report].indicator",
+            "base.grounded_dossier.assignments[attribute=health_self_report].value=false",
+            "base.grounded_dossier.assignments[attribute=health_self_report].interpretation"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "elisabeth-wellbeing-reference-period",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "Hon mår psykiskt bra i det stora hela och håller igång",
+          "replacement": "De senaste två veckorna har hon mått psykiskt bra i det stora hela, och hon håller igång",
+          "finding": "Keep the two-week scope of the positive mental-wellbeing measure rather than presenting it as an unrestricted general history.",
+          "evidence": [
+            "selected_components[id=health_good_mental_wellbeing].reference_period",
+            "selected_components[id=health_good_mental_wellbeing].value_sv"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all11 final texts, both lists, the complete30-detail life record and complete work record; checked all116 selected values and their measurement scopes.",
+        "Two own children and zero current resident children remain distinct. The divorced single-person household, Swedish birth and both Sweden-born parents are preserved without surname-based ancestry.",
+        "Seven-year folk-school education and a separately declared fictional municipal-kitchen career/pension history are compatible; no current register occupation is invented from the missing work assignment.",
+        "Christian self-affiliation, lack of belief in God, nonmembership in the Church of Sweden and low religious importance are preserved as separate measures.",
+        "Weekly exercise/socializing/audio books, monthly reading aloud, quarterly library/study-circle use and yearly outings remain compatible with their individual selected categories; overlapping book measures are reported separately for source review."
+      ],
+      "life_only_warnings": [
+        "The immutable life note d09 contains the malformed cake compound; only the final prose is proposed for correction.",
+        "The immutable life note d23 narrows none-in-year general book reading to reading for herself, while another selected component assigns monthly reading to a child. This is a source-overlap candidate sent to root for primary-question review; do not fix draws or invent a self-only scope."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "f2e512ca850ff77590bbd2744f3cf843d4a0c35e7a933c560f5a18d2d201b01c",
+        "changed_fields": [
+          "persona",
+          "cultural_background",
+          "career_goals_and_ambitions",
+          "culinary_persona",
+          "healthcare_persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "43ed77481fa59a3fb652252adf035f8c",
+      "name": "Olivia Dube",
+      "source_path": "artifacts/releases/v4/biographies/profiles/43ed77481fa59a3fb652252adf035f8c.json",
+      "source_profile_sha256": "69eb61835cb69312758ce9e093d083e83cd99127eb8719e6b9f8de9a8bd19d85",
+      "source_file_sha256": "77d17cc21258b479d7bcb05f9bd73806e4a4de0439219ee787d270955ae99e83",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "olivia-multiplication-term",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "Gångtabellerna för sex och sju",
+          "replacement": "Multiplikationstabellerna för sex och sju",
+          "finding": "Use the ordinary Swedish term for the multiplication tables.",
+          "evidence": [
+            "texts.professional_persona",
+            "skills_and_expertise_list"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "olivia-canoe-paddles",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "att årorna skulle ligga rätt",
+          "replacement": "att paddlarna skulle ligga rätt",
+          "finding": "The established canoe is paddled and its equipment elsewhere is consistently paddlar; retain the drawing while correcting the equipment term.",
+          "evidence": [
+            "life_record.details[id=d10]",
+            "life_record.details[id=d13]",
+            "life_record.details[id=d14]",
+            "skills_and_expertise_list"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "olivia-breaststroke-spelling",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "skills_and_expertise",
+          "target": "texts.skills_and_expertise",
+          "quote": "bröstsimtaken",
+          "replacement": "bröstsimtagen",
+          "finding": "Correct the definite plural of bröstsimtag.",
+          "evidence": [
+            "texts.skills_and_expertise",
+            "skills_and_expertise_list"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "olivia-kayak-line-goal",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "hålla lika hårt i linremsan",
+          "replacement": "hålla lika hårt i linan",
+          "finding": "Replace the malformed compound with lina, retaining the already established line held by Daniel.",
+          "evidence": [
+            "life_record.details[id=d15]",
+            "texts.travel_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "olivia-kayak-line-travel",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "travel_persona",
+          "target": "texts.travel_persona",
+          "quote": "håller i en lång linremsa",
+          "replacement": "håller i en lång lina",
+          "finding": "Use lina for the established tether held during the kayak practice; add no equipment or safety claim.",
+          "evidence": [
+            "life_record.details[id=d15]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "olivia-cheese-spelling",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "ostsbitar",
+          "replacement": "ostbitar",
+          "finding": "Remove the erroneous linking s.",
+          "evidence": [
+            "texts.culinary_persona",
+            "life_record.details[id=d19]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "olivia-paddling-activity",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "Simning, cykling och paddel ger henne rörelse",
+          "replacement": "Simning, cykling och paddling ger henne rörelse",
+          "finding": "Use the activity paddling, not the equipment noun paddel, in the list of movement activities.",
+          "evidence": [
+            "life_record.details[id=d14]",
+            "life_record.details[id=d15]",
+            "texts.healthcare_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all11 final texts, both lists, the complete24-detail life record and complete work record; checked all17 selected values and their measurement scopes.",
+        "Age9, preschool class at6, year1 at7 and current year3 are coherent. The adult employment/education/health survey gaps remain gaps; the healthcare paragraph does not invent a diagnosis or grouped child-health response.",
+        "The registered father/stepparent household contains Olivia and one resident half-brother. It is not converted into a lifetime sibling total, and regular contact with the nonresident mother remains declared fictional elaboration.",
+        "The two seaworthy paddle boats, no boat-club membership and household rather than personal ownership are preserved; the exact canoe/kayak realization is separately marked fiction.",
+        "Church membership does not become an inferred belief. A compatible fictional Lucia visit is used without claiming a measured attendance schedule. The composite OB housing category is not turned into a specific source-derived tenure."
+      ],
+      "life_only_warnings": [
+        "The immutable life notes retain malformed expressions such as linremsa, ostsbitar and delar rum med en vägg; only propagated final-prose defects are flagged.",
+        "No claim about which grouped child-health answer was selected is possible at age9; that measure is not assigned."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "65426b08a2fa4274d62f35c602bdb745440cda7f87f311199aba5659ff05a56a",
+        "changed_fields": [
+          "professional_persona",
+          "skills_and_expertise",
+          "career_goals_and_ambitions",
+          "travel_persona",
+          "culinary_persona",
+          "healthcare_persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "6bbd068355b4aba82e3de92fc4d136d8",
+      "name": "Fred Lagström",
+      "source_path": "artifacts/releases/v4/biographies/profiles/6bbd068355b4aba82e3de92fc4d136d8.json",
+      "source_profile_sha256": "252476489a953e7e9a7fae3f781502606ff1a5a5803b35ef5beb6c37cf57b291",
+      "source_file_sha256": "e0b54efeacc78f7b6099bded3e25314c2b08f98a63bdd01d2ec52fdc2ffc521a",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": true,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": true
+      },
+      "findings": [
+        {
+          "id": "fred-children-ages-at-move",
+          "severity": "minor",
+          "category": "chronology",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "var och en av de tre vuxna barnen fick en egen nyckel",
+          "replacement": "var och en av de tre barnen fick en egen nyckel",
+          "finding": "The sentence places this shortly after his move at45, when the children were19,16 and13; remove the misplaced adult adjective without changing their current ages or the keys.",
+          "evidence": [
+            "base.age",
+            "life_record.timeline[age=45]",
+            "life_record.household.members[id=r1]",
+            "life_record.household.members[id=r2]",
+            "life_record.household.members[id=r3]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all11 final texts, both lists, the complete28-detail life record and complete validated work record; checked all121 selected values and their measurement scopes.",
+        "Social-worker occupation2661, industryQ, employee inclusion and postsecondary education are preserved. All five work tasks match the fixed economic-assistance role; no role or employer is swapped.",
+        "Three own children and zero resident children remain distinct; the past-age wording finding does not alter current ages, divorce date or household membership.",
+        "Asexual self-description and a previous marriage are retained without treating marriage as disproof of orientation. Religious membership and self-affiliation remain separate.",
+        "The positive severe-anxiety self-report can coexist with positive two-week wellbeing and good general health; the final prose preserves that combination without asserting a new diagnostic label. Negative disability/crime/substance indicators are not turned into lifetime innocence or diagnosis claims."
+      ],
+      "life_only_warnings": [
+        "The fixed life and work records remain unchanged. Past marriage, current asexual self-description and the separate severe-anxiety/wellbeing assignments are preserved rather than explained away."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "0778cc13522096aa4b8cdff6665e18bed530c345198d51bd8020576150ebdd6b",
+        "changed_fields": [
+          "persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "ae39f31aeab56616ef4c7a6796cbb940",
+      "name": "Oscar Anjert",
+      "source_path": "artifacts/releases/v4/biographies/profiles/ae39f31aeab56616ef4c7a6796cbb940.json",
+      "source_profile_sha256": "9bf987e771ae327d29082ec97dcdc3d892ae459f793f5f0a98c3727b79ea9ae2",
+      "source_file_sha256": "4b690df0d1b30b71b804822ea2cd79eaeb29ef246d553820c6af78e5fad61575",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": true,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "oscar-hamna-hos",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "det är också till henne de färdiga sakerna oftast hamnar",
+          "replacement": "det är också hos henne de färdiga sakerna oftast hamnar",
+          "finding": "Use hamna hos for the recipient of the finished objects; retain every established action.",
+          "evidence": [
+            "texts.persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "oscar-latest-residence-ground",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Oscar är född i Irak och kom till Sverige som 24-åring, med flykting eller skyddsbehov som senaste bosättningsgrund.",
+          "replacement": "Oscar är född i Irak och kom till Sverige som 24-åring.",
+          "finding": "The latest recorded residence ground does not establish the reason for the first arrival. Omit the optional register-ground clause while preserving the established fictional arrival age.",
+          "evidence": [
+            "selected_components[id=migration_residence_history].notes",
+            "life_record.timeline[age=24]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "oscar-thesis-adjective",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Examensarbetet handlade om ett flödesmätt fäste.",
+          "replacement": "Examensarbetet handlade om ett fäste.",
+          "finding": "The undefined adjective flödesmätt makes the thesis subject unclear. Retain the established fastening subject without inventing a technical method.",
+          "evidence": [
+            "life_record.details[id=d04]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "oscar-resident-children-scope",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "De träffades genom gemensamma vänner, är ogifta och har inga barn.",
+          "replacement": "De träffades genom gemensamma vänner och är ogifta sambor. Inga barn bor i hushållet.",
+          "finding": "The household has no resident children and Oscar has zero registered own children; neither establishes Sara lifetime parenthood. Preserve cohabitation and the household scope.",
+          "evidence": [
+            "base.household_type",
+            "life_record.household",
+            "base.grounded_dossier"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "oscar-screening-aside",
+          "severity": "minor",
+          "category": "methodology_leak",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": " Kupongerna är små, men hans egna screeningssvar ligger i intervallet för viss risk, vilket inte är en diagnos.",
+          "replacement": "",
+          "finding": "Remove the screening-method aside from the character narrative. The positive PGSI category remains available in the fixed statistical record; do not invent particular harms or claim absence of problems.",
+          "evidence": [
+            "texts.sports_persona",
+            "selected_components[id=gambling_participation_and_risk].notes"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 25-detail life record, the full validated work record, and all 125 selected values and their measurement scopes.",
+        "Mechanical-engineering occupation 2144, manufacturing industry, employee inclusion and postsecondary education remain consistent with the fixed work record, including the six task shares and established tools.",
+        "Iraq birthplace, unresolved parental birthplaces, Stockholm residence and cohabitation remain distinct. The latest residence-ground category is not treated as an observed reason for first arrival.",
+        "The known reserve/outdoors frequency overlap remains a source-bounded statistical warning. No nature-reserve or outdoors value is changed or redefined as hiking-only.",
+        "Negative severe-sleep self-report and occasional mild sleep delay are compatible. Positive gambling-risk screening is preserved in the statistical record without inventing a diagnosis or particular consequence."
+      ],
+      "life_only_warnings": [
+        "The immutable life record retains the malformed thesis adjective; the narrative correction removes only that adjective.",
+        "The nature_reserve_vs_outdoors overlap remains unresolved and separately disclosed. Longer backpack trips in the fictional life are not a narrower definition of the broad source outdoors question."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "8d335432def2d039327e82db6db8a7c10bd773b184789a0d51b019b17b5c0a3a",
+        "changed_fields": [
+          "persona",
+          "cultural_background",
+          "sports_persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "1320efbe86fd8e60b923e57eec466b50",
+      "name": "Victor Mårtensson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/1320efbe86fd8e60b923e57eec466b50.json",
+      "source_profile_sha256": "b64060f88320e123c8a8893df5a39c39beef7c447875047569751d816a6fd109",
+      "source_file_sha256": "beb6c2badde1296f39d27847a8e81d319aa879aa79450067b9acc0d1d3c0d62e",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": true
+      },
+      "findings": [
+        {
+          "id": "victor-cash-margin-window",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "medan en oväntad utgift på 14 000 kronor skulle kräva hjälp.",
+          "replacement": "medan han inte skulle klara en oväntad utgift på 14 000 kronor inom en månad utan att låna eller be om hjälp.",
+          "finding": "Preserve the defined one-month window and borrowing/help condition for the assigned cash-margin indicator. Retain the distinct established 900-kronor amplifier repair; it does not contradict the larger bounded threshold.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes",
+            "life_record.details[id=d25]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 27-detail life record and chronology, full occupation-not-established work record, base dossier and all 121 selected values. Read the five record-specific measurement scopes and compared all remaining scopes exactly with already read records.",
+        "Age eighteen, Borås residence, Swedish-born person and parents, highest completed compulsory education and fictional current upper-secondary studies remain compatible. The past summer job does not overwrite the transported employee-register negative or invent a current occupation.",
+        "BBarn and one resident child describe Victor current household position, not lifetime sibling absence. The narrative explicitly says enda barnet hemma. The girlfriend lives separately and no marriage is invented.",
+        "Christian affiliation, no God belief, low importance, weekly prayer, church membership and no service attendance are retained as separate dimensions; volunteering at a church sale is not automatically service attendance.",
+        "Severe sleep symptoms, good current self-reported wellbeing, lower stress, daily snus and below-screen recent drug use remain separate without a new diagnosis. Cannabis details are established fiction; the recorded-offence negative stops at the source age-fifteen cutoff."
+      ],
+      "life_only_warnings": [
+        "The original life record retains its shorter cash-margin wording; the final-text proposal adds the measured one-month and no-borrowing/help boundaries without changing that fixed record."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "2123003affd1947b562e394265ffc9a70f2808f9fe6c2d10b85c3579ec0f2efc",
+        "changed_fields": [
+          "career_goals_and_ambitions"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "b89205202ffd33bb17b311fdd1b2cc01",
+      "name": "Felix Paradis",
+      "source_path": "artifacts/releases/v4/biographies/profiles/b89205202ffd33bb17b311fdd1b2cc01.json",
+      "source_profile_sha256": "b08f745536f27dd2f66197a482187c53e41b6a347b31ac42f335b3887592a72a",
+      "source_file_sha256": "0ce32c15e1f700aeed916c35d822988f0812825677317f9ef5371a8f2d72df4b",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "felix-opening-idiom",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "När Felix Paradis, 21 år, får ett svårt arbete att bli av med brukar han göra det mätbara.",
+          "replacement": "När Felix Paradis, 21 år, har ett svårt arbete framför sig brukar han börja med det konkreta.",
+          "finding": "Replace the malformed opening with ordinary Swedish that retains the established habit of starting a difficult task through concrete, manageable actions.",
+          "evidence": [
+            "texts.persona",
+            "life_record.details[id=d02]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-after-work",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "Efter arbete hjälper han ibland till",
+          "replacement": "Efter arbetet hjälper han ibland till",
+          "finding": "Use the definite form for after his workday.",
+          "evidence": [
+            "texts.professional_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-slottsskogen-hobbies",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "hobbies_and_interests",
+          "target": "texts.hobbies_and_interests",
+          "quote": "genom Slottskogen",
+          "replacement": "genom Slottsskogen",
+          "finding": "Use the established park spelling already present in fixed life detail d25.",
+          "evidence": [
+            "life_record.details[id=d25]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-larp-adjective",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "hobbies_and_interests",
+          "target": "texts.hobbies_and_interests",
+          "quote": "den förteckne journalisten han spelade",
+          "replacement": "journalisten han spelade",
+          "finding": "Remove the uninterpretable adjective inherited from life d27 without guessing a character trait or changing the journalist role.",
+          "evidence": [
+            "life_record.details[id=d27]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-slottsskogen-travel",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "travel_persona",
+          "target": "texts.travel_persona",
+          "quote": "Nationaldagen tillbringade de i Slottskogen",
+          "replacement": "Nationaldagen tillbringade de i Slottsskogen",
+          "finding": "Use the established park spelling already present in fixed life detail d25.",
+          "evidence": [
+            "life_record.details[id=d25]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-reserve-frequency",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "har under året gjort tre utflykter till Delsjön och Vättlefjäll",
+          "replacement": "har under året gjort utflykter till Delsjön och Vättlefjäll ungefär en gång i kvartalet",
+          "finding": "Three visits in a full year undershoots the assigned quarterly-less-than-monthly frequency. Restore that frequency in prose; preserve the fixed statistical value and retain the original life detail as historical evidence.",
+          "evidence": [
+            "selected_components[id=som_nature_reserve].value_sv",
+            "life_record.details[id=d14]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-library-frequency",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "arts_persona",
+          "target": "texts.arts_persona",
+          "quote": "Biblioteket på Stigbergstorget har han besökt tre gånger under året",
+          "replacement": "Biblioteket på Stigbergstorget har han besökt ungefär en gång i kvartalet under året",
+          "finding": "Three annual library visits undershoot the explicit at-least-quarterly assignment; retain the established library and most recent photobook visit.",
+          "evidence": [
+            "selected_components[id=som_library].value_sv",
+            "life_record.details[id=d12]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "felix-swedish-film-frequency",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "arts_persona",
+          "target": "texts.arts_persona",
+          "quote": "Tre svenska filmer har han sett via streaming.",
+          "replacement": "Svensk film har han sett via streaming ungefär en gång i kvartalet.",
+          "finding": "Three annual Swedish-film viewings undershoot the explicit at-least-quarterly assignment. Restore the assigned frequency without changing the general-film parent assignment or adding cinema attendance.",
+          "evidence": [
+            "selected_components[id=som_swedish_film].value_sv",
+            "life_record.details[id=d11]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 29-detail life record and chronology, full six-task validated work record and all 128 selected values. All measurement scopes matched exactly already-read scopes; separately checked the three explicit frequency labels against prose counts.",
+        "Syrian birthplace and unresolved parental birthplaces remain distinct. The latest residence-ground category is omitted from the final prose rather than converted into a reason for first arrival. Nine completed school years coexist with the established short practical course and communications job without inventing a completed upper-secondary qualification.",
+        "Employee occupation 2432, business-services industry, agency role, tools and task shares remain fixed. A separate girlfriend and absent own/resident children remain compatible with his single-person household.",
+        "The modeled seaworthy sailboat ownership and absence of reported personal boating during the past year remain distinct. No boat use is invented.",
+        "Alcohol and gambling screens, recent cannabis use, severe anxiety, low recent wellbeing and good general health remain separate. Established fictional episodes do not become diagnostic claims.",
+        "May Day participation versus general demonstration is retained as an unresolved source-wording overlap warning. The final prose does not invent a different reference year or redefine the general question."
+      ],
+      "life_only_warnings": [
+        "The immutable life record retains three annual visits/viewings where the selected library, Swedish-film and reserve frequencies are at least quarterly. These are final-text corrections only; neither the life history nor sampled values are rewritten.",
+        "Life d26 describes a May Day march despite a negative general-demonstration assignment. The dedicated fixed100 overlap audit discloses this tension; no statistical or narrative resolution is inferred.",
+        "The original life record retains malformed journalist wording and one inconsistent spelling of Slottsskogen; exact final-text language corrections do not alter that record."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "d936bfec9f7e4ccfef16ff6d6a6e4f797112dfb554a55bfd896cf57853a140f3",
+        "changed_fields": [
+          "persona",
+          "professional_persona",
+          "hobbies_and_interests",
+          "travel_persona",
+          "sports_persona",
+          "arts_persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "c513657be03c7317fa0aab5f4a356a81",
+      "name": "William Ozolins",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c513657be03c7317fa0aab5f4a356a81.json",
+      "source_profile_sha256": "dc7416160ab6f5f7fd51eaa185315de8c27516e83f6010c907b1dbe026cb29e8",
+      "source_file_sha256": "f9202f9ad108e4c95b4f7ed05c6c23b7e73ba7548ce13108fe997febad4baa6b",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "william-cash-margin-threshold",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Ekonomin är fortfarande trång, men sparkontot ger utrymme för en större oväntad utgift.",
+          "replacement": "Ekonomin är fortfarande trång, men med sparkontot kan han klara en oväntad utgift på 14 000 kronor inom en månad utan att låna eller be om hjälp.",
+          "finding": "Preserve the measured cash-margin amount, one-month window and no-borrowing/help condition. Past arrears and current difficulty remain compatible with that separate bounded capacity.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes",
+            "life_record.details[id=d05]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "william-facklig-member",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "Som fackligt medlem",
+          "replacement": "Som facklig medlem",
+          "finding": "Correct adjective agreement with medlem.",
+          "evidence": [
+            "texts.professional_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "william-exercise-scope",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "Ett gympass med Joar blev årets enda egentliga träningstillfälle.",
+          "replacement": "Under året gick han också på ett gympass med Joar.",
+          "finding": "Retain the established gym visit without redefining the broad Motionerat/tränat survey item as only real gym training. The weekly dance and walking details and the annual exercise assignment remain unchanged; this does not resolve or recalibrate their measurement relationship.",
+          "evidence": [
+            "selected_components[id=som_exercise].label_sv",
+            "selected_components[id=som_exercise].value_sv",
+            "life_record.details[id=d23]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 29-detail life record and chronology, full seven-task work record, base dossier and all 124 selected values and their scopes. Four differing measurement scopes were read explicitly; the others matched previously read records.",
+        "Swedish birthplace and parents, Kristianstad residence, single-person household, no own/resident children, occupation 5330 and industry Q remain fixed. Unknown registered education remains unknown; the vocational school history is a separately labeled compatible life prior.",
+        "All seven home-care tasks remain within the validated work role, including medication only after delegation, observations reported to a nurse and documented visits. No independent nursing credential is invented.",
+        "Prior-year arrears, difficult current economy, no current enforcement debt, annual vacation and a positive bounded cash margin remain separate; no assigned field is changed to make the combination more stereotypical.",
+        "Nonweekly alcohol with a positive screen, daily snus, good self-reported health and lower-severity stress coexist without a new diagnosis. The single negative asthma observation does not become an all-health negative."
+      ],
+      "life_only_warnings": [
+        "The immutable life detail d23 narrows exercise to an only real gym session and explicitly excludes dance/walking. The final-text proposal removes that interpretive claim without changing any activity draw or asserting a new calibrated relationship.",
+        "Life d05 retains nonspecific cash-margin wording; the final-text proposal restores the measured threshold. Other life-only spelling problems are preserved as original provenance."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "b803b34973c0266760153b9e55fdc0088017bb975081ae0ccde8b7ed771332ac",
+        "changed_fields": [
+          "cultural_background",
+          "professional_persona",
+          "sports_persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "d5cdc02fb3992db7f028b8de859a016c",
+      "name": "Susanna Andersson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/d5cdc02fb3992db7f028b8de859a016c.json",
+      "source_profile_sha256": "e99b794f91d0934ead519b6b4ac4142615301418143aa3e50828a36ad83fa83b",
+      "source_file_sha256": "b90feca8f4cfa6296f5ed6dc1b6e90278c9a3a675862860e568a304d340b13c9",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": true,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "susanna-cohabiting-role",
+          "severity": "major",
+          "category": "family_scope",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "Susanna är 39 år och har varit gift med Mikael i tretton år.",
+          "replacement": "Susanna är 39 år och bor med sin sambo Mikael.",
+          "finding": "Household role Bsamm means cohabiting partner and is distinct from Bgift. Legal married status does not establish that the co-resident Mikael is the spouse; remove that specific marriage linkage and its unsupported duration without changing the registered civil status or inventing a different spouse.",
+          "evidence": [
+            "selected_components[id=household_person_position].value",
+            "base.marital_status",
+            "life_record.timeline[age=26]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "susanna-cash-margin-window",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "klara en oväntad utgift på 14 000 kronor utan lån eller hjälp",
+          "replacement": "klara en oväntad utgift på 14 000 kronor inom en månad utan lån eller hjälp",
+          "finding": "Retain the one-month window in the bounded cash-margin measure.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "susanna-shoe-plural",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "samtidiga skobytte och bilservice",
+          "replacement": "samtidiga skobyten och bilservice",
+          "finding": "Correct the plural of skobyte.",
+          "evidence": [
+            "texts.cultural_background",
+            "life_record.details[id=d06]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "susanna-floorball-spelling",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "Vidars innebandylubb",
+          "replacement": "Vidars innebandyklubb",
+          "finding": "Restore the missing k in klubb.",
+          "evidence": [
+            "texts.sports_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "susanna-floorball-list-spelling",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "hobbies_and_interests_list",
+          "target": "hobbies_and_interests_list",
+          "quote": "Naturutflykter och ideellt arbete i innebandylubben",
+          "replacement": "Naturutflykter och ideellt arbete i innebandyklubben",
+          "finding": "Correct the same missing k in the interest list.",
+          "evidence": [
+            "hobbies_and_interests_list[4]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review",
+          "list_index": 4
+        },
+        {
+          "id": "susanna-sewing-list",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "skills_and_expertise_list",
+          "target": "skills_and_expertise_list",
+          "quote": "Lagrar enklare sömnadsarbeten som resårbyte och klubbmärken",
+          "replacement": "Utför enklare sömnadsarbeten som resårbyte och fastsömnad av klubbmärken",
+          "finding": "The established skill is performing these sewing tasks, not storing them. Retain the already established elastic replacement and sewn badge.",
+          "evidence": [
+            "texts.skills_and_expertise",
+            "life_record.details[id=d26]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review",
+          "list_index": 4
+        },
+        {
+          "id": "susanna-meal-affordability",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "culinary_persona",
+          "target": "texts.culinary_persona",
+          "quote": "Kött, kyckling, fisk eller ett ordentligt vegetariskt alternativ hamnar inte på bordet varannan dag; däremellan blir det",
+          "replacement": "Familjen har inte råd med kött, kyckling, fisk eller ett motsvarande vegetariskt alternativ varannan dag; ofta blir det",
+          "finding": "The assignment measures inability to afford the specified meal every other day, not merely a chosen serving schedule. Preserve the threshold and examples without treating ordinary vegetarian dishes as categorically inadequate.",
+          "evidence": [
+            "selected_components[id=ulf_E216].notes",
+            "life_record.details[id=d04]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 27-detail life record and chronology, full seven-task work record, base dossier and all 122 selected assignments. The two differing recorded-offence scopes were read explicitly; all other scopes matched already read records.",
+        "Swedish birthplace and parents, Kalmar residence, degree level, employee occupation 2614 and business-services industry remain fixed. The validated commercial-law role and all seven task shares remain intact.",
+        "Three own children have compatible ages 12, 9 and 6 and birth ages 27, 30 and 33. The resident-child 3+ category remains open in the statistical record; the concrete three-person household choice is fictional, not evidence that the source group is exactly three.",
+        "Unknown housing remains unknown; the final prose gives no tenure or homelessness inference. Difficulty, furniture deprivation, meal affordability and cash-margin constraints remain explicit despite the professional role, while paid bills and annual vacation remain distinct compatible outcomes.",
+        "Good self-reported health and recent wellbeing coexist with lower-severity sleep symptoms. Negative asthma observation is not broadened to all health; no new diagnosis or false lifetime crime claim is introduced."
+      ],
+      "life_only_warnings": [
+        "The immutable life record calls co-resident Mikael the husband and supplies a marriage event, despite Bsamm rather than Bgift. The final-text correction removes that specific linkage; legal married status and all life fields remain unchanged and the original discrepancy stays visible.",
+        "Original work task 2614-04 uses the odd role term ansvariga delgivare; final prose does not repeat it or invent a replacement role.",
+        "The life record retains shortened cash-margin and serving-schedule wording plus spelling defects. Corrections apply only to the eleven final texts and two lists."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "ebfe0d060d5c2a7317452258f602aa13d81404d33268ae0137aa7e20cdbe32d9",
+        "changed_fields": [
+          "persona",
+          "cultural_background",
+          "sports_persona",
+          "culinary_persona",
+          "hobbies_and_interests_list",
+          "skills_and_expertise_list"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "4be65e8e9832e4b8e5c28bdd0fc14a5d",
+      "name": "Mats Davidsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/4be65e8e9832e4b8e5c28bdd0fc14a5d.json",
+      "source_profile_sha256": "89ed9862d7141b7b5cdea55aa3904b53e553f926dca5fc0a816102553f3ac22c",
+      "source_file_sha256": "90783e8dc1c40bccd0558d2bad38e299b13e52958b27d5be81dfd30f3ee78816",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "mats-facade-spelling",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "ett pågående fasadbete",
+          "replacement": "ett pågående fasadarbete",
+          "finding": "Restore the missing ar in fasadarbete.",
+          "evidence": [
+            "texts.persona",
+            "life_record.details[id=d04]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "mats-one-daughter",
+          "severity": "minor",
+          "category": "family_scope",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "huset där han bott sedan barnen var små",
+          "replacement": "huset där han bott sedan dottern var liten",
+          "finding": "The complete life record and own-child assignment establish one daughter, not several children. She was five at the recorded move; retain that chronology without adding siblings or stepchildren.",
+          "evidence": [
+            "selected_components[id=registered_own_child_count_group].value",
+            "life_record.household",
+            "life_record.timeline[age=34]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "mats-parents-pronoun",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Mats är född i Sverige, liksom sina föräldrar",
+          "replacement": "Mats är född i Sverige, liksom hans föräldrar",
+          "finding": "Use the subject-form possessive in the elliptical comparison.",
+          "evidence": [
+            "texts.cultural_background",
+            "base.parent_birth_countries"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "mats-person-pronoun",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "Politiken följer hon med intresse",
+          "replacement": "Politiken följer han med intresse",
+          "finding": "Correct the isolated mistaken pronoun for Mats.",
+          "evidence": [
+            "selected_components[id=gender_identity_self_description].value",
+            "life_record.pronouns"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "mats-bounded-affordability",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "Ekonomin går lätt att få ihop och klarar en större oväntad utgift, men nya kläder är ändå en post han inte anser sig ha råd med.",
+          "replacement": "Vardagsekonomin går lätt att få ihop, och han kan klara en oväntad utgift på 14 000 kronor inom en månad utan att låna eller be om hjälp. Samtidigt har han inte råd att ersätta utslitna kläder med nya.",
+          "finding": "Preserve the exact cash-margin threshold and the separate inability to replace worn clothes. Do not turn deprivation into a mere preference or remove the unusual but permitted combination with economic ease.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes",
+            "selected_components[id=ulf_E218].notes",
+            "selected_components[id=ulf_economic_ease].value"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "mats-cinema-scope",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "arts_persona",
+          "target": "texts.arts_persona",
+          "quote": "Årets biobesök blev främst en föräldrauppgift i morfarsskepnad:",
+          "replacement": "När Noor och en kompis skulle på bio hjälpte Mats till med skjutsen:",
+          "finding": "Retain the established driving and foyer-waiting episode without claiming that it explains or satisfies the positive cinema assignment alongside a negative general-film measure. The separate source-wording overlap remains unresolved and publicly warned.",
+          "evidence": [
+            "selected_components[id=som_cinema].value",
+            "selected_components[id=som_film].value",
+            "life_record.details[id=d16]",
+            "reports/release-v4/fixed100-activity-overlap-audit.json"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 27-detail life record and chronology, full occupation-not-established work record, base dossier and all 120 selected values and measurement scopes. The one differing dog-count scope was read explicitly; all remaining scopes matched previously read records.",
+        "Swedish birthplace and parents, Stockholm residence, divorced status, tertiary education and one registered own daughter remain fixed. Current work is unavailable; the former building-engineering career and retirement at 65 are explicit life priors, not a measured current occupation.",
+        "Household position and resident-child count are source-unknown, not observed negatives. Living alone with one dog and no co-resident children is established compatible fiction. The modeled dog count is one; name, breed and age are separate fiction.",
+        "Personal boating without household boat ownership, no full-week travel despite affordability, and economic ease with a clothing constraint remain distinct without changing sampled values.",
+        "The cinema/film source overlap remains unresolved. The proposed wording retains the driver episode but does not use it as evidence that the two source questions form a coherent joint measurement.",
+        "Negative selected diabetes self-report and current good health/wellbeing are not expanded into a universal health absence. Declined orientation categorization remains intact without inferring an orientation from the former marriage."
+      ],
+      "life_only_warnings": [
+        "The original life d16 calls waiting in the cinema foyer the yearly cinema visit despite the cinema/film overlap. That original modeling attempt remains visible; the exact final-text correction does not repair or recalibrate the joint measurement.",
+        "Life d19 retains unbounded unexpected-expense wording and a preference-like description of clothing affordability; the final-text proposal restores both measured boundaries."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "9590036cecb1b3946e94be83d67fd940ab5bb564debbe15e858e270fa3394c22",
+        "changed_fields": [
+          "persona",
+          "cultural_background",
+          "professional_persona",
+          "career_goals_and_ambitions",
+          "arts_persona"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "0e59985273c788ce8860952b3e6964a8",
+      "name": "Anders Payne",
+      "source_path": "artifacts/releases/v4/biographies/profiles/0e59985273c788ce8860952b3e6964a8.json",
+      "source_profile_sha256": "a6a98e84a8199952989a9c420941c1d91ec602130ecd92ce0383019f7494a14a",
+      "source_file_sha256": "21cf79b1fc7a8584ca6a6bd75d629510ac9dcead5f3f5fcbab9345235a7417e4",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": true
+      },
+      "findings": [
+        {
+          "id": "anders-cash-margin-boundary",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "Han flyttar pengar mellan kontona när biljetter släpps men behåller en buffert för större oväntade utgifter.",
+          "replacement": "Han flyttar pengar mellan kontona när biljetter släpps men har en buffert som räcker till en oväntad utgift på 14 000 kronor inom en månad utan att han behöver låna eller be om hjälp.",
+          "finding": "Keep the amount, one-month window and no-borrowing/help condition of the cash-margin measure instead of an unbounded capacity for multiple larger expenses. Retain the independent difficult-economy assignment and concert spending.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes",
+            "life_record.details[id=d10]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 27-detail life record and chronology, full six-task validated work record, base dossier and all 122 selected values and scopes. Read the two specific age-55 recorded-history scopes; the remaining scopes matched previously read records.",
+        "Swedish birthplace and parents, Ystad residence, never-married legal status, previous cohabitation, two own adult children and no resident children remain distinct. The former partner is not recast as an ex-wife.",
+        "Employee occupation 2281, trade industry, degree level and pharmacist work tasks remain fixed. Advice and dose questions are linked to the established pharmacist role and contact with the prescriber; no new medical treatment or diagnosis is introduced.",
+        "Good recent wellbeing and below-threshold sleep/anxiety can coexist with lower-severity stress and not meeting the good-general-health threshold. The negative allergy self-report is not generalized to absence of all conditions.",
+        "Difficult monthly finances and positive cash margin remain separate; no occupation-based wealth assumption replaces the draw. Christian affiliation without God belief or church membership and occasional attendance remain intact.",
+        "The separate reading-to-child versus general-book-reading source warning applies. No self-only reading restriction or narrative reconciliation is invented."
+      ],
+      "life_only_warnings": [
+        "The original life d10 retains nonspecific cash-margin wording; the final-text proposal restores its defined boundary.",
+        "The fixed reading-to-child/general-reading overlap remains source-bounded and unresolved. No additional final-text correction follows solely from that warning."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "fb01622c5e64b13a663c718f4fedd828f9fedff07a33b15f6ffa2d996fa396f3",
+        "changed_fields": [
+          "cultural_background"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      }
+    },
+    {
+      "id": "1f65d0937d2cb7587af21458704aebff",
+      "name": "Jari Rzeppa",
+      "source_path": "artifacts/releases/v4/biographies/profiles/1f65d0937d2cb7587af21458704aebff.json",
+      "source_profile_sha256": "317243d6f6b01c927109ed31cb1062d4f9583ad461f17928674fd34be02c6f6c",
+      "source_file_sha256": "6fd49ef630608bc33c3b0ca2b14826abec717c097e90ae39bbf61e7523bf1460",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "complete_work_record": true,
+        "base_and_assigned_components": true,
+        "all_assigned_measurement_scopes": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "measurement_scope_broadening_found": true,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "jari-apartment-spelling",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "deras trerummerslägenhet",
+          "replacement": "deras trerumslägenhet",
+          "finding": "Use the Swedish compound trerumslägenhet.",
+          "evidence": [
+            "texts.persona",
+            "life_record.details[id=d04]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "jari-cash-margin-window",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "en oväntad utgift på 14 000 kronor skulle kräva lån eller hjälp.",
+          "replacement": "en oväntad utgift på 14 000 kronor skulle han inte klara inom en månad utan lån eller hjälp.",
+          "finding": "Retain the one-month window already explicit in life d07 and in the assigned cash-margin definition.",
+          "evidence": [
+            "selected_components[id=ulf_E640].notes",
+            "life_record.details[id=d07]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "jari-book-frequency-and-bedside",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "arts_persona",
+          "target": "texts.arts_persona",
+          "quote": "En pocketdeckare ligger oftast på nattygsbordet och räcker någon vecka.",
+          "replacement": "På nattduksbordet ligger en pocketdeckare som han läser i några gånger i månaden.",
+          "finding": "The continuous bedside-book description with a week-long lifetime implies a weekly reading pattern, while the assigned frequency is monthly but less than weekly. Retain the established book and set a compatible frequency; also correct nattduksbordet.",
+          "evidence": [
+            "selected_components[id=som_book_reading].value_sv",
+            "life_record.details[id=d16]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "jari-social-affordability-scope",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "Hemma prioriterar de månadens pizzalunch framför dyrare middagar ute.",
+          "replacement": "Han har inte råd att träffa vänner eller släkt över fika eller middag minst en gång i månaden, även om paret prioriterar sin månatliga pizzalunch.",
+          "finding": "Restore the broad monthly friends/relatives coffee-or-meal affordability threshold. The source does not limit this item to costly restaurant meals; preserve the separate restaurant/social activity draws and do not claim home coffee resolves the remaining life-record tension.",
+          "evidence": [
+            "selected_components[id=ulf_E220].notes",
+            "life_record.details[id=d08]",
+            "life_record.details[id=d09]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review"
+        },
+        {
+          "id": "jari-home-coffee-not-exemption",
+          "severity": "minor",
+          "category": "measurement_scope",
+          "field": "career_goals_and_ambitions",
+          "target": "texts.career_goals_and_ambitions",
+          "quote": "När något större behöver lagas eller bytas får det vänta tills ekonomin räcker, och Jari lägger hellre fram kaffe hemma för vänner och släkt.",
+          "replacement": "När något större behöver lagas eller bytas får det vänta tills ekonomin räcker.",
+          "finding": "Remove the remaining home-coffee-as-cheaper-alternative cue adjacent to the restored broad E220 affordability threshold. The measure has no home-versus-restaurant restriction. Preserve the separate weekly social activity and immutable life-record tension without claiming this narrative fixes the joint assignment.",
+          "evidence": [
+            "selected_components[id=ulf_E220].notes",
+            "life_record.details[id=d08]",
+            "life_record.details[id=d09]",
+            "texts.career_goals_and_ambitions"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character. Do not edit the original profile or fixed statistical and life/work records.",
+          "status": "confirmed",
+          "reviewed_by": "Codex population editorial review",
+          "discovery_stage": "separate_complete_derived_reading"
+        }
+      ],
+      "positive_observations": [
+        "Read all eleven final texts, both lists, the complete 24-detail life record and chronology, full occupation-not-established work record, base dossier and all 119 selected values. Every measurement scope matched exactly already read scopes; cash, social affordability and book frequency were checked directly.",
+        "Age 74 and birth year 1951 are coherent with the 2025 population reference year. Bgift supports the named co-resident wife; three own adult children and two modeled grandchildren have compatible ages and no household child positions.",
+        "Three-year upper-secondary education remains fixed; maintenance career and retirement at 65 are labeled life priors rather than a measured current occupation. No engineering degree or current employee status is invented.",
+        "The positive high-blood-pressure self-report is distinct from good general-health and wellbeing assignments. Treatment and follow-up routine are established fictional life details, not inferred population treatment prevalence.",
+        "No smoking, pets, boating or other unavailable detailed health facts are invented. The no-God/no-affiliation state is preserved alongside an Advent church visit; the prose does not call that visit a measured religious-service attendance."
+      ],
+      "life_only_warnings": [
+        "Life d08 gives weekly coffee with friends and d09 narrows inability to afford monthly social meals to cafe/out-of-home costs. E220 has no such location restriction. The proposal restores the broad source threshold without pretending to resolve the remaining fictional-life tension or changing any draw.",
+        "Life d16 retains the week-lasting bedside book despite the less-than-weekly reading assignment; final-text correction preserves the book while using a compatible frequency.",
+        "The original life treatment routine is a fictional elaboration of a positive self-report, not measured evidence for medication or care access. No statistical treatment field is created."
+      ],
+      "exact_patch_validation": {
+        "passed": true,
+        "expected_patch_sha256": "5cd5efb21979ce2daba8b4236177d24930b4e41334b9daadf116ae2fed53c127",
+        "changed_fields": [
+          "persona",
+          "professional_persona",
+          "arts_persona",
+          "career_goals_and_ambitions"
+        ],
+        "fixed_fields_unchanged_in_memory": true,
+        "provider_call_performed": false,
+        "revision_artifact_created": false
+      },
+      "review_addenda": [
+        "Separate complete queue13 derived reading found one remaining home-coffee-as-financial-alternative cue. The fifth exact finding is anchored in both the original and derived text; its separate generation and acceptance layer is required."
+      ]
+    }
+  ],
+  "summary": {
+    "confirmed_findings": 54,
+    "minor": 53,
+    "major": 1,
+    "provider_calls": 0,
+    "original_profiles_modified": false,
+    "statistical_values_modified": false,
+    "derived_revisions_accepted": 0,
+    "derived_revisions_accepted_scope": "This original-review register creates no acceptance receipts; accepted derivatives are tracked separately in reviewed-biographies/*/review.json."
+  },
+  "historical_previous_register": {
+    "path": "reports/release-v4/biography-review-history/population-before-jari-followup.json",
+    "sha256": "10c463936b9ac3af2c94f68f89e05272158df455868fd0c8162bb51759043201"
+  }
+}

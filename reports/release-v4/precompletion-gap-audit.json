@@ -1,0 +1,307 @@
+{
+  "schema_version": "release-precompletion-gap-audit-1",
+  "recorded_utc": "2026-12-01T02:20:06.233644+00:00",
+  "scope": "Read-only review of POR R01–R10, report UX, verification plan and release documentation. Two coordinated documentation phrases corrected. No canonical population queries, new generation, live process changes or pinned-source edits.",
+  "release_accepted": false,
+  "full_scale_acceptance": "pending",
+  "conclusion": "No new unresolved product defect found. Concrete boolean-input and interaction-coverage gaps were resolved during this review and verified on a 120-record fixture. Required full-scale population, final biography, delivery and release-evidence gates remain open.",
+  "snapshot": {
+    "population_contract_sha256": "08880a377b6bc26753218515d1dcc2874d528f52c3589c686a298381f9fd13e7",
+    "population_status": "building",
+    "materialized_rows": 4440000,
+    "target_rows": 10000000,
+    "supervisor_state": "waiting_for_builder",
+    "supervisor_updated_utc": "2026-12-01T02:19:26.653744+00:00",
+    "original_portraits": 55,
+    "review_status": "partial_original_readings",
+    "original_portraits_reviewed": 55,
+    "fixture_browser_passed": true,
+    "fixture_browser_checks": 27,
+    "fixture_browser_population": 120,
+    "fixture_api_assertions": 143,
+    "fixture_api_http_requests": 57,
+    "immutable_regression_cases": 1154,
+    "regression_scope": "Historical immutable snapshot; subsequent changes have separate scoped evidence."
+  },
+  "resolved_findings": [
+    {
+      "id": "G01",
+      "requirements": [
+        "R07",
+        "R08"
+      ],
+      "finding": "Unrecognized boolean text was silently interpreted as false.",
+      "resolution": "Explicit true/yes/1 and false/no/0 parsing; invalid input is rejected with a readable message. Property changes clear suggestion values; stale successful suggestion responses are ignored.",
+      "owner": "root",
+      "evidence": "reports/release-v4/ui-fixture/checks.json",
+      "status": "fixture_verified; canonical acceptance pending"
+    },
+    {
+      "id": "G02",
+      "requirements": [
+        "R07",
+        "R08"
+      ],
+      "finding": "Earlier browser checks bypassed several actual controls and did not verify native keyboard tabs or assigned-denominator downloads.",
+      "resolution": "27-check fixture now submits numeric/name forms, clicks compare/reset/chart/crosstab/filter-removal controls, checks boolean false/OR/error handling, verifies assigned-denominator CSV shares and exercises Home/End/arrows/wrap/Escape on desktop/mobile.",
+      "owner": "root",
+      "evidence": "reports/release-v4/ui-fixture/checks.json",
+      "status": "fixture_verified; canonical acceptance pending"
+    },
+    {
+      "id": "G03",
+      "requirements": [
+        "R08",
+        "R09"
+      ],
+      "finding": "UX workflow wording overclaimed live source/model comparison and unbounded aggregate export.",
+      "resolution": "Overview wording now describes the actual age-by-sex pyramid and county composition; source/model comparisons refer to acceptance evidence. Property workflow explicitly describes bounded tables/CSV and structured-parent child links.",
+      "owner": "population_design; coordinated with pipeline_docs",
+      "evidence": "docs/REPORT_UX.md",
+      "status": "documentation_corrected"
+    },
+    {
+      "id": "G04",
+      "requirements": [
+        "R02",
+        "R06",
+        "R08",
+        "R09"
+      ],
+      "finding": "Execution register contained stale case/check counts and generation progress.",
+      "resolution": "Current register records 1,154 immutable regression cases, 27 browser fixture checks, 55 complete originals/45 remaining, and retains the first-34 review checkpoint as a historical checkpoint.",
+      "owner": "root",
+      "evidence": "docs/RELEASE_V4_STATUS.md",
+      "status": "documentation_updated; refresh again at final closure"
+    }
+  ],
+  "remaining_closure": [
+    {
+      "id": "C01",
+      "requirements": [
+        "R04",
+        "R05"
+      ],
+      "owner": "population supervisor; root monitors",
+      "trigger": "Original builder declares complete after all 10M rows, indexing and summary.",
+      "action": "Run the supplemental projection, all five canonical population gates and exactly 100 frozen full-record replays; preserve byte-identical public acceptance receipt.",
+      "done_when": "All five gates pass with exact contract, 10M unique rows and the canonical 100 replay indices.",
+      "evidence": [
+        "artifacts/releases/v4/population-acceptance.json",
+        "reports/release-v4/population-acceptance.json"
+      ]
+    },
+    {
+      "id": "C02",
+      "requirements": [
+        "R07",
+        "R08"
+      ],
+      "owner": "supervisor for API; root for browser",
+      "trigger": "Completed supplemented population; final biography attachment for browser.",
+      "action": "Run independent SQL/API acceptance and desktop/mobile report acceptance on the complete dataset. Verify name fragments/Unicode/duplicates/ID, deep and terminal pages, last record, null/false/unknown distinctions, filters/crosstabs/CSV and measured latency.",
+      "done_when": "Canonical API and browser evidence pass for 10M records and browser confirms exactly 100 accepted biographies; no fixture evidence substituted.",
+      "evidence": [
+        "reports/release-v4/population-api-acceptance.json",
+        "reports/release-v4/browser-acceptance/checks.json"
+      ]
+    },
+    {
+      "id": "C03",
+      "requirements": [
+        "R03",
+        "R06",
+        "R08"
+      ],
+      "owner": "root; editorial review agents",
+      "trigger": "Remaining generation/recovery and recorded editorial layers complete.",
+      "action": "Export and attach all fixed 100 Kimi K3.1 biographies, resolve every current review finding, verify fixed-record equality/model/requests, and expose complete sanitized prompt/final-output traces including a named new Kimi example.",
+      "done_when": "Exactly the original 100 cohort IDs pass export, editorial and population-join checks; report-data.json, biography bundle and trace bundle exist and are browsable.",
+      "evidence": [
+        "artifacts/releases/v4/biography-join-acceptance.json",
+        "artifacts/releases/v4/biography-export_provenance.json",
+        "reports/release-v4/biography-review.json",
+        "report_v4/report-data.json"
+      ]
+    },
+    {
+      "id": "C04",
+      "requirements": [
+        "R01",
+        "R02",
+        "R09"
+      ],
+      "owner": "root/code_audit",
+      "trigger": "Last release source and documentation edits are complete.",
+      "action": "Refresh the three v3/inherited/candidate source comparisons and per-file ledger. Refresh measured release notes/status and bind final source changes to scoped validation.",
+      "done_when": "Current candidate hashes match the final ledger, including API/supervisor additions and final UI/docs.",
+      "evidence": [
+        "reports/release-v4/source-diff/change-ledger.json",
+        "docs/RELEASE_V4_STATUS.md",
+        "docs/RELEASE_NOTES_V4.md"
+      ],
+      "observed_stale_ledger_examples": [
+        {
+          "path": "README.md",
+          "ledger_candidate_sha256": "3fe396cd229c338fbecb495a0765f3086c08179ac6a31b62f34ec63fb75c2412",
+          "observed_sha256": "9d46472f155a5b1afbc4c0254e5cc764d51252178a06ec131de98be3429b6279"
+        },
+        {
+          "path": "docs/REPORT_UX.md",
+          "ledger_candidate_sha256": "4cc4bb95640c72db2f565ee513a93bdf54fcf8b247f8ff342e14485ab74dfd83",
+          "observed_sha256": "4b936443b29fffc4da3400c00d1de57911d9608129cdb127388e9cab4b6f755b"
+        },
+        {
+          "path": "docs/RELEASE_V4_STATUS.md",
+          "ledger_candidate_sha256": "c38c7f9e7634a74559ef35dd79fcfdbcffccf25e776c58ce4e8d675dcdb5bccd",
+          "observed_sha256": "e70283263730eb4933bcf5cc15cc59458758c5ea4e8abe2d3ed64b75cde7dd8f"
+        },
+        {
+          "path": "docs/PIPELINE_REPORT_V4.md",
+          "ledger_candidate_sha256": "6ca0e3957fa5126204c47c870d3b70d043c36a5c5d2416b28a42ce474f3f7925",
+          "observed_sha256": "d041664624c76c228b92f9c4e7cb3b467568b814648813f18e92bf2404c15748"
+        },
+        {
+          "path": "docs/RELEASE_NOTES_V4.md",
+          "ledger_candidate_sha256": "0dadb3ecf934db48699df7f8abbfe80f745f94ff901ce81c1ea6778971a8b4de",
+          "observed_sha256": "e4bf0c0184fd4c3b34161a89a060e816a7a1cdf59be41fa00d08af8c56ddd759"
+        },
+        {
+          "path": "report_v4/app.js",
+          "ledger_candidate_sha256": "e0a7f98356bab80b6b6089788926ef28511f9b66559942896768a282c362e2d0",
+          "observed_sha256": "a4d28171a502cf1a13d05d1c49ec47ad02662b335d5e60ec94b7417027cbf0c0"
+        },
+        {
+          "path": "scripts/check_population_api.py",
+          "ledger_candidate_sha256": null,
+          "observed_sha256": "a8aa4e1a38cec5718a4f83e9d9c5b86af2479d7687d737d69c3aa2d667354e23"
+        },
+        {
+          "path": "scripts/supervise_population_acceptance.py",
+          "ledger_candidate_sha256": null,
+          "observed_sha256": "9c43f2654dff830d345e012576c0f731aa22eaf6a9c583177dc402319217939e"
+        },
+        {
+          "path": "tests/test_population_supervisor.py",
+          "ledger_candidate_sha256": null,
+          "observed_sha256": "71630a01d087af3611f8f785d5d30c356d4ce8054af7f0c94cde350e75af7c0f"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "requirements": [
+        "R10"
+      ],
+      "owner": "root",
+      "trigger": "Final accepted public artifacts and canonical tests exist.",
+      "action": "Smoke-test documented local startup and stop/restart; verify served final links and inspect public artifacts/traces for forbidden transport secrets/provider reasoning. Produce final acceptance register/manifest binding all R01–R10 outcomes and evidence hashes.",
+      "done_when": "Documented launcher serves 10M/100 after restart, public-only delivery checks pass, and no required R01–R10 gate is left open.",
+      "evidence": [
+        "docs/RELEASE_V4_STATUS.md",
+        "final release acceptance manifest (root chooses final path)"
+      ]
+    }
+  ],
+  "performance_assessment": {
+    "method": "Static source inspection only; no partial-population benchmark or extra large data scan.",
+    "unmeasured_risks": [
+      "SQLite token-fragment search performs an exact count scan and an ordered result scan; late pages can traverse most identities twice.",
+      "Blank or filtered search uses DuckDB count plus ordered global-index OFFSET across Parquet; deep-page response bounds do not limit scan/sort work.",
+      "Distributions perform separate exact distinct/group/count, missing-reason and numeric-stat queries, with histogram queries when needed; high cardinality increases work even for bounded tables.",
+      "A shared query lock serializes overlapping UI requests; latency under the actual UI must be observed alongside sequential API timings."
+    ],
+    "existing_bounds": [
+      "SQLite UUID/global-index lookup and one-shard person reads",
+      "DuckDB two threads and 4 GB query memory",
+      "Bounded response sizes and explicit error responses",
+      "Canonical independent API runner rejects any response above its default 10-second bound and records latency distribution"
+    ],
+    "decision": "Measure canonical workload after completion. No source change or performance claim justified by this static review."
+  },
+  "links": {
+    "method": "Filesystem existence across 11 current Markdown/HTML documents; public-route resolver and HTML fragment checks for local HTML links. No new HTTP server started.",
+    "local_reference_occurrences": 167,
+    "missing_targets": [],
+    "html_public_route_checks": 59,
+    "unresolved_html_routes": [],
+    "html_target_fragment_checks": 3,
+    "missing_html_fragments": [],
+    "latest_browser_fixture_served_links": 53
+  },
+  "expected_final_artifacts": [
+    {
+      "path": "artifacts/releases/v4/population-acceptance.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "reports/release-v4/population-acceptance.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "reports/release-v4/population-api-acceptance.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/checks.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "artifacts/releases/v4/biography-join-acceptance.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "artifacts/releases/v4/biography-export_provenance.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "report_v4/report-data.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "artifacts/releases/v4/population/biographies.json",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    },
+    {
+      "path": "artifacts/releases/v4/population/biography-traces",
+      "exists": false,
+      "status": "pending; not yet linked as passed evidence"
+    }
+  ],
+  "observed_source_sha256": {
+    "README.md": "9d46472f155a5b1afbc4c0254e5cc764d51252178a06ec131de98be3429b6279",
+    "docs/RELEASE_V4_POR.md": "333072b06b2a7bb1564a3521a09583dc93751c7976bcb2500f3499ad8370aa9a",
+    "docs/RELEASE_V4_STATUS.md": "e70283263730eb4933bcf5cc15cc59458758c5ea4e8abe2d3ed64b75cde7dd8f",
+    "docs/RELEASE_NOTES_V4.md": "e4bf0c0184fd4c3b34161a89a060e816a7a1cdf59be41fa00d08af8c56ddd759",
+    "docs/REPORT_UX.md": "4b936443b29fffc4da3400c00d1de57911d9608129cdb127388e9cab4b6f755b",
+    "docs/PIPELINE_REPORT_V4.md": "d041664624c76c228b92f9c4e7cb3b467568b814648813f18e92bf2404c15748",
+    "docs/POPULATION_ACCEPTANCE_V4.md": "736385013d9e8a18eb1d8c35634769fdc87b3d7180f0098aed47fd1e19161b66",
+    "docs/REVIEWING_V4.md": "a0ef7c6dcf07976b943e52414f32930230003793ca0e9d37a341f8f569ad9943",
+    "docs/CODE_STRUCTURE.md": "14335972f6d851eef94456c60dabff45da70ef6a5b1ec88a17d6c5f561d30774",
+    "report_v4/index.html": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+    "report_v4/pipeline.html": "02917b169fb5bde27f6b48077f557ee656283ec29a755bae01ae677521bb45ba",
+    "src/population_store.py": "c946976092eb970052798504c5dfc863cd1b3baffec0cdcf2498a9a449793410",
+    "src/report_assets.py": "35206ea917e7f17e27010e19a76a67b6e541557b01c5840b89912d55c7e70ef9",
+    "src/report_delivery.py": "3b22c83bd9fc9bb89d1e19e6b2fed640b9b0d36cca7f4b5b4e6b0e5b744977fd",
+    "report_v4/app.js": "a4d28171a502cf1a13d05d1c49ec47ad02662b335d5e60ec94b7417027cbf0c0",
+    "scripts/check_report_browser.mjs": "e8ff75b9381f4d2e7a5e598478768902577469ce4d0cd12028123322b8647b77",
+    "scripts/check_population_api.py": "a8aa4e1a38cec5718a4f83e9d9c5b86af2479d7687d737d69c3aa2d667354e23",
+    "reports/release-v4/ui-fixture/checks.json": "56be456f0d62137dfc8162ac832f4885802604568655a0a241fa10560dc7c142",
+    "reports/release-v4/population-api-fixture-acceptance.json": "43209e71490c8948f5597824b318b89c7860aa188a62bc20e9514a1e0b4055e0",
+    "reports/release-v4/final-snapshot-test-suite-coverage.json": "e75447db0b6c052080154eb692b57e1d9b3711c94390c6660a08d95d72cea6fb"
+  },
+  "limitations": [
+    "This is a precompletion audit, not a population or release acceptance receipt.",
+    "Live counts and documentation may advance after recorded_utc.",
+    "Observed source hashes bind this review snapshot; they do not retroactively bind execution of earlier evidence.",
+    "Only the current documents and their direct links were inspected; no general recursive website crawl or external-link validation was performed."
+  ]
+}

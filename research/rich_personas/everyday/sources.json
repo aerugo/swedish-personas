@@ -1,0 +1,403 @@
+{
+  "schema_version": "research-evidence-v1",
+  "sources": [
+    {
+      "id": "som_culture_2025",
+      "title": "Kulturvanor i Sverige 1987–2025",
+      "publisher": "SOM-institutet, Göteborgs universitet",
+      "reference_year": 2025,
+      "url": "https://www.gu.se/sites/default/files/2026-06/Kulturvanor%20i%20Sverige%201987-2025.pdf",
+      "retrieved": "2026-11-28",
+      "sha256": "d08ec3d9c8b8803dbf7097b887b9bdbc3ef780c8790b0c60c75cde70d303df28",
+      "cached_pdf": "raw/som_culture_2025.pdf",
+      "method": {
+        "frame": "Residents of Sweden aged 16+, Swedish and foreign citizens",
+        "sample_n": 33750,
+        "responses_n": 17178,
+        "net_response_pct": 52,
+        "fieldwork": "2025-09-15/2025-12-30",
+        "collection": "Probability sample; nine questionnaire editions; postal and web",
+        "item_denominators": "Table 2 generally 1710–1767, not the full survey n",
+        "method_pdf_pages": [
+          5,
+          6
+        ]
+      },
+      "limitations": [
+        "Published descriptive survey estimates, generally unweighted; nonresponse and language coverage affect representativeness.",
+        "No under-16 coverage. Item denominators differ. Rounded whole percentages; printed zero is not an impossibility.",
+        "Activity during a reference period is not a stable identity, skill level, motivation or favourite genre.",
+        "Age/sex/education tables are separate marginals, not a jointly conditioned model. Do not multiply them."
+      ]
+    },
+    {
+      "id": "som_trends_2025",
+      "title": "Svenska trender 1986–2025",
+      "publisher": "SOM-institutet, Göteborgs universitet",
+      "reference_year": 2025,
+      "url": "https://www.gu.se/sites/default/files/2026-03/Svenska%20trender%201986-2025.pdf",
+      "retrieved": "2026-11-28",
+      "sha256": "bd9878a225d72b6ae1c841219d5971fbc4c59c7da1d92e3de07f94bf98de7467",
+      "cached_pdf": "raw/som_trends_2025.pdf",
+      "method": {
+        "frame": "Residents of Sweden aged 16+",
+        "collection": "National probability sample; postal/web",
+        "method_pdf_pages": [
+          3
+        ]
+      },
+      "limitations": [
+        "Membership is not activity or leadership. Item n is not printed beside all figures.",
+        "Different questionnaire editions can give slightly different estimates from the culture report; do not average them silently."
+      ]
+    },
+    {
+      "id": "som_holidays_2024",
+      "title": "Högtider i Sverige 2011–2024",
+      "publisher": "SOM-institutet, Göteborgs universitet",
+      "reference_year": 2024,
+      "url": "https://www.gu.se/sites/default/files/2025-06/H%C3%B6gtider%20i%20Sverige%202011-2024.pdf",
+      "retrieved": "2026-11-28",
+      "sha256": "e22667c9eb2c6cfcfbf8ad3fdd9fb6087a6bcff6047f0a5893eb25404ad32892",
+      "cached_pdf": "raw/som_holidays_2024.pdf",
+      "method": {
+        "frame": "Residents of Sweden aged 16+",
+        "collection": "National SOM probability sample; postal/web",
+        "method_pdf_pages": [
+          3,
+          4
+        ]
+      },
+      "limitations": [
+        "Celebration does not establish religious affiliation, belief, family status or party membership.",
+        "Language and survey nonresponse can underrepresent some migrant groups. Small cells marked in parentheses."
+      ]
+    },
+    {
+      "id": "boating_2025",
+      "title": "Båtlivsundersökningen 2025",
+      "publisher": "Transportstyrelsen / Indikator",
+      "reference_year": 2025,
+      "url": "https://www.transportstyrelsen.se/globalassets/global/publikationer-och-rapporter/rapporter/sjofart/batlivsundersokningen-2025.pdf",
+      "retrieved": "2026-11-28",
+      "sha256": "e07959699e3265ac28f0f47359a31e870eda2cfb6037c8848715936e1cefb4fe",
+      "cached_pdf": "raw/boating_2025.pdf",
+      "method": {
+        "frame": "People aged 20–74; household questions refer to their households",
+        "responses_n": 10040,
+        "boat_owner_responses_n": 2737,
+        "response_pct_approx": 40,
+        "complete_response_pct": 37,
+        "fieldwork": "March–May 2025",
+        "collection": "Random invitation, web; ownership and participation calibrated to an independent general survey",
+        "method_pdf_pages": [
+          9,
+          10
+        ]
+      },
+      "limitations": [
+        "Household, person and boat measures are distinct. Older-only households are outside the household estimate.",
+        "Method change from telephone in earlier waves. Type distribution is of boats, not people or households."
+      ]
+    },
+    {
+      "id": "civic_engagement_2024",
+      "title": "Många bidrar, få orkar bära: Ideellt arbete i Sverige 1992–2024",
+      "publisher": "Marie Cederschiöld högskola",
+      "reference_year": 2024,
+      "url": "https://mchs.diva-portal.org/smash/get/diva2%3A1941543/FULLTEXT03.pdf",
+      "retrieved": "2026-11-28",
+      "sha256": "caf8e06cd3fccd9696fa6c1f02b35218781e037764af1331463a5fa43e28bf78",
+      "cached_pdf": "raw/civic_engagement_2024.pdf",
+      "method": {
+        "frame": "Swedish population aged 15–84",
+        "responses_n": 2507,
+        "response_pct": 29,
+        "collection": "SCB stratified probability sample; postal/web",
+        "method_pdf_pages": [
+          75,
+          76,
+          77,
+          78
+        ]
+      },
+      "limitations": [
+        "Nonresponse differs by origin, age and income; authors discuss design and calibration weights.",
+        "Volunteer question enumerates many organisation types; short question version produces lower participation.",
+        "Volunteering includes one-off and ongoing unpaid or symbolically paid work. It does not imply altruistic personality."
+      ]
+    },
+    {
+      "id": "som_dating_2024",
+      "title": "Dejting i Sverige: var svenskarna finner kärleken",
+      "publisher": "SOM-institutet, Göteborgs universitet",
+      "reference_year": 2024,
+      "url": "https://www.gu.se/sites/default/files/2025-09/Dejting%20i%20Sverige%20-%20var%20svenskarna%20finner%20k%C3%A4rleken.pdf",
+      "retrieved": "2026-11-28",
+      "sha256": "67774647d9a54407a8317f3ee9104a443916c57e6b2d346aed4e6377d673df88",
+      "cached_pdf": "raw/som_dating_2024.pdf",
+      "method": {
+        "frame": "National SOM respondents; relationship questions have conditional eligibility"
+      },
+      "limitations": [
+        "Meeting-place distribution is conditional on a current or previous partner; it is not partnership prevalence or an annual meeting probability."
+      ]
+    },
+    {
+      "url": "https://news.cision.com/se/agria-djurforsakring/r/fler-husdjur-i-svenska-hushall,c4050158",
+      "retrieved": "2026-11-28",
+      "access_note": "Verified using web browsing. Direct local HTTP download returned 403; no publisher-body hash claimed.",
+      "id": "agria_pets_2024",
+      "title": "Fler husdjur i svenska hushåll",
+      "publisher": "Agria / Svenska Kennelklubben / Novus",
+      "reference_year": 2024,
+      "method": {
+        "respondents_n": 9854,
+        "respondent_age_range": [
+          18,
+          89
+        ],
+        "collection": "Web panel; includes respondents without animals",
+        "cat_owner_responses_n": 2119,
+        "dog_owner_responses_n": 1555,
+        "small_pet_owner_responses_n": 562
+      },
+      "limitations": [
+        "Commissioned survey. Public release does not give full weighting or sampling-error details.",
+        "Household probabilities; several household members can share the same animals. Species overlap is not published.",
+        "2026 release exists but its method description calls all10284 respondents pet owners; retain2024 pending denominator clarification."
+      ]
+    },
+    {
+      "id": "agria_pets_2026",
+      "url": "https://via.tt.se/pressmeddelande/4309574/okning-av-hundar-i-svenska-hushall-men-katterna-behaller-tronen?lang=sv&publisherId=3237272",
+      "retrieved": "2026-11-28",
+      "sha256": "52d6e0930d9b3d46c09ace00b22da0fe25df093dbaf4ba94f89d408394e5e649",
+      "cache_path": "raw/agria_pets_2026.html",
+      "title": "Ökning av hundar i svenska hushåll",
+      "publisher": "Agria / Svenska Kennelklubben / Novus",
+      "reference_year": 2026,
+      "method": {
+        "reported_respondents_n": 10284,
+        "reported_respondent_age_range": [
+          18,
+          89
+        ]
+      },
+      "limitations": [
+        "Release describes all respondents as dog/cat owners while reporting national household prevalence. Full screening/weighting denominator needs clarification.",
+        "Headline says31% have pets, versus34% all-pet households in2024; scopes may differ. Do not splice union rates across waves."
+      ],
+      "verified_numeric_claims": {
+        "households_dog_pct": 15,
+        "households_cat_pct": 20,
+        "households_with_child_under15_cat_pct": 30,
+        "dogs_count_estimate": 951000,
+        "cats_count_estimate": 1582000
+      },
+      "activation_status": "hold_method_scope_clarification"
+    },
+    {
+      "url": "https://www.axfood.se/nyhetsrum/pressmeddelanden/2025/06/vegobarometern-hybridprodukter-pa-frammarsch-nar-vegotrenden-planar-ut/",
+      "retrieved": "2026-11-28",
+      "access_note": "Verified using web browsing. Direct local HTTP download returned 403; no publisher-body hash claimed.",
+      "id": "vegobarometer_2024",
+      "title": "Vegobarometern 2024/2025",
+      "publisher": "Axfood / Verian",
+      "reference_year": 2024,
+      "method": {
+        "respondents_n": 1105,
+        "collection": "Verian rolling web omnibus, randomly recruited panel",
+        "participation_pct_approx": 50,
+        "fieldwork": "2024-12-09/2024-12-12",
+        "age_scope_note": "Young subgroup explicitly16–34; full upper bound not specified in release"
+      },
+      "limitations": [
+        "Commercially commissioned self-report. Full questionnaire, weights and cell n not published in the release.",
+        "Lead says about85% ever eat vegetarian meals, detailed summary says83%; retain this inconsistency.",
+        "Diet identity and meal frequency are not the same measure; do not independently assign incompatible states."
+      ]
+    },
+    {
+      "id": "scb_housing_2024",
+      "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bostader-och-boende/hushallens-boende/pong/statistiknyhet/hushallens-boende-2024/",
+      "retrieved": "2026-11-28",
+      "sha256": "bd483aced859a1c48557f8ef11058575c6b55d9ab0071e1737967269cf3fa5d5",
+      "cache_path": "raw/scb_housing_2024.html",
+      "title": "Hushållens boende2024",
+      "publisher": "SCB",
+      "reference_year": 2024,
+      "method": {
+        "measurement": "Households from dwelling/population registers at2024-12-31",
+        "households_rounded": 4972000
+      },
+      "limitations": [
+        "Household shares differ from person shares. Use compatible household-size/type model.",
+        "Headline only supplies three categories. Remaining12% contains several observed forms and missing data."
+      ]
+    },
+    {
+      "id": "scouts_2025",
+      "url": "https://www.scouterna.se/aktuellt/pressmeddelande/rekordokning-for-scouterna-vaxer-med-over-30-procent-pa-tolv-ar/",
+      "retrieved": "2026-11-28",
+      "sha256": "f1a5b611ddb8571b49125d7a985fcd969264d619fb298be5ae1a051129b12995",
+      "cache_path": "raw/scouts_2025.html",
+      "title": "Scouterna membership at end2025",
+      "publisher": "Scouterna",
+      "reference_year": 2025,
+      "method": {
+        "measurement": "Organisation-reported membership count"
+      },
+      "limitations": [
+        "Not a person-level national probability. Age-specific counts, resident coverage and compatible denominators still needed.",
+        "Do not infer former membership from current membership; do not assign scouting only to children."
+      ]
+    },
+    {
+      "id": "kronofogden_residents_2025",
+      "url": "https://www.kronofogden.se/om-kronofogden/analyser-statistik-och-forskning/statistik/statistikrobot?location=Sverige",
+      "retrieved": "2026-11-28",
+      "sha256": "b95891351ae6f95725fb920dec98fcc9f413b43d8e5751157fccc076c1ee9827",
+      "cache_path": "raw/kronofogden_residents_2025.html",
+      "title": "Resident debtors by age and sex2025",
+      "publisher": "Kronofogden",
+      "reference_year": 2025,
+      "method": {
+        "measurement": "Residents registered with an outstanding enforcement debt at2025/2026 year-end"
+      },
+      "limitations": [
+        "Debt registration is not criminal history, ordinary mortgage debt, insolvency or lifetime debt exposure.",
+        "Headline342135 includes569children but describes4.03% with adult denominator. Prefer age/sex count-derived rates below.",
+        "All-register headline449703 includes people not in resident frame; not interchangeable."
+      ]
+    },
+    {
+      "id": "scb_child_leisure_2023",
+      "url": "https://www.scb.se/pressmeddelande/ny-statistik-flickor-mar-samre-och-kanner-sig-inte-lika-trygga/",
+      "retrieved": "2026-11-28",
+      "sha256": "03ce6d30733ea46ddd9a165ac8d86c04ebf0567a441f69a15b3dd10b13aa39d8",
+      "cache_path": "raw/scb_child_leisure_2023.html",
+      "title": "Barn-ULF leisure2023: ages12–15",
+      "publisher": "SCB",
+      "reference_year": 2023,
+      "method": {
+        "frame": "Children aged12–15, self-report; survey overall covers12–18",
+        "collection": "New2023independent probability sample; web",
+        "published_margin_range_pp": [
+          0,
+          2
+        ]
+      },
+      "limitations": [
+        "These press-release rates cover12–15only; never apply to all under16 children.",
+        "Published margins vary0–2pp, but exact cell margins and item n need underlying table.",
+        "New design means earlier-wave comparisons are not recommended.",
+        "Release labels groups girls/boys; registered_sex is the adapter field, not an independently verified gender-identity measure."
+      ]
+    },
+    {
+      "id": "scb_economy_expanded",
+      "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0101/LE0101E/LE01012021E01",
+      "sha256": "34be74a7cab7ee6fca6757af756f5bb75af10e65aed1ab05722db0a627c7a731",
+      "reference_years": [
+        "2025-2025"
+      ],
+      "retrieved": "2026-11-28",
+      "row_count": 4080,
+      "publisher": "SCB",
+      "title": "Undersökningarna av levnadsförhållanden. Ekonomiska svårigheter (personer 16+ år) efter indikator, redovisningsgrupp, kön, tabellinnehåll och årsintervall",
+      "reference_year": 2025,
+      "method": {
+        "frame": "People aged16+ in Swedish ULF survey",
+        "measurement": "Published proportion and margin of error; age/sex and other conditional views"
+      },
+      "limitations": [
+        "Distinct conditional views are not a full joint distribution.",
+        "Suppressed/missing cells stay null; never zero. Deprivation items are correlated and must not be independently piled onto biographies."
+      ],
+      "cache_path": "raw/scb_economy_expanded.json",
+      "query_path": "raw/scb_economy_expanded_query.json",
+      "metadata_path": "raw/scb_economy_expanded_metadata.json",
+      "definitions": {
+        "url": "https://www.scb.se/contentassets/0cd017fd7d7e458189d0027c8da56bd6/ulf-indikatorer-och-redovisningsgrupper-i-statistikdatabasen.pdf",
+        "cached_pdf": "raw/scb_ulf_definitions.pdf",
+        "sha256": "7697054ae4d51e4e5a98ecd5a25bea772064be5888031992e9f2fb5db91cd40c",
+        "document_date": "2026-02-06",
+        "indicator_pdf_pages_1based": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "group_definitions_pdf_page_1based": 85,
+        "sex": "Registered legal sex; not gender identity.",
+        "age": "Age at 31 December of the year before the survey year (since 2021)."
+      }
+    },
+    {
+      "id": "scb_leisure_expanded",
+      "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0101/LE0101F/LE01012021F01",
+      "sha256": "1605813c9bb24ef4607a50e6d09fe0cc9c0a7c0b7e552e76ae394b271f9d233f",
+      "reference_years": [
+        "2018-2019",
+        "2021-2021",
+        "2022-2022",
+        "2023-2023",
+        "2024-2024",
+        "2025-2025"
+      ],
+      "retrieved": "2026-11-28",
+      "row_count": 3060,
+      "publisher": "SCB",
+      "title": "Undersökningarna av levnadsförhållanden. Fritidsaktiviteter och semesterresande efter indikator, redovisningsgrupp, kön, tabellinnehåll och årsintervall",
+      "reference_year": 2025,
+      "method": {
+        "frame": "People aged16+ in Swedish ULF survey",
+        "measurement": "Published proportion and margin of error; age/sex and other conditional views"
+      },
+      "limitations": [
+        "Distinct conditional views are not a full joint distribution.",
+        "Suppressed/missing cells stay null; never zero. Deprivation items are correlated and must not be independently piled onto biographies."
+      ],
+      "cache_path": "raw/scb_leisure_expanded.json",
+      "query_path": "raw/scb_leisure_expanded_query.json",
+      "metadata_path": "raw/scb_leisure_expanded_metadata.json",
+      "definitions": {
+        "url": "https://www.scb.se/contentassets/0cd017fd7d7e458189d0027c8da56bd6/ulf-indikatorer-och-redovisningsgrupper-i-statistikdatabasen.pdf",
+        "cached_pdf": "raw/scb_ulf_definitions.pdf",
+        "sha256": "7697054ae4d51e4e5a98ecd5a25bea772064be5888031992e9f2fb5db91cd40c",
+        "document_date": "2026-02-06",
+        "indicator_pdf_pages_1based": [
+          28
+        ],
+        "group_definitions_pdf_page_1based": 85,
+        "sex": "Registered legal sex; not gender identity.",
+        "age": "Age at 31 December of the year before the survey year (since 2021)."
+      }
+    },
+    {
+      "url": "https://admin.scouterna.se/app/uploads/2024/09/Bakgrund-och-forklaring-till-Scouternas-strategi.pdf",
+      "retrieved": "2026-11-29",
+      "sha256": "6f21d1f1aea5ecc2e9befc90ed7d4bc3f43d0eb6a6c4f2251f8cd8014ad78433",
+      "cache_path": "raw/scouts_strategy_2024.pdf",
+      "id": "scouts_strategy_2024",
+      "title": "Bakgrund och förklaring till Scouternas strategi",
+      "publisher": "Scouterna",
+      "publication_year": 2024,
+      "reference_year": null,
+      "method": {
+        "measurement": "Organisation-reported approximate population reach for ages 8–25",
+        "observation_year": null,
+        "numerator": null,
+        "denominator_count": null
+      },
+      "limitations": [
+        "Source says just under 2.5%, not an exact 2.5% estimate. Observation year is unspecified.",
+        "Nominal 2.5% is an evidence-informed model prior; publication 2024 does not establish a 2024/2025/2026 observation.",
+        "No age-within-band, sex, residence, income, family or religious conditional rates are supplied.",
+        "Membership/affiliation is not attendance, leadership, former membership, health or character."
+      ]
+    }
+  ]
+}

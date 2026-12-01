@@ -1,0 +1,19 @@
+{
+  "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0102/LE0102B/LE0102T17",
+  "retrieved_at": "2026-11-29T09:27:40.443530+00:00",
+  "query_sha256": "833a62c0b094187b99787280b0b538d0ec549c8bc6717105763dc7e98e634294",
+  "response_sha256": "a6af193cfb13d3c889996a46439ce27f4ca2d819bdc4c4c2001594fd672c8133",
+  "metadata_sha256": "ba84d7a093e23a6d37bf7587ba1d77b9fa1ddd4f3dc18fa2a603495e9c87a1b5",
+  "size": [
+    3,
+    24,
+    6,
+    3,
+    4,
+    1,
+    1
+  ],
+  "note": [
+    ".. = Uppgiften är inte tillgänglig, för osäker för att anges eller borttagen av sekretesskäl."
+  ]
+}

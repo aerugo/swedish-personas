@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-12-01T01:10:43.048929+00:00",
+  "snapshot_manifest": "reports/release-v4/snapshot-test-manifest.json",
+  "results": "reports/release-v4/snapshot-test-suite.json",
+  "log": "reports/release-v4/snapshot-test-suite.log",
+  "source_manifest_sha256": "9a41aebeaa4d41a3158e7943bf68f6516b216f549196ffca74147192d051efd2",
+  "successful": true,
+  "outer_tests": 1119,
+  "historical_wrappers": 4,
+  "nested_historical_tests": 21,
+  "total_test_cases_including_historical": 1136,
+  "skipped": [],
+  "source_changes_during_test": [],
+  "live_changes_after_snapshot": [
+    {
+      "path": "src/biography_polish.py",
+      "snapshot_sha256": "2573e00940c879e45dbda4e58d3473005b3f2bdac7ee09b2ba586ba9b6a18977",
+      "live_sha256": "f243c7fef91d4af7d70e0782f46766e2debc422dcfab3b721f98501e6e12ccc2"
+    },
+    {
+      "path": "src/population_store.py",
+      "snapshot_sha256": "ec9fad5121efeb22443fa3931f7aadf33f18ba0c5f95b9b0f501d294c5d8c1a0",
+      "live_sha256": "7c744f191ff379cd6b2a7bd0bdf5b7dbec52741effa251dc8716d4875c535529"
+    },
+    {
+      "path": "src/population_validate.py",
+      "snapshot_sha256": "f3af8fe4ee043074f1f7ac5cf5c34ee839867d4a7acae53e34ea538e46ef1620",
+      "live_sha256": "11715c526e7f750c0e821b4c79ddfa4f647990f1aa22287cddc476dc0c065f9f"
+    },
+    {
+      "path": "tests/test_biography_polish.py",
+      "snapshot_sha256": "9f8e1ddb6f9a23148f29914c2bf74ef5fe48337cf1d776515e5d7dc7fecf25ee",
+      "live_sha256": "fe5c763eb237fa48f2d80769efb26eef669ee83f657b909280e646d9e54d6596"
+    },
+    {
+      "path": "tests/test_population_store.py",
+      "snapshot_sha256": "436b4765c7c617122c8def8c91f556f34088c7300de203c3489b4874624f8f0f",
+      "live_sha256": "c7867bfade0ee6a282218489fdce4b61eb28d1c066d5d38c2a30f181c2d3ff53"
+    }
+  ],
+  "scope_limit": "All results bind the immutable cloned snapshot. Later live source/test additions or revisions listed here need focused coverage and the final stable full-suite run; they are not silently included in this result."
+}

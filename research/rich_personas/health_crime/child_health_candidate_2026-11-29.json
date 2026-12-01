@@ -1,0 +1,249 @@
+{
+  "schema_version": "child-health-evidence-candidate-0.1",
+  "status": "candidate_not_activated",
+  "created": "2026-11-29",
+  "active": false,
+  "proposed_component_id": "child_selfrated_general_health",
+  "source": {
+    "id": "fhm_health_report_2024",
+    "existing_source_registry_path": "research/rich_personas/health_crime/findings.json",
+    "existing_source_registry_sha256": "8de49a887072a8437b8cf4ca1b375365a83328d6dd375d515c363007de4f027e",
+    "registry_scope_note": "Existing source record describes its adult HLV use. This candidate references the same publication’s separate HBSC child section; the registry is not changed.",
+    "publisher": "Folkhälsomyndigheten",
+    "title": "Psykisk hälsa och suicid i Sverige 2024",
+    "publication_date": "2025-12-19",
+    "article_number": "25249",
+    "url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1",
+    "retrieved_date": "2026-11-29",
+    "cached_file": "research/rich_personas/health_crime/raw/fhm_health_report_2024_child_source_2026-11-29.html",
+    "cached_file_sha256": "46673068f4920a43470287f56c5fda57520a0374301242cc72a9c1e1ac93d56e",
+    "cached_file_bytes": 167069,
+    "survey": "Skolbarns hälsovanor, Swedish HBSC results only",
+    "observation_period": "2021/22",
+    "observation_years": [
+      2021,
+      2022
+    ],
+    "target_year": null,
+    "school_population_source_url": "https://www.folkhalsomyndigheten.se/statistik-och-data/kommenterad-statistik/skolbarns-halsovanor/",
+    "national_methodology_source_url": "https://www.folkhalsomyndigheten.se/contentassets/48b881b57779498595394ca05525d5d8/skolbarns-halsovanor-sverige-2021-2022-nationella-resultat.pdf",
+    "national_methodology_locator": "Printed pp.22–25; table 1.2. National subsample and expanded regional sample are distinct."
+  },
+  "measurement": {
+    "question_sv": "Hur tycker du din hälsa är?",
+    "question_evidence_id": "question",
+    "original_response_categories_sv": [
+      "Mycket bra",
+      "Bra",
+      "Ganska dålig",
+      "Dålig"
+    ],
+    "categories_evidence_id": "categories",
+    "grouped_states": {
+      "good_or_very_good": [
+        "Mycket bra",
+        "Bra"
+      ],
+      "fairly_poor_or_poor": [
+        "Ganska dålig",
+        "Dålig"
+      ]
+    },
+    "unit": "respondent self-assessment of current general health",
+    "population": "School-pupil survey of ages 11, 13 and 15 in Sweden; ordinary compulsory schools, not a complete register-population observation.",
+    "age_design": "Age cohorts in school years 5, 7 and 9; proposed bounded persona mapping uses exact ages 11, 13, 15 only.",
+    "register_population_denominator": false,
+    "adapted_compulsory_school_covered": false,
+    "denominator_definition": "Respondents with a valid answer within the reported survey age and source sex category.",
+    "valid_item_denominators": null,
+    "valid_item_denominators_status": "not_extracted_or_available_in_cited_text",
+    "confidence_intervals": null,
+    "confidence_intervals_status": "not_extracted_or_available_in_cited_text",
+    "percent_precision": "Published rounded whole percentages; no extra precision inferred.",
+    "complement_method": "100 minus rounded published good_or_very_good_percent; derived grouped complement, not independently extracted exact cells.",
+    "self_report_not_diagnosis": true,
+    "interpretation_limits": [
+      "Positive self-assessment does not establish absence of illness, diagnosis, disability or need for care.",
+      "Lower self-assessment does not assign a particular disease, trauma, cause or symptom.",
+      "Do not infer either subcategory within a grouped state without additional evidence or explicit fictional elaboration.",
+      "Good self-rated health and recurring symptoms can coexist; their joint distribution is not identified here.",
+      "Question/appendix lower categories are authoritative for this candidate; figure captions use inconsistent wording."
+    ]
+  },
+  "cells": [
+    {
+      "age": 11,
+      "source_sex_category": "pojkar",
+      "good_or_very_good_percent": 96,
+      "fairly_poor_or_poor_percent_derived": 4,
+      "source_evidence_id": "rate_96"
+    },
+    {
+      "age": 11,
+      "source_sex_category": "flickor",
+      "good_or_very_good_percent": 96,
+      "fairly_poor_or_poor_percent_derived": 4,
+      "source_evidence_id": "rate_96"
+    },
+    {
+      "age": 13,
+      "source_sex_category": "pojkar",
+      "good_or_very_good_percent": 92,
+      "fairly_poor_or_poor_percent_derived": 8,
+      "source_evidence_id": "rate_92"
+    },
+    {
+      "age": 13,
+      "source_sex_category": "flickor",
+      "good_or_very_good_percent": 84,
+      "fairly_poor_or_poor_percent_derived": 16,
+      "source_evidence_id": "rate_84"
+    },
+    {
+      "age": 15,
+      "source_sex_category": "pojkar",
+      "good_or_very_good_percent": 93,
+      "fairly_poor_or_poor_percent_derived": 7,
+      "source_evidence_id": "rate_93"
+    },
+    {
+      "age": 15,
+      "source_sex_category": "flickor",
+      "good_or_very_good_percent": 85,
+      "fairly_poor_or_poor_percent_derived": 15,
+      "source_evidence_id": "rate_85"
+    }
+  ],
+  "application_assumptions_not_activated": [
+    {
+      "id": "temporal_transport",
+      "status": "required_if_used_for_other_period",
+      "description": "Using 2021/22 rates for 2025/2026 synthetic personas is an explicit transport assumption, not a new observation."
+    },
+    {
+      "id": "school_to_population",
+      "status": "required_for_population_generalization",
+      "description": "These school respondents do not directly cover all registered children; survey exclusions and nonresponse must remain visible."
+    },
+    {
+      "id": "survey_sex_to_register_sex",
+      "status": "crosswalk_not_implemented",
+      "description": "Retain source categories pojkar/flickor. Mapping to base registered sex needs an explicit crosswalk; this is not gender identity or a proxy from name/origin."
+    },
+    {
+      "id": "rounded_binary_model",
+      "status": "proposed_only",
+      "description": "A future Bernoulli draw could use the published grouped rounded percent divided by 100, with its derived complement, while preserving rounding metadata."
+    }
+  ],
+  "age_coverage": {
+    "observed_ages": [
+      11,
+      13,
+      15
+    ],
+    "proposed_eligible_ages": [
+      11,
+      13,
+      15
+    ],
+    "age12": "unassigned_no_interpolation",
+    "age14": "unassigned_no_interpolation",
+    "under11": "unassigned_no_extrapolation",
+    "other_ages": "outside_candidate_scope"
+  },
+  "evidence_index": [
+    {
+      "id": "question",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150891_1",
+      "html_anchor": "chapter-150891_1",
+      "printed_page": null,
+      "quote": "Hur tycker du din hälsa är?",
+      "normalized_text_character_span": [
+        96453,
+        96480
+      ]
+    },
+    {
+      "id": "categories",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150891_1",
+      "html_anchor": "chapter-150891_1",
+      "printed_page": null,
+      "quote": "Mycket bra, bra, ganska dålig, dålig.",
+      "normalized_text_character_span": [
+        96498,
+        96535
+      ]
+    },
+    {
+      "id": "rate_96",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150825_1",
+      "html_anchor": "chapter-150825_1",
+      "printed_page": null,
+      "quote": "96 procent",
+      "normalized_text_character_span": [
+        34541,
+        34551
+      ]
+    },
+    {
+      "id": "rate_92",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150825_1",
+      "html_anchor": "chapter-150825_1",
+      "printed_page": null,
+      "quote": "92 procent",
+      "normalized_text_character_span": [
+        34690,
+        34700
+      ]
+    },
+    {
+      "id": "rate_93",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150825_1",
+      "html_anchor": "chapter-150825_1",
+      "printed_page": null,
+      "quote": "93 procent",
+      "normalized_text_character_span": [
+        34720,
+        34730
+      ]
+    },
+    {
+      "id": "rate_84",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150825_1",
+      "html_anchor": "chapter-150825_1",
+      "printed_page": null,
+      "quote": "84 procent",
+      "normalized_text_character_span": [
+        34867,
+        34877
+      ]
+    },
+    {
+      "id": "rate_85",
+      "source_id": "fhm_health_report_2024",
+      "source_url": "https://www.folkhalsomyndigheten.se/pubreader/pdfview/150807?browserprint=1#chapter-150825_1",
+      "html_anchor": "chapter-150825_1",
+      "printed_page": null,
+      "quote": "85 procent",
+      "normalized_text_character_span": [
+        34898,
+        34908
+      ]
+    }
+  ],
+  "evidence_index_method": "Read cached UTF-8 HTML; remove <[^>]*> tags; HTML-unescape; collapse Unicode whitespace with re.sub(r\"\\s+\", \" \", text). Character spans index that normalized text, end-exclusive. HTML has section anchors rather than stable printed pages.",
+  "review_note_path": "research/rich_personas/health_crime/child_health_followup_2026-11-29.md",
+  "validation": {
+    "six_unique_age_sex_cells": true,
+    "all_quotes_verified_in_hashed_cache": true,
+    "published_percentages_checked_against_same_result_paragraph": true,
+    "no_sampler_or_current_registry_mutation": true
+  }
+}

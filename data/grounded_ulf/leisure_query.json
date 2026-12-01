@@ -1,0 +1,64 @@
+{
+  "query": [
+    {
+      "code": "Indikator",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "F555",
+          "F569",
+          "F586",
+          "F556"
+        ]
+      }
+    },
+    {
+      "code": "Redovisningsgrupp",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "16-24",
+          "25-34",
+          "35-44",
+          "45-54",
+          "55-64",
+          "65-74",
+          "75-84",
+          "85+"
+        ]
+      }
+    },
+    {
+      "code": "Kon",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "030",
+          "020"
+        ]
+      }
+    },
+    {
+      "code": "ContentsCode",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "000005UY",
+          "000005V1"
+        ]
+      }
+    },
+    {
+      "code": "Tid",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "2025-2025"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "json"
+  }
+}

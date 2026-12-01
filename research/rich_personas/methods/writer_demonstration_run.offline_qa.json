@@ -1,0 +1,31 @@
+{
+  "status": "passed_prepare_only",
+  "network_calls": 0,
+  "runner_sha256": "189738a8c6cde3845c619ce4aaee12def8277f140d56a9cc8184266c1018f884",
+  "prompt_sha256": "a95fabe00177caf7f135ec2f6b0851255a9e9ce80d12deb78bf3e8a2bc9ad25e",
+  "provenance_sha256": "1c692159319c136557ffd72b51304d949d6fa2713c416df49e0e8d055d04d7e4",
+  "prompt_characters": 13545,
+  "preflight_person_id": "6ae817a8c3c32d8710723db306e19254",
+  "source_snapshot_files": 121,
+  "cohort_size_per_arm": 8,
+  "max_tokens_both_arms": 4096,
+  "context_preflight": "pending_live_response_not_estimated_as_exact",
+  "fixture_checks": {
+    "fake_responses": 16,
+    "network_calls": 0,
+    "key_read": false,
+    "preflight_reused_without_second_call": true,
+    "all_payload_bytes_and_upstream_data_unchanged": true,
+    "deliberate_truncated_control_visible_with_usage": true,
+    "tampering_and_incomplete_source_rejected": true,
+    "shared_report_loader_accepts_both_arms": true
+  },
+  "fixture_scope": "Receipt, freeze, budget-gate and failure/resume mechanics only. Dummy outputs copied archived responses; this is not an inference/prose result. Exact live prompt budgets remain unknown until provider preflight.",
+  "fixture_harness": {
+    "path": "/private/tmp/test_demo_runner_offline.py",
+    "sha256": "9655480e6db88bd985a4c45066a846a6511e37624a7dcacb69ccdbfec88beb92",
+    "temporary_run_locations": "/private/tmp/personas-demo-offline-* and /private/tmp/demo-final-prepare-*; TemporaryDirectory cleaned run outputs after checks",
+    "baseline_fixture_source": "artifacts/rich/gemma_notes_work_v1_replay8",
+    "dummy_response_basis": "Archived source writer response texts; one deliberately marked finish_reason=length in control"
+  }
+}

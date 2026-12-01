@@ -1,0 +1,24 @@
+{
+  "version": "name-family-birthplaces-0.1",
+  "status": "experimental_assumptions_not_calibrated_birthplace_likelihoods",
+  "legacy_country_families": "research/rich_personas/naming/model.json",
+  "vietnamese_source": {
+    "url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+    "publisher": "Dictionary of American Family Names, Patrick Hanks, 2003/2006",
+    "accessed": "2026-12-01",
+    "association": "Vietnamese naming usage; Nguyen and Nguyễn are documented forms",
+    "given_names": "Only train-partition characteristic forenames in the existing pair-panel are used",
+    "counts_used": false,
+    "personal_birthplace_evidence": false
+  },
+  "feature_policy": "Legacy labeled in-vocabulary names: 85% label, 15% unresolved, mixed with 20% overlapping-cluster projection. Shared/unseen/heuristic-only names remain unresolved. Dictionary association: 70% Vietnamese feature plus 30% existing feature.",
+  "score_policy": "Country association feature gives 1+score_gain*support. Joint score is the square root of the component-score product, raised to scenario strength. IPF restores name and population margins. These parameters are design assumptions, not estimated likelihoods.",
+  "default_strength": 1.0,
+  "calibrated": false,
+  "parameter_meaning": "Design sensitivity parameters, not confidence scores or observed demographic rates",
+  "cluster_unresolved_pseudocount": 5.0,
+  "legacy_unresolved_share": 0.15,
+  "dictionary_feature_share": 0.7,
+  "score_gain": 999.0,
+  "default_selection": "Reference design scenario chosen for directional challenge-case behavior; NOT fitted or validated against birthplace truth. Compare 0, 0.25, 0.5 and 1.0 in the sensitivity report."
+}

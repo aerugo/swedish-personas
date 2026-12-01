@@ -1,0 +1,45 @@
+{
+  "schema_version": "release-acceptance-1",
+  "created_utc": "2026-12-01T13:33:16.319748+00:00",
+  "status": "complete",
+  "complete_release_acceptance": true,
+  "requirements": {
+    "R01": {
+      "status": "passed"
+    },
+    "R02": {
+      "status": "passed"
+    },
+    "R03": {
+      "status": "passed"
+    },
+    "R04": {
+      "status": "passed"
+    },
+    "R05": {
+      "status": "passed"
+    },
+    "R06": {
+      "status": "passed"
+    },
+    "R07": {
+      "status": "passed"
+    },
+    "R08": {
+      "status": "passed"
+    },
+    "R09": {
+      "status": "passed"
+    },
+    "R10": {
+      "status": "passed"
+    },
+    "R11": {
+      "status": "passed"
+    }
+  },
+  "manifest_path": "reports/release-v4/release-manifest.json",
+  "manifest_sha256": "f24e091dc64dfea15de4fbcf0b6339dbff2910e7d7a0722d83e3c0258fc0158b",
+  "reviewer_kind": "codex",
+  "human_review_claimed": false
+}

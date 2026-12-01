@@ -1,0 +1,569 @@
+{
+  "schema_version": "report-route-browser-delta-1",
+  "status": "passed",
+  "started_utc": "2026-12-01T08:14:13.483Z",
+  "finished_utc": "2026-12-01T08:14:27.432Z",
+  "elapsed_seconds": 13.946,
+  "baseline": {
+    "path": "reports/release-v4/report-port-browser-delta.json",
+    "sha256": "ef267cc1e6b3690912a202d5a0c0c961e3ecf5f335a1501a4231055bf46de703",
+    "full_browser_checks": 30,
+    "full_browser_execution": {
+      "path": "reports/release-v4/final-browser-execution.json",
+      "sha256": "10374c10d8fcc6605bcb62b305f3870f1ab029e7cc00355126302983a56911fb",
+      "full_browser_checks": 30
+    }
+  },
+  "source_files_sha256": {
+    "artifacts/releases/v4/population/biographies.json": "9b3268a6194ca82174036c9ba097d3e0d801cb786d8678af3e7d1b8d366b5f6d",
+    "artifacts/releases/v4/population/manifest.json": "abf2f45826c757851bc4d9b42be59aece77f753516d8f3c3a5f1bebfa8d0273b",
+    "artifacts/releases/v4/population/properties.json": "5fc79d9e447e422fef214ae7888b7f72d9126c7f9e1e5e6b3a1803eb70d6c4df",
+    "artifacts/releases/v4/population/summary.json": "ebaf8791663590894235795084876e0d6e434c82aec1ac53dca5816905993fad",
+    "docs/CODE_STRUCTURE.md": "95b8f0a516f3e0ecb3b96af0001ef9a92cdc2dba20a7fcd8174a3834f144a17f",
+    "docs/GROUNDED_PIPELINE.md": "55c4f0841baee6fc24b7371d3777ec3d1f15b328396402f122dcf3471ba94471",
+    "docs/HISTORICAL_FINDINGS_V4.md": "76a243c7b7546d89f8cf9f83ec69792ce40cae017f3d20ad462957e3b504f1c8",
+    "docs/NAME_EVIDENCE_HIERARCHY.md": "398711a273f7d069ac71be15c2754b3d5ce7ecb8cc9c167e574f7bb32d282262",
+    "docs/NAME_FAMILY_BIRTHPLACES.md": "ce1805cf9df31020a400e1ed94895de9a135507869e4a19d908d0f05a716be36",
+    "docs/NAMING_DEPENDENCIES.md": "c558e1b1bc20503a718a2f36342609e892075d38612c7172da8b2995eedb527b",
+    "docs/PIPELINE_REPORT_V4.md": "ba967168969a1083e667ca3c75ff1ea92a3631a145b560ae37eb508b1bb43457",
+    "docs/POPULATION_ACCEPTANCE_V4.md": "736385013d9e8a18eb1d8c35634769fdc87b3d7180f0098aed47fd1e19161b66",
+    "docs/RELEASE_FINALIZATION.md": "c4392bb994df2a93c7f3e878a72dcad2f461199b1879625cb4369b1277492e03",
+    "docs/RELEASE_NOTES_V4.md": "8e3c21b27325610fb563fc87b25ec989c8ee59b5602d1d9ba7a6b279ae2b26d0",
+    "docs/RELEASE_V4_POR.md": "f1c82c360bbcd1495e5692a6b6f3c423c1da9c5d34cdae15a162d3899564f6d2",
+    "docs/RELEASE_V4_STATUS.md": "ad17c836a7f92dcb467b7106e29da302b885c0caf9f161c0130d4c3651855fb7",
+    "docs/REPORT_UX.md": "c25fbfaa26232a69b29d4ab953e985eefcf8428580b87f13d19e135c40b6ea99",
+    "docs/REVIEWING_V4.md": "1c1ff5746cc098214a30804ffc5bb3c2cfd8a3e6699042f691240a13159e3ef9",
+    "docs/RICH_EXPORT.md": "a9fbd565c59acd8d3efb5da961287b59aa766a19664a5d77ef47c68a0ed2a295",
+    "docs/RICH_PERSONAS_GOAL.md": "74677d1591c3a6e89167a51f5495edc5038d3c223a5393b82f9bead2559c9191",
+    "docs/RICH_PERSONAS_PLAN.md": "2f18060cdeb59688785b9beba43a7bf3ccb619b91abad82b6475099397fd2e26",
+    "docs/RICH_PERSONAS_POR.md": "70c05d74801a3f5ddfe027799e954ad3049f7f4e869c276199f2527641781ec9",
+    "docs/RUNNING_ON_SLURM.md": "0103f5946e3cf69dddb5f8599f7ea861e577571ce315024b4c1229557551fabf",
+    "report_v4/app.js": "93a299d2243a9d72722f08548bee5dd31f6bc46d5b9575181d6cd0c98176dccb",
+    "report_v4/index.html": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+    "report_v4/pipeline.html": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+    "report_v4/report-data.json": "34a0414e45dd73d765e84474c71f2d150875f037a4c3e7dd7c28d9e4e82723ff",
+    "report_v4/styles.css": "5d90b9b56c689966781bd491b1e4cab4171cacea2953cda42e6a0beb83ea212d",
+    "reports/release-v4/fixed100-activity-overlap-audit.json": "0b08e411e6fd2a8618b9251ef33fcc5844f8a66e423e80ffb77899b078c5499f",
+    "scripts/check_report_browser.mjs": "c1e8ae1b4d14b8b67dc34d8d7c0feeb9c6a677aeab4311691b0e443a3e48d3ee",
+    "src/population_store.py": "c946976092eb970052798504c5dfc863cd1b3baffec0cdcf2498a9a449793410",
+    "src/report_assets.py": "a554baebc8eaa6af7619c441afbe4c9a3e0c3c1f7d891a84965717ed4115f80f",
+    "src/report_delivery.py": "f64a8f4b6fe0b104f0008004b1dc18d1d1ddf45b98e3a873a4a9e4e25e721615",
+    "README.md": "7e52f244d889f69e358c5618b8224bb4ab424b5eb1ef46a182a95219fa7cf529",
+    "Open Population Report.command": "ca7aa6e8c23c338268586a0c8d16fd4970a0286522d4f0fdca491ba4aef91e1a",
+    "tests/test_population_assets.py": "36a4b5051d4591912cfb18f2bd911bc94793b612025de094f5ecea84a38794e6",
+    "reports/pipeline-anatomy-2026-11-30/report.html": "532cfade07c85b04ba55aad57093ca587f205ad65e7cb9b59467c96cf9d5cc6b",
+    "reports/pipeline-anatomy-2026-11-30/report-data.json": "53faf98520fda1da8cab416405fc47ee618e9ed3be7eea0f1faf9076ff3befe6"
+  },
+  "source_files_sha256_after": {
+    "artifacts/releases/v4/population/biographies.json": "9b3268a6194ca82174036c9ba097d3e0d801cb786d8678af3e7d1b8d366b5f6d",
+    "artifacts/releases/v4/population/manifest.json": "abf2f45826c757851bc4d9b42be59aece77f753516d8f3c3a5f1bebfa8d0273b",
+    "artifacts/releases/v4/population/properties.json": "5fc79d9e447e422fef214ae7888b7f72d9126c7f9e1e5e6b3a1803eb70d6c4df",
+    "artifacts/releases/v4/population/summary.json": "ebaf8791663590894235795084876e0d6e434c82aec1ac53dca5816905993fad",
+    "docs/CODE_STRUCTURE.md": "95b8f0a516f3e0ecb3b96af0001ef9a92cdc2dba20a7fcd8174a3834f144a17f",
+    "docs/GROUNDED_PIPELINE.md": "55c4f0841baee6fc24b7371d3777ec3d1f15b328396402f122dcf3471ba94471",
+    "docs/HISTORICAL_FINDINGS_V4.md": "76a243c7b7546d89f8cf9f83ec69792ce40cae017f3d20ad462957e3b504f1c8",
+    "docs/NAME_EVIDENCE_HIERARCHY.md": "398711a273f7d069ac71be15c2754b3d5ce7ecb8cc9c167e574f7bb32d282262",
+    "docs/NAME_FAMILY_BIRTHPLACES.md": "ce1805cf9df31020a400e1ed94895de9a135507869e4a19d908d0f05a716be36",
+    "docs/NAMING_DEPENDENCIES.md": "c558e1b1bc20503a718a2f36342609e892075d38612c7172da8b2995eedb527b",
+    "docs/PIPELINE_REPORT_V4.md": "ba967168969a1083e667ca3c75ff1ea92a3631a145b560ae37eb508b1bb43457",
+    "docs/POPULATION_ACCEPTANCE_V4.md": "736385013d9e8a18eb1d8c35634769fdc87b3d7180f0098aed47fd1e19161b66",
+    "docs/RELEASE_FINALIZATION.md": "c4392bb994df2a93c7f3e878a72dcad2f461199b1879625cb4369b1277492e03",
+    "docs/RELEASE_NOTES_V4.md": "8e3c21b27325610fb563fc87b25ec989c8ee59b5602d1d9ba7a6b279ae2b26d0",
+    "docs/RELEASE_V4_POR.md": "f1c82c360bbcd1495e5692a6b6f3c423c1da9c5d34cdae15a162d3899564f6d2",
+    "docs/RELEASE_V4_STATUS.md": "ad17c836a7f92dcb467b7106e29da302b885c0caf9f161c0130d4c3651855fb7",
+    "docs/REPORT_UX.md": "c25fbfaa26232a69b29d4ab953e985eefcf8428580b87f13d19e135c40b6ea99",
+    "docs/REVIEWING_V4.md": "1c1ff5746cc098214a30804ffc5bb3c2cfd8a3e6699042f691240a13159e3ef9",
+    "docs/RICH_EXPORT.md": "a9fbd565c59acd8d3efb5da961287b59aa766a19664a5d77ef47c68a0ed2a295",
+    "docs/RICH_PERSONAS_GOAL.md": "74677d1591c3a6e89167a51f5495edc5038d3c223a5393b82f9bead2559c9191",
+    "docs/RICH_PERSONAS_PLAN.md": "2f18060cdeb59688785b9beba43a7bf3ccb619b91abad82b6475099397fd2e26",
+    "docs/RICH_PERSONAS_POR.md": "70c05d74801a3f5ddfe027799e954ad3049f7f4e869c276199f2527641781ec9",
+    "docs/RUNNING_ON_SLURM.md": "0103f5946e3cf69dddb5f8599f7ea861e577571ce315024b4c1229557551fabf",
+    "report_v4/app.js": "93a299d2243a9d72722f08548bee5dd31f6bc46d5b9575181d6cd0c98176dccb",
+    "report_v4/index.html": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+    "report_v4/pipeline.html": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+    "report_v4/report-data.json": "34a0414e45dd73d765e84474c71f2d150875f037a4c3e7dd7c28d9e4e82723ff",
+    "report_v4/styles.css": "5d90b9b56c689966781bd491b1e4cab4171cacea2953cda42e6a0beb83ea212d",
+    "reports/release-v4/fixed100-activity-overlap-audit.json": "0b08e411e6fd2a8618b9251ef33fcc5844f8a66e423e80ffb77899b078c5499f",
+    "scripts/check_report_browser.mjs": "c1e8ae1b4d14b8b67dc34d8d7c0feeb9c6a677aeab4311691b0e443a3e48d3ee",
+    "src/population_store.py": "c946976092eb970052798504c5dfc863cd1b3baffec0cdcf2498a9a449793410",
+    "src/report_assets.py": "a554baebc8eaa6af7619c441afbe4c9a3e0c3c1f7d891a84965717ed4115f80f",
+    "src/report_delivery.py": "f64a8f4b6fe0b104f0008004b1dc18d1d1ddf45b98e3a873a4a9e4e25e721615",
+    "README.md": "7e52f244d889f69e358c5618b8224bb4ab424b5eb1ef46a182a95219fa7cf529",
+    "Open Population Report.command": "ca7aa6e8c23c338268586a0c8d16fd4970a0286522d4f0fdca491ba4aef91e1a",
+    "tests/test_population_assets.py": "36a4b5051d4591912cfb18f2bd911bc94793b612025de094f5ecea84a38794e6",
+    "reports/pipeline-anatomy-2026-11-30/report.html": "532cfade07c85b04ba55aad57093ca587f205ad65e7cb9b59467c96cf9d5cc6b",
+    "reports/pipeline-anatomy-2026-11-30/report-data.json": "53faf98520fda1da8cab416405fc47ee618e9ed3be7eea0f1faf9076ff3befe6"
+  },
+  "bound_sources_unchanged_during_checks": true,
+  "changed_baseline_route_policy": [
+    "docs/REPORT_UX.md",
+    "src/report_assets.py"
+  ],
+  "additional_delivery_files": [
+    "tests/test_population_assets.py",
+    "reports/pipeline-anatomy-2026-11-30/report.html",
+    "reports/pipeline-anatomy-2026-11-30/report-data.json"
+  ],
+  "unchanged_tested_files": [
+    "artifacts/releases/v4/population/biographies.json",
+    "artifacts/releases/v4/population/manifest.json",
+    "artifacts/releases/v4/population/properties.json",
+    "artifacts/releases/v4/population/summary.json",
+    "docs/CODE_STRUCTURE.md",
+    "docs/GROUNDED_PIPELINE.md",
+    "docs/HISTORICAL_FINDINGS_V4.md",
+    "docs/NAME_EVIDENCE_HIERARCHY.md",
+    "docs/NAME_FAMILY_BIRTHPLACES.md",
+    "docs/NAMING_DEPENDENCIES.md",
+    "docs/PIPELINE_REPORT_V4.md",
+    "docs/POPULATION_ACCEPTANCE_V4.md",
+    "docs/RELEASE_FINALIZATION.md",
+    "docs/RELEASE_NOTES_V4.md",
+    "docs/RELEASE_V4_POR.md",
+    "docs/RELEASE_V4_STATUS.md",
+    "docs/REVIEWING_V4.md",
+    "docs/RICH_EXPORT.md",
+    "docs/RICH_PERSONAS_GOAL.md",
+    "docs/RICH_PERSONAS_PLAN.md",
+    "docs/RICH_PERSONAS_POR.md",
+    "docs/RUNNING_ON_SLURM.md",
+    "report_v4/app.js",
+    "report_v4/index.html",
+    "report_v4/pipeline.html",
+    "report_v4/report-data.json",
+    "report_v4/styles.css",
+    "reports/release-v4/fixed100-activity-overlap-audit.json",
+    "scripts/check_report_browser.mjs",
+    "src/population_store.py",
+    "src/report_delivery.py",
+    "README.md",
+    "Open Population Report.command"
+  ],
+  "checks": [
+    {
+      "actualDefaultLauncher": {
+        "arguments": [],
+        "printedUrl": "http://127.0.0.1:50726",
+        "population": 10000000,
+        "biographies": 100,
+        "metadataContract": "08880a377b6bc26753218515d1dcc2874d528f52c3589c686a298381f9fd13e7"
+      }
+    },
+    {
+      "actualBrowserLanding": {
+        "url": "http://127.0.0.1:50726/",
+        "population": 10000000,
+        "biographies": 100,
+        "properties": 295,
+        "overflow": false
+      }
+    },
+    {
+      "servedGuideAndDocumentLinks": [
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#pipeline-content",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/index.html",
+          "sha256": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+          "bytes": 18693
+        },
+        {
+          "url": "http://127.0.0.1:50726/index.html#method",
+          "sha256": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+          "bytes": 18693
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#reading-the-evidence",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#one-population-two-layers",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#statistical-construction-before-any-model-call",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#auditable-narrative-correction-after-generation",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#what-changed-in-names-and-family-birthplaces",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#from-statistical-record-to-biography",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#inspecting-prompts-and-model-use",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#a-complete-kimi-example-ella-marklund",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#probability-attention-and-actual-text-coverage",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#public-fields-and-preserved-meaning",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#the-interactive-population-report",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#verification-limitations-and-acceptance",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/pipeline.html#automatic-slurm-production",
+          "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d",
+          "bytes": 56831
+        },
+        {
+          "url": "http://127.0.0.1:50726/hub_v3/README.md",
+          "sha256": "8461911bfcf8e540f89edfcf6348140f45b67466715b78de5734e63cea33e77c",
+          "bytes": 11776
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/pipeline-anatomy-2026-11-30/report.html",
+          "sha256": "c336bdb3e6b7ddbb4751c54f8fe87c89126a05845cdf60c8bf22db8e4363b3a9",
+          "bytes": 10689714
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/pipeline-anatomy-2026-11-30/verification.json",
+          "sha256": "da8278f7d0c4501b5d59593063d39e65a37be1d0abd4fe50617d438dbef87913",
+          "bytes": 2658
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/HISTORICAL_FINDINGS_V4.md",
+          "sha256": "76a243c7b7546d89f8cf9f83ec69792ce40cae017f3d20ad462957e3b504f1c8",
+          "bytes": 26514
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/name-family-birthplaces-2026-12-01/report.html",
+          "sha256": "c61e454c134b699262072388d16e86ef80d4f9effd260d3483b12bd829903f04",
+          "bytes": 1160760
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_sampling.py",
+          "sha256": "d4e00943e37ebf87096192fa09245a42cb090497cd1c37fc722ed08824577841",
+          "bytes": 20530
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_pipeline.py",
+          "sha256": "52555cf89be3e849006cbc42176339d365cc1fc9bdd6ce2a6539e23ea4d35d46",
+          "bytes": 104499
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_generate.py",
+          "sha256": "3e36035b06d32094c982c01353d3aee81a03caf96d35bfb1047be4d4c74c8669",
+          "bytes": 27561
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/RELEASE_NOTES_V4.md",
+          "sha256": "8e3c21b27325610fb563fc87b25ec989c8ee59b5602d1d9ba7a6b279ae2b26d0",
+          "bytes": 33544
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/historical-findings.json",
+          "sha256": "072480e603e704eafee75e6d1e54674062a9916dd6ea0e484d014929f9aed0d8",
+          "bytes": 145833
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/population-acceptance.json",
+          "sha256": "43dfe00ed027ee9bd51b2d9d8bb81f8dd5eac8bd924541847b120bafdf008ed2",
+          "bytes": 231690
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/RELEASE_V4_STATUS.md",
+          "sha256": "ad17c836a7f92dcb467b7106e29da302b885c0caf9f161c0130d4c3651855fb7",
+          "bytes": 5973
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/biography-review.json",
+          "sha256": "836b9d673f993f3396650eec015b1ae2fc68ede705bdcd4dc9c1dccfaea6452a",
+          "bytes": 543465
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/biography_polish.py",
+          "sha256": "f243c7fef91d4af7d70e0782f46766e2debc422dcfab3b721f98501e6e12ccc2",
+          "bytes": 19881
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/biography-checkpoint-34.json",
+          "sha256": "ee0ed146df258ec6b17f1badbeb87b0aa771b8585ecac28cc2980b02be143758",
+          "bytes": 11873
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/biography-checkpoint-55.json",
+          "sha256": "f9af218608a14fa15af783a6b1ad61a0121abde01dd90f0ad8cd4b51f464212b",
+          "bytes": 25616
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/NAME_FAMILY_BIRTHPLACES.md",
+          "sha256": "ce1805cf9df31020a400e1ed94895de9a135507869e4a19d908d0f05a716be36",
+          "bytes": 8358
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/name-family-birthplaces-2026-12-01/tests.json",
+          "sha256": "41d0b88ecc4fb65c39ede5b0918518e07c8d594b5e64cf3a4bbbd03d744f6153",
+          "bytes": 592
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/name-family-birthplaces-2026-12-01/verification.json",
+          "sha256": "7b61e4587db3cd4683d4432315bb607a8934a189bf3c8c5e51c67fb692d63e34",
+          "bytes": 147906
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/life-cycle-validation-tests.json",
+          "sha256": "1ab73fec2df837fdf533bdf15f73f6ae01a14e97fc3fa3e7f21965bffdc97889",
+          "bytes": 17834
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_believability.py",
+          "sha256": "626e921805bc08f0fa4cb4284e8fdda11efda285df99e8a5e92fddaad06685b0",
+          "bytes": 3498
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_temperament.py",
+          "sha256": "cd12cb1182a1519f46c2ed34f38262dad6cb941b3a6d93e1e4cce54dccb47ff0",
+          "bytes": 2425
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_temperament_aspects.py",
+          "sha256": "167257b7d5c8375229e6a65e64048f29826f46e0833e28f5d149af2177fa8f83",
+          "bytes": 2824
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_work.py",
+          "sha256": "3f7a242f2ed41f5d07e78bc5ed9cd7fde0a89ae475687e3adec95393a929ef93",
+          "bytes": 18154
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_styleguide.py",
+          "sha256": "3a8a99e18899eb76c19d9eb5aa80a918f4d8b018a3029d655041faa8554aeb6b",
+          "bytes": 15809
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_assessment.py",
+          "sha256": "6928a510c930d7eeb97959f5a2d41b38ca0eec146d2f8d70cfa9f7a7fcc63016",
+          "bytes": 14618
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/rich_model_policy.py",
+          "sha256": "f1854ff56464431c64799f0fa7ef00b8c2da4b617625d58dbb17ca279ed4cd8d",
+          "bytes": 1043
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/inference-usage.json",
+          "sha256": "0143f32f15fa227b6e4580b3d21c21e62590ca3864b4b8192731951e1ae9dcc0",
+          "bytes": 500694
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/pipeline-anatomy-2026-11-30/report.html#panel-graph",
+          "sha256": "c336bdb3e6b7ddbb4751c54f8fe87c89126a05845cdf60c8bf22db8e4363b3a9",
+          "bytes": 10689714
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json",
+          "sha256": "d9ee8cd791774c0262c6812272177373a0a9e79d3ded009e2bd0c8b3a16838f1",
+          "bytes": 82745
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt",
+          "sha256": "fa2037b83b20df3497cb5995434231f3c740660010273a84083e099d771d313b",
+          "bytes": 5861
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/worked-example-ella.json",
+          "sha256": "f89926fb253eab45ca44ea559aaafd6a48ffbc9d9626ff30b5a81eb5636decd5",
+          "bytes": 1170064
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/POPULATION_ACCEPTANCE_V4.md",
+          "sha256": "736385013d9e8a18eb1d8c35634769fdc87b3d7180f0098aed47fd1e19161b66",
+          "bytes": 14329
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/population_supplement.py",
+          "sha256": "b85aeb9236201e07026ee1a4850b915e48101d51f12207677f20bb48a6892e1e",
+          "bytes": 16543
+        },
+        {
+          "url": "http://127.0.0.1:50726/src/population_fit_cache.py",
+          "sha256": "01141d50d726ad5881c9a427e4968104dd69f41f1c9cb563e4576a1a5506c5ca",
+          "bytes": 16599
+        },
+        {
+          "url": "http://127.0.0.1:50726/report_v4/index.html",
+          "sha256": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+          "bytes": 18693
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/REPORT_UX.md",
+          "sha256": "c25fbfaa26232a69b29d4ab953e985eefcf8428580b87f13d19e135c40b6ea99",
+          "bytes": 12924
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/ui-fixture/checks.json",
+          "sha256": "05af42edea638dd92ad16e80ada3036846ebeebc19725e0169473a1220dfa415",
+          "bytes": 5846
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/population-api-acceptance.json",
+          "sha256": "76e9fffd00f3504717adeb052e90a632a7bc560f557b7d92962f76ec2830d79a",
+          "bytes": 412187
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/population-api-fixture-acceptance.json",
+          "sha256": "43209e71490c8948f5597824b318b89c7860aa188a62bc20e9514a1e0b4055e0",
+          "bytes": 398750
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/final-snapshot-test-suite-coverage.json",
+          "sha256": "2b67bab1b0db93f684091f032649c70012ab6e72870778be0874a494d43a9366",
+          "bytes": 93317
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/own-child-flag-audit.json",
+          "sha256": "9b6dbf340506306599737b7581db0070633831359bd906d807ee1e94d0a2179f",
+          "bytes": 90891
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/grouped-child-health-scope-audit.json",
+          "sha256": "b06d9b53f6a07d01b20dc02d30a2268aa08616671555cbebf8dbf0a03399c74d",
+          "bytes": 16654
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/fixed100-activity-overlap-audit.json",
+          "sha256": "0b08e411e6fd2a8618b9251ef33fcc5844f8a66e423e80ffb77899b078c5499f",
+          "bytes": 75311
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/reading-overlap-integration-receipt.json",
+          "sha256": "c06117a30366688892d75bd37e30756992388773f8b76e3ddc930c4f793c5913",
+          "bytes": 132527
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/fixed100-activity-overlap-audit-four-comparisons-historical.json",
+          "sha256": "65956829c543e238b735e257ed9bc079f979b4d1b0de89740be772ab96697fee",
+          "bytes": 40237
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/RUNNING_ON_SLURM.md",
+          "sha256": "0103f5946e3cf69dddb5f8599f7ea861e577571ce315024b4c1229557551fabf",
+          "bytes": 7422
+        },
+        {
+          "url": "http://127.0.0.1:50726/reports/release-v4/automatic-production-runtime-tests.json",
+          "sha256": "b2e9ed437dd265910768cc3e604422a546cee2e337e14afd0aa3beccc82b5a17",
+          "bytes": 208158
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/PIPELINE_REPORT_V4.md",
+          "sha256": "ba967168969a1083e667ca3c75ff1ea92a3631a145b560ae37eb508b1bb43457",
+          "bytes": 45561
+        },
+        {
+          "url": "http://127.0.0.1:50726/docs/RELEASE_FINALIZATION.md",
+          "sha256": "c4392bb994df2a93c7f3e878a72dcad2f461199b1879625cb4369b1277492e03",
+          "bytes": 19559
+        }
+      ]
+    },
+    {
+      "retainedHistoricalSource": {
+        "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_pipeline.py",
+        "sha256": "86ae91e32cfc696f8b9420753d15bd989877f6e5231a6ed05902d713c3c0c9c0",
+        "bytes": 112731
+      }
+    },
+    {
+      "excludedInternalPaths": [
+        {
+          "path": "reports/pipeline-anatomy-2026-11-30/report-template.html",
+          "status": 404,
+          "local_file_sha256": "d6f44b9865eac4cb5d605d3a6a199545a5c5ce0b675eea49b6ea5b69b81d29e6"
+        },
+        {
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer.json",
+          "status": 404,
+          "local_file_sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+        },
+        {
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json",
+          "status": 404,
+          "local_file_sha256": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+        }
+      ],
+      "historicalViewerLocalOnlyRows": [
+        {
+          "text": "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json - Local reconstruction input (repository only)cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "anchors": 0,
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer.json"
+        },
+        {
+          "text": "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json - Local reconstruction input (repository only)9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "anchors": 0,
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json"
+        },
+        {
+          "text": "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja - Local reconstruction input (repository only)ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "anchors": 0,
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja"
+        },
+        {
+          "text": "research/rich_personas/methods/tokenizer/gemma4/receipt.json - Local reconstruction input (repository only)60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "anchors": 0,
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/receipt.json"
+        },
+        {
+          "text": "research/rich_personas/methods/tokenizer/gemma4/calibration.json - Local reconstruction input (repository only)477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "anchors": 0,
+          "path": "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/calibration.json"
+        }
+      ],
+      "historicalInlineAndDownloadMatch": true,
+      "javascriptErrors": []
+    }
+  ],
+  "lifecycle": {
+    "launcherProcessGroup": 6467,
+    "chromeProcessGroup": 6475,
+    "launcherLiveProcesses": [],
+    "chromeLiveProcesses": [],
+    "reportPortClosed": true
+  },
+  "error": null,
+  "log": {
+    "path": "artifacts/releases/v4/report-route-browser-delta.log",
+    "sha256": "2b6b37cb699e70c256c5fe09bf6eed8779ccc4f624bf0bc7dce5deaa58c03cd8"
+  },
+  "runner": {
+    "path": "artifacts/releases/v4/check-route-delivery.mjs",
+    "sha256": "4fff9da2ff2f8548b3549e67c6dee8a169519f199ff426e12ef9b94907ad3c84",
+    "source": "import {spawn,execFileSync} from 'node:child_process';\nimport {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';\nimport {openSync,closeSync} from 'node:fs';\nimport {createHash} from 'node:crypto';\nimport path from 'node:path';\nimport {fileURLToPath} from 'node:url';\n\nconst root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../..');\nconst baselinePath='reports/release-v4/report-port-browser-delta.json';\nconst output='reports/release-v4/report-route-browser-delta.json';\nconst log='artifacts/releases/v4/report-route-browser-delta.log';\nconst digest=b=>createHash('sha256').update(b).digest('hex');\nconst sha=async name=>digest(await readFile(path.join(root,name)));\nconst baseline=JSON.parse(await readFile(path.join(root,baselinePath),'utf8'));\nif(baseline.status!=='passed'||baseline.baseline.full_browser_checks!==30)throw Error('Missing complete canonical browser and port baseline');\nconst changedPolicy=['src/report_assets.py','docs/REPORT_UX.md'];\nconst additional=['tests/test_population_assets.py','reports/pipeline-anatomy-2026-11-30/report.html','reports/pipeline-anatomy-2026-11-30/report-data.json'];\nconst files=[...Object.keys(baseline.source_files_sha256),...additional];\nconst bindings=async()=>Object.fromEntries(await Promise.all(files.map(async name=>[name,await sha(name)])));\nconst before=await bindings();\nconst changed=Object.keys(baseline.source_files_sha256).filter(name=>before[name]!==baseline.source_files_sha256[name]).sort();\nif(JSON.stringify(changed)!==JSON.stringify([...changedPolicy].sort()))throw Error('Unexpected change since full browser acceptance: '+JSON.stringify(changed));\nconst delay=ms=>new Promise(r=>setTimeout(r,ms));\nconst get=async url=>{const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(30000)});if(!response.ok)throw Error(url+' HTTP'+response.status);return response;};\nconst profile=await mkdtemp('/tmp/personas-route-delta-');\nconst fd=openSync(path.join(root,log),'wx');\nconst started=new Date().toISOString(),tick=Date.now();\nconst checks=[];let server,chrome,socket,base,error;\nconst liveGroup=pid=>execFileSync('/bin/ps',['-g',String(pid),'-o','pid=,pgid=,stat='],{encoding:'utf8'}).trim().split('\\n').filter(Boolean).map(s=>s.trim().split(/\\s+/)).filter(row=>!row[2]?.startsWith('Z'));\nconst groupMembers=pid=>{try{return liveGroup(pid)}catch{return []}};\nconst stop=async child=>{\n if(!child)return;\n if(child.exitCode===null){try{process.kill(-child.pid,'SIGTERM')}catch{}}\n for(let i=0;i<50&&groupMembers(child.pid).length;i++)await delay(100);\n};\ntry{\n server=spawn('/bin/sh',['./Open Population Report.command'],{cwd:root,detached:true,stdio:['ignore',fd,fd]});\n for(let i=0;i<600;i++){\n  const text=await readFile(path.join(root,log),'utf8');const match=text.match(/Population report: (http:\\/\\/127\\.0\\.0\\.1:(\\d+))/);\n  if(match){base=match[1];if(Number(match[2])<1)throw Error('Launcher printed port zero');break}\n  if(server.exitCode!==null)throw Error('Delivered launcher exited before readiness');await delay(100);\n }\n if(!base)throw Error('Delivered launcher did not print its chosen URL');\n const metadata=await(await get(base+'/api/metadata')).json();\n const bios=await(await get(base+'/api/biographies')).json();\n if(metadata.population_size!==10000000||bios.items?.length!==100)throw Error('Wrong delivered population or biography count');\n checks.push({actualDefaultLauncher:{arguments:[],printedUrl:base,population:metadata.population_size,biographies:bios.items.length,metadataContract:metadata.contract_sha256}});\n chrome=spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',['--headless','--disable-gpu','--no-first-run','--no-default-browser-check','--disable-background-networking','--remote-debugging-port=0',`--user-data-dir=${profile}`,'about:blank'],{detached:true,stdio:'ignore'});\n let endpoint;\n for(let i=0;i<100;i++){try{const [port,route]=(await readFile(path.join(profile,'DevToolsActivePort'),'utf8')).trim().split('\\n');endpoint='ws://127.0.0.1:'+port+route;break}catch{await delay(100)}}\n if(!endpoint)throw Error('Owned Chrome did not become ready');\n socket=new WebSocket(endpoint);await new Promise((resolve,reject)=>{socket.addEventListener('open',resolve,{once:true});socket.addEventListener('error',reject,{once:true})});\n let serial=0;const pending=new Map(),errors=[];\n socket.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result)}else if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails)});\n const send=(method,params={},sessionId)=>new Promise((resolve,reject)=>{const id=++serial;pending.set(id,{resolve,reject});socket.send(JSON.stringify({id,method,params,...(sessionId?{sessionId}:{})}))});\n const {targetId}=await send('Target.createTarget',{url:'about:blank'});const {sessionId}=await send('Target.attachToTarget',{targetId,flatten:true});const cmd=(m,p={})=>send(m,p,sessionId);\n const evaluate=async expression=>{const r=await cmd('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};\n const waitFor=async expression=>{for(let i=0;i<600;i++){if(await evaluate(expression))return;await delay(100)}throw Error('Browser readiness timed out')};\n await cmd('Page.enable');await cmd('Runtime.enable');await cmd('Page.navigate',{url:base});\n await waitFor(\"typeof state!=='undefined'&&state.online&&state.bios.length===100&&state.distribution?.total===10000000\");\n checks.push({actualBrowserLanding:await evaluate(\"({url:location.href,population:state.distribution.total,biographies:state.bios.length,properties:state.properties.length,overflow:document.documentElement.scrollWidth>innerWidth})\")});\n if(checks.at(-1).actualBrowserLanding.overflow)throw Error('Landing overflow');\n await cmd('Page.navigate',{url:base+'/pipeline.html'});await waitFor(\"document.readyState==='complete'&&document.querySelector('.guide-nav')!==null\");\n const routes=await evaluate(\"[...new Set([...document.querySelectorAll('a[href]')].map(a=>a.href).filter(href=>href.startsWith(location.origin)))]\");\n const served=[];\n for(const url of [...new Set([...routes,base+'/docs/REPORT_UX.md',base+'/docs/RELEASE_FINALIZATION.md'])]){const response=await get(url);const body=Buffer.from(await response.arrayBuffer());served.push({url,sha256:digest(body),bytes:body.length})}\n checks.push({servedGuideAndDocumentLinks:served});\n const ux=await get(base+'/docs/REPORT_UX.md');if(digest(Buffer.from(await ux.arrayBuffer()))!==before['docs/REPORT_UX.md'])throw Error('Served UX documentation differs from bound bytes');\n const denied=['reports/pipeline-anatomy-2026-11-30/report-template.html','reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer.json','reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json'];\n const retained='reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_pipeline.py';\n const kept=await get(base+'/'+retained),keptBytes=Buffer.from(await kept.arrayBuffer());if(digest(keptBytes)!==await sha(retained))throw Error('Retained historical source differs');\n checks.push({retainedHistoricalSource:{path:retained,sha256:digest(keptBytes),bytes:keptBytes.length}});\n const deniedResults=[];for(const name of denied){await readFile(path.join(root,name));const response=await fetch(base+'/'+name,{redirect:'error',signal:AbortSignal.timeout(10000)});deniedResults.push({path:name,status:response.status,local_file_sha256:await sha(name)});if(response.status!==404)throw Error('Internal path unexpectedly served: '+name)}\n await cmd('Page.navigate',{url:base+'/reports/pipeline-anatomy-2026-11-30/report.html'});\n await waitFor(\"document.readyState==='complete'&&document.querySelectorAll('#source-list tr').length>0\");\n const viewer=await evaluate(\"({localRows:[...document.querySelectorAll('#source-list tr')].filter(r=>r.textContent.includes('Local reconstruction input (repository only)')).map(r=>({text:r.textContent,anchors:r.querySelectorAll('a').length,path:r.querySelector('span')?.title})),inline:JSON.parse(document.querySelector('#report-data').textContent)})\");\n if(viewer.localRows.length!==5||viewer.localRows.some(r=>r.anchors!==0||!r.path.includes('/tokenizer/')))throw Error('Historical local-only labels are incomplete');\n const servedHistorical=await(await get(base+'/reports/pipeline-anatomy-2026-11-30/report-data.json')).json();\n if(JSON.stringify(viewer.inline)!==JSON.stringify(servedHistorical))throw Error('Served historical inline/download JSON differ');\n const localInputs=servedHistorical.extra_input_files.filter(x=>x.availability==='repository_only');\n if(localInputs.length!==5||localInputs.some(x=>x.href!==null||!x.repository_path))throw Error('Historical construction input projection invalid');\n checks.push({excludedInternalPaths:deniedResults,historicalViewerLocalOnlyRows:viewer.localRows,historicalInlineAndDownloadMatch:true,javascriptErrors:errors});\n if(errors.length)throw Error('JavaScript errors');\n}catch(e){error=String(e.stack||e)}finally{\n socket?.close();await stop(chrome);await stop(server);closeSync(fd);await rm(profile,{recursive:true,force:true});\n}\nconst after=await bindings();\nconst lifecycle={launcherProcessGroup:server?.pid,chromeProcessGroup:chrome?.pid,launcherLiveProcesses:server?groupMembers(server.pid):[],chromeLiveProcesses:chrome?groupMembers(chrome.pid):[]};\nlet portClosed=false;if(base){try{await fetch(base+'/api/metadata',{signal:AbortSignal.timeout(1000)})}catch{portClosed=true}}\nlifecycle.reportPortClosed=portClosed;\nconst stable=JSON.stringify(before)===JSON.stringify(after);\nconst passed=!error&&stable&&portClosed&&!lifecycle.launcherLiveProcesses.length&&!lifecycle.chromeLiveProcesses.length;\nconst receipt={schema_version:'report-route-browser-delta-1',status:passed?'passed':'failed',started_utc:started,finished_utc:new Date().toISOString(),elapsed_seconds:(Date.now()-tick)/1000,\n baseline:{path:baselinePath,sha256:await sha(baselinePath),full_browser_checks:30,full_browser_execution:baseline.baseline},source_files_sha256:before,source_files_sha256_after:after,bound_sources_unchanged_during_checks:stable,\n changed_baseline_route_policy:changed,additional_delivery_files:additional,unchanged_tested_files:Object.keys(baseline.source_files_sha256).filter(n=>!changed.includes(n)),checks,lifecycle,error:error||null,\n log:{path:log,sha256:await sha(log)},runner:{path:path.relative(root,fileURLToPath(import.meta.url)),sha256:digest(await readFile(fileURLToPath(import.meta.url))),source:await readFile(fileURLToPath(import.meta.url),'utf8')},\n scope:'Bounded verification after narrowing public historical asset routes: actual no-argument launcher, browser landing on 10M/100 delivery, all guide/document links, retained historical source bytes, and 404 for existing internal template/tokenizer files. Prior 30-check UI acceptance and port verification remain immutable; all previously bound UI/checker/data files are byte-identical. Only report_assets.py and the REPORT_UX.md wording pointing to the current latency receipt changed; the served UX bytes are checked exactly. The updated route-policy tests and unchanged private historical HTML/data are additionally bound. Five construction inputs are clearly labelled repository-only in the actual served historical viewer, and its inline/download JSON projections match. No full UI repeat, population regeneration, or inference is claimed.'};\nawait writeFile(path.join(root,output),JSON.stringify(receipt,null,2)+'\\n',{flag:'wx'});\nconsole.log(JSON.stringify({status:receipt.status,elapsed_seconds:receipt.elapsed_seconds,chosen_url:base,checks:checks.length,source_stable:stable,lifecycle,error:error||null}));\nprocess.exitCode=passed?0:1;\n"
+  },
+  "scope": "Bounded verification after narrowing public historical asset routes: actual no-argument launcher, browser landing on 10M/100 delivery, all guide/document links, retained historical source bytes, and 404 for existing internal template/tokenizer files. Prior 30-check UI acceptance and port verification remain immutable; all previously bound UI/checker/data files are byte-identical. Only report_assets.py and the REPORT_UX.md wording pointing to the current latency receipt changed; the served UX bytes are checked exactly. The updated route-policy tests and unchanged private historical HTML/data are additionally bound. Five construction inputs are clearly labelled repository-only in the actual served historical viewer, and its inline/download JSON projections match. No full UI repeat, population regeneration, or inference is claimed."
+}

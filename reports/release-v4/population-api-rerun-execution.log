@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "scope": "canonical_10000000",
+  "canonical_acceptance": "passed",
+  "checks": 146,
+  "failed_checks": [],
+  "requests": 58,
+  "seconds": 337.760848,
+  "error": null,
+  "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/reports/release-v4/population-api-acceptance.json"
+}

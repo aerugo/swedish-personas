@@ -1,0 +1,326 @@
+{
+  "status": "passed",
+  "fixture_population": 2000,
+  "checks": [
+    {
+      "from": "index.html",
+      "link": "styles.css",
+      "path": "/styles.css",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "app.js",
+      "path": "/app.js",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "pipeline.html",
+      "path": "/pipeline.html",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../docs/NAME_FAMILY_BIRTHPLACES.md",
+      "path": "/docs/NAME_FAMILY_BIRTHPLACES.md",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../docs/RELEASE_NOTES_V4.md",
+      "path": "/docs/RELEASE_NOTES_V4.md",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../reports/pipeline-anatomy-2026-11-30/report.html",
+      "path": "/reports/pipeline-anatomy-2026-11-30/report.html",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../reports/name-family-birthplaces-2026-12-01/report.html",
+      "path": "/reports/name-family-birthplaces-2026-12-01/report.html",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../docs/RELEASE_NOTES_V4.md",
+      "path": "/docs/RELEASE_NOTES_V4.md",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "pipeline.html",
+      "path": "/pipeline.html",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../docs/RELEASE_V4_POR.md",
+      "path": "/docs/RELEASE_V4_POR.md",
+      "status": 200
+    },
+    {
+      "from": "index.html",
+      "link": "../docs/REPORT_UX.md",
+      "path": "/docs/REPORT_UX.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "styles.css",
+      "path": "/styles.css",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "index.html",
+      "path": "/index.html",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "index.html#method",
+      "path": "/index.html",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../hub_v3/README.md",
+      "path": "/hub_v3/README.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/pipeline-anatomy-2026-11-30/report.html",
+      "path": "/reports/pipeline-anatomy-2026-11-30/report.html",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/pipeline-anatomy-2026-11-30/verification.json",
+      "path": "/reports/pipeline-anatomy-2026-11-30/verification.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/HISTORICAL_FINDINGS_V4.md",
+      "path": "/docs/HISTORICAL_FINDINGS_V4.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/name-family-birthplaces-2026-12-01/report.html",
+      "path": "/reports/name-family-birthplaces-2026-12-01/report.html",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_sampling.py",
+      "path": "/src/rich_sampling.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_pipeline.py",
+      "path": "/src/rich_pipeline.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_generate.py",
+      "path": "/src/rich_generate.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/RELEASE_NOTES_V4.md",
+      "path": "/docs/RELEASE_NOTES_V4.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/release-v4/historical-findings.json",
+      "path": "/reports/release-v4/historical-findings.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/release-v4/biography-review.json",
+      "path": "/reports/release-v4/biography-review.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/biography_polish.py",
+      "path": "/src/biography_polish.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/NAME_FAMILY_BIRTHPLACES.md",
+      "path": "/docs/NAME_FAMILY_BIRTHPLACES.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/name-family-birthplaces-2026-12-01/tests.json",
+      "path": "/reports/name-family-birthplaces-2026-12-01/tests.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/name-family-birthplaces-2026-12-01/verification.json",
+      "path": "/reports/name-family-birthplaces-2026-12-01/verification.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_believability.py",
+      "path": "/src/rich_believability.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_pipeline.py",
+      "path": "/src/rich_pipeline.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_temperament.py",
+      "path": "/src/rich_temperament.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_temperament_aspects.py",
+      "path": "/src/rich_temperament_aspects.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_work.py",
+      "path": "/src/rich_work.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_pipeline.py",
+      "path": "/src/rich_pipeline.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_styleguide.py",
+      "path": "/src/rich_styleguide.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_assessment.py",
+      "path": "/src/rich_assessment.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/rich_model_policy.py",
+      "path": "/src/rich_model_policy.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/pipeline-anatomy-2026-11-30/report.html#panel-graph",
+      "path": "/reports/pipeline-anatomy-2026-11-30/report.html",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json",
+      "path": "/reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt",
+      "path": "/reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/population_supplement.py",
+      "path": "/src/population_supplement.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../src/population_fit_cache.py",
+      "path": "/src/population_fit_cache.py",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../report_v4/index.html",
+      "path": "/report_v4/index.html",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/REPORT_UX.md",
+      "path": "/docs/REPORT_UX.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/HISTORICAL_FINDINGS_V4.md",
+      "path": "/docs/HISTORICAL_FINDINGS_V4.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../reports/release-v4/snapshot-test-suite-coverage.json",
+      "path": "/reports/release-v4/snapshot-test-suite-coverage.json",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/PIPELINE_REPORT_V4.md",
+      "path": "/docs/PIPELINE_REPORT_V4.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/RELEASE_NOTES_V4.md",
+      "path": "/docs/RELEASE_NOTES_V4.md",
+      "status": 200
+    },
+    {
+      "from": "pipeline.html",
+      "link": "../docs/RELEASE_V4_STATUS.md",
+      "path": "/docs/RELEASE_V4_STATUS.md",
+      "status": 200
+    },
+    {
+      "path": "/docs/%2e%2e/.env",
+      "expected": 404,
+      "status": 404
+    },
+    {
+      "path": "/artifacts/releases/v4/biographies/manifest.json",
+      "expected": 404,
+      "status": 404
+    },
+    {
+      "path": "/.env",
+      "expected": 404,
+      "status": 404
+    },
+    {
+      "path": "/reports/release-v4/../private.txt",
+      "expected": 404,
+      "status": 404
+    }
+  ]
+}

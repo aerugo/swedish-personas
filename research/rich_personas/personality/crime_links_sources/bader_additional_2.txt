@@ -1,0 +1,19 @@
+PAGE 1
+HEXACO AND CRIME 1 
+Additional Materials 1 
+Prevalence of the Original Categories of the International Classification of Crime for 
+Statistical Purposes (ICCS) 
+Category Description n % 
+ICCS 1 Acts leading to death or intending to cause death 25 0.20 
+ICCS 2 Acts leading to harm or intending to cause harm to the person 450 3.60 
+ICCS 3 Injurious acts of a sexual nature 34 0.27 
+ICCS 4 Acts against property involving violence or threat against a person 20 0.16 
+ICCS 5 Acts against property only 606 4.85 
+ICCS 6 Acts involving controlled psychoactive substances or other drugs 187 1.50 
+ICCS 7 Acts involving fraud, deception, or corruption 244 1.95 
+ICCS 8 Acts against public order, authority, and provisions of the state 356 2.85 
+ICCS 9 Acts against public safety and security 3,562 28.51 
+ICCS 10 Acts against the natural environment 121 0.97 
+ICCS 11 Other criminal acts not elsewhere classified 73 0.58 
+Note. n = number of cases. % = percentage of cases in total sample. 
+ 

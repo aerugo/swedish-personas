@@ -1,0 +1,91 @@
+{
+  "schema": "research-evidence-candidates-1.0",
+  "reviewed_on": "2026-11-29",
+  "active_sampler_change": true,
+  "candidates": [
+    {
+      "id": "scouterna_national_youth_reach_strategy_2024",
+      "status": "activated_approximate_model_prior_ages_8_25",
+      "source_url": "https://admin.scouterna.se/app/uploads/2024/09/Bakgrund-och-forklaring-till-Scouternas-strategi.pdf",
+      "source_locator": "printed page 9, Medlemsutveckling",
+      "publication_year": 2024,
+      "reference_year": null,
+      "geography": "Sweden",
+      "age_min": 8,
+      "age_max": 25,
+      "source_quote": "Knappt 2,5% av alla barn och unga mellan 8–25 är scouter.",
+      "reported_statistic": {
+        "kind": "approximate_population_share",
+        "reference_value": 0.025,
+        "qualifier": "just_under",
+        "is_formal_upper_bound": false
+      },
+      "numerator": null,
+      "denominator": null,
+      "sampling_probability": 0.025,
+      "unresolved": [
+        "Observation year",
+        "Membership counting rule",
+        "Resident population frame",
+        "Numerator and denominator counts"
+      ],
+      "activated_model_prior": {
+        "nominal_probability": 0.025,
+        "origin": "model_prior_assignment",
+        "assumption": "Rounded nominal proxy for the source's just-under-2.5-percent statement; not an exact observed probability.",
+        "optional_sensitivity_probabilities": [
+          0.02
+        ],
+        "sensitivity_scope": "Analyst-chosen scenario, not a sourced bound or confidence interval.",
+        "trait": "scout membership or affiliation",
+        "age_scope": "8-25 only",
+        "observed_current_year_claim": false
+      }
+    },
+    {
+      "id": "sodra_skane_member_age_composition_2025",
+      "status": "valid_regional_membership_composition_not_population_prevalence",
+      "source_url": "https://web.cdn.scouterna.net/uploads/sites/74/2026/03/verksamhetsberattelse-2025-sign.pdf",
+      "source_locator": "printed page 4, section 2 Distriktet",
+      "reference_date": "2025-12-31",
+      "geography": "Sodra Skanes scoutdistrikt organisational scope",
+      "age_min": 6,
+      "age_max": 25,
+      "numerator": 5594,
+      "numerator_unit": "members aged 6-25",
+      "denominator": 7871,
+      "denominator_unit": "all district members",
+      "reported_percent_rounded": 71,
+      "estimand": "P(age 6-25 | district membership)",
+      "sampling_probability": null,
+      "unresolved": [
+        "Resident population denominator",
+        "District-to-residence mapping",
+        "Current versus annual membership definition"
+      ]
+    }
+  ],
+  "requirements_for_precise_count_derived_current_rates": [
+    "Unique resident member counts by age with explicit membership period",
+    "All-affiliate coverage and deduplication documentation",
+    "Matching SCB resident population counts for the same age, geography and year"
+  ],
+  "excluded_inferences": [
+    "Former membership",
+    "Religious identity",
+    "Health effects",
+    "Character traits",
+    "Activity frequency",
+    "Parent volunteering"
+  ],
+  "verification": {
+    "official_text_read": true,
+    "pdf_screenshot_verified": false,
+    "screenshot_failure": "Browser screenshot retrieval returned cache errors.",
+    "primary_pdf_cached": true,
+    "cache_receipt": "raw/scouts_strategy_2024_receipt.json"
+  },
+  "research_topic": "scouting_membership",
+  "count_component_id": "scouts_membership",
+  "active_component_id": "scouts_membership_youth_prior"
+}

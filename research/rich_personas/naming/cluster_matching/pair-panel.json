@@ -1,0 +1,718 @@
+{
+  "publisher": "Dictionary of American Family Names, Patrick Hanks, 2003/2006, displayed by FamilySearch",
+  "records": [
+    {
+      "given": "Thanh",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "train",
+      "group": "thanh",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hung",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "test",
+      "group": "hung",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Dung",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "train",
+      "group": "dung",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Tuan",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "calibration",
+      "group": "tuan",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Minh",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "calibration",
+      "group": "minh",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hoa",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "test",
+      "group": "hoa",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hai",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "train",
+      "group": "hai",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Son",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "calibration",
+      "group": "son",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Tam",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "train",
+      "group": "tam",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hoang",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "train",
+      "group": "hoang",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Thuy",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "train",
+      "group": "thuy",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Long",
+      "family": "Nguyen",
+      "source_url": "https://www.familysearch.org/en/surname?surname=Nguyen",
+      "split": "test",
+      "group": "long",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mohamed",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "calibration",
+      "group": "muhammad-variant-family",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Syed",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "train",
+      "group": "syed",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ali",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "train",
+      "group": "ali",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mohammad",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "calibration",
+      "group": "muhammad-variant-family",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mohammed",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "calibration",
+      "group": "muhammad-variant-family",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ahmed",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "train",
+      "group": "ahmed",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hassan",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "calibration",
+      "group": "hassan",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mahmoud",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "train",
+      "group": "mahmoud",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ibrahim",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "train",
+      "group": "ibrahim",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mahmood",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "test",
+      "group": "mahmood",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mostafa",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "train",
+      "group": "mostafa",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Omar",
+      "family": "Hassan",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=hassan&tab=preview",
+      "split": "test",
+      "group": "omar",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Young",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "test",
+      "group": "young",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Yong",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "yong",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Sung",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "calibration",
+      "group": "sung",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Chong",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "chong",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jung",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "jung",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Sang",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "sang",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jin",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "jin",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Chang",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "chang",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Kyung",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "train",
+      "group": "kyung",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Dong",
+      "family": "Kim",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=kim&tab=preview",
+      "split": "calibration",
+      "group": "dong",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ali",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "train",
+      "group": "ali",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Adnan",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "test",
+      "group": "adnan",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Emin",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "test",
+      "group": "emin",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ibrahim",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "train",
+      "group": "ibrahim",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Salih",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "test",
+      "group": "salih",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Adil",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "test",
+      "group": "adil",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ahmet",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "calibration",
+      "group": "ahmet",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Arzu",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "train",
+      "group": "arzu",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Aziz",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "train",
+      "group": "aziz",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Bahri",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "test",
+      "group": "bahri",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Cafer",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "train",
+      "group": "cafer",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Coskun",
+      "family": "Yilmaz",
+      "source_url": "https://www.familysearch.org/tr/surname?surname=yilmaz",
+      "split": "test",
+      "group": "coskun",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Reino",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "calibration",
+      "group": "reino",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Esko",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "esko",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hannu",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "hannu",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Pentti",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "pentti",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Petri",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "petri",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Sirkka",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "sirkka",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Toivo",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "toivo",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Veijo",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "train",
+      "group": "veijo",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Vesa",
+      "family": "Korhonen",
+      "source_url": "https://www.familysearch.org/tr/search/discovery/results/?q.surname=korhonen&tab=preview",
+      "split": "calibration",
+      "group": "vesa",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Wei",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "calibration",
+      "group": "wei",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hong",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "hong",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jian",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "jian",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Li",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "test",
+      "group": "li",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Yi",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "yi",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jing",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "test",
+      "group": "jing",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ping",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "test",
+      "group": "ping",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ming",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "ming",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Yang",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "yang",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ying",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "ying",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jin",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "jin",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Yan",
+      "family": "Wang",
+      "source_url": "https://www.familysearch.org/en/surname?surname=wang",
+      "split": "train",
+      "group": "yan",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Kenji",
+      "family": "Nakamura",
+      "source_url": "https://ancestors.familysearch.org/en/LXQL-MPD/kenta-nakamura-1874-1956",
+      "split": "train",
+      "group": "kenji",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Hiroshi",
+      "family": "Nakamura",
+      "source_url": "https://ancestors.familysearch.org/en/LXQL-MPD/kenta-nakamura-1874-1956",
+      "split": "calibration",
+      "group": "hiroshi",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Takeshi",
+      "family": "Nakamura",
+      "source_url": "https://ancestors.familysearch.org/en/LXQL-MPD/kenta-nakamura-1874-1956",
+      "split": "train",
+      "group": "takeshi",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Takashi",
+      "family": "Nakamura",
+      "source_url": "https://ancestors.familysearch.org/en/LXQL-MPD/kenta-nakamura-1874-1956",
+      "split": "calibration",
+      "group": "takashi",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Akira",
+      "family": "Nakamura",
+      "source_url": "https://ancestors.familysearch.org/en/LXQL-MPD/kenta-nakamura-1874-1956",
+      "split": "train",
+      "group": "akira",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jesus",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "test",
+      "group": "jesus",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Carlos",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "carlos",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Luis",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "luis",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Francisco",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "test",
+      "group": "francisco",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Pedro",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "pedro",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Miguel",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "miguel",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Jorge",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "test",
+      "group": "jorge",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Mario",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "mario",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Raul",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "raul",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Roberto",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "roberto",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Ramon",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "ramon",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    },
+    {
+      "given": "Rafael",
+      "family": "Garcia",
+      "source_url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=garc%C3%ADa&tab=preview",
+      "split": "train",
+      "group": "rafael",
+      "evidence": "dictionary_characteristic_forename_no_frequency"
+    }
+  ],
+  "excluded_not_in_generation_vocabulary": [
+    [
+      "Jong",
+      "Kim"
+    ],
+    [
+      "Kwang",
+      "Kim"
+    ],
+    [
+      "Masao",
+      "Nakamura"
+    ],
+    [
+      "Noboru",
+      "Nakamura"
+    ],
+    [
+      "Toru",
+      "Nakamura"
+    ],
+    [
+      "Koichi",
+      "Nakamura"
+    ],
+    [
+      "Toshio",
+      "Nakamura"
+    ],
+    [
+      "Katsumi",
+      "Nakamura"
+    ],
+    [
+      "Akihiro",
+      "Nakamura"
+    ]
+  ],
+  "scope": "Eight surname entries; positive documented associations. Other surname choices are unlabelled, not negative truth. No real-person profiles are imported.",
+  "sources_not_used": "Faker locale lists excluded from matching",
+  "split": "Stable given-name/variant group hash; 60/20/20; surname candidates fixed across splits"
+}

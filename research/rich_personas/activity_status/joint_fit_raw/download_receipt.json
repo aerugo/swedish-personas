@@ -1,0 +1,31 @@
+[
+  {
+    "file": "TAB3205_worker_boundaries_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3205/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=16-64%2C20-64%2C15-24%2C25-54&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=000002XS&valueCodes%5BTid%5D=2024",
+    "sha256": "5eb2a21635fd9d07ccbbc8dda823e03b7668076831ee7ffb9f6b47a9350ac79b",
+    "size": [
+      1,
+      4,
+      2,
+      4,
+      1,
+      1,
+      1
+    ],
+    "bytes": 4392
+  },
+  {
+    "file": "TAB3200_status_age15_boundary_data.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3200/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-19%2C16-19%2C20-24&valueCodes%5BFodelseregion%5D=tot&valueCodes%5BContentsCode%5D=000002NT%2C000002NM%2C000002NR%2C000002NP%2C000002NQ%2C000002NO%2C000002NU&valueCodes%5BTid%5D=2024",
+    "sha256": "474d661515873247d1f07aea6cd440bf7ed4f361e74e5ef7d33b125af4d6e4dd",
+    "size": [
+      1,
+      2,
+      3,
+      1,
+      7,
+      1
+    ],
+    "bytes": 4716
+  }
+]

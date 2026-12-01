@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-12-01T06:41:52.821488+00:00",
+  "status": "explicit_user_approved_endpoint_inference",
+  "action": "Resume frozen fixed100 Kimi K3.1 generation after recovery pass02",
+  "destination": "https://inference-api.nvidia.com/v1",
+  "model": "nvidia/moonshotai/kimi-k3.1-pro",
+  "payload": "Wholly synthetic names, statistical health/family/identity and other attributes, source context and generation prompts; no real-person records.",
+  "verification": {
+    "sample_sha256": "02dde6a0a52fe0b67855d9a4f171e9fb5191f58f9ff991e02f9ec5764bc73e67",
+    "all100_ids_seed_and_index_derived": true,
+    "all100_names_have_fictional_draw_provenance": true,
+    "fixed_sample_matches_recorded_seed": true
+  },
+  "automatic_review_rejections": 2,
+  "reason": "Automatic approval review requires explicit authorization of the exact destination and synthetic project-derived payload egress, despite user authorization of Kimi persona generation.",
+  "question_presented": true,
+  "approval_received": true,
+  "resume_launched": false,
+  "recovery_pass02": {
+    "completed": 45,
+    "blocked": 0,
+    "status": "recovery_pass_finished"
+  },
+  "unaffected_work": "Full population and API checks passed. Continue final biographies and release acceptance.",
+  "user_approval_reference": "Current chat user reply to request_user_input_async call_9a2b3313ba0e4ebd89231bdb5f202b3e question 0",
+  "user_reply_verbatim": "Approve NVIDIA inference for these synthetic personas",
+  "approved_question": "Approve resuming the requested Kimi K3.1 generation through https://inference-api.nvidia.com/v1, sending the fixed sample’s synthetic names, statistical attributes (including fictional health, family and identity attributes), and generation prompts?",
+  "approval_scope": "Resume the fixed 100-person campaign, its required Kimi corrections and bounded life-reference repair through the stated endpoint; no substitute sample or model."
+}

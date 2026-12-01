@@ -1,0 +1,94 @@
+{
+  "schema_version": "biography-editorial-review-1",
+  "status": "followup_findings_validated",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "human_review_claimed": false,
+    "method": "Full original biography, statistics and life previously read. Separate complete reading of all eleven derived texts and both lists, with exact unchanged fixed-field verification."
+  },
+  "reviewed_count": 2,
+  "target_count": 2,
+  "source_chain_note": "Disjoint late findings anchored to originals for merged coverage. Re-anchor the actual correction request to the verified previous derived profile; preserve every existing input and output layer.",
+  "summary": {
+    "major_findings": 0,
+    "minor_findings": 2
+  },
+  "profiles": [
+    {
+      "id": "c60c52b912a04c332da8029b1943a517",
+      "name": "Jan David",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c60c52b912a04c332da8029b1943a517.json",
+      "source_profile_sha256": "7a5d28518bfafebac7b7337954c2bd3ffdfd0967398ce62c22643ab3da5610af",
+      "source_file_sha256": "a5b01dbd2664d58a1047cf71b0e9cf553856e42464c5fbfb061fcdeb0f2d930f",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "findings": [
+        {
+          "id": "jan-second-read-spring-cleaning",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "Vid föreningens vårstäddning",
+          "replacement": "Vid föreningens vårstädning",
+          "finding": "Misspelled vårstädning; discovered during the separate complete derived reading and already present in the immutable original.",
+          "evidence": [
+            "texts.sports_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review",
+          "discovery_stage": "second_complete_read"
+        }
+      ],
+      "positive_observations": [
+        "Full original review already completed; the separate complete derived reading confirms first-layer source-scope corrections and identifies one additional original typo."
+      ],
+      "life_only_warnings": [],
+      "review_type": "separate_derived_reading_followup"
+    },
+    {
+      "id": "368b4cb9f8284a671928937c4726c740",
+      "name": "Karl Lindblad",
+      "source_path": "artifacts/releases/v4/biographies/profiles/368b4cb9f8284a671928937c4726c740.json",
+      "source_profile_sha256": "65b6716f0ca3863b38258d2aff218871adc17107787582db0b01b706e1bd7d10",
+      "source_file_sha256": "846e5be2e1b2319a1b0bda39b9f08cc2624da934baf3aff6a786ec0c5be14b54",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "findings": [
+        {
+          "id": "karl-second-read-glovebox",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "bilens handsfack",
+          "replacement": "bilens handskfack",
+          "finding": "Missing k in handskfack; found during the separate complete derived reading and already present in the immutable original.",
+          "evidence": [
+            "texts.healthcare_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review",
+          "discovery_stage": "second_complete_read"
+        }
+      ],
+      "positive_observations": [
+        "Full original review already completed; the separate complete derived reading confirms first-layer source-scope corrections and identifies one additional original typo."
+      ],
+      "life_only_warnings": [],
+      "review_type": "separate_derived_reading_followup"
+    }
+  ]
+}

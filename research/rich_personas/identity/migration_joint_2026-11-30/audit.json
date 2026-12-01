@@ -1,0 +1,175 @@
+{
+  "cells": 16632,
+  "suppressed_cells": 8768,
+  "missing_cells_are_zero": false,
+  "suppression_interval": [
+    0,
+    5
+  ],
+  "marginal_checks": 8772,
+  "incompatible_marginals": [],
+  "region_ground_marginals": [
+    {
+      "region": "020",
+      "label": "Europa exkl.Sverige",
+      "total": 947974,
+      "groups": {
+        "100": {
+          "label": "anhöriga - ej flyktingar",
+          "count": 144720,
+          "fraction": 0.15266241479196688
+        },
+        "115": {
+          "label": "arbetsmarknad/studerande",
+          "count": 59783,
+          "fraction": 0.06306396588935984
+        },
+        "125": {
+          "label": "flyktingar/skyddsbehövande/anhöriga",
+          "count": 146555,
+          "fraction": 0.1545981218894189
+        },
+        "155": {
+          "label": "övriga/GFB ej aktuellt",
+          "count": 87543,
+          "fraction": 0.09234746944536454
+        },
+        "160": {
+          "label": "uppgift saknas",
+          "count": 509373,
+          "fraction": 0.5373280279838899
+        }
+      }
+    },
+    {
+      "region": "030",
+      "label": "Afrika",
+      "total": 254011,
+      "groups": {
+        "100": {
+          "label": "anhöriga - ej flyktingar",
+          "count": 50431,
+          "fraction": 0.19853864596415116
+        },
+        "115": {
+          "label": "arbetsmarknad/studerande",
+          "count": 8992,
+          "fraction": 0.03540004173047624
+        },
+        "125": {
+          "label": "flyktingar/skyddsbehövande/anhöriga",
+          "count": 157049,
+          "fraction": 0.6182763738578251
+        },
+        "155": {
+          "label": "övriga/GFB ej aktuellt",
+          "count": 20327,
+          "fraction": 0.08002409344477207
+        },
+        "160": {
+          "label": "uppgift saknas",
+          "count": 17212,
+          "fraction": 0.06776084500277547
+        }
+      }
+    },
+    {
+      "region": "040",
+      "label": "Asien",
+      "total": 857879,
+      "groups": {
+        "100": {
+          "label": "anhöriga - ej flyktingar",
+          "count": 179295,
+          "fraction": 0.2089980055462367
+        },
+        "115": {
+          "label": "arbetsmarknad/studerande",
+          "count": 73247,
+          "fraction": 0.08538150485091721
+        },
+        "125": {
+          "label": "flyktingar/skyddsbehövande/anhöriga",
+          "count": 470112,
+          "fraction": 0.5479933650316653
+        },
+        "155": {
+          "label": "övriga/GFB ej aktuellt",
+          "count": 72622,
+          "fraction": 0.08465296387952147
+        },
+        "160": {
+          "label": "uppgift saknas",
+          "count": 62603,
+          "fraction": 0.07297416069165931
+        }
+      }
+    },
+    {
+      "region": "050",
+      "label": "övriga världen, inkl. Sovjetunionen",
+      "total": 139182,
+      "groups": {
+        "100": {
+          "label": "anhöriga - ej flyktingar",
+          "count": 45000,
+          "fraction": 0.3233176703884123
+        },
+        "115": {
+          "label": "arbetsmarknad/studerande",
+          "count": 12322,
+          "fraction": 0.08853156298946703
+        },
+        "125": {
+          "label": "flyktingar/skyddsbehövande/anhöriga",
+          "count": 21277,
+          "fraction": 0.15287177939676108
+        },
+        "155": {
+          "label": "övriga/GFB ej aktuellt",
+          "count": 15700,
+          "fraction": 0.11280194277995718
+        },
+        "160": {
+          "label": "uppgift saknas",
+          "count": 44883,
+          "fraction": 0.3224770444454024
+        }
+      }
+    },
+    {
+      "region": "100",
+      "label": "okänt",
+      "total": 1192,
+      "groups": {
+        "100": {
+          "label": "anhöriga - ej flyktingar",
+          "count": 162,
+          "fraction": 0.13590604026845637
+        },
+        "115": {
+          "label": "arbetsmarknad/studerande",
+          "count": 73,
+          "fraction": 0.061241610738255035
+        },
+        "125": {
+          "label": "flyktingar/skyddsbehövande/anhöriga",
+          "count": 559,
+          "fraction": 0.46895973154362414
+        },
+        "155": {
+          "label": "övriga/GFB ej aktuellt",
+          "count": 63,
+          "fraction": 0.05285234899328859
+        },
+        "160": {
+          "label": "uppgift saknas",
+          "count": 335,
+          "fraction": 0.28104026845637586
+        }
+      }
+    }
+  ],
+  "scope": "2024 population stock; broad regions and latest registered grounds; not first-migration motives, individual countries or current professions.",
+  "integration": "not activated; boundaries differ from current 2025 component model"
+}

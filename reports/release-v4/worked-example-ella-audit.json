@@ -1,0 +1,39 @@
+{
+  "schema_version": "worked-example-public-audit-1",
+  "assessed_utc": "2026-12-01T03:26:47.958569+00:00",
+  "status": "passed",
+  "scope": "Exactly the current served Ella worked-example JSON bytes, decoded embedded JSON, independently reconstructed public traces and accepted final narrative. Does not replace final100 public trace audit.",
+  "path": "reports/release-v4/worked-example-ella.json",
+  "file_sha256": "f89926fb253eab45ca44ea559aaafd6a48ffbc9d9626ff30b5a81eb5636decd5",
+  "served_sha256": "f89926fb253eab45ca44ea559aaafd6a48ffbc9d9626ff30b5a81eb5636decd5",
+  "served_bytes": 1170064,
+  "served_route": "/reports/release-v4/worked-example-ella.json",
+  "mime": "application/json",
+  "credential_check": {
+    "configured_file_read": true,
+    "exact_matches": 0,
+    "credential_or_matching_values_written_or_printed": false
+  },
+  "secret_pattern_counts": {
+    "private_key_pem": 0,
+    "provider_api_key_prefix": 0,
+    "aws_access_key_id": 0,
+    "github_token": 0,
+    "slack_token": 0,
+    "literal_bearer_token": 0,
+    "literal_secret_assignment": 0
+  },
+  "forbidden_provider_envelope_or_reasoning_fields": [],
+  "other_reasoning_named_text_fields": [],
+  "request_reasoning_effort_fields": 6,
+  "numeric_reasoning_token_usage_fields": 6,
+  "embedded_json_objects_inspected": 13,
+  "source_file_hashes_verified": 30,
+  "canonical_responses_verified": 4,
+  "accepted_editorial_responses_verified": 2,
+  "request_byte_hashes_verified": 6,
+  "reconstructed_public_trace_equal": true,
+  "accepted_final_narrative_equal": true,
+  "serving_source_sha256": "35206ea917e7f17e27010e19a76a67b6e541557b01c5840b89912d55c7e70ef9",
+  "provider_calls": 0
+}

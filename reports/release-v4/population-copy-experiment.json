@@ -1,0 +1,27 @@
+{
+  "scope": "Isolated temporary monkeypatch only; running build and frozen source untouched.",
+  "rows_per_timing": 600,
+  "timings": {
+    "original": [
+      5.520222374936566,
+      4.493194208014756,
+      4.658702624961734
+    ],
+    "pickle": [
+      4.254318916937336,
+      4.116949958028272,
+      4.273465417092666
+    ]
+  },
+  "median_throughput_gain": 0.09505251390873903,
+  "observed_deepcopy_types": {
+    "builtins.dict": 8607,
+    "builtins.list": 378,
+    "builtins.float": 250,
+    "builtins.str": 1426,
+    "builtins.int": 10
+  },
+  "compact_parity_rows": 600,
+  "full_parity_rows": 0,
+  "adopted": false
+}

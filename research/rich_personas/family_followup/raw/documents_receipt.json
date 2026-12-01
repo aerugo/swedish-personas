@@ -1,0 +1,32 @@
+{
+  "family_quality_2025.pdf": {
+    "url": "https://www.scb.se/contentassets/7ba82395dcad4a00801226fa9dfb03e5/le0102_kd_2025_v3_260625.pdf",
+    "retrieved_at": "2026-11-29T09:30:48.131455+00:00",
+    "sha256": "2893e1d5fb466ae96e9c4adc10cd723f6a2d2a629ea4d51cdc735e4bf1748b84",
+    "bytes": 215432
+  },
+  "family_production_2025.pdf": {
+    "url": "https://www.scb.se/contentassets/7ba82395dcad4a00801226fa9dfb03e5/le0102_staf_2025_v3_260625.pdf",
+    "retrieved_at": "2026-11-29T09:30:48.070639+00:00",
+    "sha256": "ea5e6dd70cafdd53f7b218825ba37be4a69d50dbcd60794219b75c72ffbc5839",
+    "bytes": 151370
+  },
+  "family_definitions_2017.pdf": {
+    "url": "https://www.scb.se/contentassets/ddfcaaff5e2f4f7ba4fb7c09a4655808/le0102_2015i16_br_be96br1701.pdf",
+    "retrieved_at": "2026-11-29T09:30:48.314312+00:00",
+    "sha256": "a04c89a6544f946fb0dba7438c3868e078a9cf24fca36c5b8a7338d87d7a06ac",
+    "bytes": 897213
+  },
+  "household_definitions_2025.html": {
+    "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101S/HushallT06CKM/",
+    "retrieved_at": "2026-11-29T09:31:28.447388+00:00",
+    "sha256": "6857e0498a6253577402fb45d0b7478b319772a7fd1effc639aa4580773499af",
+    "bytes": 153282
+  },
+  "child_background_definition.html": {
+    "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/barn-och-familjestatistik/pong/statistiknyhet/barnfamiljers-ekonomi-20142023/",
+    "retrieved_at": "2026-11-29T09:35:17.533410+00:00",
+    "sha256": "83ad158ea8060009b085cef99bfdbe4ace513cfe1eb7198966e540057c1d24c9",
+    "bytes": 51914
+  }
+}

@@ -1,0 +1,176 @@
+setUpClass (test_adjacent_statistics_run.AdjacentRunTests) ... ERROR
+test_context_block_is_not_uncertain_dispatch (test_audit_broad48_execution.AuditTests.test_context_block_is_not_uncertain_dispatch) ... ERROR
+test_exact_normalization_usage_and_tamper (test_audit_broad48_execution.AuditTests.test_exact_normalization_usage_and_tamper) ... ERROR
+test_final_requires_finished_ledgers (test_audit_broad48_execution.AuditTests.test_final_requires_finished_ledgers) ... FAIL
+test_journal_does_not_turn_unknown_cost_into_zero_or_a_response (test_audit_broad48_execution.AuditTests.test_journal_does_not_turn_unknown_cost_into_zero_or_a_response) ... ERROR
+test_missing_receipt_is_pending_until_invocation_finished (test_audit_broad48_execution.AuditTests.test_missing_receipt_is_pending_until_invocation_finished) ... ERROR
+test_optional_journal_and_duplicate_failure_rows_are_preserved (test_audit_broad48_execution.AuditTests.test_optional_journal_and_duplicate_failure_rows_are_preserved) ... ERROR
+test_receipt_tampering_is_an_integrity_failure (test_audit_broad48_execution.AuditTests.test_receipt_tampering_is_an_integrity_failure) ... ERROR
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+test_accepted_stage_without_profile_recovers_without_new_client (test_portrait_composition_run.CompositionRunTests.test_accepted_stage_without_profile_recovers_without_new_client) ... ERROR
+test_invalid_response_is_terminal_without_format_retry (test_portrait_composition_run.CompositionRunTests.test_invalid_response_is_terminal_without_format_retry) ... FAIL
+test_orphan_receipt_and_uncertain_dispatch_are_terminal (test_portrait_composition_run.CompositionRunTests.test_orphan_receipt_and_uncertain_dispatch_are_terminal) ... ERROR
+test_preflight_twelve_responses_nonadherence_resume_and_report_loader (test_portrait_composition_run.CompositionRunTests.test_preflight_twelve_responses_nonadherence_resume_and_report_loader) ... ERROR
+test_tampered_frozen_input_or_completed_text_is_rejected (test_portrait_composition_run.CompositionRunTests.test_tampered_frozen_input_or_completed_text_is_rejected) ... ERROR
+test_factorial_changes_are_exact_and_independent (test_portrait_composition_run.PromptTests.test_factorial_changes_are_exact_and_independent) ... ok
+
+======================================================================
+ERROR: setUpClass (test_adjacent_statistics_run.AdjacentRunTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_adjacent_statistics_run.py", line 31, in setUpClass
+    runner.prepare(cls.template)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/adjacent_statistics_run.py", line 58, in prepare
+    require(source_qa['status'] == 'passed' and source_qa['source_code_hashes'] == source_code_hashes(),
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/writer_brief_run.py", line 43, in require
+    raise ValueError(message)
+ValueError: Offline source checks do not bind the current production code
+
+======================================================================
+ERROR: test_context_block_is_not_uncertain_dispatch (test_audit_broad48_execution.AuditTests.test_context_block_is_not_uncertain_dispatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 112, in test_context_block_is_not_uncertain_dispatch
+    result = audit_module.audit(self.run, in_progress=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_exact_normalization_usage_and_tamper (test_audit_broad48_execution.AuditTests.test_exact_normalization_usage_and_tamper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 78, in test_exact_normalization_usage_and_tamper
+    result = audit_module.audit(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_journal_does_not_turn_unknown_cost_into_zero_or_a_response (test_audit_broad48_execution.AuditTests.test_journal_does_not_turn_unknown_cost_into_zero_or_a_response)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 163, in test_journal_does_not_turn_unknown_cost_into_zero_or_a_response
+    result = audit_module.audit(self.run, in_progress=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_missing_receipt_is_pending_until_invocation_finished (test_audit_broad48_execution.AuditTests.test_missing_receipt_is_pending_until_invocation_finished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 96, in test_missing_receipt_is_pending_until_invocation_finished
+    live = audit_module.audit(self.run, in_progress=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_optional_journal_and_duplicate_failure_rows_are_preserved (test_audit_broad48_execution.AuditTests.test_optional_journal_and_duplicate_failure_rows_are_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 138, in test_optional_journal_and_duplicate_failure_rows_are_preserved
+    result = audit_module.audit(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_receipt_tampering_is_an_integrity_failure (test_audit_broad48_execution.AuditTests.test_receipt_tampering_is_an_integrity_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 124, in test_receipt_tampering_is_an_integrity_failure
+    result = audit_module.audit(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_accepted_stage_without_profile_recovers_without_new_client (test_portrait_composition_run.CompositionRunTests.test_accepted_stage_without_profile_recovers_without_new_client)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 139, in test_accepted_stage_without_profile_recovers_without_new_client
+    self.infer(True)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: test_orphan_receipt_and_uncertain_dispatch_are_terminal (test_portrait_composition_run.CompositionRunTests.test_orphan_receipt_and_uncertain_dispatch_are_terminal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 124, in test_orphan_receipt_and_uncertain_dispatch_are_terminal
+    self.infer(True)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: test_preflight_twelve_responses_nonadherence_resume_and_report_loader (test_portrait_composition_run.CompositionRunTests.test_preflight_twelve_responses_nonadherence_resume_and_report_loader)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 88, in test_preflight_twelve_responses_nonadherence_resume_and_report_loader
+    self.infer(True)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: test_tampered_frozen_input_or_completed_text_is_rejected (test_portrait_composition_run.CompositionRunTests.test_tampered_frozen_input_or_completed_text_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 154, in test_tampered_frozen_input_or_completed_text_is_rejected
+    self.infer(True)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+FAIL: test_final_requires_finished_ledgers (test_audit_broad48_execution.AuditTests.test_final_requires_finished_ledgers)
+----------------------------------------------------------------------
+ValueError: This checkpoint auditor requires recipe0.16
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_audit_broad48_execution.py", line 69, in test_final_requires_finished_ledgers
+    with self.assertRaisesRegex(ValueError, 'finished invocation ledgers'):
+AssertionError: "finished invocation ledgers" does not match "This checkpoint auditor requires recipe0.16"
+
+======================================================================
+FAIL: test_invalid_response_is_terminal_without_format_retry (test_portrait_composition_run.CompositionRunTests.test_invalid_response_is_terminal_without_format_retry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/tests/test_portrait_composition_run.py", line 119, in test_invalid_response_is_terminal_without_format_retry
+    self.assertEqual(self.calls, [('control', runner.IDS[0])])
+AssertionError: Lists differ: [] != [('control', '6ae817a8c3c32d8710723db306e19254')]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('control', '6ae817a8c3c32d8710723db306e19254')
+
+- []
++ [('control', '6ae817a8c3c32d8710723db306e19254')]
+
+----------------------------------------------------------------------
+Ran 13 tests in 33.094s
+
+FAILED (failures=2, errors=11)

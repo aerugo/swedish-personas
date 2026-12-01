@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex /root",
+    "human_review_claimed": false
+  },
+  "reviewed_count": 1,
+  "source_chain_note": "Generation-only derived input; finding already in original root register, do not aggregate twice.",
+  "profiles": [
+    {
+      "id": "69097d01d42bb7623b07663090739e06",
+      "name": "Kerstin Janson",
+      "source_path": "artifacts/releases/v4/reviewed-biographies/69097d01d42bb7623b07663090739e06/profile.json",
+      "source_profile_sha256": "7b88ead46a01f2aea458e10eb38631808f0d2e122ce510dc2ce3db6715792b24",
+      "source_file_sha256": "c724ac769fbf5d5bdba89d5cbd23c0bc4b6860841ed28f78f7f192a464b017da",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "all_assigned_values_and_measurement_scopes_read": true,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "kerstin-janson-daily-reserve",
+          "severity": "major",
+          "category": "measurement_scope",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "en runda genom Pålsjö skog med promenadkäpp",
+          "replacement": "en runda med promenadkäpp",
+          "finding": "Daily visits to the specifically named Pålsjö skog imply reserve visits more often than the fixed monthly-less-than-weekly category. Official Helsingborg page confirms nature-reserve status since2016. Omit only the daily location, retain the daily walk and occasional named interest; do not invent a substitute destination or change the statistical draw.",
+          "evidence": [
+            "selected_components[id=som_nature_reserve].value=monthly_less_than_weekly",
+            "life_record.details[id=d11]",
+            "https://helsingborg.se/trafik-och-stadsplanering/planering-och-utveckling/natur-och-kultur/naturreservat/befintliga-naturreservat/palsjo/"
+          ],
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review /root",
+          "discovery_stage": "second_complete_read_with_primary_geographic_verification"
+        }
+      ],
+      "positive_observations": [
+        "Parent exact two corrections fully read and accepted; one further location/frequency conflict verified against official municipal source."
+      ],
+      "life_only_warnings": [
+        "The malformed grundstödet phrase and softened religious importance remain in the immutable life record; only final prose is corrected.",
+        "Life d20 places work scheduling around the 19-year-old daughter’s school time; the final prose omits that detail and retains the compatible dated divorce.",
+        "Life d11 retains the daily named nature-reserve route despite the monthly reserve-frequency measure. Official municipal geography checked1December2026; final prose omits the daily destination without claiming a joint-distribution resolution."
+      ],
+      "review_type": "separate_derived_reading_followup",
+      "original_source_path": "artifacts/releases/v4/biographies/profiles/69097d01d42bb7623b07663090739e06.json",
+      "original_source_profile_sha256": "2c8e814c88654a493ad6ae27ec8c5e0427367d0a0643434a9d5f33f14ecfefed",
+      "output_directory": "artifacts/releases/v4/reviewed-biographies/69097d01d42bb7623b07663090739e06/followups"
+    }
+  ]
+}

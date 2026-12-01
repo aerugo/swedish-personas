@@ -1,0 +1,605 @@
+{
+  "version": "dependent-names-1.0",
+  "evidence_status": "explicit_model_assumptions_not_Swedish_joint_statistics",
+  "same_family_weight": 100.0,
+  "related_family_weight": 8.0,
+  "other_family_weight": 0.01,
+  "unclassified_weight": 1.0,
+  "related_families": [
+    [
+      "SV",
+      "FI"
+    ],
+    [
+      "SV",
+      "WEU"
+    ],
+    [
+      "WEU",
+      "LAT"
+    ],
+    [
+      "BALK",
+      "EEU"
+    ],
+    [
+      "AR",
+      "IR",
+      "TR",
+      "SAS",
+      "HOA",
+      "BALK"
+    ]
+  ],
+  "country_families": {
+    "Norge": [
+      "SV"
+    ],
+    "Danmark": [
+      "SV"
+    ],
+    "Island": [
+      "SV"
+    ],
+    "Jugoslavien": [
+      "BALK"
+    ],
+    "Bosnien och Hercegovina": [
+      "BALK"
+    ],
+    "Serbien": [
+      "BALK"
+    ],
+    "Kosovo": [
+      "BALK"
+    ],
+    "Kroatien": [
+      "BALK"
+    ],
+    "Nordmakedonien": [
+      "BALK"
+    ],
+    "Albanien": [
+      "BALK"
+    ],
+    "Serbien och Montenegro": [
+      "BALK"
+    ],
+    "Montenegro": [
+      "BALK"
+    ],
+    "Slovenien": [
+      "BALK"
+    ],
+    "Grekland": [
+      "BALK"
+    ],
+    "Cypern": [
+      "BALK"
+    ],
+    "Polen": [
+      "EEU"
+    ],
+    "Ukraina": [
+      "EEU"
+    ],
+    "Rumänien": [
+      "EEU"
+    ],
+    "Ryssland": [
+      "EEU"
+    ],
+    "Litauen": [
+      "EEU"
+    ],
+    "Ungern": [
+      "EEU"
+    ],
+    "Lettland": [
+      "EEU"
+    ],
+    "Bulgarien": [
+      "EEU"
+    ],
+    "Estland": [
+      "EEU"
+    ],
+    "Sovjetunionen": [
+      "EEU"
+    ],
+    "Belarus": [
+      "EEU"
+    ],
+    "Tjeckoslovakien": [
+      "EEU"
+    ],
+    "Tjeckien": [
+      "EEU"
+    ],
+    "Slovakien": [
+      "EEU"
+    ],
+    "Moldavien": [
+      "EEU"
+    ],
+    "Georgien": [
+      "EEU"
+    ],
+    "Armenien": [
+      "EEU"
+    ],
+    "Kazakstan": [
+      "EEU"
+    ],
+    "Thailand": [
+      "EAS"
+    ],
+    "Kina": [
+      "EAS"
+    ],
+    "Vietnam": [
+      "EAS"
+    ],
+    "Filippinerna": [
+      "EAS"
+    ],
+    "Mongoliet": [
+      "EAS"
+    ],
+    "Japan": [
+      "EAS"
+    ],
+    "Indonesien": [
+      "EAS"
+    ],
+    "Taiwan": [
+      "EAS"
+    ],
+    "Malaysia": [
+      "EAS"
+    ],
+    "Myanmar": [
+      "EAS"
+    ],
+    "Singapore": [
+      "EAS"
+    ],
+    "Kambodja": [
+      "EAS"
+    ],
+    "Hongkong": [
+      "EAS"
+    ],
+    "Laos": [
+      "EAS"
+    ],
+    "Nordkorea": [
+      "EAS"
+    ],
+    "Pakistan": [
+      "SAS"
+    ],
+    "Bangladesh": [
+      "SAS"
+    ],
+    "Nepal": [
+      "SAS"
+    ],
+    "Bhutan": [
+      "SAS"
+    ],
+    "Maldiverna": [
+      "SAS"
+    ],
+    "Libanon": [
+      "AR"
+    ],
+    "Egypten": [
+      "AR"
+    ],
+    "Marocko": [
+      "AR"
+    ],
+    "Sudan": [
+      "AR"
+    ],
+    "Palestina": [
+      "AR"
+    ],
+    "Saudiarabien": [
+      "AR"
+    ],
+    "Tunisien": [
+      "AR"
+    ],
+    "Jordanien": [
+      "AR"
+    ],
+    "Förenade Arabemiraten": [
+      "AR"
+    ],
+    "Libyen": [
+      "AR"
+    ],
+    "Algeriet": [
+      "AR"
+    ],
+    "Kuwait": [
+      "AR"
+    ],
+    "Jemen": [
+      "AR"
+    ],
+    "Qatar": [
+      "AR"
+    ],
+    "Bahrain": [
+      "AR"
+    ],
+    "Oman": [
+      "AR"
+    ],
+    "Mauretanien": [
+      "AR"
+    ],
+    "Iran": [
+      "IR"
+    ],
+    "Afghanistan": [
+      "IR"
+    ],
+    "Somalia": [
+      "HOA"
+    ],
+    "Eritrea": [
+      "HOA"
+    ],
+    "Etiopien": [
+      "HOA"
+    ],
+    "Djibouti": [
+      "HOA"
+    ],
+    "Chile": [
+      "LAT"
+    ],
+    "Brasilien": [
+      "LAT"
+    ],
+    "Italien": [
+      "LAT"
+    ],
+    "Spanien": [
+      "LAT"
+    ],
+    "Peru": [
+      "LAT"
+    ],
+    "Portugal": [
+      "LAT"
+    ],
+    "Bolivia": [
+      "LAT"
+    ],
+    "Mexiko": [
+      "LAT"
+    ],
+    "Argentina": [
+      "LAT"
+    ],
+    "El Salvador": [
+      "LAT"
+    ],
+    "Kuba": [
+      "LAT"
+    ],
+    "Ecuador": [
+      "LAT"
+    ],
+    "Venezuela": [
+      "LAT"
+    ],
+    "Uruguay": [
+      "LAT"
+    ],
+    "Nicaragua": [
+      "LAT"
+    ],
+    "Dominikanska republiken": [
+      "LAT"
+    ],
+    "Guatemala": [
+      "LAT"
+    ],
+    "Costa Rica": [
+      "LAT"
+    ],
+    "Honduras": [
+      "LAT"
+    ],
+    "Panama": [
+      "LAT"
+    ],
+    "Paraguay": [
+      "LAT"
+    ],
+    "Malta": [
+      "LAT"
+    ],
+    "Nigeria": [
+      "AFR"
+    ],
+    "Demokratiska republiken Kongo": [
+      "AFR"
+    ],
+    "Uganda": [
+      "AFR"
+    ],
+    "Gambia": [
+      "AFR"
+    ],
+    "Kenya": [
+      "AFR"
+    ],
+    "Ghana": [
+      "AFR"
+    ],
+    "Burundi": [
+      "AFR"
+    ],
+    "Tanzania": [
+      "AFR"
+    ],
+    "Kamerun": [
+      "AFR"
+    ],
+    "Senegal": [
+      "AFR"
+    ],
+    "Elfenbenskusten": [
+      "AFR"
+    ],
+    "Rwanda": [
+      "AFR"
+    ],
+    "Zambia": [
+      "AFR"
+    ],
+    "Kongo": [
+      "AFR"
+    ],
+    "Liberia": [
+      "AFR"
+    ],
+    "Sierra Leone": [
+      "AFR"
+    ],
+    "Zimbabwe": [
+      "AFR"
+    ],
+    "Angola": [
+      "AFR"
+    ],
+    "Sydsudan": [
+      "AFR"
+    ],
+    "Guinea": [
+      "AFR"
+    ],
+    "Kap Verde": [
+      "AFR"
+    ],
+    "Moçambique": [
+      "AFR"
+    ],
+    "Togo": [
+      "AFR"
+    ],
+    "Centralafrikanska republiken": [
+      "AFR"
+    ],
+    "Mali": [
+      "AFR"
+    ],
+    "Tchad": [
+      "AFR"
+    ],
+    "Mauritius": [
+      "AFR"
+    ],
+    "Namibia": [
+      "AFR"
+    ],
+    "Guinea-Bissau": [
+      "AFR"
+    ],
+    "Madagaskar": [
+      "AFR"
+    ],
+    "Malawi": [
+      "AFR"
+    ],
+    "Benin": [
+      "AFR"
+    ],
+    "Burkina Faso": [
+      "AFR"
+    ],
+    "Botswana": [
+      "AFR"
+    ],
+    "Niger": [
+      "AFR"
+    ],
+    "Ekvatorialguinea": [
+      "AFR"
+    ],
+    "Seychellerna": [
+      "AFR"
+    ],
+    "Gabon": [
+      "AFR"
+    ],
+    "Lesotho": [
+      "AFR"
+    ],
+    "Sverige": [
+      "SV"
+    ],
+    "Finland": [
+      "FI",
+      "SV"
+    ],
+    "Syrien": [
+      "AR",
+      "IR"
+    ],
+    "Irak": [
+      "AR",
+      "IR"
+    ],
+    "Turkiet": [
+      "TR",
+      "IR",
+      "AR"
+    ],
+    "Indien": [
+      "SAS"
+    ],
+    "Sri Lanka": [
+      "SAS"
+    ],
+    "Sydkorea": [
+      "EAS"
+    ],
+    "Colombia": [
+      "LAT"
+    ],
+    "Sydafrika": [
+      "WEU",
+      "AFR"
+    ],
+    "Israel": [
+      "WEU",
+      "AR"
+    ],
+    "Azerbajdzjan": [
+      "TR",
+      "IR"
+    ],
+    "Uzbekistan": [
+      "TR",
+      "IR",
+      "EEU"
+    ],
+    "Kirgizistan": [
+      "TR",
+      "EEU"
+    ],
+    "Tadzjikistan": [
+      "IR",
+      "EEU"
+    ],
+    "Turkmenistan": [
+      "TR",
+      "EEU"
+    ],
+    "Tyskland": [
+      "WEU",
+      "SV"
+    ],
+    "Förenade kungariket (Storbritannien och Nordirland)": [
+      "WEU",
+      "SV"
+    ],
+    "Förenta staterna (USA)": [
+      "WEU",
+      "SV"
+    ],
+    "Nederländerna": [
+      "WEU",
+      "SV"
+    ],
+    "Frankrike": [
+      "WEU",
+      "SV"
+    ],
+    "Österrike": [
+      "WEU",
+      "SV"
+    ],
+    "Schweiz": [
+      "WEU",
+      "SV"
+    ],
+    "Australien": [
+      "WEU",
+      "SV"
+    ],
+    "Kanada": [
+      "WEU",
+      "SV"
+    ],
+    "Belgien": [
+      "WEU",
+      "SV"
+    ],
+    "Irland": [
+      "WEU",
+      "SV"
+    ],
+    "Nya Zeeland": [
+      "WEU",
+      "SV"
+    ],
+    "Luxemburg": [
+      "WEU",
+      "SV"
+    ],
+    "Monaco": [
+      "WEU",
+      "SV"
+    ]
+  },
+  "label_overrides": {
+    "G": {
+      "Kim": "INT"
+    },
+    "S": {}
+  },
+  "conservative_swedish_suffixes": [
+    "sson",
+    "ström",
+    "qvist",
+    "kvist",
+    "quist",
+    "lund",
+    "lundh",
+    "berg",
+    "bergh",
+    "dahl",
+    "holm",
+    "blom",
+    "bäck",
+    "löf",
+    "skog",
+    "stierna"
+  ],
+  "fit_tolerance": 1e-11,
+  "fit_max_iterations": 2000,
+  "pair_counts": [],
+  "pair_source": null,
+  "limitations": [
+    "Heritage labels are inherited modeling classifications, not measured ethnicity or independently validated linguistic labels.",
+    "Birthplace association and transition strengths are assumptions, not estimated Swedish rates. No faith or personal identity is inferred.",
+    "Broad families do not distinguish every naming tradition; UNKNOWN names retain full support without guessed ancestry.",
+    "No verified Swedish first-name/surname pair-count source is available. The conditional-family fallback is active.",
+    "Cross-family outcomes have positive probability; they do not establish adoption, marriage, conversion or a particular family history.",
+    "Historical SCB publication thresholds omit very rare names. All available stock names remain in support.",
+    "Cohort weights combine historical stock, mean ages and common-name birth cohorts; they are not current population frequencies.",
+    "Swedish/other-family bridge weight retains mixed naming without assigning a cause or claiming a measured marriage rate.",
+    "Where a birthplace mapping exists, 80% of each name-family marginal is allocated to its mapped families and 20% to the historical national baseline. This is a declared sensitivity parameter, not an observed origin or adoption rate."
+  ],
+  "host_family_bridge_weight": 3.0,
+  "birth_country_target_mass": 0.8
+}

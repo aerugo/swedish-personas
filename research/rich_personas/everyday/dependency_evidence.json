@@ -1,0 +1,2256 @@
+{
+  "source_id": "scb_economy_expanded",
+  "reference_year": 2025,
+  "status": "separate conditional views; not a fully joint model",
+  "unit": "person; some outcomes describe household circumstances",
+  "definitions_source": "https://www.scb.se/contentassets/0cd017fd7d7e458189d0027c8da56bd6/ulf-indikatorer-och-redovisningsgrupper-i-statistikdatabasen.pdf",
+  "group_definitions_pdf_pages_1based": [
+    86,
+    89
+  ],
+  "income_definition": "Registered disposable household income after tax and transfers, equivalised by modified OECD weights (first adult 1, additional person age 14+ 0.5, child age 0–13 0.3); quintiles rank people.",
+  "household_definition": "Children age 0–24 present at least half the time. Single means no cohabiting spouse/partner; it does not necessarily mean living alone.",
+  "limitation": "These income and household views overlap the age/sex views. Do not multiply conditional probabilities or infer measured inter-item correlations.",
+  "cells": [
+    {
+      "component_id": "ulf_E640",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 50.4,
+      "margin_percent_points": 2.8,
+      "source_keys": [
+        "E640",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 28.7,
+      "margin_percent_points": 2.4,
+      "source_keys": [
+        "E640",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 19.3,
+      "margin_percent_points": 2.0,
+      "source_keys": [
+        "E640",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 10.4,
+      "margin_percent_points": 1.6,
+      "source_keys": [
+        "E640",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 5.1,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E640",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 16.9,
+      "margin_percent_points": 3.7,
+      "source_keys": [
+        "E640",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 31.3,
+      "margin_percent_points": 2.0,
+      "source_keys": [
+        "E640",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 45.8,
+      "margin_percent_points": 5.0,
+      "source_keys": [
+        "E640",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 12.4,
+      "margin_percent_points": 1.3,
+      "source_keys": [
+        "E640",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E640",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 20.5,
+      "margin_percent_points": 1.8,
+      "source_keys": [
+        "E640",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 23.6,
+      "margin_percent_points": 2.5,
+      "source_keys": [
+        "E210",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 12.4,
+      "margin_percent_points": 1.8,
+      "source_keys": [
+        "E210",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 7.4,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E210",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 4.0,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E210",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 2.4,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E210",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 4.4,
+      "margin_percent_points": 2.0,
+      "source_keys": [
+        "E210",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 13.3,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E210",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 25.1,
+      "margin_percent_points": 4.5,
+      "source_keys": [
+        "E210",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 4.7,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E210",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E210",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 10.0,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E210",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 27.2,
+      "margin_percent_points": 2.5,
+      "source_keys": [
+        "E211",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 37.3,
+      "margin_percent_points": 2.4,
+      "source_keys": [
+        "E211",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 41.5,
+      "margin_percent_points": 2.4,
+      "source_keys": [
+        "E211",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 54.2,
+      "margin_percent_points": 2.3,
+      "source_keys": [
+        "E211",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 68.8,
+      "margin_percent_points": 2.0,
+      "source_keys": [
+        "E211",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 51.6,
+      "margin_percent_points": 4.8,
+      "source_keys": [
+        "E211",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 40.8,
+      "margin_percent_points": 2.0,
+      "source_keys": [
+        "E211",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 22.2,
+      "margin_percent_points": 3.9,
+      "source_keys": [
+        "E211",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 58.5,
+      "margin_percent_points": 1.8,
+      "source_keys": [
+        "E211",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E211",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 41.2,
+      "margin_percent_points": 2.1,
+      "source_keys": [
+        "E211",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 16.6,
+      "margin_percent_points": 2.2,
+      "source_keys": [
+        "E212",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 10.3,
+      "margin_percent_points": 1.6,
+      "source_keys": [
+        "E212",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 7.3,
+      "margin_percent_points": 1.3,
+      "source_keys": [
+        "E212",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 4.5,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E212",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 2.4,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E212",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 5.3,
+      "margin_percent_points": 2.3,
+      "source_keys": [
+        "E212",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 11.0,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E212",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 21.7,
+      "margin_percent_points": 4.4,
+      "source_keys": [
+        "E212",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 3.6,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E212",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E212",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 8.4,
+      "margin_percent_points": 1.3,
+      "source_keys": [
+        "E212",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 9.3,
+      "margin_percent_points": 1.7,
+      "source_keys": [
+        "E213",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 5.6,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E213",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 3.8,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E213",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 2.7,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E213",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 1.4,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E213",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 2.9,
+      "margin_percent_points": 1.6,
+      "source_keys": [
+        "E213",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 6.2,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E213",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 8.6,
+      "margin_percent_points": 2.8,
+      "source_keys": [
+        "E213",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 3.0,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E213",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E213",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 4.0,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E213",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 1.7,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E214",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 1.0,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E214",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 0.2,
+      "margin_percent_points": 0.2,
+      "source_keys": [
+        "E214",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 0.4,
+      "margin_percent_points": 0.3,
+      "source_keys": [
+        "E214",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 0.1,
+      "margin_percent_points": 0.1,
+      "source_keys": [
+        "E214",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 0.2,
+      "margin_percent_points": 0.4,
+      "source_keys": [
+        "E214",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 1.3,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E214",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 1.1,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E214",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 0.4,
+      "margin_percent_points": 0.3,
+      "source_keys": [
+        "E214",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E214",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 0.3,
+      "margin_percent_points": 0.3,
+      "source_keys": [
+        "E214",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 6.8,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E215",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 2.3,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E215",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 2.0,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E215",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 1.2,
+      "margin_percent_points": 0.6,
+      "source_keys": [
+        "E215",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 0.2,
+      "margin_percent_points": 0.2,
+      "source_keys": [
+        "E215",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 0.3,
+      "margin_percent_points": 0.4,
+      "source_keys": [
+        "E215",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 3.7,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E215",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 7.9,
+      "margin_percent_points": 2.9,
+      "source_keys": [
+        "E215",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 1.5,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E215",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E215",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 1.7,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E215",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 9.3,
+      "margin_percent_points": 1.7,
+      "source_keys": [
+        "E216",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 4.7,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E216",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 2.8,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E216",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 1.2,
+      "margin_percent_points": 0.6,
+      "source_keys": [
+        "E216",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 0.7,
+      "margin_percent_points": 0.4,
+      "source_keys": [
+        "E216",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 1.2,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E216",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 6.5,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E216",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 7.4,
+      "margin_percent_points": 2.8,
+      "source_keys": [
+        "E216",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 1.7,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E216",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E216",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 2.7,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E216",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 3.7,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E217",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 2.4,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E217",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 1.3,
+      "margin_percent_points": 0.6,
+      "source_keys": [
+        "E217",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 0.9,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E217",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 0.3,
+      "margin_percent_points": 0.3,
+      "source_keys": [
+        "E217",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 1.4,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E217",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 2.3,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E217",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 4.7,
+      "margin_percent_points": 2.3,
+      "source_keys": [
+        "E217",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 1.0,
+      "margin_percent_points": 0.4,
+      "source_keys": [
+        "E217",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E217",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 1.3,
+      "margin_percent_points": 0.6,
+      "source_keys": [
+        "E217",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 12.0,
+      "margin_percent_points": 1.9,
+      "source_keys": [
+        "E218",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 5.5,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E218",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 4.3,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E218",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 2.4,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E218",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 1.0,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E218",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 1.3,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E218",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 7.9,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E218",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 11.5,
+      "margin_percent_points": 3.2,
+      "source_keys": [
+        "E218",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 2.3,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E218",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E218",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 4.3,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E218",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 20.0,
+      "margin_percent_points": 2.4,
+      "source_keys": [
+        "E219",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 12.3,
+      "margin_percent_points": 1.8,
+      "source_keys": [
+        "E219",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 8.0,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E219",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 4.0,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E219",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 1.7,
+      "margin_percent_points": 0.6,
+      "source_keys": [
+        "E219",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 3.5,
+      "margin_percent_points": 1.8,
+      "source_keys": [
+        "E219",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 14.0,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E219",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 23.1,
+      "margin_percent_points": 4.5,
+      "source_keys": [
+        "E219",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 4.5,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E219",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E219",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 7.4,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E219",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 7.5,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E220",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 5.2,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E220",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 3.6,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E220",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 2.4,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E220",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 1.0,
+      "margin_percent_points": 0.5,
+      "source_keys": [
+        "E220",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 1.1,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E220",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 4.6,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E220",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 9.3,
+      "margin_percent_points": 2.9,
+      "source_keys": [
+        "E220",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 3.0,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E220",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E220",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 3.9,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E220",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 20.3,
+      "margin_percent_points": 2.3,
+      "source_keys": [
+        "E241",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 11.9,
+      "margin_percent_points": 1.7,
+      "source_keys": [
+        "E241",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 7.9,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E241",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 4.3,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E241",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 2.3,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E241",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 3.8,
+      "margin_percent_points": 1.7,
+      "source_keys": [
+        "E241",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 12.2,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E241",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 23.3,
+      "margin_percent_points": 4.4,
+      "source_keys": [
+        "E241",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 5.4,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E241",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E241",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 9.2,
+      "margin_percent_points": 1.3,
+      "source_keys": [
+        "E241",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 23.1,
+      "margin_percent_points": 2.4,
+      "source_keys": [
+        "E222",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 13.8,
+      "margin_percent_points": 1.8,
+      "source_keys": [
+        "E222",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 9.9,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E222",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 5.1,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E222",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 2.2,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E222",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 6.3,
+      "margin_percent_points": 2.2,
+      "source_keys": [
+        "E222",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 11.9,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E222",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 30.1,
+      "margin_percent_points": 4.8,
+      "source_keys": [
+        "E222",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 6.2,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E222",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E222",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 12.3,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E222",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 29.7,
+      "margin_percent_points": 2.6,
+      "source_keys": [
+        "E223",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 16.2,
+      "margin_percent_points": 2.0,
+      "source_keys": [
+        "E223",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 9.7,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E223",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 4.6,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E223",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 2.3,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E223",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 6.9,
+      "margin_percent_points": 2.3,
+      "source_keys": [
+        "E223",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 18.3,
+      "margin_percent_points": 1.7,
+      "source_keys": [
+        "E223",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 29.8,
+      "margin_percent_points": 4.8,
+      "source_keys": [
+        "E223",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 6.0,
+      "margin_percent_points": 1.0,
+      "source_keys": [
+        "E223",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E223",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 10.8,
+      "margin_percent_points": 1.5,
+      "source_keys": [
+        "E223",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV1",
+      "label_sv": "Kvintil 1 (lägsta inkomsterna)",
+      "percent": 18.4,
+      "margin_percent_points": 2.3,
+      "source_keys": [
+        "E224",
+        "DKV1",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV2",
+      "label_sv": "Kvintil 2 (näst lägsta inkomsterna)",
+      "percent": 5.9,
+      "margin_percent_points": 1.2,
+      "source_keys": [
+        "E224",
+        "DKV2",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV3",
+      "label_sv": "Kvintil 3 (mellersta inkomsterna)",
+      "percent": 4.5,
+      "margin_percent_points": 1.1,
+      "source_keys": [
+        "E224",
+        "DKV3",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV4",
+      "label_sv": "Kvintil 4 (näst högsta inkomsterna)",
+      "percent": 1.8,
+      "margin_percent_points": 0.7,
+      "source_keys": [
+        "E224",
+        "DKV4",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "equivalised_disposable_income_quintile",
+      "value": "DKV5",
+      "label_sv": "Kvintil 5 (högsta inkomsterna)",
+      "percent": 1.0,
+      "margin_percent_points": 0.4,
+      "source_keys": [
+        "E224",
+        "DKV5",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "household_type",
+      "value": "KVBO",
+      "label_sv": "Barn/ungdomar (16–24 år) som bor hos sina föräldrar",
+      "percent": 4.2,
+      "margin_percent_points": 1.9,
+      "source_keys": [
+        "E224",
+        "KVBO",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "household_type",
+      "value": "ESUB",
+      "label_sv": "Ensamstående, har ej barn i åldern 0–24 år",
+      "percent": 11.1,
+      "margin_percent_points": 1.4,
+      "source_keys": [
+        "E224",
+        "ESUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "household_type",
+      "value": "ESMB",
+      "label_sv": "Ensamstående, har barn i åldern 0–24 år",
+      "percent": 13.6,
+      "margin_percent_points": 3.7,
+      "source_keys": [
+        "E224",
+        "ESMB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "household_type",
+      "value": "SMUB",
+      "label_sv": "Gift/sambo, har ej barn i åldern 0–24 år",
+      "percent": 3.2,
+      "margin_percent_points": 0.8,
+      "source_keys": [
+        "E224",
+        "SMUB",
+        "00",
+        "2025-2025"
+      ]
+    },
+    {
+      "component_id": "ulf_E224",
+      "dimension": "household_type",
+      "value": "SBMB",
+      "label_sv": "Gift/sambo, har barn i åldern 0–24 år",
+      "percent": 3.2,
+      "margin_percent_points": 0.9,
+      "source_keys": [
+        "E224",
+        "SBMB",
+        "00",
+        "2025-2025"
+      ]
+    }
+  ]
+}

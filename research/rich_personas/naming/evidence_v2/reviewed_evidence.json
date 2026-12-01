@@ -1,0 +1,75 @@
+{
+  "version": "name-evidence-1.0",
+  "sources": {
+    "w3c_personal_names": {
+      "url": "https://www.w3.org/International/questions/qa-personal-names",
+      "population": "Illustrative international naming examples; not a population sample",
+      "period": "undated page accessed 2026-11-30",
+      "coverage": "Selected examples only; not exhaustive or frequency evidence",
+      "observation_type": "documented_name_variant",
+      "review_status": "primary_documentation_not_independent_label_review"
+    }
+  },
+  "associations": [],
+  "variants": [
+    {
+      "a": "Борис",
+      "b": "Boris",
+      "role": "given",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    },
+    {
+      "a": "Наина",
+      "b": "Naina",
+      "role": "given",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    },
+    {
+      "a": "Николаевич",
+      "b": "Nikolayevich",
+      "role": "patronymic",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    },
+    {
+      "a": "Иосифовна",
+      "b": "Iosifovna",
+      "role": "patronymic",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    },
+    {
+      "a": "Ельцин",
+      "b": "Yeltsin",
+      "role": "family",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    },
+    {
+      "a": "Ельцина",
+      "b": "Yeltsina",
+      "role": "family",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    },
+    {
+      "a": "毛泽东",
+      "b": "Mao Ze Dong",
+      "role": "unknown",
+      "relation": "documented_transliteration",
+      "source_id": "w3c_personal_names",
+      "location": "Variant word forms / Different order of parts"
+    }
+  ],
+  "pairs": [],
+  "independent_evaluation": [],
+  "note": "Seven documented transliteration links; no independent classification reviews or verified full-name pair counts. These examples are not frequency or ethnicity observations."
+}

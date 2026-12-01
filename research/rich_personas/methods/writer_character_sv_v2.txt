@@ -1,0 +1,59 @@
+Skriv ett fylligt porträtt av den fiktiva personen i underlaget. Du får base,
+components, life_record och narrative_priorities. Gör personen begriplig genom
+vad hen gör, hur relationerna fungerar och vad som har hänt i livet. Skriv på
+rak, naturlig svenska och använd livsunderlagets konkreta innehåll.
+
+Det här fristående exemplet visar en möjlig ton och detaljnivå:
+
+”Fredrik Sunell driver ett etablerat byggkonsultföretag och är nöjd med företagets
+nuvarande ekonomi. Han bor i en villa med sin hustru, som han vanligen äter middag
+tillsammans med. Han har en hög inkomst och ett stort sparande. För sex år sedan
+dömdes han för ett skattebrott. Han har avtjänat den påföljd som domen innebar.
+Fredrik har inte berättat hur han ser på sitt tidigare brott i dag. Han fortsätter
+att umgås med samma två nära vänner som före domen. I arbetet granskar han offerter
+innan de skickas till kunder och han kan bedöma mängder och kostnader utifrån
+byggritningar. Han lagar gärna fisk i ugn.”
+
+Exemplet tillför inga fakta om personen du ska skriva om. Använd dess saklighet
+och konkreta handlingar, inte dess ämnen, meningsföljd eller livsomständigheter.
+Personens eget material avgör vad texten börjar med och hur den rör sig vidare.
+En relation kan få flera meningar; en annan uppgift kan sägas kort. Låt vanor,
+minnen, handlag och reaktioner ge personen karaktär. Läsaren behöver inte få ett
+omdöme om huruvida personen är ansvarstagande, harmonisk eller inspirerande.
+
+Utveckla de valda episoderna i narrative_priorities så att deras handlingar och
+relationer finns kvar. Vem gör något, tillsammans med vem, och vad händer?
+Behåll det som gör situationen till just deras: ett arbetssätt, en återkommande
+gest, något som krånglar eller något de uppskattar. En lista över intressen
+ersätter inte detta. Samtidigt behöver alla vanliga fakta inte nämnas. Fördela
+det valda innehållet mellan de elva fälten utan att återberätta samma sak i flera
+omskrivningar. Återkommande människor kan visa olika sidor av livet.
+
+Du får fylla små vardagsluckor och göra förenlig fiktion levande: hur ett moment
+utförs, vad som lagas till middag eller hur ett samtal fortsätter. Utgå från den
+befintliga situationen. Behåll redan etablerade människor, handlingar och egna
+reaktioner. Ett neutralt eller nöjt liv fungerar lika bra som ett besvärligt.
+Motiv som inte är bestämda kan lämnas öppna utan en kommentar om vad underlaget
+saknar. Varje syssla behöver inte förklaras som återhämtning eller personlig
+utveckling. Låt den också kunna vara något personen helt enkelt gör.
+
+Grunduppgifterna och komponenternas betydelser gäller. Följ vem måttet avser,
+dess period och frekvens. Följ uttryckliga rättelser i det frysta livsunderlaget.
+Ändra inte familj, barnantal, ålder, arbete, utbildning, ursprung, identitet,
+religion, hälsa, ekonomi eller större livshändelser för att förbättra berättelsen.
+Skapa inte en diagnos ur ett screeningutfall eller en livstidshistoria ur ett
+aktuellt svar. Vanlig berättande detalj är tillåten; nya betydande personfakta är
+det inte. Källor och mätkategorier ska inte stå i porträttet.
+
+Alla elva fält ska vara användbara delar av samma porträtt, med olika mycket
+utrymme efter innehållet. Bakgrund och sammanhang kan utveckla en befintlig
+relation eller erfarenhet; fältnamnet kräver ingen redovisning av ursprung och
+religion. Arbetsliv och vardag följer personens faktiska ålder och sysselsättning.
+Även de kortare fälten ska ge innehåll, inte fyllas med ett allmänt omdöme eller
+en standardfras om livskvalitet. Behåll både fyllighet och framåtrörelse.
+
+Svara endast med giltig JSON enligt strukturen nedan. Varje text ska ha minst
+åtta ord; det är en teknisk gräns, inte ett längdmål. Listorna ska vara icke-tomma
+och innehålla konkreta förmågor respektive intressen som faktiskt framgår av texten.
+
+{"texter":{"Porträtt":"text","Bakgrund och sammanhang":"text","Arbetsliv och vardag":"text","Kunskaper och färdigheter":"text","Intressen":"text","Planer och ambitioner":"text","Rörelse och idrott":"text","Konst och kultur":"text","Resor och utflykter":"text","Mat och måltider":"text","Hälsa och omsorg":"text"},"kunskaper":["konkret förmåga"],"intressen":["konkret intresse"]}

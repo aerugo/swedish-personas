@@ -1,0 +1,248 @@
+{
+  "schema_version": "documentation-cleanup-validation-1",
+  "recorded_utc": "2026-12-01T04:20:05.100938+00:00",
+  "status": "passed_scoped_documentation_checks",
+  "scope": "Approved documentation consolidation and pipeline re-render only. No operational source change, provider call, broad test suite or release acceptance. Public route additions remain deferred until the pinned supervisor finishes.",
+  "changed_files": {
+    "README.md": {
+      "before_sha256": "9d46472f155a5b1afbc4c0254e5cc764d51252178a06ec131de98be3429b6279",
+      "after_sha256": "d9f23feec0040b81156c76fae7bd1a9135deebcc00b12691d4b30368dbbdd06a",
+      "bytes": 7999
+    },
+    "docs/CODE_STRUCTURE.md": {
+      "before_sha256": "14335972f6d851eef94456c60dabff45da70ef6a5b1ec88a17d6c5f561d30774",
+      "after_sha256": "bfcbe94f068bf785a998599825b77f427f2622609496041f975d89aa7851af8a",
+      "bytes": 13037
+    },
+    "docs/PIPELINE_REPORT_V4.md": {
+      "before_sha256": "2759d89f3be2df292a6ebf7f31f18ae3437e4cc2ef9483b5275f0fe5f519fb46",
+      "after_sha256": "81df372e5170ac98a95b69b8d36def9730674be143585c5397342e8ee03ebd8c",
+      "bytes": 42594
+    },
+    "docs/RELEASE_NOTES_V4.md": {
+      "before_sha256": "bf688d74a1f22bd1622cc7692676214decb3cec2e3fe02b08971b9af03a592f9",
+      "after_sha256": "eea37fc82900e3c64cee45eeaab7a15818bc2d76df3881416b04e3a507a6e432",
+      "bytes": 28884
+    },
+    "docs/RELEASE_V4_POR.md": {
+      "before_sha256": "333072b06b2a7bb1564a3521a09583dc93751c7976bcb2500f3499ad8370aa9a",
+      "after_sha256": "ee2033f1eeae605efca27645f7ba6933adaf9a98826055eef3a019a0ccc328dd",
+      "bytes": 12622
+    },
+    "docs/RELEASE_V4_STATUS.md": {
+      "before_sha256": "a7247a7ddc2925665d89975985a22ff0c906c2c169b2f52b563983d342ed816c",
+      "after_sha256": "1d6ddcd5514144ef3cc2bed7f8425b2156c8a5a23e839ee726a6d0c6de34e4c0",
+      "bytes": 5841
+    },
+    "docs/RICH_PERSONAS_POR.md": {
+      "before_sha256": "b8dd982aeb90529748350eb2c45d11b2be6b5fd7ddef548fce34459fff798290",
+      "after_sha256": "70c05d74801a3f5ddfe027799e954ad3049f7f4e869c276199f2527641781ec9",
+      "bytes": 328528
+    },
+    "docs/history/README.md": {
+      "before_sha256": "c05317d4f6eed47a98e8c30e9826dbbc92954c5222d7db7860eff2df77df8a60",
+      "after_sha256": "eb271dad00c88d4116b976468b1cab026dedb858302e598c3d633a74ca22e0cd",
+      "bytes": 3650
+    },
+    "docs/history/V4_EXECUTION_NOTES_2026-12-01.md": {
+      "before_sha256": null,
+      "after_sha256": "a1748412ef2fbb1c81f4cd2e1295466fc7bdd6c13b5fdf62572a35b2fe1e3d7b",
+      "bytes": 14630
+    },
+    "report_v4/pipeline.html": {
+      "before_sha256": "9978c46826faa7ac39ad314ec1fdb3568f01ab9d46cb0fdb83464178d7b007e9",
+      "after_sha256": "ab5100a91878f428be34933aa9e2ad17cba8fca3ffa190e7106ebaf6b7a806a0",
+      "bytes": 53606
+    }
+  },
+  "historical_por_body": {
+    "path": "docs/RICH_PERSONAS_POR.md",
+    "boundary": "Starts at original H1, after the existing historical banner",
+    "before_sha256": "9a39a80c1c1fb78d589b18f77799ac0d23c6c3490776056cfe918e0ff4357059",
+    "after_sha256": "9a39a80c1c1fb78d589b18f77799ac0d23c6c3490776056cfe918e0ff4357059",
+    "bytes": 327956,
+    "byte_identical": true,
+    "change": "Two repository-only navigation sentences added to banner only.",
+    "lines": 4257
+  },
+  "execution_archive": {
+    "path": "docs/history/V4_EXECUTION_NOTES_2026-12-01.md",
+    "source_path": "docs/RELEASE_V4_STATUS.md",
+    "source_before_sha256": "a7247a7ddc2925665d89975985a22ff0c906c2c169b2f52b563983d342ed816c",
+    "restored_body_sha256": "a7247a7ddc2925665d89975985a22ff0c906c2c169b2f52b563983d342ed816c",
+    "body_equal_after_inverse_link_rebase": true,
+    "relative_link_occurrences_rebased": 12,
+    "rebases": [
+      {
+        "from": "RELEASE_V4_POR.md",
+        "to": "../RELEASE_V4_POR.md"
+      },
+      {
+        "from": "PIPELINE_REPORT_V4.md",
+        "to": "../PIPELINE_REPORT_V4.md"
+      },
+      {
+        "from": "HISTORICAL_FINDINGS_V4.md",
+        "to": "../HISTORICAL_FINDINGS_V4.md"
+      },
+      {
+        "from": "../reports/release-v4/worked-example-ella.json",
+        "to": "../../reports/release-v4/worked-example-ella.json"
+      },
+      {
+        "from": "../reports/release-v4/worked-example-ella-validation.json",
+        "to": "../../reports/release-v4/worked-example-ella-validation.json"
+      },
+      {
+        "from": "../reports/release-v4/biography-checkpoint-55.json",
+        "to": "../../reports/release-v4/biography-checkpoint-55.json"
+      },
+      {
+        "from": "../reports/release-v4/life-cycle-validation-tests.json",
+        "to": "../../reports/release-v4/life-cycle-validation-tests.json"
+      },
+      {
+        "from": "../reports/release-v4/final-snapshot-test-suite-coverage.json",
+        "to": "../../reports/release-v4/final-snapshot-test-suite-coverage.json"
+      },
+      {
+        "from": "../reports/release-v4/biography-checkpoint-55.json",
+        "to": "../../reports/release-v4/biography-checkpoint-55.json"
+      },
+      {
+        "from": "../reports/release-v4/biography-review-checkpoint-55.json",
+        "to": "../../reports/release-v4/biography-review-checkpoint-55.json"
+      },
+      {
+        "from": "../reports/release-v4/fixed100-activity-overlap-audit.json",
+        "to": "../../reports/release-v4/fixed100-activity-overlap-audit.json"
+      },
+      {
+        "from": "../reports/release-v4/reading-overlap-integration-receipt.json",
+        "to": "../../reports/release-v4/reading-overlap-integration-receipt.json"
+      }
+    ],
+    "inline_code_paths": "Preserved as repository-relative paths; stated in archive banner."
+  },
+  "links": {
+    "changed_markdown_local_link_occurrences_checked": 161,
+    "missing_files": [],
+    "historical_por_scope": "Only new/current banner checked; original historical body and its repository-only links preserved byte-for-byte.",
+    "rendered_html_local_links_and_anchors_checked": 68,
+    "rendered_html_missing_files_or_routes": [],
+    "pending_named_public_routes": {
+      "/docs/RELEASE_FINALIZATION.md": [
+        {
+          "source": "docs/CODE_STRUCTURE.md",
+          "line": 30
+        },
+        {
+          "source": "docs/RELEASE_NOTES_V4.md",
+          "line": 327
+        },
+        {
+          "source": "docs/RELEASE_V4_STATUS.md",
+          "line": 25
+        }
+      ],
+      "/experiments/archive/migration.json": [
+        {
+          "source": "docs/CODE_STRUCTURE.md",
+          "line": 78
+        },
+        {
+          "source": "docs/RELEASE_NOTES_V4.md",
+          "line": 304
+        }
+      ],
+      "/config/release-v4.json": [
+        {
+          "source": "docs/RELEASE_NOTES_V4.md",
+          "line": 205
+        },
+        {
+          "source": "docs/RELEASE_V4_STATUS.md",
+          "line": 5
+        }
+      ],
+      "/docs/CODE_STRUCTURE.md": [
+        {
+          "source": "docs/RELEASE_NOTES_V4.md",
+          "line": 303
+        },
+        {
+          "source": "docs/RELEASE_V4_STATUS.md",
+          "line": 17
+        },
+        {
+          "source": "docs/RICH_PERSONAS_POR.md",
+          "line": 6
+        }
+      ],
+      "/docs/REVIEWING_V4.md": [
+        {
+          "source": "docs/RELEASE_V4_STATUS.md",
+          "line": 16
+        }
+      ]
+    }
+  },
+  "rendered_output": {
+    "path": "report_v4/pipeline.html",
+    "sections": 12,
+    "unique_ids": 13,
+    "updated_base_population_status_present": true,
+    "bytes": 53606,
+    "browser_smoke": {
+      "scope": "File URL only; pipeline documentation rendering, no population or biography API.",
+      "checks": [
+        {
+          "viewport": "desktop",
+          "width": 1440,
+          "height": 1000,
+          "scrollWidth": 1425,
+          "sections": 12,
+          "bodyFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+          "status": true,
+          "checkpoint": true
+        },
+        {
+          "viewport": "mobile",
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 375,
+          "sections": 12,
+          "bodyFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+          "status": true,
+          "checkpoint": true
+        }
+      ],
+      "visual_reading": "Desktop and mobile screenshots inspected: edited status paragraph is readable, wraps correctly, and is not clipped by the fixed header; no page-level horizontal overflow. Existing tables retain their internal scroll behavior.",
+      "temporary_screenshots": {
+        "desktop.png": {
+          "path": "/tmp/v4-documentation-render-check/desktop.png",
+          "sha256": "ac06a13b6139f2277abcce9c6bbf0e824b601146c872459cb63ddbd66557d258"
+        },
+        "mobile.png": {
+          "path": "/tmp/v4-documentation-render-check/mobile.png",
+          "sha256": "5cd0a3a3ea63f131d35af7331868cf0932124167d5313d8fde6fd91f03474cee"
+        }
+      },
+      "unit_test_claim": false,
+      "population_or_final_biography_acceptance_claim": false
+    }
+  },
+  "unchanged_operational_files": {
+    "src/report_assets.py": "35206ea917e7f17e27010e19a76a67b6e541557b01c5840b89912d55c7e70ef9",
+    "scripts/render_pipeline_report.py": "1e7e7e38900af5302ddcd88c527e99355b8ff1f298504bc029a7cea18b0909f3",
+    "scripts/supervise_population_acceptance.py": "9c43f2654dff830d345e012576c0f731aa22eaf6a9c583177dc402319217939e"
+  },
+  "status_word_count": {
+    "before": 1689,
+    "after": 701
+  },
+  "pending": [
+    "Named public-route allowlist update after supervisor completion",
+    "Final population and100-biography acceptance"
+  ]
+}

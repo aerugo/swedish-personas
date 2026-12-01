@@ -1,0 +1,69 @@
+{
+  "query": [
+    {
+      "code": "Sjukdomar och besvär",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "01",
+          "04",
+          "07",
+          "09",
+          "11",
+          "13",
+          "16",
+          "18",
+          "20",
+          "22"
+        ]
+      }
+    },
+    {
+      "code": "Andel och konfidensintervall",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "01",
+          "02",
+          "03",
+          "04"
+        ]
+      }
+    },
+    {
+      "code": "Ålder",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "31",
+          "32",
+          "33",
+          "34",
+          "35"
+        ]
+      }
+    },
+    {
+      "code": "Kön",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "01",
+          "02"
+        ]
+      }
+    },
+    {
+      "code": "År",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "2024"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "json"
+  }
+}

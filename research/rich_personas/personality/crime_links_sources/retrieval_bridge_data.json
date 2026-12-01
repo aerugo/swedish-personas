@@ -1,0 +1,37 @@
+[
+  {
+    "file": "bridge_data_ma_big5_hexaco.csv",
+    "url": "https://osf.io/download/zv7mb/",
+    "status": 200,
+    "bytes": 1164436,
+    "sha256": "a7ed6c56d457e6453b4fb5cfaeedd73a158c54028ed1b91b64651fb7de93d561"
+  },
+  {
+    "file": "bridge_coding_scheme.pdf",
+    "url": "https://osf.io/download/re9h8/",
+    "status": 200,
+    "bytes": 76725,
+    "sha256": "23f381d743eccdbcb55dfb081bf93ce5bb460d56a2152af921c6387fea9743b8"
+  },
+  {
+    "file": "bridge_hex_big5_effects.csv",
+    "url": "https://osf.io/download/dekfm/",
+    "status": 200,
+    "bytes": 8451,
+    "sha256": "879f702879769e47d8cac13d5706e99765ea562a020b0f2ba509700c55c1612e"
+  },
+  {
+    "file": "bridge_hex_big5_moderators.csv",
+    "url": "https://osf.io/download/h7mvj/",
+    "status": 200,
+    "bytes": 105160,
+    "sha256": "d74f89ab3202fa2a0e817b8c6884f6e5bfbacc108ba7293606f136abb204621d"
+  },
+  {
+    "file": "bridge_analysis.R",
+    "url": "https://osf.io/download/8q32w/",
+    "status": 200,
+    "bytes": 19941,
+    "sha256": "4466aba0856fc4866bbff5f0ca0e51ea52ba0824e2bfdb031b77e639eed2c7f7"
+  }
+]

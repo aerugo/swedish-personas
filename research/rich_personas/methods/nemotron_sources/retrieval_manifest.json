@@ -1,0 +1,322 @@
+[
+  {
+    "name": "usa_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-USA/raw/main/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/usa_readme.md",
+    "bytes": 12846,
+    "sha256": "31b7c4fa060b4847a0d43c646da25225f8922ce8fc6531330e0b3a842b0c4223",
+    "retrieved_utc": "2026-11-28T23:49:30.571938+00:00"
+  },
+  {
+    "name": "japan_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Japan/raw/main/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/japan_readme.md",
+    "bytes": 26963,
+    "sha256": "b1fd8ce4eef303f5ec9ff9799972f807d65cb045d8b9b877054f0f3948e894ca",
+    "retrieved_utc": "2026-11-28T23:49:30.576848+00:00"
+  },
+  {
+    "name": "india_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-India/raw/main/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/india_readme.md",
+    "bytes": 49263,
+    "sha256": "e90e3a6e76a24e114c3699f34c388047aea5251a080fca3dc840856b5813e11f",
+    "retrieved_utc": "2026-11-28T23:49:30.567555+00:00"
+  },
+  {
+    "name": "hf_catalog",
+    "url": "https://huggingface.co/api/datasets?author=nvidia&search=Nemotron-Personas&full=true",
+    "file": "research/rich_personas/methods/nemotron_sources/hf_catalog.json",
+    "bytes": 35586,
+    "sha256": "3b0f4a6153ce1f386def367c7608280b3d6f434ba7b81f8f237c4040aa16f3f5",
+    "retrieved_utc": "2026-11-28T23:49:30.593554+00:00"
+  },
+  {
+    "name": "usa_metadata",
+    "url": "https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-USA",
+    "file": "research/rich_personas/methods/nemotron_sources/usa_metadata.json",
+    "bytes": 3869,
+    "sha256": "862837a2ad3fd5143342007722c4c059908bb4cd568c20992ea3d9465d2d5f11",
+    "retrieved_utc": "2026-11-28T23:49:30.564446+00:00"
+  },
+  {
+    "name": "usa_tree",
+    "url": "https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-USA/tree/main?recursive=true&limit=100",
+    "file": "research/rich_personas/methods/nemotron_sources/usa_tree.json",
+    "bytes": 6814,
+    "sha256": "e9fcbd5e982fa0c347fbd386c8faed9b140d3454bcc247ddd21b60abaaee175b",
+    "retrieved_utc": "2026-11-28T23:49:30.591945+00:00"
+  },
+  {
+    "name": "japan_metadata",
+    "url": "https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-Japan",
+    "file": "research/rich_personas/methods/nemotron_sources/japan_metadata.json",
+    "bytes": 3010,
+    "sha256": "507ecba3d296e9cf38efd0e0982fd6bacb29490590f5fe95fb7b7a31261a3ef7",
+    "retrieved_utc": "2026-11-28T23:49:30.562185+00:00"
+  },
+  {
+    "name": "japan_tree",
+    "url": "https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-Japan/tree/main?recursive=true&limit=100",
+    "file": "research/rich_personas/methods/nemotron_sources/japan_tree.json",
+    "bytes": 6245,
+    "sha256": "0c10e15f82aa7bc6f109b5bd39fa4dc4d84f8237767a17e4804934aff296e727",
+    "retrieved_utc": "2026-11-28T23:49:30.610121+00:00"
+  },
+  {
+    "name": "india_metadata",
+    "url": "https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-India",
+    "file": "research/rich_personas/methods/nemotron_sources/india_metadata.json",
+    "bytes": 6806,
+    "sha256": "5b302333879359db9edb62b8c9e7ae7b499e67624306f4999e0bf2d041786b66",
+    "retrieved_utc": "2026-11-28T23:49:30.791508+00:00"
+  },
+  {
+    "name": "india_tree",
+    "url": "https://huggingface.co/api/datasets/nvidia/Nemotron-Personas-India/tree/main?recursive=true&limit=100",
+    "file": "research/rich_personas/methods/nemotron_sources/india_tree.json",
+    "bytes": 19471,
+    "sha256": "c5a58f24d45d8fb06f830f560a879b9d08de48091c9745c758d5fe7e16db1d19",
+    "retrieved_utc": "2026-11-28T23:49:30.822559+00:00"
+  },
+  {
+    "name": "korea_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Korea/raw/ada0f5b53a38bb5a30cce09358adde883c1ab63a/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/korea_readme.md",
+    "bytes": 35966,
+    "sha256": "4dafe7971490a3693cff1abb4a31110f7f151c818ef7ad7181a6c49a95ffc77e",
+    "retrieved_utc": "2026-11-28T23:50:13.466370+00:00"
+  },
+  {
+    "name": "vietnam_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Vietnam/raw/950724d49b7b41eee7925ae035a2059286c890ff/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/vietnam_readme.md",
+    "bytes": 35428,
+    "sha256": "da6cc6c105342c1b3f772610de752d8b41bf3661745e974e886e24d5566da9c3",
+    "retrieved_utc": "2026-11-28T23:50:13.420998+00:00"
+  },
+  {
+    "name": "germany_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Germany/raw/dc3131fdb38b558830cb38fbffc1dd08a482bc7b/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/germany_readme.md",
+    "bytes": 47817,
+    "sha256": "ea136507eefe4f230ec687b98e3b36f6ae6b1b3b7744d092cf287a22fddfddb7",
+    "retrieved_utc": "2026-11-28T23:50:13.494006+00:00"
+  },
+  {
+    "name": "finance-japan_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Finance-Japan/raw/c73cc865652320aa2a4ee1c48fcd8ccc8a3d6b94/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/finance-japan_readme.md",
+    "bytes": 50268,
+    "sha256": "11b40a5e217c1e2bcd126f901a5d681ea831f554634acd126d2f2abe73b649ae",
+    "retrieved_utc": "2026-11-28T23:50:13.480335+00:00"
+  },
+  {
+    "name": "brazil_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Brazil/raw/441be2bd83a829020452ba9242efd31d212ae602/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/brazil_readme.md",
+    "bytes": 36379,
+    "sha256": "37930a1bebfaa2fed7a7c4b1f12ed44af363374fad9141f1710bb0579f4190b7",
+    "retrieved_utc": "2026-11-28T23:50:13.477183+00:00"
+  },
+  {
+    "name": "singapore_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Singapore/raw/a3994709410410f834bd949d643d3f2796908969/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/singapore_readme.md",
+    "bytes": 14746,
+    "sha256": "3185a591e02b383294de23b4c6c659128095264705818f7b7af2739756ae819a",
+    "retrieved_utc": "2026-11-28T23:50:13.463063+00:00"
+  },
+  {
+    "name": "france_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-France/raw/ca99b66bb9cd7bc5dc6e5bef0f77ed7bfc443715/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/france_readme.md",
+    "bytes": 29605,
+    "sha256": "58972f0eeedb095b14544c5b3048d5d4e955cdff64f8d5df0b7ab5edc9d70b05",
+    "retrieved_utc": "2026-11-28T23:50:13.471259+00:00"
+  },
+  {
+    "name": "el-salvador_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-El-Salvador/raw/68f6a21c17973d6a34ac6354d50a31c1fbcec14f/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/el-salvador_readme.md",
+    "bytes": 35808,
+    "sha256": "00135a9238b457e13391996a7f367980b6cf7bdb98490b7292321097188e8574",
+    "retrieved_utc": "2026-11-28T23:50:13.459980+00:00"
+  },
+  {
+    "name": "belgium_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-Belgium/raw/b13368c38c5667c9b8b035accaf0d2b3298b38b3/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/belgium_readme.md",
+    "bytes": 75738,
+    "sha256": "5bb94ddc4adecd5180ea0aede5e1fa1bd91ec92b89386a48b23ffd7b0a8f3880",
+    "retrieved_utc": "2026-11-28T23:50:13.732315+00:00"
+  },
+  {
+    "name": "uk_readme",
+    "url": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-UK/raw/0bb75b1469b90795eb56fa8a64927dac77dd0a11/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/uk_readme.md",
+    "bytes": 31166,
+    "sha256": "29e801353d54ede9697301fc4a0bc89d7b680a374eb9d67d1d66b0092efbbeb9",
+    "retrieved_utc": "2026-11-28T23:50:13.718427+00:00"
+  },
+  {
+    "name": "usa_rows",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-USA&config=default&split=train&offset=0&length=3",
+    "file": "research/rich_personas/methods/nemotron_sources/usa_rows.json",
+    "bytes": 17888,
+    "sha256": "7bc17ef1135a4a8c10ad9a6470028fa89c878508cd477c07b951db8bcf91cfce",
+    "retrieved_utc": "2026-11-28T23:50:14.011819+00:00"
+  },
+  {
+    "name": "japan_rows",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-Japan&config=default&split=train&offset=0&length=3",
+    "file": "research/rich_personas/methods/nemotron_sources/japan_rows.json",
+    "bytes": 12564,
+    "sha256": "35e436e7fb4d80110c6cfa968fecdd954139f95c237012fb6bed225bc21c0cd6",
+    "retrieved_utc": "2026-11-28T23:50:14.197310+00:00"
+  },
+  {
+    "name": "india_rows",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-India&config=default&split=en_IN&offset=0&length=3",
+    "file": "research/rich_personas/methods/nemotron_sources/india_rows.json",
+    "bytes": 18875,
+    "sha256": "73430de57e110f18ccf906413418a5aa041145246a621e7b25755bf4a7a901f8",
+    "retrieved_utc": "2026-11-28T23:50:14.115971+00:00"
+  },
+  {
+    "name": "uk_rows",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-UK&config=default&split=train&offset=0&length=3",
+    "file": "research/rich_personas/methods/nemotron_sources/uk_rows.json",
+    "bytes": 13943,
+    "sha256": "8807b4523c40a942afefbfd826888cc89a9d36893b2265e21b842cd4d8a27734",
+    "retrieved_utc": "2026-11-28T23:50:14.080803+00:00"
+  },
+  {
+    "name": "finance-japan_rows",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-Finance-Japan&config=default&split=train&offset=0&length=3",
+    "file": "research/rich_personas/methods/nemotron_sources/finance-japan_rows.json",
+    "bytes": 22848,
+    "sha256": "bb873fdc7257f759ce41b3009bc00d3c070d82964a5f451dfe35a56860bc2eb5",
+    "retrieved_utc": "2026-11-28T23:50:14.079502+00:00"
+  },
+  {
+    "name": "designing_personas",
+    "url": "https://docs.nvidia.com/nemo/datadesigner/dev-notes/designing-nemotron-personas.md",
+    "file": "research/rich_personas/methods/nemotron_sources/designing_personas.md",
+    "bytes": 28991,
+    "sha256": "d542efa234d23adfc903bb9332e79fb0b6de5ad01116c923ef5ebdd43a85988a",
+    "retrieved_utc": "2026-11-28T23:50:14.035328+00:00"
+  },
+  {
+    "name": "datadesigner_notebook.ipynb",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/DataDesigner/main/docs/colab_notebooks/7-nemotron-personas.ipynb",
+    "file": "research/rich_personas/methods/nemotron_sources/datadesigner_notebook.ipynb",
+    "bytes": 49642,
+    "sha256": "1e23454b71ab6a21d5cd436cd23fe50f3be696633ace67ba5d026b5e1c22560c",
+    "retrieved_utc": "2026-11-28T23:53:06.769704+00:00"
+  },
+  {
+    "name": "datadesigner_commit.json",
+    "url": "https://api.github.com/repos/NVIDIA-NeMo/DataDesigner/commits/main",
+    "file": "research/rich_personas/methods/nemotron_sources/datadesigner_commit.json",
+    "bytes": 31403,
+    "sha256": "fe822cead1ca81f9b8388e71d4c19b77ba384215485d5adc5244a1a95bde219d",
+    "retrieved_utc": "2026-11-28T23:53:06.902315+00:00"
+  },
+  {
+    "name": "datadesigner_license.txt",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/DataDesigner/main/LICENSE",
+    "file": "research/rich_personas/methods/nemotron_sources/datadesigner_license.txt",
+    "bytes": 11415,
+    "sha256": "b42eb30f295c86c70ede7b7b57dad65099046cbf6c50677a1e0bb016ff28c849",
+    "retrieved_utc": "2026-11-28T23:53:06.717786+00:00"
+  },
+  {
+    "name": "sdg_pgms_readme.md",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/main/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_pgms_readme.md",
+    "bytes": 12526,
+    "sha256": "f8eaca854e0c9a97d5e8a708880b11cb61cfcc03186203d275a0e2985b9384e7",
+    "retrieved_utc": "2026-11-28T23:53:06.723005+00:00"
+  },
+  {
+    "name": "sdg_pgms_commit.json",
+    "url": "https://api.github.com/repos/NVIDIA-NeMo/SDG-PGMs/commits/main",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_pgms_commit.json",
+    "bytes": 99326,
+    "sha256": "8beb994149e2a579a129d2c5d1b4a7b0dcda00dd68373cf45692e68707c0ba54",
+    "retrieved_utc": "2026-11-28T23:53:06.933720+00:00"
+  },
+  {
+    "name": "sdg_pgms_tree.json",
+    "url": "https://api.github.com/repos/NVIDIA-NeMo/SDG-PGMs/git/trees/main?recursive=1",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_pgms_tree.json",
+    "bytes": 13317,
+    "sha256": "a371f85ec40f624c1bf1cbdcdd5383ed4adf7205d0193253f5babfcc86b49860",
+    "retrieved_utc": "2026-11-28T23:53:06.722903+00:00"
+  },
+  {
+    "name": "sdg_pgms_license.txt",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/main/LICENSE",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_pgms_license.txt",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "retrieved_utc": "2026-11-28T23:53:07.026260+00:00"
+  },
+  {
+    "name": "usa_first10_rows.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-USA&config=default&split=train&offset=0&length=10",
+    "file": "research/rich_personas/methods/nemotron_sources/usa_first10_rows.json",
+    "bytes": 60849,
+    "sha256": "0df9b7813a9ad9bb90ec058cd1e6a3aff4362156e03f070cbeb848086e1eb5f2",
+    "retrieved_utc": "2026-11-28T23:53:07.310278+00:00"
+  },
+  {
+    "name": "uk_first10_rows.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=nvidia%2FNemotron-Personas-UK&config=default&split=train&offset=0&length=10",
+    "file": "research/rich_personas/methods/nemotron_sources/uk_first10_rows.json",
+    "bytes": 42402,
+    "sha256": "a8b4fec22e44afa7f748efce10f8d9e980b5b1efac8bc8d5b79fc15c6ef6a83e",
+    "retrieved_utc": "2026-11-28T23:53:07.310099+00:00"
+  },
+  {
+    "name": "sdg_us_person_readme.md",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/c34fd1a317d8aedddae7de646a7942cf6a1e1e16/examples/us_person/README.md",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_us_person_readme.md",
+    "bytes": 8625,
+    "sha256": "4e9adbdf90751d29a95edb207d054afb830f0c93f33306e73f5cadeee2c39d6a",
+    "retrieved_utc": "2026-11-28T23:53:58.854178+00:00"
+  },
+  {
+    "name": "sdg_us_person_generator.py",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/c34fd1a317d8aedddae7de646a7942cf6a1e1e16/examples/us_person/us_person_generator.py",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_us_person_generator.py",
+    "bytes": 26872,
+    "sha256": "ff0a9025e7686b93d30b1ebdc1a0c8852ee24d5ef93c711dfc4b35fda4dc7fe6",
+    "retrieved_utc": "2026-11-28T23:53:58.859368+00:00"
+  },
+  {
+    "name": "sdg_us_person_dummy.py",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/c34fd1a317d8aedddae7de646a7942cf6a1e1e16/examples/us_person/build_dummy_data.py",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_us_person_dummy.py",
+    "bytes": 14190,
+    "sha256": "bbd43ec7c37fa585d20aab5c2200cefed257d4b6726d8e460fcea3bc94752b4d",
+    "retrieved_utc": "2026-11-28T23:53:58.851700+00:00"
+  },
+  {
+    "name": "sdg_pgm_generator.py",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/c34fd1a317d8aedddae7de646a7942cf6a1e1e16/src/pgms/generators/base/pgm_generator.py",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_pgm_generator.py",
+    "bytes": 16330,
+    "sha256": "e9d9519c2170228129d57bd05d18175f252b2b8982983c1b421bdb2a5841e89d",
+    "retrieved_utc": "2026-11-28T23:53:58.852343+00:00"
+  },
+  {
+    "name": "sdg_us_person_notebook.ipynb",
+    "url": "https://raw.githubusercontent.com/NVIDIA-NeMo/SDG-PGMs/c34fd1a317d8aedddae7de646a7942cf6a1e1e16/examples/us_person/us_person_generator.ipynb",
+    "file": "research/rich_personas/methods/nemotron_sources/sdg_us_person_notebook.ipynb",
+    "bytes": 3266,
+    "sha256": "9d4e1043d21875f7a7ee50a9c1eac78ec205b027eedab70dc32828cf4817998e",
+    "retrieved_utc": "2026-11-28T23:53:58.850391+00:00"
+  }
+]

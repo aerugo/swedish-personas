@@ -1,0 +1,241 @@
+{
+  "version": "bader-crime-source-extraction-0.1",
+  "reviewed": "2026-11-29",
+  "status": "extracted_not_activated",
+  "source": {
+    "doi": "10.1037/pspp0000537",
+    "publication_year": 2025,
+    "institutional_url": "https://researchprofiles.ku.dk/da/publications/basic-personality-and-actual-criminal-convictions/",
+    "table_url": "https://osf.io/download/pc679/",
+    "table_file": "crime_links_sources/bader_additional_4.pdf",
+    "table_sha256": "6766250707c0819d9530e642053f1ace2c0ca7490dd550dc6d9cd251479d5288",
+    "table_title": "Additional Materials 4: background-adjusted logistic models",
+    "script_url": "https://osf.io/download/8jzs9/",
+    "script_file": "crime_links_sources/bader_02_logistic_regression_hexaco.R",
+    "script_sha256": "17f805d4aff40e4ab7eedf31f9bb709b74cf6cd01f3271f9ad62e948c4633e81",
+    "source_data_available_locally": false,
+    "extraction_is_a_refit": false
+  },
+  "population": {
+    "country": "Denmark",
+    "n_analysis": 12409,
+    "n_before_covariate_deletion": 12496,
+    "recruitment": "Voluntary POSAP respondents to a random adult-population invitation; 14% response before attention exclusions. Do not label the respondent sample representative by invitation alone.",
+    "measurement": "Danish self-report HEXACO-60, Oct 2021-Jan 2022; ten items per domain; observed means standardized before regression."
+  },
+  "outcome": {
+    "source_variable": "CONVICTED_ALL_wo_C2",
+    "definition": "At least one registered conviction, 1980-2021, excluding traffic-law offenses; not Swedish lagforing or financial-crime history.",
+    "timing": "Current personality linked to retrospective registered history; no causal or past-personality estimate."
+  },
+  "model": {
+    "family": "binomial_logit",
+    "specification": "Six separate models: one standardized domain plus the same background covariates. Do not concatenate into a six-trait model.",
+    "adjustment_set": [
+      "age",
+      "sex",
+      "immigration status",
+      "Danish region",
+      "urban residence",
+      "education (1-5 linear score)",
+      "employment status",
+      "mean unemployment over 13 years",
+      "mean income over 20 years"
+    ],
+    "uncertainty": "Printed coefficient SE and 95% coefficient/OR intervals plus 90% OR intervals. Source script calls confint on glm fits; do not treat intervals as b +/- 1.96 times rounded SE.",
+    "coefficient_covariance": null,
+    "precision": "Source values retained at printed precision; exact estimates and joint uncertainty cannot be recovered from this table."
+  },
+  "effects": [
+    {
+      "model_id": "single_hh_plus_all_background",
+      "domain": "HH",
+      "source_row_label": "Honesty-Humility",
+      "pdf_page_1based": 1,
+      "b_log_odds": -0.18,
+      "se_b": 0.03,
+      "z_statistic": -6.06,
+      "p_as_printed": "< .001",
+      "ci95_b": [
+        -0.24,
+        -0.12
+      ],
+      "odds_ratio": 0.84,
+      "ci95_or": [
+        0.78,
+        0.88
+      ],
+      "ci90_or": [
+        0.79,
+        0.87
+      ],
+      "mutually_adjusted_for_other_personality_domains": false,
+      "rendered_table_visually_checked": true,
+      "source_row": "Honesty-Humility -0.18 0.03 -6.06 < .001 [-0.24, -0.12] 0.84 [0.78, 0.88] [0.79, 0.87]"
+    },
+    {
+      "model_id": "single_em_plus_all_background",
+      "domain": "EM",
+      "source_row_label": "Emotionality",
+      "pdf_page_1based": 1,
+      "b_log_odds": -0.19,
+      "se_b": 0.03,
+      "z_statistic": -5.53,
+      "p_as_printed": "< .001",
+      "ci95_b": [
+        -0.25,
+        -0.12
+      ],
+      "odds_ratio": 0.83,
+      "ci95_or": [
+        0.78,
+        0.89
+      ],
+      "ci90_or": [
+        0.79,
+        0.88
+      ],
+      "mutually_adjusted_for_other_personality_domains": false,
+      "rendered_table_visually_checked": true,
+      "source_row": "Emotionality -0.19 0.03 -5.53 < .001 [-0.25, -0.12] 0.83 [0.78, 0.89] [0.79, 0.88]"
+    },
+    {
+      "model_id": "single_ex_plus_all_background",
+      "domain": "EX",
+      "source_row_label": "EX.z",
+      "pdf_page_1based": 2,
+      "b_log_odds": 0.09,
+      "se_b": 0.03,
+      "z_statistic": 2.77,
+      "p_as_printed": ".006",
+      "ci95_b": [
+        0.03,
+        0.15
+      ],
+      "odds_ratio": 1.09,
+      "ci95_or": [
+        1.03,
+        1.16
+      ],
+      "ci90_or": [
+        1.04,
+        1.15
+      ],
+      "mutually_adjusted_for_other_personality_domains": false,
+      "rendered_table_visually_checked": true,
+      "source_row": "EX.z 0.09 0.03 2.77 .006 [0.03, 0.15] 1.09 [1.03, 1.16] [1.04, 1.15]"
+    },
+    {
+      "model_id": "single_ag_plus_all_background",
+      "domain": "AG",
+      "source_row_label": "AG.z",
+      "pdf_page_1based": 2,
+      "b_log_odds": -0.08,
+      "se_b": 0.03,
+      "z_statistic": -2.86,
+      "p_as_printed": ".004",
+      "ci95_b": [
+        -0.14,
+        -0.03
+      ],
+      "odds_ratio": 0.92,
+      "ci95_or": [
+        0.87,
+        0.97
+      ],
+      "ci90_or": [
+        0.88,
+        0.97
+      ],
+      "mutually_adjusted_for_other_personality_domains": false,
+      "rendered_table_visually_checked": true,
+      "source_row": "AG.z -0.08 0.03 -2.86 .004 [-0.14, -0.03] 0.92 [0.87, 0.97] [0.88, 0.97]"
+    },
+    {
+      "model_id": "single_co_plus_all_background",
+      "domain": "CO",
+      "source_row_label": "CO.z",
+      "pdf_page_1based": 3,
+      "b_log_odds": -0.15,
+      "se_b": 0.03,
+      "z_statistic": -5.31,
+      "p_as_printed": "< .001",
+      "ci95_b": [
+        -0.21,
+        -0.1
+      ],
+      "odds_ratio": 0.86,
+      "ci95_or": [
+        0.81,
+        0.91
+      ],
+      "ci90_or": [
+        0.82,
+        0.9
+      ],
+      "mutually_adjusted_for_other_personality_domains": false,
+      "rendered_table_visually_checked": true,
+      "source_row": "CO.z -0.15 0.03 -5.31 < .001 [-0.21, -0.10] 0.86 [0.81, 0.91] [0.82, 0.90]"
+    },
+    {
+      "model_id": "single_op_plus_all_background",
+      "domain": "OP",
+      "source_row_label": "OP.z",
+      "pdf_page_1based": 3,
+      "b_log_odds": 0.07,
+      "se_b": 0.03,
+      "z_statistic": 2.13,
+      "p_as_printed": ".034",
+      "ci95_b": [
+        0.01,
+        0.13
+      ],
+      "odds_ratio": 1.07,
+      "ci95_or": [
+        1.01,
+        1.13
+      ],
+      "ci90_or": [
+        1.01,
+        1.12
+      ],
+      "mutually_adjusted_for_other_personality_domains": false,
+      "rendered_table_visually_checked": true,
+      "source_row": "OP.z 0.07 0.03 2.13 .034 [0.01, 0.13] 1.07 [1.01, 1.13] [1.01, 1.12]"
+    }
+  ],
+  "script_checks": {
+    "observed_scores_standardized": {
+      "present": true,
+      "line_1based": 77
+    },
+    "six_separate_adjusted_formulas": {
+      "present": true,
+      "line_1based": 198
+    },
+    "binary_logistic_family": {
+      "present": true,
+      "line_1based": 148
+    },
+    "nontraffic_outcome_variable": {
+      "present": true,
+      "line_1based": 145
+    },
+    "confidence_intervals_call": {
+      "present": true,
+      "line_1based": 38
+    },
+    "education_ordinal_score": {
+      "present": true,
+      "line_1based": 118
+    }
+  },
+  "transport_gaps": [
+    "HEXACO-60 is not BFI-2-XS or BFAS; names alone do not supply an instrument crosswalk.",
+    "Danish nontraffic convictions in a fixed calendar window differ from Swedish cohort-age lagforing history including wider decision types.",
+    "Adjusted associations must be reconciled with the occupation/education joint; stacking separately adjusted effects can double-count associations.",
+    "One-domain models do not identify separate BFAS aspect coefficients or an all-six personality effect vector.",
+    "Sampling/transport/model uncertainty is not exhausted by a printed coefficient SE."
+  ],
+  "production_changes": false
+}

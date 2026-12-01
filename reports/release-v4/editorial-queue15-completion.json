@@ -1,0 +1,36 @@
+{
+  "schema_version": "editorial-queue-completion-1",
+  "recorded_utc": "2026-12-01T07:29:21.414567+00:00",
+  "status": "all_1_exact_revisions_generated",
+  "jobs": {
+    "path": "artifacts/releases/v4/editorial-jobs-15.json",
+    "sha256": "6d8bd6a6a8f2fb63c4a966647cfac9159d65da9df13275cb8661f67e6593e4eb"
+  },
+  "log": {
+    "path": "artifacts/releases/v4/editorial-queue15.log",
+    "sha256": "70c4c7ae6bdc8fafcb925a5b4a7521ef0ae7b7bdcd4f20acf3b09578aafdb839"
+  },
+  "launch": {
+    "path": "artifacts/releases/v4/editorial-queue15.launch.json",
+    "sha256": "69df23ff693c7877a1b984316e57a5f462e3642b28c0737b6b1775f7b565c65e"
+  },
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime-v2",
+    "source_files": 116,
+    "manifest_sha256": "124695d9efc1dfc45bb6a508620740cec6e83fa4ea05f41ab1fd592e2f68ab30"
+  },
+  "generated_revisions": [
+    {
+      "id": "42acd7eee8eec51c2915871092e7e28e",
+      "original_file_sha256": "77ee05c116bf47975c02042bd637b0af9fa48ecba67dfda45e4da0decccd7142",
+      "profile_sha256": "2a83bdbc7f6c690b28873ba90ed98f2dcc1229e2fa262fcb48d1c149f49794f4",
+      "revision_sha256": "32f8ea1481f2ca233907b32fdf102debdb7047ff1bbf40953235bc64c83b69b1",
+      "accepted_at_this_snapshot": false
+    }
+  ],
+  "all_original_profile_file_hashes_unchanged": true,
+  "all_exact_patch_and_stage_provenance_validated": true,
+  "recovery_messages": 0,
+  "scope": "Generation completion is not final cohort acceptance. Each revision requires its separate complete editorial reading; acceptance booleans are a time-of-assessment snapshot."
+}

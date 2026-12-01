@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-12-01T01:39:28.114557+00:00",
+  "finished_utc": "2026-12-01T01:39:28.341111+00:00",
+  "duration_seconds": 0.225,
+  "command": "PYTHONPATH=src:. .venv-names/bin/python -m unittest -v tests.test_report_delivery",
+  "purpose": "Focused coverage for stricter provider-reported model identity checks added after final full-suite snapshot",
+  "tests_run": 11,
+  "successful": true,
+  "source_hashes_at_start": {
+    "src/report_delivery.py": "3b22c83bd9fc9bb89d1e19e6b2fed640b9b0d36cca7f4b5b4e6b0e5b744977fd",
+    "tests/test_report_delivery.py": "7c7828774b23af81a4b1a4997c025bd50c670932cab96029476cee4b3128f1ac"
+  },
+  "source_hashes_at_end": {
+    "src/report_delivery.py": "3b22c83bd9fc9bb89d1e19e6b2fed640b9b0d36cca7f4b5b4e6b0e5b744977fd",
+    "tests/test_report_delivery.py": "7c7828774b23af81a4b1a4997c025bd50c670932cab96029476cee4b3128f1ac"
+  },
+  "source_changed_during_test": false,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "real_inference_calls": 0
+}

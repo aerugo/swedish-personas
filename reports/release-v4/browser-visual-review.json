@@ -1,0 +1,82 @@
+{
+  "schema_version": "codex-browser-visual-review-1",
+  "recorded_utc": "2026-12-01T07:53:58.936618+00:00",
+  "status": "passed",
+  "reviewer": "Codex",
+  "review_type": "Direct screenshot inspection, separate from automated browser checks; no human approval claimed",
+  "browser_execution": {
+    "path": "reports/release-v4/final-browser-execution.json",
+    "sha256": "10374c10d8fcc6605bcb62b305f3870f1ab029e7cc00355126302983a56911fb"
+  },
+  "checks": {
+    "path": "reports/release-v4/browser-acceptance/checks.json",
+    "sha256": "1982eedd5f2bdcc1bcb55db6745860860ed79fda2b6be2791f016d457c4aff93",
+    "count": 30
+  },
+  "images": [
+    {
+      "path": "reports/release-v4/browser-acceptance/desktop-overview.png",
+      "sha256": "5cfddaaf20916d684aa78808fc0ae23d816256efa39a4480bdfb078b0c0505a8",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/desktop-population.png",
+      "sha256": "732d261f7207e16c6ed561c3be3070f4e70a7e411eab42c923928b3ff12f7905",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/desktop.png",
+      "sha256": "5531bcd2da1d5f00b29be08335659c87741a744aa93c88c079e92a2a7b077741",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/mobile-overview.png",
+      "sha256": "629c5563c5fbcc06df626651a48c260073a988e5f8630b034ef67acbf60fd5ed",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/mobile-pipeline.png",
+      "sha256": "1a009051ad6e0866c63a6f4e8699b0f41ac7a53c74e49982e5d12407041a6f5d",
+      "inspection": "Direct visual inspection of final screenshot",
+      "same_as_prior_inspected_bytes": false
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/mobile-population.png",
+      "sha256": "a592225c55427c063df6aa61e0dd83f234c01b7742106199ccf15a3f439a74b2",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/mobile-saved-trace.png",
+      "sha256": "49318d7a9f8eb46c30769320f74c6c17d17f9b703122483eac436a947280e894",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/mobile-statistical-warning.png",
+      "sha256": "7f0cbe23093f994b2505e780c6156287e533756ffcfd085513458b4fd889a061",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    },
+    {
+      "path": "reports/release-v4/browser-acceptance/mobile.png",
+      "sha256": "8faa959a96ac59b169e7db26aa5830c65165c99868033c0bac4ca166ac7d7057",
+      "inspection": "Directly inspected prior screenshot; final bytes independently verified identical",
+      "same_as_prior_inspected_bytes": true
+    }
+  ],
+  "observations": [
+    "Desktop landing metrics show 10,000,000 records, 100 written biographies and 291 explorable statistical properties with clear separation between population draw and narrative layer.",
+    "Desktop and mobile population overview show legible age/registered-sex pyramid and county distribution; the chart explanations preserve source scope.",
+    "Desktop and mobile filters, property search and controls fit their viewports; no text collision or horizontal overflow was visible.",
+    "Mobile biography trace is readable and exposes retained attempts/revision history through expandable sections; the focused close control is visible.",
+    "Mobile statistical-overlap warning is distinct from narrative revisions and explicitly limits its findings to the fixed 100 audit without a 10M prevalence claim.",
+    "The final mobile pipeline guide has readable headings, navigation, paragraphs and a return link without overflow."
+  ],
+  "functional_evidence_scope": "The 30 canonical browser checks additionally exercise form filters, chart/crosstab selection, keyboard navigation, actual CSV downloads, last global record 9,999,999, Unicode/duplicate-name lookup, all 100 biography entries, authentic trace rendering, exact 28 warnings across 27 people, 65 served local links and offline summary behavior. Explicit escaping/rendering fixtures in that checker remain labelled as fixtures.",
+  "limitations": "Visual review covers the nine captured desktop/mobile states, not every possible filter combination or every paragraph in every biography. Full narrative readings have their own per-person review registers. No cluster deployment or 100,000-person model generation is implied."
+}

@@ -1,0 +1,429 @@
+{
+  "schema_version": "release-script-integrity-audit-1",
+  "assessed_utc": "2026-12-01T01:36:10.626912+00:00",
+  "network_requests": 0,
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime",
+    "source_files": 114,
+    "manifest_sha256": "3251401a99ab790d37c27c020349d2b64931107a79f4332b69ee0f415f35281d"
+  },
+  "job_count": 39,
+  "all_source_profiles_match_queued_hashes": true,
+  "all_existing_input_contracts_match_current_jobs": true,
+  "all_existing_revisions_pass_strict_receipt_and_exact_patch_verification": true,
+  "guard_fixes": {
+    "unexpected_runtime_python_files": "Queue reuses exact membership plus content hash verifier; frozen114-file runtime unchanged.",
+    "generic_exception_recovery": "Only current explicit HTTP error or exact checked-resume error is eligible. Provenance/request-config/validation exceptions stop before recovery."
+  },
+  "offline_tests": {
+    "command": "PYTHONPATH=src:. .venv-names/bin/python -m unittest -v tests.test_editorial_queue tests.test_rate_limit_recovery",
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "real_inference_calls": 0
+  },
+  "scripts": {
+    "scripts/freeze_review_runtime.py": "c85bedd36f088a1549296add9e8a1b79fecf71dc315f2fb37835af8b0316e74b",
+    "scripts/run_editorial_queue.py": "ef343127c5399ba5ca3db258379776827812c517db114cf5d09969cffebfb843",
+    "scripts/recover_rejected_batch.py": "d1e544967ce4601478e068892c225ea737e4ae1fafc1c00bd092ed0558789521",
+    "scripts/release_change_ledger.py": "e7c65d6d7c57c123abeb3a995e3e4c1bd39927d175943fb3e8e90a1411931b11"
+  },
+  "observations": [
+    "The recovery primitive preserves original evidence; missing outcomes, mixed/transport errors, completed responses and tampered outcomes fail closed. Explicit500 recovery is a distinct invocation with prior generation/usage unknown.",
+    "The rejected-batch script and source ledger required no changes. The five selected v3 paths absent from the source tar are unchanged licenses/slurm scripts and absent from the inherited tracked patch; the ledger backfill is appropriate for this captured baseline.",
+    "Runtime freezing still requires a stable source-edit window for a semantically consistent first snapshot; its manifest certifies copied bytes, not a simultaneous repository transaction. Existing runtime verified exactly."
+  ],
+  "jobs": [
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 0,
+      "id": "441a971de3df5148a151a61619b8d2d0",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/441a971de3df5148a151a61619b8d2d0.json",
+      "profile_sha256": "28ff22a75b9bb676c0b3f6f2c1be9af89010b7b74612b9c6490b3b27e589ee87",
+      "findings_sha256": "723d947e3fca60de1267e0e60b949550570f0b3da75a9fbbb09a1e8cf5819ec3",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/441a971de3df5148a151a61619b8d2d0",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 1,
+      "id": "173b68ab463aa11af59c437c3f0bc3ec",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/173b68ab463aa11af59c437c3f0bc3ec.json",
+      "profile_sha256": "ae0b51096c8292b17a159f2db674718b66d334bb1b235fadd8827e9820b7895c",
+      "findings_sha256": "3401420eb101ccb3600750e12c2849fee4fb84f5b0923240a4304a64dff6acd8",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/173b68ab463aa11af59c437c3f0bc3ec",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 2,
+      "id": "1d2a24d492d52ebfba986dba3a8c430a",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/1d2a24d492d52ebfba986dba3a8c430a.json",
+      "profile_sha256": "d8946427cebe1d6b53c2c5f93c28c72fd13b7beed416b5855459f7d1407ded08",
+      "findings_sha256": "d6590714509d9584672038604f844dbd56ffafddef97b88cb9b1a179282169f9",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/1d2a24d492d52ebfba986dba3a8c430a",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 3,
+      "id": "463d12417586732a30181b1e914d257c",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/463d12417586732a30181b1e914d257c.json",
+      "profile_sha256": "b06475b72c728adc7087537b5085a132d7e62f88f85c36688f133e304653dc41",
+      "findings_sha256": "e2e6c44514dffcb6ac5f82d936e5be4dc9c5517a2a719143a31011a579cda7aa",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/463d12417586732a30181b1e914d257c",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 4,
+      "id": "6c936c4c1310d2471dfae1731f6b4436",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/6c936c4c1310d2471dfae1731f6b4436.json",
+      "profile_sha256": "ac1c7e3384fd0b1cae039dcf4654e4044f271f62a00e5ed3cfda70bf040d9153",
+      "findings_sha256": "18371130a2f9aff27e09342ab8c71a611082472d32796103e1c382530ad6510e",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/6c936c4c1310d2471dfae1731f6b4436",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 5,
+      "id": "90dab070ac0f06ec29bccf257cc5e44c",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/90dab070ac0f06ec29bccf257cc5e44c.json",
+      "profile_sha256": "c712185ef1c276f37692115bbcdcccf414d9c0929a6892d02d43c70206505c45",
+      "findings_sha256": "fc1244ab6d5b947415e044cd49675dafa46a0f18bac0b3404d9410d880dde1c9",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/90dab070ac0f06ec29bccf257cc5e44c",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 6,
+      "id": "b94815ab5c60a3b3eeb00b3e94f7a83f",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/b94815ab5c60a3b3eeb00b3e94f7a83f.json",
+      "profile_sha256": "6bea53f210111042869147d2b85bb1025b281370477cc78ef13c3cb492a74f9e",
+      "findings_sha256": "2b0e16886c7c705f17381fd418bdd3927725b64de514762432cf0aae7e8e0caf",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/b94815ab5c60a3b3eeb00b3e94f7a83f",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 7,
+      "id": "db282da7d1039dc950a7b21a29434012",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/db282da7d1039dc950a7b21a29434012.json",
+      "profile_sha256": "a9180b9eb0c343e1b69a9e8dc2a7e4f2e24eef2544228fd17dc80ac08a5733b6",
+      "findings_sha256": "7588ddcff571704e5d3ef34c2efc92ffc008842ac61d6a448634fdbca3e82ed8",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/db282da7d1039dc950a7b21a29434012",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 8,
+      "id": "5e3db5796b57a49aabd3db468f6340cc",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/5e3db5796b57a49aabd3db468f6340cc.json",
+      "profile_sha256": "d3a3dbddc451272e9ebab9cadf40dfeb727d28ad7b2f8312c2891f70279f6b0f",
+      "findings_sha256": "2081dd9a317963bc730a9f1d99d430cedc858d8fc81045ad9fd24abe4c238d21",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/5e3db5796b57a49aabd3db468f6340cc",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 9,
+      "id": "8f555a14ce1a56724dd59b722198429e",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/8f555a14ce1a56724dd59b722198429e.json",
+      "profile_sha256": "fe22150632c33c738a3e32fe516a4c79916b193737dcbab740bc13b9e2927477",
+      "findings_sha256": "c057619722494fbd5669ce0b7a5314fce488f00fece2a5f80bebcc092d2fbb2a",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/8f555a14ce1a56724dd59b722198429e",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 10,
+      "id": "8c6edbd78708d3335a72a31c521a00a4",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/8c6edbd78708d3335a72a31c521a00a4.json",
+      "profile_sha256": "98fde6985d2263bff3b9cde3c87742f80a5567fd44782b5aeb8dcd9d66f3abc3",
+      "findings_sha256": "1849a349429359eb09148294028053046fed1ee46da82d8ad115c0d8f357e915",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/8c6edbd78708d3335a72a31c521a00a4",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 11,
+      "id": "f30b48c09ec076689b77c29f333a3103",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/f30b48c09ec076689b77c29f333a3103.json",
+      "profile_sha256": "7890588e23e27708c4be911ec97cf693865baedea2e2c5abac4c533064e6712a",
+      "findings_sha256": "704e3bde4d01a36ce11c185ad0d0de3eba53b45329b3c66aa7e66fd3a47912af",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/f30b48c09ec076689b77c29f333a3103",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 12,
+      "id": "b24a599093ba47dd8e3519d5068a5bc2",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/b24a599093ba47dd8e3519d5068a5bc2.json",
+      "profile_sha256": "3807f8ea5581f057907f9187591afe6a57713d015792efe46bcf4fe318d26b99",
+      "findings_sha256": "026627a61032046728b4c4c7bb6b172949f8b08110245e9682a8a541cdc83d17",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/b24a599093ba47dd8e3519d5068a5bc2",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 13,
+      "id": "c031bec493bc7f57e047f554cd65f33c",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/c031bec493bc7f57e047f554cd65f33c.json",
+      "profile_sha256": "699882479978ca8a0a6e395d4c2431158acaf7b3cdb90b3fcb587b0beb0f8d0d",
+      "findings_sha256": "e661889c9272f14441a25b32aed69ca73238edd54499c106885760fc179584c5",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/c031bec493bc7f57e047f554cd65f33c",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 14,
+      "id": "d9ad2d7b79d0c7d62c81d6b929a9b836",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/d9ad2d7b79d0c7d62c81d6b929a9b836.json",
+      "profile_sha256": "b3d9a5a9bc6ba7139214a9398c2bad59bafbf02b6f8f8cb1890adf6887dd86b8",
+      "findings_sha256": "8200b126ca3e1fc242a52ae6a4dbeae0245f644f1f5e568e763561f1fda29b50",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/d9ad2d7b79d0c7d62c81d6b929a9b836",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 15,
+      "id": "e1ca4f8cf463d26a3f6137f28cab09f1",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/e1ca4f8cf463d26a3f6137f28cab09f1.json",
+      "profile_sha256": "1627a8aa5673f79ecd12882a890a4757d9967a01fb6282e595b6b9fd8d664cb2",
+      "findings_sha256": "1bdfec37b65f4051761206d8c614a08045c300e47a6fadbad73ac5a74eb79e60",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/e1ca4f8cf463d26a3f6137f28cab09f1",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 16,
+      "id": "507b2983cf651ba9540098a076c1afc2",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/507b2983cf651ba9540098a076c1afc2.json",
+      "profile_sha256": "4b033c25bb84f29901097bb1b9dc24c3072ee9916546de43cd6f8b2e76fbd483",
+      "findings_sha256": "420884b49f0ebb5f4d6cc0fe63edc550c69a7dcdf0c74c00d76cb49219d8fc92",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/507b2983cf651ba9540098a076c1afc2",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 17,
+      "id": "fc33fd7f416f25818d25b9fae1cc7ed7",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/fc33fd7f416f25818d25b9fae1cc7ed7.json",
+      "profile_sha256": "f5841e95ac14f2b55113a95e85f24289292dc6dd7fda5d5493543cd77fc91f77",
+      "findings_sha256": "9d85e94f8716917b0c6de1633ded56a6bef174584f50b80adfe050e12c5c4140",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/fc33fd7f416f25818d25b9fae1cc7ed7",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 18,
+      "id": "090ee2a61bcd2c093d53dec5f718301d",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/090ee2a61bcd2c093d53dec5f718301d.json",
+      "profile_sha256": "d9143149f4eb9652e026850015dc24f627cd7e8d3b41da54d63cdab7eb1c2847",
+      "findings_sha256": "21b0ef1f43ade4e8f2285e7e79cc8619fbb038690378a87b76e11344ecf20b4d",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/090ee2a61bcd2c093d53dec5f718301d",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 19,
+      "id": "685c7016046ca1f1e612a78b89b8b55c",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/685c7016046ca1f1e612a78b89b8b55c.json",
+      "profile_sha256": "9225d1d02ef8456fc2276aeafed3c4b81d54919da6b45fa66fb8e08d18dbcf07",
+      "findings_sha256": "012d77732a1b26bc87cd5799e151dd11e2b4c3867b809a280e6c15aaaf9572fa",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/685c7016046ca1f1e612a78b89b8b55c",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 20,
+      "id": "745c175d440a70abf051838e2d88b558",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/745c175d440a70abf051838e2d88b558.json",
+      "profile_sha256": "3f7526a42037c370401d620fc5ff6f16eac628d9831e2b02c57f0ec26adf517f",
+      "findings_sha256": "ebbe27295027c4c3280b57363c2041212a37159dc3dd645eea7d71a206578f92",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/745c175d440a70abf051838e2d88b558",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 21,
+      "id": "779dc06960e39717f5358e469b88e066",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/779dc06960e39717f5358e469b88e066.json",
+      "profile_sha256": "0e385e5569d13d3f9e2698c95888b3c496806ffca4557c3242b8a58c74ea0680",
+      "findings_sha256": "51a33198b4e9e23effb000d23ec30cc1ddfa3ee979ed623ee0ee237ec94acf75",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/779dc06960e39717f5358e469b88e066",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-01.json",
+      "index": 22,
+      "id": "1d2a24d492d52ebfba986dba3a8c430a",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/1d2a24d492d52ebfba986dba3a8c430a/profile.json",
+      "profile_sha256": "61d7ac3ab3f0b751d584b9df21f80ab4e9879e237f82aa8de4c32cde0d3526ea",
+      "findings_sha256": "2f5ee76435431254b8eb75d42b1969297fdfa24ec058967c495633ea4bdbbd33",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/1d2a24d492d52ebfba986dba3a8c430a/followups/1d2a24d492d52ebfba986dba3a8c430a",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 0,
+      "id": "6e00115f63bcb80e293eccb61ae26a04",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/6e00115f63bcb80e293eccb61ae26a04.json",
+      "profile_sha256": "13a5ff0121fd8b633b3410f0d05ef01dd22940db4dc1eed719d266d5ea40c46b",
+      "findings_sha256": "dee4cce0d987c85c8958ac8fc8edb2fcc8d63a34ea0d997db2e8ae391e18948a",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/6e00115f63bcb80e293eccb61ae26a04",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 1,
+      "id": "03652c04e17383b4f41643f0067a9907",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/03652c04e17383b4f41643f0067a9907.json",
+      "profile_sha256": "53a136a236889aa5849977eb3db5d178c157675fc00a21bb0e48b23b1370f14e",
+      "findings_sha256": "3fa4edef1fadd8f7acb9e340b2b53568453eaebcc0b1a891416a20c1b580f890",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/03652c04e17383b4f41643f0067a9907",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 2,
+      "id": "2591015b6586ab86f862331330f3da34",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/2591015b6586ab86f862331330f3da34.json",
+      "profile_sha256": "8d218efa1e9a0ac7b7cdfb584b6b1bf49ca749f8bd3269917b9548bb01b2c62d",
+      "findings_sha256": "79cac329bcd127b53d6021dbad7673378a3499e014bc6de2ea4ac19feff8dd73",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/2591015b6586ab86f862331330f3da34",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 3,
+      "id": "5152f09c77b3f33df071d820978a3d16",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/5152f09c77b3f33df071d820978a3d16.json",
+      "profile_sha256": "00930079660d78768cdc04dd9abf77753f086118c5f6bb3b0d5dcc1f4b6d63cb",
+      "findings_sha256": "697c363c4537bafaa22fbc88b99f8cddcee2f264f20c2401841d46064179866f",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/5152f09c77b3f33df071d820978a3d16",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 4,
+      "id": "c60c52b912a04c332da8029b1943a517",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/c60c52b912a04c332da8029b1943a517.json",
+      "profile_sha256": "7a5d28518bfafebac7b7337954c2bd3ffdfd0967398ce62c22643ab3da5610af",
+      "findings_sha256": "04a477a820e533a4b37c2cd133f870c3a87c0f14b57733496af349324276b4a9",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/c60c52b912a04c332da8029b1943a517",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 5,
+      "id": "e33f146bcfcda3f5d6f9f7bdceac20db",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/e33f146bcfcda3f5d6f9f7bdceac20db.json",
+      "profile_sha256": "1822a849f44ca41f655944a45cfc2c3d70dfe7572eefd2896a1e81c906487f32",
+      "findings_sha256": "edde2083dc7a7006da17e477d2511a839a01bc68cbe9b2fea41c14febf5ba04f",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/e33f146bcfcda3f5d6f9f7bdceac20db",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 6,
+      "id": "9931b8f2c347e80013ef9bebebdd66cf",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/9931b8f2c347e80013ef9bebebdd66cf.json",
+      "profile_sha256": "323ff429b65a896e1bd2578f6a07be097af5bcd8bcfdc5ba153739f3c8611170",
+      "findings_sha256": "ac16d3000334e3942d751f2413b367845e3da758251b0a974d1f605afe3a5761",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/9931b8f2c347e80013ef9bebebdd66cf",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 7,
+      "id": "368b4cb9f8284a671928937c4726c740",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/368b4cb9f8284a671928937c4726c740.json",
+      "profile_sha256": "65b6716f0ca3863b38258d2aff218871adc17107787582db0b01b706e1bd7d10",
+      "findings_sha256": "4f321f7f4493d487ef1a15de99949095caf44b04c7ca9467e73dd7a282d6d472",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/368b4cb9f8284a671928937c4726c740",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 8,
+      "id": "52b9ada1216c5e2746a7de8157f14d49",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/52b9ada1216c5e2746a7de8157f14d49.json",
+      "profile_sha256": "1fd443a7cc434411a0a05e67987497c12ac4b38644aeaf1f6b3b243919beb045",
+      "findings_sha256": "9b47b62ca2ab5e362eca496d3773378898ba7b0f31dbd89ba865dad4eb6e4df8",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/52b9ada1216c5e2746a7de8157f14d49",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 9,
+      "id": "259df3fd478fd6731379924dd18874d6",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/259df3fd478fd6731379924dd18874d6.json",
+      "profile_sha256": "2d0fef9f1204774bbfd166116df589febbc60b047ddaa01ce2b9ca8a5e989238",
+      "findings_sha256": "56049b081f3466e330f8b8117e172f0a21e82c2bc235801f876a7d263055c30b",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/259df3fd478fd6731379924dd18874d6",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 10,
+      "id": "8c63d0c509dd6cb6bdd83c3c3e522f49",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/biographies/profiles/8c63d0c509dd6cb6bdd83c3c3e522f49.json",
+      "profile_sha256": "7b809aade0cc1ea92b97cb0bb83ab258bb86de9af572cd4b093eb640cc108e3f",
+      "findings_sha256": "8ed18d1a8b567ab2ff94ed63276c39581b0a7c20242ccc47452883e2bbce762b",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/8c63d0c509dd6cb6bdd83c3c3e522f49",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 11,
+      "id": "fc33fd7f416f25818d25b9fae1cc7ed7",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/fc33fd7f416f25818d25b9fae1cc7ed7/profile.json",
+      "profile_sha256": "17b079daf40bb1f37bd408d32fc0f1d23d81c0316370bc55bb27a18bfdd3ebdf",
+      "findings_sha256": "6e53d88c81ec6a916c3c8b945651f41715fa8cf83b7d63a0ef580cc460796e4b",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/fc33fd7f416f25818d25b9fae1cc7ed7/followups/fc33fd7f416f25818d25b9fae1cc7ed7",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-02.json",
+      "index": 12,
+      "id": "090ee2a61bcd2c093d53dec5f718301d",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/090ee2a61bcd2c093d53dec5f718301d/profile.json",
+      "profile_sha256": "d90f2407e5ffb8fd4deec47e414babab64d55b53844ebb97a14ff9885bec4276",
+      "findings_sha256": "8fd8829fd675d18d242d93821612440372c02e9051f4be2eef9e7c553ccd9d06",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/090ee2a61bcd2c093d53dec5f718301d/followups/090ee2a61bcd2c093d53dec5f718301d",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-03.json",
+      "index": 0,
+      "id": "c60c52b912a04c332da8029b1943a517",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/c60c52b912a04c332da8029b1943a517/profile.json",
+      "profile_sha256": "29413c98b5154f62915262cd8c0ff1d814cf9652318fd8e95a04cf2a69bd13d5",
+      "findings_sha256": "d13e1f3651deb943ce9e57e4050a24b6f50d6bb85c37c62b83be3072147f8e62",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/c60c52b912a04c332da8029b1943a517/followups/c60c52b912a04c332da8029b1943a517",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-03.json",
+      "index": 1,
+      "id": "368b4cb9f8284a671928937c4726c740",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/368b4cb9f8284a671928937c4726c740/profile.json",
+      "profile_sha256": "21f232cadc8c7b004780d92628a4c517edc74fe71ecc32d52a7fbd23e8074c85",
+      "findings_sha256": "68138309b29966fa754a939ff5a888d6ab6b20c6440034e59ee4e0d2e1008140",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/368b4cb9f8284a671928937c4726c740/followups/368b4cb9f8284a671928937c4726c740",
+      "status": "revision_receipts_exactly_verified"
+    },
+    {
+      "job_file": "artifacts/releases/v4/editorial-jobs-04.json",
+      "index": 0,
+      "id": "259df3fd478fd6731379924dd18874d6",
+      "profile_path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/259df3fd478fd6731379924dd18874d6/profile.json",
+      "profile_sha256": "93c7595f7d161172b871985405321aa6ea5f5d38fc0d927ee3cfe07a221a20f7",
+      "findings_sha256": "dbe58b4fddafc0f689eea015c945cb8fbee1db06f25a2315d1a197a41a505849",
+      "output": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/reviewed-biographies/259df3fd478fd6731379924dd18874d6/followups/259df3fd478fd6731379924dd18874d6",
+      "status": "revision_receipts_exactly_verified"
+    }
+  ]
+}

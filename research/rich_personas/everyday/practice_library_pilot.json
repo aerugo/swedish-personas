@@ -1,0 +1,247 @@
+{
+  "schema_version": "everyday-practice-library-pilot-0.1",
+  "created": "2026-11-29",
+  "status": "research_only_not_activated",
+  "purpose_sv": "Praktiska möjligheter för förenlig fiktiv elaborering av redan tilldelade aktiviteter. Korten beskriver vad människor kan göra, inte vilka människor som gör det.",
+  "population_prevalence": null,
+  "person_assignment": false,
+  "selection_weights": null,
+  "authorship": "Codex-authored short Swedish paraphrases of inspected Swedish primary practical sources; optional interactions are explicitly invented possibilities.",
+  "component_registry": "research/rich_personas/everyday/components.json",
+  "matching_status": "Manual research mappings only; no executable matcher or production sampler.",
+  "global_boundaries_sv": [
+    "En positiv tilldelning i ett brett aktivitetsmått ger bara möjlig relevans. Den belägger inte kortets smalare aktivitet, utrustning, medlemskap eller skicklighetsnivå.",
+    "Bevara den tilldelade frekvensen och tidsperioden. En instruktions rekommendation om exempelvis daglig läsning får inte bli personens frekvens.",
+    "Ingen matchning på namn, kön, ursprung, religion eller diagnos. Använd uttryckligen etablerad aktivitet och konkreta kompatibilitetsvillkor; tillskriv inte personlighet eller känslor.",
+    "Tillgång till redskap, pengar, plats, sällskap och anpassningar måste vara förenlig med personen. Källans organisation, ort eller tjänst blir inte automatiskt personens.",
+    "Användning är valfri. Ingen person, textdel eller aktivitet behöver få ett kort. Inget kort kräver problem, återhämtning, beröm, lärdom eller en lycklig avslutning.",
+    "Samtliga kort är kunskapsunderlag, inte färdiga biografiska meningar eller rollspelsuppgifter. Följdinteraktionerna är möjliga modellval och ska inte förväxlas med källfakta.",
+    "Det lilla urvalets fördelning är redaktionell och får inte användas som sannolikhetsfördelning. Specifika personval förblir fictional_elaboration och kan lämnas oanvända."
+  ],
+  "cards": [
+    {
+      "id": "practice_wood_spoon_rough_shape",
+      "title_sv": "Forma början till en träsked",
+      "source": {
+        "url": "https://www.hemslojd.se/skeden/",
+        "title": "Tälj en sked med Knut Østgård",
+        "publisher": "Tidningen Hemslöjd",
+        "type": "primary_practitioner_instruction",
+        "published": "2026-03-25",
+        "accessed": "2026-11-29",
+        "locator": "Du behöver; Gör så här; avslutande instruktion före datumet",
+        "evidence_quote": "Yxa fram skedens grova form.",
+        "usable_scope_sv": "Den synliga instruktionen anger färskt trä, huggkubbe och skärande handverktyg samt grovformning och stöd för ämne eller kniv. Sidan säger att mer material kommer; detta är inte en komplett metod för en färdig sked."
+      },
+      "matching": {
+        "component_ids": ["som_crafts"],
+        "required_context_sv": "Positivt hantverksutövande och ett förenligt val av träarbete; inte en automatisk följd av allt handarbete.",
+        "additional_constraints_sv": ["Kräver förenlig tillgång till verktyg och arbetsyta.", "Tillskriv inte kniv- eller yxvana, kursdeltagande eller självständigt barnarbete utifrån intresseankaret."]
+      },
+      "practice_paraphrase_sv": "Arbetet kan börja med att grovforma en bit färskt trä med yxa. Ett stöd för träbiten eller kniven ger kontroll när formen bearbetas vidare. Täljkniv och skedkniv hör till verktygen.",
+      "nouns_sv": ["träämne", "huggkubbe", "yxa", "täljkniv", "skedkniv"],
+      "verbs_sv": ["grovforma", "stödja", "tälja"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Visa ett ännu ofärdigt ämne för någon och jämföra formen med en sked som redan används. Detta etablerar varken en lärare eller särskild skicklighet."
+      },
+      "not_established_sv": "Ingen hobbyfrekvens, verktygsägande, försäljning, kurs, medlemskap eller yrkesskicklighet. Slöjdarens privata materialpreferenser och biografi överförs inte."
+    },
+    {
+      "id": "practice_textile_patch_running_stitch",
+      "title_sv": "Fästa en lapp med förstygn",
+      "source": {
+        "url": "https://media2.hemslojdeniskane.se/2020/04/Hemslo%CC%88jd-och-ha%CC%8Allbarhet.pdf",
+        "title": "Textil: hållbart tänk om — Hemslöjden i Skåne 2019",
+        "publisher": "Skånes Hemslöjdsförbund",
+        "type": "primary_association_practical_guide",
+        "published": "2019",
+        "accessed": "2026-11-29",
+        "locator": "Tryckt sida 15, GÖR DET SJÄLV / Laga kläder unikt; sida 16, Sömmar och stygn (PDF-sidor 15–16)",
+        "evidence_quote": "Tråckla fast lappen bakom hålet",
+        "usable_scope_sv": "Textinstruktionen beskriver en lapp på plaggets insida som sys fast med rader av förstygn i två riktningar. Metoden används som praktiskt råmaterial, inte som en kopierad bild eller fullständig sömnadsanvisning."
+      },
+      "matching": {
+        "component_ids": ["som_crafts"],
+        "required_context_sv": "Positivt handarbete/hantverk och förenlig textil aktivitet.",
+        "additional_constraints_sv": ["Ekonomisk utsatthet ensam är inte matchningsgrund.", "Klädlagning betyder inte automatiskt att personen saknar råd att köpa kläder."]
+      },
+      "practice_paraphrase_sv": "En tygbit kan tråcklas på insidan bakom ett hål. Den fästs sedan med rader av förstygn längs hålet och på tvären. Nålen, tråden och lappen ger ett konkret arbete att beskriva utan att förklara varför plagget sparas.",
+      "nouns_sv": ["tygbit", "lapp", "nål", "tråd", "förstygn"],
+      "verbs_sv": ["tråckla", "fästa", "sy"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "En redan etablerad närstående kan ta med plagget eller titta på lagningen när den är klar; motiv och reaktion behöver inte läggas till."
+      },
+      "not_established_sv": "Ingen fattigdom, miljöidentitet, återkommande omsorgsuppgift eller avancerad sömnadskunskap."
+    },
+    {
+      "id": "practice_collective_litter_pick",
+      "title_sv": "Plocka och ta hand om skräp tillsammans",
+      "source": {
+        "url": "https://hsr.se/foretag/kampanjer",
+        "title": "Skräpplockning - gör konkret skillnad",
+        "publisher": "Håll Sverige Rent",
+        "type": "primary_organiser_practical_guide",
+        "published": null,
+        "accessed": "2026-11-29",
+        "locator": "Vanliga frågor: material, hantering av skräp och val av plats",
+        "evidence_quote": "Har ni tillgång till plocktänger så kan det också vara bra att ta med!",
+        "usable_scope_sv": "Praktiska råd för organiserad skräpplockning, här riktade till arbetsplatser: handskar, påsar, eventuell plocktång, val av område och hantering efteråt. Inte en uppgift om ideella insatsers fördelning."
+      },
+      "matching": {
+        "component_ids": ["volunteering_housing", "volunteering_leisure", "som_environment_membership"],
+        "required_context_sv": "En etablerad gemensam städ- eller miljöaktivitet; medlemskap eller ideellt arbete är endast breda ingångar och räcker inte för att påstå skräpplockning.",
+        "additional_constraints_sv": ["Beskriv inte riskavfall som en okomplicerad uppgift för barn.", "Ideellt arbete för boende kan vara förenligt, men källans företagsupplägg bevisar inte den föreningstypen."]
+      },
+      "practice_paraphrase_sv": "Inför en gemensam plockning går det att se över området och ta fram påsar och handskar. Det insamlade skräpet behöver sedan tas om hand; sortering och återvinning är ett av källans alternativ.",
+      "nouns_sv": ["handskar", "påse", "plocktång", "insamlingsområde", "återvinning"],
+      "verbs_sv": ["förbereda", "plocka", "samla", "sortera", "lämna"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Två deltagare kan dela upp en sträcka och därefter bestämma vem som tar med de fyllda påsarna. Ingen särskild vänskap eller uppskattning följer av uppgiften."
+      },
+      "not_established_sv": "Inget medlemskap i Håll Sverige Rent, ingen miljöövertygelse, frekvens eller lokal kampanj. Källans uppmuntrande kampanjspråk överförs inte."
+    },
+    {
+      "id": "practice_second_hand_goods",
+      "title_sv": "Ta emot och ordna skänkta varor",
+      "source": {
+        "url": "https://www.rodakorset.se/bli-volontar/bli-volontar-inom-second-hand/",
+        "title": "Bli volontär inom second hand",
+        "publisher": "Svenska Röda Korset",
+        "type": "primary_organisation_task_description",
+        "published": null,
+        "accessed": "2026-11-29",
+        "locator": "Vad får man göra som volontär inom second hand?",
+        "evidence_quote": "Packa, sortera och hänga upp varor",
+        "usable_scope_sv": "Organisationens egna exempel på möjliga butiksuppgifter: ta emot gåvor, sortera och placera varor, fylla på och hjälpa kunder. Ingen verklig volontärs berättelse eller citat används."
+      },
+      "matching": {
+        "component_ids": ["volunteering_social"],
+        "required_context_sv": "Positivt ideellt arbete i social organisation och ett förenligt, uttryckligen fiktivt val av second hand-verksamhet.",
+        "additional_constraints_sv": ["Allt socialt ideellt arbete sker inte i butik.", "Välj inte Röda Korset som personens organisation bara för att instruktionen kommer därifrån."]
+      },
+      "practice_paraphrase_sv": "I en second hand-verksamhet kan ett pass bestå av att ta emot skänkta saker, sortera dem och hänga upp kläder. Andra uppgifter är att fylla på varor och hjälpa kunder att hitta i butiken.",
+      "nouns_sv": ["gåvor", "kläder", "varor", "butik", "kund"],
+      "verbs_sv": ["ta emot", "sortera", "hänga upp", "fylla på", "visa"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Fråga en annan deltagare var en nyinkommen sak ska stå, eller visa en kund till den avdelning kunden söker."
+      },
+      "not_established_sv": "Ingen välgörenhetsidentitet, anställning, kassavana, transportuppgift eller bestämd arbetstid. Ingen relation till en namngiven verklig volontär."
+    },
+    {
+      "id": "practice_book_discussion",
+      "title_sv": "Prata om en bok som flera har läst",
+      "source": {
+        "url": "https://bibliotek.solna.se/-/bokcirkelkassar",
+        "title": "Bokcirkelkassar",
+        "publisher": "Solna bibliotek",
+        "type": "primary_public_library_guidance",
+        "published": null,
+        "accessed": "2026-11-29",
+        "locator": "Tips för dig som vill komma igång: Inledande runda och Gemensamt samtal",
+        "evidence_quote": "Vad tycker du om slutet i boken?",
+        "usable_scope_sv": "En kommunal biblioteksbeskrivning av bokcirkelkassar och ett förslag till boksamtal. Samtalsgreppen kan användas som möjlig praktik; tillgången till Solnas kassar är en lokal tjänst, inte en rikstäckande rättighet."
+      },
+      "matching": {
+        "component_ids": ["som_book_reading", "som_study_circle"],
+        "required_context_sv": "Positiv bokläsning och förenligt gemensamt boksamtal; bokläsning ensam innebär inte bokcirkelmedlemskap. Studiecirkelankaret måste avse ett förenligt ämne.",
+        "additional_constraints_sv": ["Kräv inte biblioteksbesök om det är frånvarande i underlaget.", "Skapa inte en ny vänkrets för att fylla kortets gruppformat."]
+      },
+      "practice_paraphrase_sv": "Ett boksamtal kan börja med att deltagarna berättar vad de tänkte om samma bok. Samtalet kan sedan följa en fråga om slutet eller jämföra boken med en annan. Den som inte vill säga något kan låta turen gå vidare.",
+      "nouns_sv": ["bok", "slut", "fråga", "samtal", "läsupplevelse"],
+      "verbs_sv": ["läsa", "fråga", "jämföra", "lyssna", "låta turen gå vidare"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Återvända tillsammans till ett avsnitt som två deltagare har tolkat olika, utan att oenigheten behöver bli en konflikt."
+      },
+      "not_established_sv": "Ingen hög utbildning, analytisk talang, föreningstillhörighet, bestämd boksmak eller återkommande mötesfrekvens."
+    },
+    {
+      "id": "practice_observe_bird",
+      "title_sv": "Se efter kännetecken på en fågel",
+      "source": {
+        "url": "https://www.nacka.se/uppleva--gora/friluftsliv-motion/fagelskadning/",
+        "title": "Fågelskådning",
+        "publisher": "Nacka kommun",
+        "type": "primary_municipal_outdoor_guidance",
+        "published": "2020-06-23 (senast uppdaterad på sidan)",
+        "accessed": "2026-11-29",
+        "locator": "Tips vid fågelskådning",
+        "evidence_quote": "Ta med en anteckningsbok där du kan anteckna fåglarnas läten, utseende och beteende",
+        "usable_scope_sv": "Enkla observationsmoment: använda kikare, notera läte/utseende/beteende och jämföra med fågelbok. Lokala arter och platser används inte; guiden är äldre och ger ingen aktuell popularitetsuppgift i detta kort."
+      },
+      "matching": {
+        "component_ids": ["som_outdoors", "som_nature_reserve"],
+        "required_context_sv": "Positiv naturaktivitet plus ett förenligt fiktivt val att uppmärksamma fåglar. Naturvistelse eller reservatsbesök belägger inte fågelskådning som hobby.",
+        "additional_constraints_sv": ["Anta inte egen kikare, särskild artkunskap eller resa till Nacka.", "Plats, årstid och arter behöver passa om de senare namnges."]
+      },
+      "practice_paraphrase_sv": "Vid fågelobservation går det att skriva ner hur en fågel låter, ser ut och rör sig. En fågelbok kan sedan användas för att jämföra kännetecknen; kikare är ett möjligt hjälpmedel.",
+      "nouns_sv": ["läte", "kännetecken", "anteckningsbok", "fågelbok", "kikare"],
+      "verbs_sv": ["lyssna", "iaktta", "anteckna", "jämföra"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Visa en följeslagare var fågeln sitter och jämföra vad var och en hann se. Osäkerheten om arten kan få vara kvar."
+      },
+      "not_established_sv": "Ingen expertis, observationsrapportering, föreningstillhörighet, återhämtningseffekt eller dyr utrustning."
+    },
+    {
+      "id": "practice_scout_apple_cooking",
+      "title_sv": "Laga äpplen på stormkök i en grupp",
+      "source": {
+        "url": "https://www.aktivitetsbanken.se/stekta-applen-pa-stormkok",
+        "title": "Stekta äpplen på stormkök",
+        "publisher": "Scouterna, Aktivitetsbanken",
+        "type": "primary_association_activity_instruction",
+        "published": null,
+        "accessed": "2026-11-29",
+        "locator": "Instruktioner, Material och Detaljinformation",
+        "evidence_quote": "När de har ätit upp ska allt diskas",
+        "usable_scope_sv": "En föreslagen patrullaktivitet för åldersgrupperna 8–10 och 10–12 år: förbereda äpplen, steka, vispa grädde och diska. Ledaren anpassar introduktionen. Detta är inte en obligatorisk scoutaktivitet eller ett belägg för att en viss medlem gjort den."
+      },
+      "matching": {
+        "component_ids": ["scouts_membership_youth_prior"],
+        "required_context_sv": "Positiv aktiv scouttilldelning inom den ungefärliga ungdomspriorns användningsområde, och förenligt valt matlagningsmoment.",
+        "additional_constraints_sv": ["Källans avsedda åldrar är 8–12; annan ålder kräver separat motiverad anpassning.", "Behåll ledarintroduktion och rimlig tillsyn; anta inte ett kniv- eller stormköksbevis.", "Källan belägger receptet med smör och grädde, inte att det passar alla dieter; välj bort eller märk en faktisk anpassning som fiktion."]
+      },
+      "practice_paraphrase_sv": "Gruppen får förbereda äppelbitar och steka dem på stormkök efter en introduktion. Receptet innehåller också vispad grädde. När maten är uppäten återstår disken och att ta hand om redskapen.",
+      "nouns_sv": ["äpple", "stormkök", "visp", "grädde", "disk", "patrull"],
+      "verbs_sv": ["skala", "dela", "steka", "vispa", "diska"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Dela upp förberedelser och disk mellan deltagarna. Vem som gör vad kan bli en liten personlig detalj utan att barnet framställs som särskilt ansvarstagande."
+      },
+      "not_established_sv": "Ingen medlemsfrekvens, lägerresa, ledarroll, självständig eldningsvana eller särskild mognad."
+    },
+    {
+      "id": "practice_picture_book_exchange",
+      "title_sv": "Stanna vid en bild under gemensam läsning",
+      "source": {
+        "url": "https://www.bokstart.se/globalassets/material/foraldramaterial/las_med_ditt_barn_webb.pdf",
+        "title": "Läs med ditt barn – 7 tips",
+        "publisher": "Kulturrådet, Bokstart",
+        "type": "primary_public_reading_guidance",
+        "published": null,
+        "accessed": "2026-11-29",
+        "locator": "PDF sida 2: Låt barnets intresse styra; Berätta med egna ord; Välj böcker tillsammans",
+        "evidence_quote": "Peka på bilderna och berätta.",
+        "usable_scope_sv": "Råd till vuxna nära små barn, med Bokstarts målgrupp 0–3 år angiven på första sidan. Kortet hämtar val av bok, pekande och gemensamt prat; det överför inga påståenden om en fiktiv persons språkutveckling eller relationens kvalitet."
+      },
+      "matching": {
+        "component_ids": ["som_reading_to_child"],
+        "required_context_sv": "Positiv tilldelning att läsa för barn och en redan förenlig relation till ett litet barn. Personen behöver inte vara förälder.",
+        "additional_constraints_sv": ["Skapa inte ett eget barn utifrån måttet läst för något barn.", "För en barnpersona krävs redan etablerad gemensam läsning; vanligt barnboksläsningsmått belägger inte en viss vuxen eller denna läsform.", "Överför inte källans språk- eller utvecklingspåståenden till individen."]
+      },
+      "practice_paraphrase_sv": "Den vuxne och barnet kan välja varsin bok. Under läsningen går det att stanna vid en bild som barnet intresserar sig för, peka och prata om den med egna ord i stället för att bara fortsätta genom texten.",
+      "nouns_sv": ["bilderbok", "bild", "sida", "ord"],
+      "verbs_sv": ["välja", "peka", "stanna upp", "fråga", "berätta"],
+      "optional_interaction": {
+        "origin": "fictional_possibility_not_source_observation",
+        "text_sv": "Låta barnets kommentar avgöra vilken bild de återvänder till. Bildens innehåll och deras ord kan väljas som vardaglig fiktion utan att ge ett utvecklingsomdöme."
+      },
+      "not_established_sv": "Ingen egen föräldrastatus, särskild läsförmåga, pedagogisk kompetens, trygg anknytning eller daglig läsrutin."
+    }
+  ]
+}

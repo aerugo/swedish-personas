@@ -1,0 +1,456 @@
+{
+  "purpose": "Research-only frozen examples for a future narrow timeline-shape validation correction. No generated record is repaired or promoted.",
+  "source_code": {
+    "src/rich_pipeline.py": "731b43b2f8c6683582e3cbc6269297a15d94f3ecc224b24793ae4a66f09681b3",
+    "src/rich_family.py": "047b5f7c48d63f890868dfb903a7657d9933854f4448f961e86bb58936cf3212"
+  },
+  "current_recipe": "rich-swedish-development-0.16",
+  "current_life_schema": "connected-life-1.1",
+  "current_validation_policy": "context-references-0.1",
+  "cases": [
+    {
+      "id": "004897374f1d38220ddd4a544481e499",
+      "sample_index": 11,
+      "name": "Christer Harambasic",
+      "kind": "unchanged_saved_generation_excerpt",
+      "source": {
+        "file": {
+          "path": "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/004897374f1d38220ddd4a544481e499.json",
+          "sha256": "75f1c8b5e57114e2924c0abd6f9c62f46b68c893f0e8ef083a1873237bb1739d"
+        },
+        "life_path": "/life_record"
+      },
+      "sampled_source": {
+        "path": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+        "sha256": "22cd533f018864b24d8c8a424ad2fc17ac217a2f7332e3d29e9cdff74d00b6d7"
+      },
+      "base": {
+        "age": 72,
+        "age_is_lower_bound": false
+      },
+      "assignments": [
+        {
+          "id": "household_person_position",
+          "value": {
+            "household_type": "ESUB",
+            "position": "Bensm"
+          },
+          "unit": "person",
+          "origin": "empirical_assignment"
+        },
+        {
+          "id": "household_resident_child_count_group",
+          "value": "UB",
+          "unit": "person_in_household",
+          "origin": "empirical_assignment"
+        },
+        {
+          "id": "registered_own_child_count_group",
+          "value": "one",
+          "unit": "person",
+          "origin": "model_prior_assignment"
+        }
+      ],
+      "life": {
+        "family_accounting": {
+          "version": "rich-family-0.1",
+          "own_children_complete": true,
+          "resident_children_complete": true
+        },
+        "household": {
+          "description": "Ensamboende i ett äganderättsfastighet (småhus) i Mora",
+          "members": [
+            {
+              "id": "self",
+              "name": "Christer Harambasic",
+              "relation": "själv",
+              "age": 72,
+              "co_resident": true,
+              "registered_own_child": false,
+              "household_child_position": false
+            },
+            {
+              "id": "r1",
+              "name": "Karin",
+              "relation": "dotter",
+              "age": 41,
+              "co_resident": false,
+              "registered_own_child": true,
+              "household_child_position": false
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "age": 0,
+            "event": "Född i Sverige"
+          },
+          {
+            "age": 22,
+            "event": {
+              "type": "birth",
+              "person_id": "r1"
+            },
+            "description": "Dottern Karin föds"
+          },
+          {
+            "age": 25,
+            "event": "Avslutar sin eftergymnasiala utbildning efter tre års studier"
+          }
+        ]
+      },
+      "current_family_errors_reproduced": [],
+      "current_linked_events": 0,
+      "proposed_shape_errors": [
+        "timeline[1].event must be a nonempty prose string; structured family links belong in family_event"
+      ],
+      "expected_future_behavior": "reject"
+    },
+    {
+      "id": "16f2f2bac8ac5c102fc2e8586b593e26",
+      "sample_index": 8,
+      "name": "Fredrik Holstensson",
+      "kind": "unchanged_saved_generation_excerpt",
+      "source": {
+        "file": {
+          "path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.attempt1.json",
+          "sha256": "0dad95b7d7ac4cf31f88cb7c94e71a8ae04eda2f035e5ab078b0f250570a2b41"
+        },
+        "life_path": "decoded receipt.text (strict production parse_json)"
+      },
+      "sampled_source": {
+        "path": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+        "sha256": "22cd533f018864b24d8c8a424ad2fc17ac217a2f7332e3d29e9cdff74d00b6d7"
+      },
+      "base": {
+        "age": 30,
+        "age_is_lower_bound": false
+      },
+      "assignments": [
+        {
+          "id": "household_person_position",
+          "value": {
+            "household_type": "ÖMB24",
+            "position": "Bbild"
+          },
+          "unit": "person",
+          "origin": "empirical_assignment"
+        },
+        {
+          "id": "household_resident_child_count_group",
+          "value": "M2B",
+          "unit": "person_in_household",
+          "origin": "empirical_assignment"
+        },
+        {
+          "id": "registered_own_child_count_group",
+          "value": "zero",
+          "unit": "person",
+          "origin": "model_prior_assignment"
+        }
+      ],
+      "life": {
+        "family_accounting": {
+          "version": "rich-family-0.1",
+          "own_children_complete": true,
+          "resident_children_complete": true
+        },
+        "household": {
+          "description": "Äganderättsboende i småhus i Västerås, där Fredrik bor tillsammans med sina föräldrar och en syskon.",
+          "members": [
+            {
+              "id": "self",
+              "name": "Fredrik Holstensson",
+              "relation": "själv",
+              "age": 30,
+              "co_resident": true,
+              "registered_own_child": false,
+              "household_child_position": true
+            },
+            {
+              "id": "r1",
+              "name": "Anders",
+              "relation": "far",
+              "age": 58,
+              "co_resident": true,
+              "registered_own_child": false,
+              "household_child_position": false
+            },
+            {
+              "id": "r2",
+              "name": "Karin",
+              "relation": "mor",
+              "age": 56,
+              "co_resident": true,
+              "registered_own_child": false,
+              "household_child_position": false
+            },
+            {
+              "id": "r3",
+              "name": "Linnea",
+              "relation": "syster",
+              "age": 26,
+              "co_resident": true,
+              "registered_own_child": false,
+              "household_child_position": true
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "age": 0,
+            "event": "Föds i Sverige"
+          },
+          {
+            "age": 4,
+            "event": {
+              "type": "birth",
+              "person_id": "r3"
+            }
+          },
+          {
+            "age": 14,
+            "event": "Avslutar grundskolan i förtid"
+          }
+        ]
+      },
+      "current_family_errors_reproduced": [
+        "Self household_child_position conflicts with sampled household person position"
+      ],
+      "current_linked_events": 0,
+      "proposed_shape_errors": [
+        "timeline[1].event must be a nonempty prose string; structured family links belong in family_event"
+      ],
+      "expected_future_behavior": "reject"
+    },
+    {
+      "id": "9f0b631d7ac580aa1345b6fd0b5a0ee0",
+      "sample_index": 9,
+      "name": "Anneli Wennerdahl",
+      "kind": "unchanged_saved_generation_excerpt",
+      "source": {
+        "file": {
+          "path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.attempt1.json",
+          "sha256": "642f0b176825def0552429d3dd0849d8d7eb838df2d3ad5d96be94513394a92e"
+        },
+        "life_path": "decoded receipt.text (strict production parse_json)"
+      },
+      "sampled_source": {
+        "path": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+        "sha256": "22cd533f018864b24d8c8a424ad2fc17ac217a2f7332e3d29e9cdff74d00b6d7"
+      },
+      "base": {
+        "age": 65,
+        "age_is_lower_bound": false
+      },
+      "assignments": [
+        {
+          "id": "household_person_position",
+          "value": {
+            "household_type": "ESUB",
+            "position": "Bensm"
+          },
+          "unit": "person",
+          "origin": "empirical_assignment"
+        },
+        {
+          "id": "household_resident_child_count_group",
+          "value": "UB",
+          "unit": "person_in_household",
+          "origin": "empirical_assignment"
+        },
+        {
+          "id": "registered_own_child_count_group",
+          "value": "three",
+          "unit": "person",
+          "origin": "model_prior_assignment"
+        }
+      ],
+      "life": {
+        "family_accounting": {
+          "version": "rich-family-0.1",
+          "own_children_complete": true,
+          "resident_children_complete": true
+        },
+        "household": {
+          "description": "Ensamboende i ett hyrt småhus i Klippan med en katt.",
+          "members": [
+            {
+              "id": "self",
+              "name": "Anneli Wennerdahl",
+              "relation": "själv",
+              "age": 65,
+              "co_resident": true,
+              "registered_own_child": false,
+              "household_child_position": false
+            },
+            {
+              "id": "r1",
+              "name": "Karin",
+              "relation": "dotter",
+              "age": 42,
+              "co_resident": false,
+              "registered_own_child": true,
+              "household_child_position": false
+            },
+            {
+              "id": "r2",
+              "name": "Johan",
+              "relation": "son",
+              "age": 38,
+              "co_resident": false,
+              "registered_own_child": true,
+              "household_child_position": false
+            },
+            {
+              "id": "r3",
+              "name": "Linn",
+              "relation": "dotter",
+              "age": 35,
+              "co_resident": false,
+              "registered_own_child": true,
+              "household_child_position": false
+            }
+          ]
+        },
+        "timeline": [
+          {
+            "age": 0,
+            "event": "Född i Finland",
+            "family_event": null
+          },
+          {
+            "age": 22,
+            "event": "Flyttade till Sverige",
+            "family_event": null
+          },
+          {
+            "age": 25,
+            "event": "Avslutade sin eftergymnasiala utbildning",
+            "family_event": null
+          },
+          {
+            "age": 28,
+            "event": "Gift med sin make",
+            "family_event": null
+          },
+          {
+            "age": 30,
+            "event": "Karin föds",
+            "family_event": {
+              "type": "birth",
+              "person_id": "r1"
+            }
+          },
+          {
+            "age": 34,
+            "event": "Johan föds",
+            "family_event": {
+              "type": "birth",
+              "person_id": "r2"
+            }
+          },
+          {
+            "age": 37,
+            "event": "Linn föds",
+            "family_event": {
+              "type": "birth",
+              "person_id": "r3"
+            }
+          }
+        ]
+      },
+      "current_family_errors_reproduced": [
+        "timeline[4].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[5].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[6].family_event: birth age conflicts with current ages (allowing one year for birthdays)"
+      ],
+      "current_linked_events": 3,
+      "proposed_shape_errors": [],
+      "expected_future_behavior": "reject",
+      "additional_derived_note": {
+        "unchanged_detail": {
+          "id": "d19",
+          "text": "Har ett högt blodtryck som hon håller koll på genom regelbundna besök på vårdcentralen.",
+          "entrypoint_candidate": false,
+          "anchor_ids": [],
+          "origin": "derived",
+          "significance": "supporting"
+        },
+        "supplied_base_fact": {
+          "id": "f006",
+          "text": "Anneli Wennerdahl uppger högt blodtryck.",
+          "fields": [
+            "healthcare_persona"
+          ],
+          "source_ids": [
+            "fhm_health_0_2024"
+          ],
+          "provenance": {
+            "attribute": "health_self_report",
+            "value": true,
+            "source_ids": [
+              "fhm_health_0_2024"
+            ],
+            "cell": {
+              "Sjukdomar och besvär": "13",
+              "Andel och konfidensintervall": "01",
+              "Ålder": "34",
+              "Kön": "01",
+              "År": "2024"
+            },
+            "indicator": "Högt blodtryck",
+            "probability": 0.5429999999999999,
+            "percent": 54.3,
+            "confidence_interval_percent": [
+              52.7,
+              56.0
+            ],
+            "respondent_count": 3311.0,
+            "uniform_draw": 0.49045224634115203,
+            "observation_selection_probability": 0.09090909090909091,
+            "interpretation": "One observed self-report indicator; unobserved conditions unknown; no inferred diagnosis severity, treatment, disability or general health"
+          }
+        },
+        "existing_validation_feedback": "derived requires at least one valid component/base id or other existing detail in anchor_ids",
+        "note": "The blood-pressure condition is source-supported; regular monitoring visits are an elaboration. Do not relabel the condition as unsupported."
+      }
+    }
+  ],
+  "authored_controls": [
+    {
+      "id": "ordinary_prose_optional_null",
+      "kind": "authored_schema_control_not_a_generated_person",
+      "timeline": [
+        {
+          "age": 5,
+          "event": "Började skolan.",
+          "family_event": null
+        }
+      ],
+      "expected_shape_errors": []
+    },
+    {
+      "id": "proper_family_slot",
+      "kind": "authored_schema_control_not_a_generated_person",
+      "timeline": [
+        {
+          "age": 31,
+          "event": "Dottern föds.",
+          "family_event": {
+            "type": "birth",
+            "person_id": "r1"
+          }
+        }
+      ],
+      "expected_shape_errors": [],
+      "note": "With focal72/relative41 the existing arithmetic passes; the real Christer response has not been changed."
+    }
+  ],
+  "proposed_rule": "timeline must be a list of objects; every event is a nonempty prose string; a machine family event belongs only in family_event. Retain the existing optional absent/null family link and existing family counts/arithmetic. Reject malformed shape rather than silently moving or correcting data.",
+  "limits": [
+    "New shape checks alone cannot detect contradictions hidden in ordinary free text without a structured link.",
+    "Unknown relative ages and top-coded focal ages retain the existing uncheckable classification.",
+    "This fixture does not change production source or execute model calls."
+  ]
+}

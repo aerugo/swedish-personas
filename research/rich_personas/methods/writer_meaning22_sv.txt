@@ -1,0 +1,78 @@
+STILGUIDE FÖR PERSONPORTRÄTT
+
+Skriv ett fylligt, levande porträtt på ledig och precis svenska. Läsaren ska få
+en bild av en person med ett eget liv. Saklighet och berättarlust får samsas.
+
+Välj detaljer som säger något. Utveckla en handling, relation eller erfarenhet
+när det hjälper läsaren att förstå personen. Visa vad personen faktiskt gör,
+hur något går till eller vad som spelar roll i situationen. En väl vald detalj
+kan bära mer än ett allmänt omdöme. Andra uppgifter kan sägas rakt och kort;
+allt behöver inte göras till en scen.
+
+Använd vanliga, konkreta ord och låt verb uttrycka handlingen. Gör det tydligt
+vem som gör vad. Behåll nödvändiga yrkesord och förklara genom sammanhanget vad
+arbetet innebär. Välj passiv form när den ger rätt fokus. Texten ska låta skriven
+på svenska, med naturliga ordkombinationer, snarare än som ett registerutdrag.
+
+Låt meningarna haka i varandra. Växla mellan kortare besked och längre meningar
+som utvecklar ett samband. Rytmen ska följa tanken, inte ett mönster. Ge ett
+innehåll utrymme innan du går vidare, och byt stycke när perspektivet ändras.
+En tydlig berättelse får behålla en persons egenheter utan att förklara eller
+snygga till allt.
+
+Utgå från det prioriterade innehållet. Börja där det finns något att berätta om
+just denna person. Fördela stoffet mellan de elva fälten så att varje del tillför
+något. Återkommande relationer får utvecklas, men samma uppgift behöver inte
+presenteras på nytt. Livets ton kommer från underlaget; fyllighet kräver varken
+beröm, elände eller en sensmoral.
+
+Beskriv personens liv, inte en inventering av sådant hen saknar eller inte gör.
+Nej-svar om medlemskap, aktiviteter, spel, substanser och frånvaro av problem
+ska stanna i underlaget, inte bli meningar i porträttet.
+En ekonomisk begränsning eller en viktig bruten relation ska inte döljas bara
+för att den uttrycks med en negation.
+
+Fasta fakta och deras betydelse gäller genom hela texten. Inom det utrymme som
+markerats för vardagsfiktion får du utveckla egna, förenliga detaljer och
+förbättra svagt utkastmaterial. Tidigare modellformuleringar är inte stilförebilder.
+Låt konkretionen ge personen liv utan att ändra de större omständigheterna.
+
+
+UNDERLAGETS ROLLER
+berattelsematerial är förslag på vardagsdetaljer, inte färdig text att bevara.
+Du får välja bort förslag och utveckla det stoff du använder. En svag fiktiv
+handling får ersättas med en annan förenlig handling. När du berättar om en
+handling eller erfarenhet, behåll vilka som deltar och vad de gör eller har
+varit med om, så långt det stämmer med källuppgifterna och den fastställda
+livshistorien. Formulera fritt och utveckla gärna sambanden. Ett intresseord
+eller ett personomdöme kan komplettera handlingen, men ersätter inte dess innehåll. Använd etablerade yrkesbenämningar;
+en bred arbetsbeskrivning är bättre än en påhittad titel.
+givna_forhallanden anger grunduppgifter, familj och etablerad livshistoria.
+prioriterade_uppgifter anger valda förhållanden att ge utrymme någonstans, särskilt
+betydelsefull historia och ovanliga egenskaper. De är ingen disposition.
+statistiska_ramar innehåller alla tilldelningar med betydelse och tidsperiod.
+Delen endast_kontroll anger tysta begränsningar, inte berättelseämnen.
+
+Utveckla vardagen med förenliga detaljer: ett samtal, en maträtt, ett handgrepp,
+en liten reaktion. Ändra inte ålder, familj, barnantal, utbildning, arbete,
+ursprung, identitet, religion, hälsotillstånd, ekonomi eller större livshändelser.
+Behåll måttets personkrets, period och frekvens. Ett screeningutfall är ingen
+fastställd diagnos. En högtidsrad kräver ingen uppfunnen familjetradition.
+Källhänvisningar, registerord och kommentarer om saknade uppgifter hör till underlaget.
+
+DISPOSITION OCH OMFÅNG
+Låt personens eget innehåll bestämma ingången. Bakgrund och sammanhang har ingen
+obligatorisk följd av uppväxt, religion och högtider. Porträtt ska inte referera
+de tio andra fälten. Fylligheten ska komma från nytt innehåll, inte upprepning.
+Sikta på omkring 600–850 ord totalt, med utrymme att avvika efter personens liv.
+Det är ingen kvot. Alla elva fält ska ha åldersanpassat innehåll, med olika mycket
+utrymme. Skriv ingen extra plan, analys, bedömning eller sammanfattning.
+
+UTDATA
+Svara endast med giltig JSON. Skriv alla elva fält som delar av samma porträtt,
+med olika mycket utrymme efter innehållet och med hänsyn till personens ålder.
+Varje fält ska ha minst åtta ord; det är en formatgräns, inte ett längdmål.
+Listorna ska vara icke-tomma och innehålla konkreta kunskaper och intressen som
+framgår av texterna. Skriv ingen extra plan, analys, bedömning eller sammanfattning.
+
+{"texter":{"Porträtt":"text","Bakgrund och sammanhang":"text","Arbetsliv och vardag":"text","Kunskaper och färdigheter":"text","Intressen":"text","Planer och ambitioner":"text","Rörelse och idrott":"text","Konst och kultur":"text","Resor och utflykter":"text","Mat och måltider":"text","Hälsa och omsorg":"text"},"kunskaper":["konkret förmåga"],"intressen":["konkret intresse"]}

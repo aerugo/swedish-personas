@@ -1,0 +1,211 @@
+{
+  "version": "0.4",
+  "reviewed": "2026-11-29",
+  "activation_policy": "This research register does not activate production links. Component prevalence and association evidence are separate.",
+  "relationships": [
+    {
+      "id": "piaac_swe_2023_employee_occupation_domains",
+      "status": "fitted_research_not_active",
+      "variables": [
+        "ISCOSKIL4",
+        "OPEM",
+        "CONS",
+        "EXTR",
+        "AGRE",
+        "EMOS"
+      ],
+      "target_component_ids": [
+        "base:occupation_code",
+        "personality_big_five"
+      ],
+      "instrument": "PIAAC 2023 BFI-2-XS five domains; not ten BFAS aspects",
+      "population": "Swedish current employees age 16–65 with complete included fields; non-institutional survey frame",
+      "n": 2204,
+      "source_year": 2023,
+      "reference_period": "Current employment and current self-reported personality at survey; no causal chronology inferred",
+      "adjustment_set": [
+        "ten age-by-reported-sex cells",
+        "six EDCAT6_TC1 education categories"
+      ],
+      "effect_type": "Survey-weighted multivariate ridge conditional mean model; pooled residual covariance",
+      "effect_artifact": "piaac_occupation_fit_2026-11-29.json",
+      "analysis_code": "fit_occupation_personality.py",
+      "predeclared_plan": "OCCUPATION_FIT_PLAN_2026-11-29.md",
+      "source_url": "https://webfs.oecd.org/piaac/cy2-puf-data/CSV/prgswep2.csv",
+      "source_sha256": "ef813901bbb79435e25b91e9eac852db3b12f27f566414a752149e11b52c439c",
+      "uncertainty": "80 Fay BRR replicate fits, factor 1/(80*(1-.3)^2), full 90-by-90 coefficient covariance; conditional on selected penalty .01 and complete cases",
+      "validation": "One fixed held-out sample of 426: adding occupation increases average five-domain MSE by 0.279%; not a demonstrated predictive improvement. Some source conditional group contrasts remain visible.",
+      "limitations": [
+        "Four occupation groups only; detailed Swedish public occupation codes suppressed.",
+        "Elementary employee group n=59, Kish effective n=49.7; sparse conditional support.",
+        "No direct BFAS aspect coefficients, employer selection mechanism, effect of imprisonment or past personality measurement.",
+        "Complete-case missingness, short-scale measurement, model-selection and target transport uncertainty remain.",
+        "Categorical additive mean model and pooled Gaussian residual use are modeling assumptions."
+      ],
+      "activation_requirements": [
+        "Use the official unique SSYK key and the separately fitted common-education model. Retain baseline fallbacks for ambiguous occupation or unknown education; do not guess split weights.",
+        "Derive calibration weights from the actual target cohort or generator, preserve scope/fallback receipts and validate both conditional and marginal trait distributions. SCB2024 diagnostic weights are not automatically the 2025 target.",
+        "Evaluate whether the coarse link is useful and stable enough, including no-link and stronger-shrinkage sensitivity scenarios.",
+        "Validate ten-aspect propagation, source and target tails, uncertainty draws, full biographies and post-editor drift."
+      ],
+      "crosswalk_artifact": "ssyk_piaac_crosswalk_audit_2026-11-29.json",
+      "crosswalk_status": "Official SSYK unique mappings verified; ambiguous/military/unmapped categories use the baseline. Official SUN/ISCED97 keys now support three shared education groups; the original six-category model still requires a different adjustment set for target application.",
+      "common_education_variant": {
+        "status": "development_recipe_0_28_opt_in_not_accepted",
+        "effect_artifact": "piaac_common_education_fit_2026-11-29.json",
+        "analysis_code": "fit_common_education.py",
+        "predeclared_plan": "COMMON_EDUCATION_PLAN_2026-11-29.md",
+        "education_crosswalk": "education_crosswalk_audit_2026-11-29.json",
+        "adjustment_set": [
+          "ten age-by-reported-sex cells",
+          "three common education groups from SCB and ISCED97 keys"
+        ],
+        "uncertainty": "80 saved Fay BRR coefficient matrices; full 75-by-75 coefficient covariance; shared population-level normal approximation, separate individual residuals",
+        "validation": "Reused 426-person test partition: adding occupation increases average five-domain MSE by 0.274%; no overall predictive benefit, not fresh acceptance.",
+        "sampler": "../../../src/rich_personality_joint.py",
+        "numeric_audit": "joint_sampler_audit_2026-11-29.json",
+        "result": "JOINT_SAMPLER_RESULTS_2026-11-29.md",
+        "target_scope": "Exact implied grounded-population-v1 eligible-employee mixture:2025 population/education with2024 employment/occupation transport; age16–64, known education, unique coarse occupation. Expected fraction40.20%; unsupported cases retain baseline.",
+        "calibration_assumption": "Center education/occupation contrasts and subtract between-group covariance from the existing all-adult cell covariance; retain the existing employee/all-adult marginal assumption. Preserves first two latent moments under the specified mixture, not its full distribution.",
+        "tests": "19 personality tests pass, including seven new; 100k matched numeric employees at strengths0/.5/1, 5k aspect propagation per arm, 100 population parameter draws without covariance failure.",
+        "limitations": [
+          "Only opt-in development, not the default or a validated production recipe. Three complete linked portraits compared descriptively with archived controls show no clear literary advance.",
+          "Source transport, model selection, missingness and instrument uncertainty are not represented by BRR coefficient draws.",
+          "No directly fitted aspect effects or crime/personality coefficient; exact cross-instrument BFAS bridge remains an assumption."
+        ],
+        "generator_target": "../../../src/rich_personality_target.py",
+        "generator_audit": "generator_joint_audit_2026-11-29.json",
+        "integration_results": "GENERATOR_JOINT_RESULTS_2026-11-29.md",
+        "integration": "Recipe0.28 --personality-joint: exact generator-implied weights; point coefficients at strength1; profile/assignment fallback receipts and frozen-input export reconstruction.",
+        "integration_validation": "100k actual bases:40349 linked,39944 changed rounded profiles,0 changed fallback profiles,all base facts preserved;727 rich tests pass. Three complete biographies exported with0 dropped; prose not accepted."
+      }
+    },
+    {
+      "id": "crime_history_personality_candidate_mottus_2012",
+      "status": "full_text_scope_reviewed_tables_unavailable_not_active",
+      "target_component_ids": [
+        "crime_recorded_lagforing_history",
+        "personality_big_five"
+      ],
+      "source_url": "https://www.pure.ed.ac.uk/ws/files/15004863/Longitudinal_associations_of_cognitive_ability_personality_traits_and_school_grades_with_antisocial_behaviour.pdf",
+      "population": "Estonian schoolboys; n=1919; personality/grades measured 2001–2005, judicial records checked 2009",
+      "effect_type": "Ordinal probit/path models: no judicial record, misdemeanour, criminal offense; not a binary logistic effect",
+      "effect_value": null,
+      "uncertainty": null,
+      "adjustment_set": "Manuscript describes personality, cognitive ability and school grades; age/grade adjustment and model variants. Numeric coefficients/covariance not extracted.",
+      "applicability": "Transport and measurement gap: not contemporary Swedish adult lagföring or financial-crime history",
+      "activation_requirements": [
+        "Find a compatible Swedish/Nordic estimate or extract and justify a transported numerical effect with uncertainty.",
+        "Match outcome definition, source population and history window; do not infer financial offence subtype.",
+        "Preserve Swedish base rates, fraud subset and joint dependencies; test sensitivity and prose effects."
+      ],
+      "instrument": "NEO-FFI five domains; not BFI-2-XS or BFAS",
+      "access_status": "21-page web-readable manuscript inspected; referenced results tables absent in that accessible copy; direct local download returned HTTP 403.",
+      "research_result": "CRIME_RELATIONSHIP_RESEARCH_2026-11-29.md"
+    },
+    {
+      "id": "crime_history_personality_candidate_bader_2025",
+      "status": "opt_in_research_integration_not_production_active",
+      "target_component_ids": [
+        "crime_recorded_lagforing_history",
+        "personality_big_five"
+      ],
+      "source_url": "https://doi.org/10.1037/pspp0000537",
+      "public_materials_url": "https://osf.io/au3cm/",
+      "population": "Danish adult voluntary POSAP respondents, N=12496; all-background complete-case models N=12409; 14% response before attention exclusions",
+      "instrument": "Danish observed self-report HEXACO-60 domains, z-standardized; not Big Five/BFAS",
+      "source_year": 2025,
+      "reference_period": "Personality measured October 2021-January 2022; registered convictions 1980-2021",
+      "outcome": "Any registered conviction excluding traffic-law offenses; not an estimate of Swedish lagforing history or financial-crime subtype",
+      "effect_type": "Six separate one-trait plus all-background binomial logistic models; do not combine these six rows into a mutually adjusted vector",
+      "effect_artifact": "crime_relationship_extraction_2026-11-29.json",
+      "analysis_code": "extract_crime_relationship_evidence.py",
+      "research_result": "CRIME_RELATIONSHIP_RESEARCH_2026-11-29.md",
+      "uncertainty": "Printed coefficient standard errors, 95% coefficient/OR intervals and 90% OR intervals; coefficient covariance unavailable; transport uncertainty additional",
+      "adjustment_set": [
+        "age",
+        "sex",
+        "immigration status",
+        "Danish region",
+        "urban residence",
+        "education (1-5 linear score)",
+        "employment status",
+        "mean unemployment over 13 years",
+        "mean income over 20 years"
+      ],
+      "validation": "All four rendered source-table pages inspected; six rows independently parsed from frozen PDF; source R specification inspected, not executed; numeric/source checks pass. No Swedish joint-model or portrait validation.",
+      "activation_requirements": [
+        "Predeclare a supported measurement bridge or explicit sensitivity assumption; no direct HEXACO-to-BFAS relabelling.",
+        "Reconcile nontraffic convictions with the target outcome/history window and source frame. Retain Swedish prevalence and fraud subset.",
+        "Reconcile adjustment sets and existing occupation/domain model; preserve one calibrated joint distribution rather than stacking coefficient nudges.",
+        "Preserve full within-group variation, tails and all ten aspects; compare no-link, weakened and source-reference scenarios with separate parameter uncertainty.",
+        "Assess classifier/editor and all-eleven-field prose drift; a source-table extraction is not production acceptance."
+      ],
+      "research_prototype": {
+        "sampler": "../../../src/rich_personality_history.py",
+        "plan": "HISTORY_COUPLING_PLAN_2026-11-29.md",
+        "result": "HISTORY_COUPLING_RESULTS_2026-11-29.md",
+        "artifact": "../../../artifacts/rich/history_coupling_numeric_v1/results.json",
+        "scope": "50k actual bases;19310 eligible employees age20-64;all history assignments retain model-prior labels",
+        "numerical_result": "Calibration, finite-cohort moment and within-group variation checks pass; all histories fixed; ten aspects propagated to1000 per arm",
+        "interpretation": "Tests consequences and implementation of explicit source-outcome/instrument transport assumptions, not their truth or portrait quality",
+        "pipeline_cli_active": false,
+        "export_integrated": false,
+        "writing_tested": false
+      },
+      "integration_results": "HISTORY_INTEGRATION_RESULTS_2026-11-29.md",
+      "portrait_status": "Three complete development portraits; no literary advancement established."
+    },
+    {
+      "id": "crime_history_strength_candidate_kendler_2016",
+      "status": "screened_instrument_mismatch_not_active",
+      "source_url": "https://doi.org/10.1017/S0033291715001403",
+      "population": "Swedish male cohort N=1653721; psychological strength assessed age 18-20",
+      "instrument": "Nine-point interview psychological-strength score, not a Big Five domain or BFAS aspect",
+      "access_status": "Primary abstract inspected; no numerical Big Five crosswalk extracted",
+      "effect_value": null,
+      "applicability": "Relevant Swedish longitudinal crime evidence; cannot interpret one interview-score point as one SD of conscientiousness, neuroticism or volatility.",
+      "research_result": "CRIME_RELATIONSHIP_RESEARCH_2026-11-29.md"
+    },
+    {
+      "id": "crime_prison_ipip_candidate_eriksson_2010",
+      "status": "screened_selected_population_not_active",
+      "source_url": "https://www.diva-portal.org/smash/get/diva2:354369/FULLTEXT01.pdf",
+      "source_file": "crime_links_sources/swedish_ipip_prison_2010.pdf",
+      "population": "Selected Swedish male prisoners (46), students (32), guards (45)",
+      "instrument": "IPIP five-domain questionnaire",
+      "effect_value": null,
+      "applicability": "Selected group comparison, not population conviction probabilities; cannot transport prison/control mean differences as a calibrated adult history effect.",
+      "research_result": "CRIME_RELATIONSHIP_RESEARCH_2026-11-29.md"
+    },
+    {
+      "id": "crime_prison_ipip_candidate_eriksson_2012",
+      "status": "screened_selected_population_not_active",
+      "source_url": "https://hkr.diva-portal.org/smash/get/diva2:609311/FULLTEXT01.pdf",
+      "source_file": "crime_links_sources/swedish_ipip_prison_2013.pdf",
+      "source_year": 2012,
+      "filename_note": "Cover states spring 2012; local filename preserves the initial retrieval label 2013.",
+      "population": "Selected Swedish prison respondents and recruited nonconvicted controls",
+      "instrument": "Conscientiousness facets/IPIP-NEO and psychopathy; six C facets are not ten BFAS aspects",
+      "effect_value": null,
+      "applicability": "Selection and institutional context differ from population lagforing history; not a direct Swedish adult association coefficient.",
+      "research_result": "CRIME_RELATIONSHIP_RESEARCH_2026-11-29.md"
+    }
+  ],
+  "instrument_bridge_candidates": [
+    {
+      "id": "big_five_hexaco_thielmann_2022",
+      "status": "two_gaussian_measurement_scenarios_derived_not_validated_for_sweden",
+      "source_url": "https://doi.org/10.1177/08902070211026793",
+      "public_data_url": "https://osf.io/download/zv7mb/",
+      "availability_audit": "instrument_bridge_availability_2026-11-29.json",
+      "row_unit": "Study-level observed correlation effects, not respondents",
+      "exact_bfi2_xs_label_found": false,
+      "next_step": "Verify original frames, same-sample covariance and full-BFI-2-to-XS assumptions before a research bridge. No direct correlation-times-logit-coefficient conversion.",
+      "not_evidence_for": "Swedish ten-aspect norms or aspect-specific crime effects",
+      "scenario_artifact": "history_measurement_mappings_2026-11-29.json",
+      "frame_limits": "Kandler meta-analysis N2288 versus source-paper wave N1962 unresolved; Schafer reference manuscript in preparation; no exact BFI-2-XS bridge."
+    }
+  ],
+  "current_decision": "Occupation and transported history links are opt-in development. Recipe 0.29 now carries the fixed-history conditional draw through generation, ten aspects and reconstructable export. Three complete portraits do not establish literary advancement or Swedish transport validity. No production crime/personality link is active."
+}

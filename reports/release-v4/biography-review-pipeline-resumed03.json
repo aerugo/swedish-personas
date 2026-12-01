@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "status": "cohort_review_in_progress",
+  "reviewer": {
+    "kind": "codex_editorial_review",
+    "name": "Codex editorial review",
+    "human_review_claimed": false
+  },
+  "reviewed_count": 3,
+  "profiles": [
+    {
+      "id": "097844c90653e794d5b5ff8907bee11c",
+      "name": "Evert Håkansson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/097844c90653e794d5b5ff8907bee11c.json",
+      "source_profile_sha256": "8023e8497ac3ce8f33c8c5105bb3d1e2a9b645af9bcd2b28fef65ef86a4e5dcf",
+      "source_file_sha256": "6e2eb9066319df1c02838bc259f3d28d9a5bf6967ccf515e0d0d519a6ad5cc0d",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": true,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false
+      },
+      "findings": [
+        {
+          "id": "evert-marriage-duration",
+          "severity": "major",
+          "category": "chronology",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "har varit gifta i 52 år",
+          "replacement": "har varit gifta i 54 år",
+          "finding": "The fixed life timeline puts marriage at age 23 and current age is 77, a 54-year interval; the inherited 52-year phrase conflicts with that chronology.",
+          "evidence": [
+            "base.age",
+            "life_record.timeline[age=23]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "evert-work-corner",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "skills_and_expertise",
+          "target": "texts.skills_and_expertise",
+          "quote": "förrådets arbets hörna",
+          "replacement": "förrådets arbetshörna",
+          "finding": "Correct the split Swedish compound.",
+          "evidence": [
+            "texts.skills_and_expertise"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Married co-resident household, owned flat, no resident children and open four-or-more lifetime own-child group remain separately represented; the named four children are introduced as examples, not an exhaustive total.",
+        "Current age and child birth ages match all four named adult child ages; past technical industrial work remains fictional history rather than a claimed current occupational assignment.",
+        "Self-reported high blood pressure remains compatible with positive general-health and mental-wellbeing endpoints; treatment or clinical severity is not inferred.",
+        "Church membership, no belief in God, unaffiliated identity, occasional religious attendance and practical religious volunteering retain separate meanings.",
+        "Weekly reading, library, photo, diary, documentaries and exercise; monthly dancing, paid leisure and sparse nature/historic visits remain consistent."
+      ],
+      "life_only_warnings": [
+        "The immutable life major-attribute summary says 52 years of marriage although the timeline and current age imply 54; only the final narrative phrase is corrected.",
+        "The life major-attribute provenance labels the four-or-more own-child component as a model prior although the supplied assignment has its own source provenance; the final prose makes no source claim.",
+        "Malformed compounds and an English sitting in original life details remain in the preserved ledger; the final work-corner error is corrected separately."
+      ]
+    },
+    {
+      "id": "a508d6b680173d0c04bef2c64311f67b",
+      "name": "Viktor Mattila",
+      "source_path": "artifacts/releases/v4/biographies/profiles/a508d6b680173d0c04bef2c64311f67b.json",
+      "source_profile_sha256": "3ce2f4c36d1f0fba035eeffd05dff9ab08e01fbe1116f788c0610581ef5730cc",
+      "source_file_sha256": "dc35e1559ff64a3667c5fcd730c5b6e950e8aea1063a8e400e43003615e82a1e",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false,
+        "source_meaning_distortion_found": true
+      },
+      "findings": [
+        {
+          "id": "viktor-heating-affordability",
+          "severity": "major",
+          "category": "source_scope",
+          "field": "persona",
+          "target": "texts.persona",
+          "quote": "Den låga temperaturen är deras sätt att hålla nere elkostnaden.",
+          "replacement": "De har inte råd att hålla bostaden tillräckligt varm, så den låga temperaturen är deras sätt att hålla nere elkostnaden.",
+          "finding": "The assigned E213 endpoint is inability to afford adequate heating; the current wording weakens that constraint into a cost-saving preference. Preserve the separate established emergency buffer.",
+          "evidence": [
+            "components.ulf_E213",
+            "life_record.major_attributes[attribute=Begränsad uppvärmning av bostaden]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "viktor-parent-possessive",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "cultural_background",
+          "target": "texts.cultural_background",
+          "quote": "liksom sina föräldrar",
+          "replacement": "liksom hans föräldrar",
+          "finding": "Use the subject of the elliptical parent clause rather than a reflexive possessive referring back to Viktor.",
+          "evidence": [
+            "texts.cultural_background"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "viktor-union-information",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "professional_persona",
+          "target": "texts.professional_persona",
+          "quote": "facket information",
+          "replacement": "fackets information",
+          "finding": "Correct the missing possessive ending.",
+          "evidence": [
+            "texts.professional_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "viktor-workbench-preposition",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "skills_and_expertise",
+          "target": "texts.skills_and_expertise",
+          "quote": "I förrådets arbetsbänk",
+          "replacement": "Vid förrådets arbetsbänk",
+          "finding": "Correct the spatial preposition: he works at the bench rather than inside it.",
+          "evidence": [
+            "life_record.details[id=d24]"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Sweden birthplace and both parents Sweden-born remain exact, without inferring ancestry from the surname.",
+        "The unmarried cohabiting couple, owned small house, no resident children, no own children and no pets stay distinct from the nearby niece.",
+        "Mother loss at twelve, school completion and work start at nineteen, truck licence at twenty-two, meeting partner at twenty-seven and cohabitation at thirty fit current age thirty-four.",
+        "Validated warehouse tasks, trade industry, union membership without voluntary office and weekly paid gym activity stay within the assigned work and activity scopes.",
+        "Severe sleep difficulty, mild anxiety, good general health and good mental wellbeing are separately represented without a new clinical diagnosis; no alcohol use is respected through alcohol-free drinks.",
+        "Christian affiliation, no belief in God, nonmembership in the Church of Sweden and a sparse funeral service are not treated as mutually exclusive."
+      ],
+      "life_only_warnings": [
+        "The immutable life details frame restricted heating as saving electricity costs; the explicit E213 affordability constraint in the major attributes is restored in final prose.",
+        "The life record purchases lottery tickets as gifts, which does not by itself establish the assigned personal gambling participation; final text does not claim that such purchases prove participation.",
+        "Repeated exhibitions at Skissernas museum coexist with a lower separately drawn museum frequency; the narrative preserves the named experiences, and this venue/category overlap is not treated as evidence of joint draw consistency."
+      ]
+    },
+    {
+      "id": "c7fabccfc04e6cf2a805d09e2712091d",
+      "name": "Magnus Wickberg",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c7fabccfc04e6cf2a805d09e2712091d.json",
+      "source_profile_sha256": "3f372ccfa6101b50828f49f167c6c57b2d70adf0a6ddf2f130b4353f449abc6a",
+      "source_file_sha256": "8fad90db95a0e84ba2d430b06e0a6dc406d942d13a638d3c7e9804c72d65e44d",
+      "status": "revision_required",
+      "read_scope": {
+        "all_eleven_final_texts": true,
+        "both_lists": true,
+        "complete_life_record": true,
+        "base_and_assigned_components": true
+      },
+      "checks": {
+        "major_fixed_demographic_contradiction_found": false,
+        "unsupported_major_family_scope_claim_found": false,
+        "chronology_wording_error_found": false,
+        "source_or_statistical_claim_leak_found": false,
+        "new_diagnosis_or_observed_person_claim_found": false,
+        "natural_swedish_pass": false,
+        "source_meaning_distortion_found": true
+      },
+      "findings": [
+        {
+          "id": "magnus-paid-leisure-affordability",
+          "severity": "major",
+          "category": "source_scope",
+          "field": "sports_persona",
+          "target": "texts.sports_persona",
+          "quote": "En månatlig träningsavgift tycker han inte att ekonomin ska behöva bära.",
+          "replacement": "Han har inte råd med regelbundna fritidsaktiviteter som kostar pengar utanför hemmet, till exempel en månatlig träningsavgift.",
+          "finding": "The paid-leisure assignment says nonparticipation because money is insufficient; the current phrase instead expresses a discretionary preference. Preserve free exercise and occasional outings.",
+          "evidence": [
+            "components.ulf_paid_leisure.value",
+            "components.ulf_paid_leisure.value_sv",
+            "components.ulf_paid_leisure.notes"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "magnus-week-away-adverb",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "travel_persona",
+          "target": "texts.travel_persona",
+          "quote": "En sådan vecka bort",
+          "replacement": "En sådan vecka borta",
+          "finding": "Use the location adverb for a week spent away.",
+          "evidence": [
+            "texts.travel_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        },
+        {
+          "id": "magnus-health-negation-order",
+          "severity": "minor",
+          "category": "swedish_language",
+          "field": "healthcare_persona",
+          "target": "texts.healthcare_persona",
+          "quote": "Magnus skattar sin allmänna hälsa inte som bra eller mycket bra",
+          "replacement": "Magnus skattar inte sin allmänna hälsa som bra eller mycket bra",
+          "finding": "Move the negation into the natural Swedish main-clause position, preserving the specific self-report endpoint rather than inventing poor health or a diagnosis.",
+          "evidence": [
+            "components.health_good_general_health",
+            "texts.healthcare_persona"
+          ],
+          "resolution_instruction": "Apply this exact located correction and preserve every other character.",
+          "status": "confirmed",
+          "reviewed_by": "Codex editorial review"
+        }
+      ],
+      "positive_observations": [
+        "Married but living alone for three years, wife at a separate address and two nonresident adult own children are consistent with register household position and the life timeline.",
+        "Mother Finland-born and father Sweden-born are preserved; the Finland-Swedish identity, Finnish words and food are fictional family details rather than consequences asserted from birthplace alone.",
+        "Eight school years remain below nine years; past warehouse, transport and building-supply work are not promoted to a currently established occupation.",
+        "The saved-for past-year week in Finland is kept separate from inability to afford an annual week away; emergency repair buffer remains distinct from recurring-leisure affordability.",
+        "Boat use is on a friend’s boat, with no household ownership; free weekly exercise, monthly friend visits, practical volunteering and infrequent paid concerts remain separately scoped.",
+        "General health below the positive threshold coexists with good mental wellbeing; the negative high-blood-pressure endpoint is not used to infer overall health or absence of all diagnoses.",
+        "God belief, no affiliation, no services and no regular prayer are allowed as separately drawn facts."
+      ],
+      "life_only_warnings": [
+        "The immutable life detail d19 frames paid-leisure nonparticipation as a preference; the narrative correction restores its financial cause.",
+        "The life record contains an incorrect reder verb form that was not carried into final text.",
+        "The original provenance labels for some registered family counts/positions differ from their supplied component origins; final narrative does not make an empirical source claim."
+      ]
+    }
+  ],
+  "summary": {
+    "major_findings": 3,
+    "minor_findings": 6
+  }
+}

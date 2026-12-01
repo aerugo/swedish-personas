@@ -1,0 +1,42 @@
+{
+  "version": "everyday-realization-library-0.1",
+  "origin": "Codex-authored ordinary fictional drafting material; not survey observations or Swedish prevalence estimates.",
+  "purpose": "Test automatic provision of concrete interaction after the positive authored-material diagnostic. Each addition is optional editable fiction and preserves the complete original note.",
+  "banks": {
+    "child_reading": [
+      "Den som lyssnar vill gissa vad som händer på nästa sida. Ibland bläddrar de tillbaka för att se vem som hade rätt.",
+      "En mening i boken blir ett återkommande skämt mellan dem. De säger den också när boken är undanlagd.",
+      "Ibland kommer en fråga mitt i en mening och den som läser tappar bort raden. De får hjälpas åt att hitta stället igen."
+    ],
+    "shared_blocks": [
+      "De bygger varsin del som sedan ska passa ihop. Förbindelsen mellan delarna blir ofta större än de först hade tänkt sig.",
+      "Den ena bygger en ingång som den andra tycker är för liten. De provar med en figur innan de river något.",
+      "De gör plats för varandras byggen genom att flytta några bitar åt sidan. Till slut är det bara en smal gång kvar mellan dem."
+    ],
+    "shoelaces": [
+      "{focal} vill dra åt den sista öglan själv och håller undan foten tills det är dags.",
+      "Den ena skon blir klar medan {focal} fortfarande berättar något om gårdagen. Sedan måste den andra skon letas fram.",
+      "{focal} provar först själv. När öglan glider isär en gång till räcks skon över för hjälp."
+    ],
+    "nonresident_child_contact": [
+      "När de är tillsammans vill det äldre barnet bestämma vilken mugg det yngre ska få. {focal} ställer fram båda så att barnen får välja själva.",
+      "Det äldre barnet berättar något som hänt och börjar sedan om från början för att få med en sak till. {focal} får vänta med sin fråga.",
+      "Det yngre barnet lämnar ibland kvar en strumpa eller vante. {focal} lägger undan den så att den kan följa med tillbaka nästa gång."
+    ],
+    "digital_help": [
+      "Den som får hjälp vill själv göra det sista klicket. De börjar om från samma sida för att pröva utan anvisningar.",
+      "De skriver ner de få steg som behövs på en lapp. Nästa fråga brukar gälla något annat än det som står där.",
+      "När något ser annorlunda ut på skärmen får de gå tillbaka och leta tillsammans. Det tar ibland längre tid än de trodde."
+    ],
+    "shared_board_game": [
+      "En regel behöver ibland slås upp mitt i en omgång. De låter spelpjäserna stå medan någon letar i häftet.",
+      "Efter en jämn omgång brukar de gå tillbaka till det drag som avgjorde allt och prova vad som annars kunde ha hänt.",
+      "När lådan ska stängas ligger det ofta en spelpjäs kvar under bordet. Den upptäcks när någon redan har hunnit ta på sig jackan."
+    ],
+    "dog_homework": [
+      "När hunden reser sig följer {focal} rörelsen med blicken och drar undan stolen så att tassarna inte kommer i kläm.",
+      "Hunden byter ibland plats just när {focal} ska resa sig. Det blir en liten omväg runt stolen innan arbetet kan fortsätta.",
+      "En leksak hamnar ibland bredvid arbetsplatsen. {focal} flyttar på den med foten och hittar den där igen en stund senare."
+    ]
+  }
+}

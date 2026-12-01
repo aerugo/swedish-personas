@@ -1,0 +1,44 @@
+[
+  {
+    "file": "pew_sweden_2024_methodology.pdf",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/SR_24.06.03_views-of-eu_methodology.pdf",
+    "sha256": "440df44f2617e6767b217910f06ab34dd6e2f08f8f2267bf9dbe74ce2958570b",
+    "bytes": 147073,
+    "retrieved_at_utc": "2026-11-28T22:14:10.756367+00:00"
+  },
+  {
+    "file": "pew_religion_2024_topline.pdf",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/05/PR_2025.05.06_spirituality-around-the-world_topline.pdf",
+    "sha256": "9799732c96f0cf35523b3006ccccdc761728409ef6c86aaa9a7a103b7158bc96",
+    "bytes": 714543,
+    "retrieved_at_utc": "2026-11-28T22:14:11.044433+00:00"
+  },
+  {
+    "file": "pew_affiliation_2024_topline.pdf",
+    "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/03/PR_2025.03.26_international-religious-switching_topline.pdf",
+    "sha256": "a84076136120fd71846756e949875c04b1f1ac54ce7a233dd6fdd027dfbf6d30",
+    "bytes": 524201,
+    "retrieved_at_utc": "2026-11-28T22:14:11.559827+00:00"
+  },
+  {
+    "file": "scb_parity_2020.pdf",
+    "url": "https://www.scb.se/contentassets/554ae88527f64c6796513b37f7f38444/be0701_1970i2018_br_be51br2002korr20200915.pdf",
+    "sha256": "0b9e199cc7b0390717ebb58bff6fd24ba73a6580c6a3f6b25cc6932dad1282f2",
+    "bytes": 1854926,
+    "retrieved_at_utc": "2026-11-28T22:14:12.508412+00:00"
+  },
+  {
+    "file": "sst_religious_landscape_2019.pdf",
+    "url": "https://www.mucf.se/sites/default/files/2025/11/nr-8-sverigesreligiosalandskap_utskrift.pdf",
+    "sha256": "6b5e7199d28b3b4c84dfd2ae349bb90273642fcfb31abad7edccf1820471cb04",
+    "bytes": 3139925,
+    "retrieved_at_utc": "2026-11-28T22:14:14.230352+00:00"
+  },
+  {
+    "file": "novus_religion_2023.pdf",
+    "url": "https://novus.se/egnaundersokningar-arkiv/demografi-religion-och-sprakkunskap/novus-sprakkunskap-religion-och-demografi-202311/",
+    "sha256": "979418b900e9537cfb085f2d8c38f6c09e19d040a70892971b0c8f5a11855021",
+    "bytes": 309289,
+    "retrieved_at_utc": "2026-11-28T22:14:14.765959+00:00"
+  }
+]

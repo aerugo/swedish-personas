@@ -1,0 +1,191 @@
+{
+  "version": "authored-complete-portrait-demonstrations-0.1",
+  "status": "experimental_authored_material_not_evaluated",
+  "authorship": "Two original fictional portraits authored by the Codex assistant for this experiment. No NVIDIA inference, source-person copying or statistical sampling produced these examples.",
+  "purpose": "Demonstrate the complete eleven-field portrait genre, connected development across fields, understated Swedish prose and age-appropriate detail. These are neither population targets nor evidence that this prompt works.",
+  "base_prompt": "research/rich_personas/methods/writer_styleguide_sv_v1.txt",
+  "prompt_file": "research/rich_personas/methods/writer_styleguide_full_examples_v1.txt",
+  "prefix_policy": "The complete stripped v1 guide is an exact unchanged prefix. Only explicit demonstration framing and two complete JSON examples are appended.",
+  "previous_work_read": [
+    "artifacts/rich/gemma_styleguide_v1_8k/profiles.jsonl",
+    "research/rich_personas/methods/writer_styleguide_sv_v1.txt",
+    "research/rich_personas/methods/writer_styleguide_sv_v2.txt",
+    "research/rich_personas/methods/writer_styleguide_sv_v3.txt",
+    "research/rich_personas/methods/GEMMA_STYLE_GUIDE_V2_INDEPENDENT_READING.md",
+    "research/rich_personas/methods/GEMMA_STYLE_GUIDE_EXPERIMENT.md",
+    "research/rich_personas/methods/STYLEGUIDE_V3_EXPERIMENT.md"
+  ],
+  "distinction_from_previous_experiments": "The earlier v2 prompt demonstrated one adult paragraph and one child paragraph while also changing fact encoding, draft selection and ordering. This experiment adds complete eleven-field examples to exact v1, retaining each actual person's full writer payload and underlying life. Earlier v3 changed general guidance and supplied no complete task examples. Neither earlier result isolates the effect of these new demonstrations.",
+  "limits": [
+    "Every example circumstance and event is invented, including household, education, employment, health descriptions, habits and exact frequencies. No example trait is an empirical population estimate.",
+    "Both examples intentionally depict ordinary comfortable lives; they do not prescribe a tone, household composition, adversity rate or demographic distribution for the generated cohort.",
+    "Complete examples can induce copying of names, events, cadence, hobbies and field structure despite explicit non-transfer instructions. Output reading must check this.",
+    "Both examples concern school-age or working-age people. They do not demonstrate infancy, retirement, disability, unusual family configurations or all source-measure boundaries.",
+    "The examples do not establish a successful method for resolving contradictory life drafts and source constraints.",
+    "The demonstration increases input tokens. The paired experiment's context/output budget must be declared separately; production writer limits remain unchanged.",
+    "Word and schema checks establish format only. They do not establish prose quality, cultural representativeness or downstream improvement."
+  ],
+  "examples": [
+    {
+      "id": "authored_adult_nora_sandell",
+      "identity": {
+        "name": "Nora Sandell",
+        "age": 46,
+        "municipality": "Alingsås",
+        "occupation": "bibliotekarie"
+      },
+      "declared_fictional_continuity": [
+        "Nora is married to Oskar. Their daughter Märta is sixteen and their son Hjalmar twelve; all four live together.",
+        "She studied library and information science in Borås and moved to Alingsås when Märta was two. Family finances permit ordinary discretionary purchases and a modest summer rental.",
+        "A gardening connection with neighbour Leena, household cooking, work-specific actions and shared film evenings develop different parts of her life.",
+        "The example contains a self-description of general health as good, without asserting freedom from illness or deriving personality from health."
+      ],
+      "portrait": {
+        "texter": {
+          "Porträtt": "Nora Sandell är 46 år och bor i Alingsås. På fredagskvällarna äter hon gärna länge, också när barnen har lämnat bordet. Hon och Oskar pratar vidare medan disken står kvar. Ibland kommer sextonåriga Märta tillbaka för att berätta något hon kommit på. Nora tycker om de där samtalen som börjar med en fråga om skjuts och sedan tar en annan riktning. Själv har hon ofta något från dagen att berätta.",
+          "Bakgrund och sammanhang": "Familjen flyttade till Alingsås när Märta var två. Nora hade studerat biblioteks- och informationsvetenskap i Borås och arbetat några år på bibliotek. Oskar fick ett nytt jobb och de hittade ett radhus med en liten trädgård. Sedan föddes Hjalmar, som nu är tolv. De är gifta och har bott kvar. Nora känner flera av grannarna sedan barnen var små; hon och Leena på andra sidan häcken började prata när de hämtade på samma förskola. Hushållets inkomster räcker till räkningar, sparande och sådant de vill göra på fritiden.",
+          "Arbetsliv och vardag": "Nora arbetar som bibliotekarie. Vissa förmiddagar tar hon emot skolklasser, andra sitter hon med bokinköp eller tjänstgör vid informationsdisken. En besökare kan minnas omslaget men ha glömt både titel och författare. Då frågar Nora vidare och provar olika sökningar, ibland tillsammans med en kollega. Hon har också hand om en bokcirkel. Inför träffarna läser hon med en blyertspenna till hands och markerar några ställen att återvända till om samtalet stannar av. Ett par kvällar i månaden arbetar hon sent.",
+          "Kunskaper och färdigheter": "Hon kan söka i bibliotekets katalog på flera sätt och skilja mellan olika upplagor av samma bok. När någon vill låna digitalt visar hon stegen på besökarens egen telefon. Hemma syr hon upp byxor och lagar trasiga sömmar. Märta brukar prova framför spegeln medan Nora sätter nålar där fållen ska hamna.",
+          "Intressen": "I trädgården odlar Nora tomater, bönor och dahlior. Fröpåsarna ligger tillsammans med hennes anteckningar om vad hon sådde förra våren. Leena får plantor som blir över och lämnar ibland en kruka vid deras dörr. De går runt i varandras trädgårdar och tittar på det som kommit upp, med kaffekopparna i händerna.",
+          "Planer och ambitioner": "Till nästa vår vill Nora ordna ett plantbyte på gården. Hon tänker fråga Leena om de kan ställa ut ett bord tillsammans. På arbetet vill hon pröva en bokcirkel med kortare texter, så att även den som har svårt att hinna läsa en hel roman kan vara med.",
+          "Rörelse och idrott": "Nora simmar på söndagsmorgnarna. Oskar följer med ibland, men de brukar simma i olika banor och träffas vid utgången efteråt. Under sommarhalvåret cyklar hon till jobbet. På hemvägen stannar hon vid mataffären om det behövs något till middagen.",
+          "Konst och kultur": "Hon ser gärna film med sin vän Cecilia. De turas om att välja och stannar ofta kvar på ett kafé efteråt. Nora kan tycka bättre om en film när Cecilia pekar på något hon själv missat. Hemma läser hon romaner i soffan och återvänder gärna till gamla favoriter.",
+          "Resor och utflykter": "Förra sommaren hyrde familjen en stuga vid kusten i en vecka. De badade, handlade i hamnen och gjorde en dagsutflykt som Hjalmar hade valt. Nora vill gärna återvända, men Märta har föreslagit en stad med fler saker att göra på egen hand. De har börjat titta på olika alternativ tillsammans.",
+          "Mat och måltider": "Nora lagar gärna fisk med kokt potatis och en sås med citron och dill. Hon smakar av direkt ur kastrullen och ber Oskar göra detsamma. På vardagarna turas de om att laga mat efter vem som kommer hem först. Hjalmar har lärt sig steka pannkakor och vill helst sköta hela omgången själv.",
+          "Hälsa och omsorg": "Nora beskriver sin allmänna hälsa som bra. Hon brukar bli sömnig vid tiotiden och går då och lägger sig, även om de andra sitter uppe. När barnen ska till tandläkaren delar hon och Oskar på att följa med, beroende på hur deras arbetsdagar ser ut."
+        },
+        "kunskaper": [
+          "Söka efter böcker i bibliotekskatalogen",
+          "Leda en bokcirkel",
+          "Visa hur digitala lån fungerar",
+          "Sy upp byxor"
+        ],
+        "intressen": [
+          "Odla grönsaker och dahlior",
+          "Romaner",
+          "Film",
+          "Simning"
+        ]
+      },
+      "format_checks": {
+        "eleven_fields": true,
+        "nonempty_lists": true,
+        "word_count_definition": "Whitespace-separated words across the eleven text values only, excluding field labels and lists.",
+        "text_words": 619,
+        "field_words": {
+          "Porträtt": 70,
+          "Bakgrund och sammanhang": 87,
+          "Arbetsliv och vardag": 79,
+          "Kunskaper och färdigheter": 51,
+          "Intressen": 51,
+          "Planer och ambitioner": 48,
+          "Rörelse och idrott": 38,
+          "Konst och kultur": 48,
+          "Resor och utflykter": 50,
+          "Mat och måltider": 52,
+          "Hälsa och omsorg": 45
+        },
+        "schema_validation_errors": []
+      }
+    },
+    {
+      "id": "authored_child_otto_hedman",
+      "identity": {
+        "name": "Otto Hedman",
+        "age": 10,
+        "municipality": "Sundsvall",
+        "current_activity": "elev i fjärde klass"
+      },
+      "declared_fictional_continuity": [
+        "Otto lives in Sundsvall with parents Annika and Jens and his fifteen-year-old brother Isak. He attends fourth grade and has lived in the same apartment since preschool age.",
+        "Nila is a school friend who lives in another building nearby. Their bus game becomes mapmaking and a planned visit, without implying a future career or universal personality trait.",
+        "His grandfather lives in Härnösand. A real fictional outing gives the travel field content without reintroducing the whole household.",
+        "Sleep and dental-care passages describe ordinary care and preferences, without assigning a diagnosis, overall health category or exceptional developmental competence."
+      ],
+      "portrait": {
+        "texter": {
+          "Porträtt": "Otto Hedman är tio år och bor i Sundsvall. Han vill gärna sitta långt fram i bussen så att han ser vägen. När vännen Nila är med gissar de vilken hållplats som kommer härnäst. Hemma har de börjat rita en egen busslinje. Den går förbi skolan, badhuset och Nilas port, men också till en ö som de har hittat på. Otto har bestämt att sista turen ska vänta tills alla hunnit med.",
+          "Bakgrund och sammanhang": "Nila går i Ottos klass och bor i ett annat hus på samma gård. De lärde känna varandra på förskolan. Otto bor med sina föräldrar Annika och Jens och sin femtonårige bror Isak. Lägenheten har varit deras hem så länge han kan minnas. Han och Isak hade tidigare samma rum, men nu har Otto fått det mindre rummet bredvid köket. Han går fortfarande in till sin bror för att visa något eller fråga om de ska spela. Ibland blir han kvar och tittar på medan Isak spelar med sina kompisar.",
+          "Arbetsliv och vardag": "Otto går i fyran. På morgonen går han och Nila tillsammans till skolan; den som kommer ut först väntar vid cykelstället. Han tycker om geografi och att arbeta med kartor. När klassen skriver längre texter brukar han först berätta för Nila vad han tänker skriva, innan han börjar på datorn. Efter skolan är han på fritids några dagar i veckan. Där väljer han ofta byggrummet, särskilt när det finns tid att låta ett bygge stå kvar till nästa dag.",
+          "Kunskaper och färdigheter": "Han kan läsa en enkel karta, hitta deras gata och följa vägen till skolan med fingret. På datorn flyttar han bilder och ändrar storleken så att de får plats i en text. Hemma gör han smörgåsar åt sig själv och använder mikron för att värma en portion mat som en förälder har ställt undan.",
+          "Intressen": "Otto och Nila bygger stationer av klossar till sin busslinje. De skriver hållplatsnamn på papperslappar och spelar in utrop med en gammal telefon. Nila vill ha en hållplats vid ett slott; Otto håller på att rita vägen dit. När han leker ensam kan bussarna få stå kvar medan han bygger något helt annat bredvid.",
+          "Planer och ambitioner": "Just nu vill Otto göra en större karta som får plats på väggen. Han har frågat om de kan tejpa ihop flera papper. Han vill också åka hela vägen till ändhållplatsen på den vanliga bussen och se vad som finns där. Jens har sagt att de kan göra det en helg.",
+          "Rörelse och idrott": "En kväll i veckan tränar Otto gymnastik. Han tycker mest om att hoppa och landa på de tjocka mattorna. På gården spelar han ofta boll med några andra barn. De räknar stolparna under balkongen som mål och bestämmer lagen när de ser vilka som kommer ut.",
+          "Konst och kultur": "På bildlektionerna använder han gärna vattenfärger. Han börjar ibland måla innan han vet vad det ska föreställa. Hemma läser han serieböcker i sängen. Isak lånar ut några av sina gamla och visar vilka han tyckte bäst om. När de ser film tillsammans brukar Otto vilja se en som Isak redan har sett.",
+          "Resor och utflykter": "Morfadern bor i Härnösand. Vid senaste besöket gick de ner till vattnet och åt medhavda smörgåsar på en bänk. Morfar pekade ut huset där han hade arbetat. Otto frågade hur det såg ut inuti och ville veta om hans gamla skrivbord fanns kvar. På hemvägen somnade han i bilen.",
+          "Mat och måltider": "Otto tycker om ugnspannkaka med lingonsylt. När Jens gör den får Otto mäta upp mjölet och hälla i mjölken medan pappan vispar. Vid bordet tar han gärna en bit från kanten först. På lördagarna äter familjen frukost senare än vanligt, och Otto brukar duka fram innan han går och hämtar Isak.",
+          "Hälsa och omsorg": "När Annika säger god natt vill Otto ofta berätta en sak till. Hon sätter sig på sängkanten en stund, sedan får boken ligga kvar till nästa kväll. Hos tandläkaren vill han veta vad som ska hända innan stolen fälls bakåt. Jens följer med och sitter på stolen bredvid."
+        },
+        "kunskaper": [
+          "Läsa en enkel karta",
+          "Placera och ändra storlek på bilder i en text",
+          "Göra smörgåsar",
+          "Mäta upp ingredienser"
+        ],
+        "intressen": [
+          "Rita kartor och hitta på busslinjer",
+          "Bygga med klossar",
+          "Serieböcker",
+          "Gymnastik"
+        ]
+      },
+      "format_checks": {
+        "eleven_fields": true,
+        "nonempty_lists": true,
+        "word_count_definition": "Whitespace-separated words across the eleven text values only, excluding field labels and lists.",
+        "text_words": 646,
+        "field_words": {
+          "Porträtt": 72,
+          "Bakgrund och sammanhang": 90,
+          "Arbetsliv och vardag": 79,
+          "Kunskaper och färdigheter": 54,
+          "Intressen": 54,
+          "Planer och ambitioner": 51,
+          "Rörelse och idrott": 46,
+          "Konst och kultur": 52,
+          "Resor och utflykter": 49,
+          "Mat och måltider": 51,
+          "Hälsa och omsorg": 48
+        },
+        "schema_validation_errors": []
+      }
+    }
+  ],
+  "base_prompt_sha256": "14b5407150c870be2730ecad7b686dda39e292abe7227de21263bd43d7e6e16b",
+  "prompt_file_sha256": "a95fabe00177caf7f135ec2f6b0851255a9e9ce80d12deb78bf3e8a2bc9ad25e",
+  "prompt_characters": 13545,
+  "base_characters": 4668,
+  "appended_characters": 8877,
+  "prior_file_hashes": {
+    "artifacts/rich/gemma_styleguide_v1_8k/profiles.jsonl": "3b35aa88f93825088baa5c2a370a1c9945d31909e0551bc8c93584fa3bc8c724",
+    "research/rich_personas/methods/writer_styleguide_sv_v1.txt": "ac8e769ad1c722feaccce3d85155a5f6ea3127e5889bc73906dff6a09ce2b7b5",
+    "research/rich_personas/methods/writer_styleguide_sv_v2.txt": "517a707979ca2c7c6cd17b2bed855ab3f485d95e84d086b11489595124780a92",
+    "research/rich_personas/methods/writer_styleguide_sv_v3.txt": "2198d3942c828f42908a855bff4ffb4a2caf7e2af578fe325e6924ca66760514",
+    "research/rich_personas/methods/GEMMA_STYLE_GUIDE_V2_INDEPENDENT_READING.md": "60f26716c6824deb5630cc12f6e0385e6be7c3902251e2286ba4cadad43bc5a7",
+    "research/rich_personas/methods/GEMMA_STYLE_GUIDE_EXPERIMENT.md": "7930da3aa3c1c358038f2ba22c865b731d3034890f4e4ef2a594e3c74e123ea4",
+    "research/rich_personas/methods/STYLEGUIDE_V3_EXPERIMENT.md": "8fd824b8cbbeba3a9d8535c99bd86199db8c773ebe37895d3730a7b2e7cceddf"
+  },
+  "prompt_validation": {
+    "v1_prefix_exact": true,
+    "base_prompt_matches_known_v1_sha256": true,
+    "demonstrations": 2,
+    "api_inference_calls": 0,
+    "primary_names_and_municipalities_distinct_from_fixed_eight": true,
+    "adult_occupation_distinct_from_four_established_worker_titles": true
+  },
+  "editorial_review": {
+    "status": "parent_and_independent_codex_agent_readings_completed_frozen_for_experiment",
+    "changes": [
+      "Replaced the clumsy adult arts relative clause with a direct sentence after parent reading.",
+      "Clarified that the requested output concerns the persona in the actual input, avoiding the phrase real task."
+    ],
+    "not_a_claim": "Authored-example reading is not evidence of downstream model effectiveness.",
+    "reviewer_scope": "Two assistant readings of all eleven fields and both lists in each authored example; not a human panel, model-generated output review or statistical audit.",
+    "remaining_experimental_risks": [
+      "Otto’s bus/map motif develops across several fields and may become overused in generated children.",
+      "Both examples include dental accompaniment, which may become a stock substitute for individual health/care material.",
+      "Nora’s explicitly invented good-health self-rating must not become an unassigned default in other people.",
+      "A shared ordinary activity or comfortable life alone is not evidence of copying; identify distinctive imported content or unjustified facts."
+    ]
+  }
+}

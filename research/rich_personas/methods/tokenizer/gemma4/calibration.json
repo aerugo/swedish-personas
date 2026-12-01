@@ -1,0 +1,233 @@
+{
+  "method": "official-gemma4-text-template-plus-calibrated-offset-1.0",
+  "calibration_n": 28,
+  "provider_offset": 1,
+  "scope": "Sixteen archived life/writer requests plus twelve composition requests. Exact agreement with offset on these receipts does not guarantee future provider behavior.",
+  "safety_reserve": 64,
+  "receipts": [
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/19a83db5769a9e637dd6ada04fcb4f97/life.attempt1.json",
+      "sha256": "0a4b763764f20fbeb13b4f0a7148ba162e96994c6cb3da1ab9612b6927f1ee40",
+      "local_tokens": 21618,
+      "provider_prompt_tokens": 21619,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/19a83db5769a9e637dd6ada04fcb4f97/prose.attempt1.json",
+      "sha256": "a561c64f206e2060c3067825c399dca9ebee6217380b89e70187aaa88d0f8af5",
+      "local_tokens": 23164,
+      "provider_prompt_tokens": 23165,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/33658f56824a4c6838be9d8328b11537/life.attempt1.json",
+      "sha256": "90b0693832410a9f45eba810a553ac719046cf5b54f1cc73410f14e67753c78c",
+      "local_tokens": 21483,
+      "provider_prompt_tokens": 21484,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/33658f56824a4c6838be9d8328b11537/prose.attempt1.json",
+      "sha256": "3499c3ed3f6d5b6c152e3b18f261bf1ce257a13dbb59d8ca2a40f541300662ea",
+      "local_tokens": 23056,
+      "provider_prompt_tokens": 23057,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/6ae817a8c3c32d8710723db306e19254/life.attempt1.json",
+      "sha256": "d01853287d18d46512f6855d9bf06f3abd13da02530a19fe2033c42c084806a9",
+      "local_tokens": 21774,
+      "provider_prompt_tokens": 21775,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/6ae817a8c3c32d8710723db306e19254/prose.attempt1.json",
+      "sha256": "2ad7a1dface6d6709b309cdb601fa573c5f80c64a6cc8144311c19fc320babb4",
+      "local_tokens": 23568,
+      "provider_prompt_tokens": 23569,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/a3aa90d1d12ede6e4624d8fee800dc47/life.attempt1.json",
+      "sha256": "8727495d74af99dbcf0a3b24767261a4c6043c762bf5c9266b5bfb40389cfbc3",
+      "local_tokens": 21198,
+      "provider_prompt_tokens": 21199,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/a3aa90d1d12ede6e4624d8fee800dc47/prose.attempt1.json",
+      "sha256": "b8a23f53f1668d9b135bc44447a5c62c46d28ad47eda6acbe3adac525d1fc10e",
+      "local_tokens": 23062,
+      "provider_prompt_tokens": 23063,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/a5e15371091a6fa53da2b57ed7183d46/life.attempt1.json",
+      "sha256": "42f7d0826981fec8f4094682137e5f3bd8e3ea2721135442cd583efe6b88a6d8",
+      "local_tokens": 6150,
+      "provider_prompt_tokens": 6151,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/a5e15371091a6fa53da2b57ed7183d46/prose.attempt1.json",
+      "sha256": "73037d4d10f2f89105e7fb8695e4ec74fc5e34586206cc9216a581f0fde27c4f",
+      "local_tokens": 5746,
+      "provider_prompt_tokens": 5747,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/b5aff478f73fa113f523f4fd1abc0d88/life.attempt1.json",
+      "sha256": "95252f169743ec7b7acacbbcfb61098b2e444a1ce43d07b4a138f31c46c9a9ea",
+      "local_tokens": 18973,
+      "provider_prompt_tokens": 18974,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/b5aff478f73fa113f523f4fd1abc0d88/prose.attempt1.json",
+      "sha256": "7ad6accc3b13ffde895c341e15259d5beb1f6faa418b074d296586913f65787f",
+      "local_tokens": 20990,
+      "provider_prompt_tokens": 20991,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/ed32b463cbbd3a0914b255ddb9de0151/life.attempt1.json",
+      "sha256": "22a506460ada458c29f5f9228a8f701e1810d6364892a7027443096c574958af",
+      "local_tokens": 15762,
+      "provider_prompt_tokens": 15763,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/ed32b463cbbd3a0914b255ddb9de0151/prose.attempt1.json",
+      "sha256": "b637656793eae207d8506ed62ff7b2e6d9eb391eada1de394e3b85f2d950e5e0",
+      "local_tokens": 15863,
+      "provider_prompt_tokens": 15864,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/efb5ebbcacb7983850909e61fd81a7e4/life.attempt1.json",
+      "sha256": "328088a6c715a7c90ba4c34111ca01d5ed8edf6b9667981beae086a182bc7d27",
+      "local_tokens": 5519,
+      "provider_prompt_tokens": 5520,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_notes_work_v1_replay8/stages/efb5ebbcacb7983850909e61fd81a7e4/prose.attempt1.json",
+      "sha256": "7ba4bf4c84d97408710d23b8ce490d76c7fd01ef72f413addb07f361172d8ba5",
+      "local_tokens": 5255,
+      "provider_prompt_tokens": 5256,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/combined/stages/19a83db5769a9e637dd6ada04fcb4f97/prose.attempt1.json",
+      "sha256": "9742ab9f47a760e8908a0d6a0444b7d4ef5b1dc5b9742f0d6d153a27be84c02c",
+      "local_tokens": 23190,
+      "provider_prompt_tokens": 23191,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/combined/stages/6ae817a8c3c32d8710723db306e19254/prose.attempt1.json",
+      "sha256": "324599a870ecdcbdc711f7c209519200300e786c357c68ecba4849c00ccb0483",
+      "local_tokens": 23594,
+      "provider_prompt_tokens": 23595,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/combined/stages/a5e15371091a6fa53da2b57ed7183d46/prose.attempt1.json",
+      "sha256": "25f67ce9d6d24bc038d101940e204f9d546eaedce737cff598e2770b7b24ea67",
+      "local_tokens": 5772,
+      "provider_prompt_tokens": 5773,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/control/stages/19a83db5769a9e637dd6ada04fcb4f97/prose.attempt1.json",
+      "sha256": "0d8268487987b6d52ca0491dfac188c94253f2ac47915828b0fb2f259b2e9575",
+      "local_tokens": 23164,
+      "provider_prompt_tokens": 23165,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/control/stages/6ae817a8c3c32d8710723db306e19254/prose.attempt1.json",
+      "sha256": "2474a6cf6d081790beddb98d98df254304bfbe3cdc2e0ddfac02c40fadaa89e2",
+      "local_tokens": 23568,
+      "provider_prompt_tokens": 23569,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/control/stages/a5e15371091a6fa53da2b57ed7183d46/prose.attempt1.json",
+      "sha256": "b0aa85a8fe8fe823f39de998bd25f788cf64ef774bb979b446d91fb7886a4097",
+      "local_tokens": 5746,
+      "provider_prompt_tokens": 5747,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/overview_last/stages/19a83db5769a9e637dd6ada04fcb4f97/prose.attempt1.json",
+      "sha256": "124109874802c1e2420c59ee3b5f8033794f4a647b8b699892ab0157f84a6bcd",
+      "local_tokens": 23185,
+      "provider_prompt_tokens": 23186,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/overview_last/stages/6ae817a8c3c32d8710723db306e19254/prose.attempt1.json",
+      "sha256": "7cb002a8d41226279b46dfcf5e25b5a20472b0bff511af58d33b42e99f44d6a2",
+      "local_tokens": 23589,
+      "provider_prompt_tokens": 23590,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/overview_last/stages/a5e15371091a6fa53da2b57ed7183d46/prose.attempt1.json",
+      "sha256": "cc9cda934afc6b03204be0a0e986b472a4bf126e53e67beb486d0fa31d1147dc",
+      "local_tokens": 5767,
+      "provider_prompt_tokens": 5768,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/reuse_permission/stages/19a83db5769a9e637dd6ada04fcb4f97/prose.attempt1.json",
+      "sha256": "1dc3c3ed70a1068beaf65c3bbe268d74715abeeb1b2a35e9a66153773a249d5c",
+      "local_tokens": 23169,
+      "provider_prompt_tokens": 23170,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/reuse_permission/stages/6ae817a8c3c32d8710723db306e19254/prose.attempt1.json",
+      "sha256": "44e7d41ff109874cd13c9e904cddf1394c75c864070b78100595e6d5dbbe2357",
+      "local_tokens": 23573,
+      "provider_prompt_tokens": 23574,
+      "observed_offset": 1
+    },
+    {
+      "path": "artifacts/rich/gemma_portrait_composition_v1_probe3/arms/reuse_permission/stages/a5e15371091a6fa53da2b57ed7183d46/prose.attempt1.json",
+      "sha256": "f176e862ddcdfcfbf33addbfb22381a053e43ee19712b9268e2d9b987e36dfb0",
+      "local_tokens": 5751,
+      "provider_prompt_tokens": 5752,
+      "observed_offset": 1
+    }
+  ],
+  "tokenizer_revision": {
+    "model": "google/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "files": {
+      "tokenizer.json": {
+        "url": "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer.json",
+        "bytes": 32169626,
+        "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+      },
+      "tokenizer_config.json": {
+        "url": "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer_config.json",
+        "bytes": 3082,
+        "sha256": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+      },
+      "chat_template.jinja": {
+        "url": "https://huggingface.co/google/gemma-4-31B-it/resolve/842da3794eaa0b77d5f08bae87a17459d91ff475/chat_template.jinja",
+        "bytes": 18683,
+        "sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4"
+      }
+    }
+  },
+  "asset_sha256": {
+    "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+    "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+    "research/rich_personas/methods/gemma_token_budget.py": "e99055873c5f37bc075aed7368e99eb076b3f84731049f6c53d533e70490a87c"
+  }
+}

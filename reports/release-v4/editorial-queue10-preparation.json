@@ -1,0 +1,163 @@
+{
+  "schema_version": "editorial-queue-preparation-1",
+  "recorded_utc": "2026-12-01T06:51:50.929324+00:00",
+  "status": "prepared_not_launched",
+  "queue": {
+    "path": "artifacts/releases/v4/editorial-jobs-10.json",
+    "sha256": "217817ed2ead34fb1015387eef951ea96a232e0806f367547ea0f8631f4cb3eb"
+  },
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime-v2",
+    "source_files": 116,
+    "manifest_sha256": "124695d9efc1dfc45bb6a508620740cec6e83fa4ea05f41ab1fd592e2f68ab30"
+  },
+  "approval": {
+    "path": "reports/release-v4/inference-resume-approval.json",
+    "sha256": "68b7f8dd61edb6ffb71d73bffdbe22640380d7c1a2fc60cc2e2c0148c002f084"
+  },
+  "previous_queue_finished_log": {
+    "path": "artifacts/releases/v4/editorial-queue09.log",
+    "sha256": "566c565e0cd1aaf6387838d38cdc64d0658268d32ef2f7f003d1cdcd519554a6"
+  },
+  "job_count": 6,
+  "finding_count": 21,
+  "severity_counts": {
+    "minor": 15,
+    "major": 6
+  },
+  "review_sources_at_preparation": [
+    {
+      "path": "reports/release-v4/biography-review-root.json",
+      "sha256": "af77ddb26fdef05dee6e1cd74893c327fd989c17d379b5aefbca6fa0abecd259"
+    },
+    {
+      "path": "reports/release-v4/biography-review-code-remaining.json",
+      "sha256": "6cc517c5cee962cc6a273107090aba8e888f23267c3e173bc209dfb46b61de42"
+    },
+    {
+      "path": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "sha256": "ea2e410d27647d5f2abce75915b66a375b736d591467fa2b4d3105a9d6049998"
+    },
+    {
+      "path": "reports/release-v4/biography-review-population-remaining.json",
+      "sha256": "7a091f3512322347ff076fe2f714c0d4f869cb9aa3d3e2a4cf2d9496143caedf"
+    }
+  ],
+  "binding_policy": "Selected individual complete review entries, exact source file and profile hashes, exact findings and patch. Later appends for other profiles do not alter these bindings.",
+  "job_bindings": [
+    {
+      "id": "76f978595d79b1f256d3be048b198a66",
+      "review_source": "reports/release-v4/biography-review-root.json",
+      "review_entry_sha256": "1bac974b5f2c1af738fd57334c2a31f3a9b97614c9fade4a0634e529ebce6c91",
+      "source_profile_sha256": "aeaeae3b5e51b4ec0a3dfb070a5582fc538ab623e59550aedb383577c4a9a2cb",
+      "source_file_sha256": "95eae722268bad84caf1d01645e34a4282aeb247047d63a826a47e8bfa727136",
+      "findings_sha256": "c94e3d40ea6c6ffd3801a4d7e8a8714b94e7e4c72dd4d7b79350c42182c1b56d",
+      "expected_patch_sha256": "9422725c1a9df6c96e23f384dd4db28d6648ada40bf62c0c7561d51aac9f3418",
+      "finding_ids": [
+        "tobias-gymnasiet-genitive",
+        "tobias-summer-stay-idiom",
+        "tobias-digital-games-frequency",
+        "tobias-woods-frequency"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "9161a2977fa86ccd736f10dfdffb0d71",
+      "review_source": "reports/release-v4/biography-review-root.json",
+      "review_entry_sha256": "c2b1938de9e7fea45732d75e75c2977f002136c08b5578076c8d69b4272b6304",
+      "source_profile_sha256": "edede69c5c1ca3fd7eca1bff71ea2374246b13e7c0ac6aba7b8676a20781a8ee",
+      "source_file_sha256": "e07734d836ca5ad3e5e0800a33eb865701c497ce516b6b9b82d3fdef15af6034",
+      "findings_sha256": "4c3818e09a5cc5cf2a9d93a63fa3e6f9186f1b836905c4753eda6d2e3d8c2840",
+      "expected_patch_sha256": "0945d9e5263e7f801e58a8d988b7f472c4a767a6f00309625184ade49d0ab2c3",
+      "finding_ids": [
+        "lena-museum-negative",
+        "lena-new-potatoes",
+        "lena-health-clause"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "ae39f31aeab56616ef4c7a6796cbb940",
+      "review_source": "reports/release-v4/biography-review-population-remaining.json",
+      "review_entry_sha256": "40539116cb0da8636e9304efe43681b1a4b924573c744c8b3a0ba1ca2a5880bb",
+      "source_profile_sha256": "9bf987e771ae327d29082ec97dcdc3d892ae459f793f5f0a98c3727b79ea9ae2",
+      "source_file_sha256": "4b690df0d1b30b71b804822ea2cd79eaeb29ef246d553820c6af78e5fad61575",
+      "findings_sha256": "de3543ed1e39e813dcce322408f71976b5ada21e87e77fd247224b5f4509a2ac",
+      "expected_patch_sha256": "8d335432def2d039327e82db6db8a7c10bd773b184789a0d51b019b17b5c0a3a",
+      "finding_ids": [
+        "oscar-hamna-hos",
+        "oscar-latest-residence-ground",
+        "oscar-thesis-adjective",
+        "oscar-resident-children-scope",
+        "oscar-screening-aside"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "09cc54642bc4b165053ca996b33aac00",
+      "review_source": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "review_entry_sha256": "37681fdbac0d1e6ae16b94dcf71a2808184790e8f6878fd6a011fe36294572ab",
+      "source_profile_sha256": "b7df10c5bb301ce2d567dba027e750807602ec3ab1f8b803105cd225e754a421",
+      "source_file_sha256": "b5a3800aa48afad767483eecac39193e52fb69041c3a48867460ed1fdec8e8e8",
+      "findings_sha256": "bd3e10007812a99c516214a96f477dbef595e3708126687d81bb8f7523cda35e",
+      "expected_patch_sha256": "db6d4840e72a6f2a9fc960ef609cdbf2ab41b45fdd68b1629e02a93fd135e559",
+      "finding_ids": [
+        "hanna-cohabiting-partner",
+        "hanna-specific-marriage",
+        "hanna-deadline-adjective"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "828180a6b9e2568d0fae13335bac150c",
+      "review_source": "reports/release-v4/biography-review-root.json",
+      "review_entry_sha256": "51cb0eff9f834534e3ea4b6ea64a56f9b81a5e9deaae8c196ac395459e8ac612",
+      "source_profile_sha256": "3f2b6911b3cbf3a74d69c89b0001775187f882e92097365011281e37906b3f5c",
+      "source_file_sha256": "319871e8e7fac4b12848d32881d692f0c9acf42a7f9d8bf878b39b1d6f45d71e",
+      "findings_sha256": "a84f9772e7aa78d24430e7dffad8187687489dc9f07c6f1284adf96913bb0795",
+      "expected_patch_sha256": "cb8bb75f988fe2d14b120b85c3f0b66c81c185bcd23d83e7c5e08d3e9de7bbb1",
+      "finding_ids": [
+        "tone-open-own-child-count",
+        "tone-furniture-affordability",
+        "tone-music-word",
+        "tone-strawberry-cake"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "68ac54b5eb83780a4a26b215f44622ee",
+      "review_source": "reports/release-v4/biography-review-code-remaining.json",
+      "review_entry_sha256": "68c97e78f5274a4569604ee75eb3bf72b6742273192c0730cea93d2263263f78",
+      "source_profile_sha256": "a7af9097f9c228a98a9b4debeef8c23bf0f2d462eb731ed329457050bbaa63f2",
+      "source_file_sha256": "5b6b0d0fa69b67f123593d0a5bdbf3862ba97bc492e284572c71c09d5217a898",
+      "findings_sha256": "8c62a55aa835982d028c1154ddc5ee344cbc30a18bf9a8cf5fb1c0c830c880e2",
+      "expected_patch_sha256": "8edee609dfb272c5838b7822fdedabe87d38bab712c6719dfe083e9cbf36b26b",
+      "finding_ids": [
+        "JESSICA-01",
+        "JESSICA-02"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    }
+  ],
+  "all_destinations_absent": true,
+  "all_selected_original_profile_bytes_unchanged_during_preparation": true,
+  "provider_calls": 0,
+  "generator_executed": false,
+  "queue_launched": false,
+  "review_acceptance_performed": false,
+  "required_before_launch": "Verify runtime and all selected job bindings again; no simultaneous editorial queue. Existing explicit same-endpoint and fixed-sample correction approval applies.",
+  "required_after_generation": "Independent reading of all11 final texts and2 lists; exact patch/provenance and fixed-fact checks; record separate acceptance only after the actual complete read."
+}

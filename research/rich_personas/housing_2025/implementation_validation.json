@@ -1,0 +1,55 @@
+{
+  "recorded_utc": "2026-11-29T05:42:01.368275+00:00",
+  "status": "passed; standalone only; not enabled in production",
+  "test_command": ".venv/bin/python -m unittest discover -s tests -p test_rich_housing.py -v",
+  "test_result": {
+    "tests_run": 12,
+    "failures": 0,
+    "errors": 0,
+    "reported_runtime_seconds": 0.387,
+    "exit_code": 0
+  },
+  "checked": [
+    "All 504 conditional slices and 4032 state cells validated",
+    "Skane women age40–49 exact eight counts, 90035 state denominator, 90037 published total",
+    "12 disjoint age bands and boundary mappings through110",
+    "Unknown, special and other states remain distinct and reachable",
+    "Unsupported county/sex/age inputs return unavailable with zero RNG calls",
+    "Missing, negative, boolean, nonfinite and fractional cells rejected before drawing",
+    "Zero-count states preserved, zero denominators rejected",
+    "Deterministic10000-point grid matches category weights within one draw",
+    "Three source-file hashes verified; returned objects cannot mutate subsequent samples",
+    "Caller-supplied separate RNG leaves existing household sampling unchanged",
+    "Invalid RNG values rejected; largest valid draw supported"
+  ],
+  "source_bindings": {
+    "src/rich_housing.py": "93386e4b6d8263f1fe90a97c12db3305aa27bdd103105704f4a37092c35358a5",
+    "tests/test_rich_housing.py": "0309e751ac8714e1ee65a60f2a3c8c157324749227da2923fca6aa41932d21c1",
+    "research/rich_personas/housing_2025/adapter_audit.json": "9ce4177ce79d81cb770a2051ed44174a0325565da0d1e9fe8c142c1419e48b4b",
+    "research/rich_personas/housing_2025/source_manifest.json": "dfadbbe60396dad3e6a001679dff0ba8686eae12814d2d514d5914bdaf684165"
+  },
+  "source_input_hashes": {
+    "research/rich_personas/housing_2025/raw/scb_housing_persons_data.json": "e609881b14fb5e2b20d5c7309218b19a01b0c3cacbcdb03382b7ee19fd0ab57d",
+    "research/rich_personas/housing_2025/raw/scb_housing_persons_metadata.json": "4260b79987f5413a83362624f057f00fa7c4ae67b4284baba6a43a2788f0864c",
+    "research/rich_personas/housing_2025/raw/scb_housing_persons_query.json": "4a46476a206821c37ed28d17c1d69aabdc901bf60a42cf60916e97eb653cb3ee"
+  },
+  "production_changes": "New standalone module only. rich_pipeline, rich_context, rich_salience and coverage are unchanged by this implementation.",
+  "inference_calls": 0,
+  "open_integration_work": [
+    "Wire an independent housing RNG into the next versioned sampling contract",
+    "Carry measured tenure meaning into generation context",
+    "Declare coverage replacement using a new person-level ID, preserving old household-unit catalogue evidence",
+    "Run unchanged-old-draw comparison and small complete pipeline cohort after integration"
+  ],
+  "api": {
+    "constructor": "HousingSampler(root=ROOT)",
+    "sample": "sample(base, rng) -> assignments, unavailable, assumptions, receipt",
+    "base_fields": [
+      "county_code",
+      "age",
+      "registered_sex_code"
+    ],
+    "registry": "sources, input_hashes, registry_metadata()",
+    "audit": "audit_slices()"
+  }
+}

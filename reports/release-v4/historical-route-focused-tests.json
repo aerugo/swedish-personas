@@ -1,0 +1,914 @@
+{
+  "schema_version": "historical-route-focused-tests-1",
+  "recorded_utc": "2026-12-01T08:07:27.920056+00:00",
+  "status": "passed",
+  "scope": "26 focused offline asset/delivery cases plus actual in-process public-route readbacks. No provider, HTTP or browser calls; no full-suite rerun. Served historical report projection deliberately differs from preserved original bytes.",
+  "test_count": 26,
+  "test_ids": [
+    "test_population_assets.PopulationAssetTests.test_encoded_traversal_and_symlinks_fail_closed",
+    "test_population_assets.PopulationAssetTests.test_exact_new_reader_files_return_their_bytes_without_exposing_siblings",
+    "test_population_assets.PopulationAssetTests.test_explicit_report_and_document_paths",
+    "test_population_assets.PopulationAssetTests.test_historical_rendered_reports_and_exact_requests_remain_public",
+    "test_population_assets.PopulationAssetTests.test_historical_tokenizer_rows_are_explicit_local_only_in_both_served_copies",
+    "test_population_assets.PopulationAssetTests.test_historical_transport_envelope_exposes_public_fields_only",
+    "test_population_assets.PopulationAssetTests.test_new_named_evidence_rejects_file_and_parent_symlinks",
+    "test_population_assets.PopulationAssetTests.test_only_cited_non_tokenizer_replay_files_are_public",
+    "test_population_assets.PopulationAssetTests.test_only_named_nested_release_evidence_is_public",
+    "test_population_assets.PopulationAssetTests.test_uncited_historical_replay_and_unrendered_template_stay_local",
+    "test_report_delivery.AssignmentWarningTests.test_attach_projects_same_warning_into_biography_and_safe_trace_separately_from_findings",
+    "test_report_delivery.AssignmentWarningTests.test_duplicate_sample_members_cannot_be_hidden_by_matching_hashes",
+    "test_report_delivery.AssignmentWarningTests.test_exact_warning_projection_is_bounded_and_does_not_change_sample",
+    "test_report_delivery.AssignmentWarningTests.test_stale_bytes_canonical_hash_and_cohort_counts_are_rejected",
+    "test_report_delivery.AssignmentWarningTests.test_tampered_foreign_duplicate_or_omitted_warnings_are_rejected",
+    "test_report_delivery.JoinTests.test_changed_statistical_value_missingness_or_origin_is_rejected",
+    "test_report_delivery.JoinTests.test_complete_cohort_and_text_shape_are_required",
+    "test_report_delivery.JoinTests.test_delivery_requires_all_population_gates_and_exact_replay_cohort",
+    "test_report_delivery.JoinTests.test_demographics_components_selection_and_model_cannot_change",
+    "test_report_delivery.JoinTests.test_exact_join_and_complete_narratives",
+    "test_report_delivery.JoinTests.test_missing_projected_property_descriptor_is_rejected",
+    "test_report_delivery.RecoveryEvidenceTests.test_complete_recovery_chain_is_exposed_and_authenticated",
+    "test_report_delivery.RecoveryEvidenceTests.test_prior_outcome_marker_and_original_failure_tampering_is_rejected",
+    "test_report_delivery.TraceTests.test_failure_and_receipt_without_authenticated_recovery_are_rejected",
+    "test_report_delivery.TraceTests.test_provider_reasoning_and_raw_response_are_omitted_but_exact_prompt_is_kept",
+    "test_report_delivery.TraceTests.test_trace_path_cannot_escape_delivery"
+  ],
+  "failures": 0,
+  "errors": 0,
+  "source_files_sha256": {
+    "src/report_assets.py": "a554baebc8eaa6af7619c441afbe4c9a3e0c3c1f7d891a84965717ed4115f80f",
+    "tests/test_population_assets.py": "36a4b5051d4591912cfb18f2bd911bc94793b612025de094f5ecea84a38794e6",
+    "src/report_delivery.py": "f64a8f4b6fe0b104f0008004b1dc18d1d1ddf45b98e3a873a4a9e4e25e721615",
+    "tests/test_report_delivery.py": "d998f48a29da151e1befea38df30b37b47ebae688ce0aeec1a6617b639514361",
+    "scripts/finalize_release.py": "2aecad0861f4d977358b5db24bf5f8114bb3e47f5a57e3c060e2f4382da4eab6"
+  },
+  "bound_sources_unchanged_during_tests": true,
+  "previous_asset_source_sha256": {
+    "src/report_assets.py": "73fe41edadb64116abbbebe3b667726fa231a14e3a878991380843a426900ee3",
+    "tests/test_population_assets.py": "72d836c95db5e5213a1fd95e731c514c9c9f89596b714b6dc6d90a30d8a3eea8",
+    "tests/test_report_delivery.py": "d998f48a29da151e1befea38df30b37b47ebae688ce0aeec1a6617b639514361"
+  },
+  "log": {
+    "path": "reports/release-v4/historical-route-focused-tests.log",
+    "sha256": "caeadcd3e2da43e21a7e0cce4939e120ad589c83bdb09a6c67500d566986bb0d"
+  },
+  "inventory": {
+    "before_count": 495,
+    "after_count": 411,
+    "removed_count": 84,
+    "removed_routes": [
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/calibration.json",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/receipt.json",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer.json",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/audit_grounded.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/audit_rich.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/audit_rich_narratives.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/audit_rich_population.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/evaluate_grounded.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/evaluate_rich_believability.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/evaluate_rich_choice.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/export_hub.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/export_hub_v3.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/fetch_grounded_ulf.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/fetch_health.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/fetch_jobtech.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/generate.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/grounded_io.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/grounded_prose.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/grounded_ulf.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/health_rewrite.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/inference_client.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/make_map_data.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/make_og_image.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/make_site_data.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/make_site_v3.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/make_space_map.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/metrics.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/name_kommun.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/name_swap.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/parse_names_kommun.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/prose_generate.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/prose_merge.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/prose_seeds.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/publish_hf.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/review_grounded_targets.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/review_tool.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_action_material.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_believability.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_choice.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_family.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_life_account.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_material_examples.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_material_position.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_material_questions.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_material_realizations.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_material_references.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_names.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_origin_repair.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_aspects.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_context.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_history.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_integration.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_joint.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_joint_state.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_recondition.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_state_integration.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_target.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_practices.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_priority_view.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_prose_assembly.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_refine.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_relationships.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_reliability.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_report.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_request_representation.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_run_inputs.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_selection.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_statistical_brief.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_temperament.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_temperament_aspects.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_timeline_view.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_brief.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_dossier.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_fiction_scope.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_focus.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_stages.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/structure.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/surname_tilt.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/test_surname_tilt.py",
+      "/reports/pipeline-anatomy-2026-11-30/frozen-replay/src/validate.py",
+      "/reports/pipeline-anatomy-2026-11-30/report-template.html"
+    ],
+    "all_removed_originals_retained": true,
+    "unexpected_removals": []
+  },
+  "current_reader_route_readbacks": {
+    "receipt": "reports/release-v4/reader-link-validation-final-04.json",
+    "sha256": "dfa46348db0a6252472022400a1e11116b0d5c26ace53c705d020dc6c8b674ef",
+    "reader_link_occurrences": 330,
+    "distinct_routes": 128,
+    "readbacks": {
+      "/docs/RUNNING_ON_SLURM.md": {
+        "bytes": 7422,
+        "sha256": "0103f5946e3cf69dddb5f8599f7ea861e577571ce315024b4c1229557551fabf"
+      },
+      "/docs/RELEASE_FINALIZATION.md": {
+        "bytes": 19559,
+        "sha256": "c4392bb994df2a93c7f3e878a72dcad2f461199b1879625cb4369b1277492e03"
+      },
+      "/experiments/archive/migration.json": {
+        "bytes": 24713,
+        "sha256": "92594739dcfe42aa071b13cb5e5484f3feef1b94dec82cf82c2d462f013ad6b8"
+      },
+      "/docs/HISTORICAL_FINDINGS_V4.md": {
+        "bytes": 26514,
+        "sha256": "76a243c7b7546d89f8cf9f83ec69792ce40cae017f3d20ad462957e3b504f1c8"
+      },
+      "/reports/release-v4/shared-contracts-migration.json": {
+        "bytes": 4941,
+        "sha256": "245806d8c578f6035e1dec656e94acb6575560d945ca02dbf0b783e96b077cca"
+      },
+      "/reports/release-v4/frozen-population-differences.json": {
+        "bytes": 957784,
+        "sha256": "036c9f9427f8937c2dafed2037cd7e2996c4c4d3c40cecd0c5e786b86dac6f47"
+      },
+      "/reports/release-v4/historical-findings.json": {
+        "bytes": 145833,
+        "sha256": "072480e603e704eafee75e6d1e54674062a9916dd6ea0e484d014929f9aed0d8"
+      },
+      "/reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json": {
+        "bytes": 55817,
+        "sha256": "86ed06b53c14ef79df43c95379d9f2f5a31bfa934b3f983d9b1246d1d8769d7e"
+      },
+      "/docs/RELEASE_V4_STATUS.md": {
+        "bytes": 5973,
+        "sha256": "ad17c836a7f92dcb467b7106e29da302b885c0caf9f161c0130d4c3651855fb7"
+      },
+      "/reports/release-v4/biography-review.json": {
+        "bytes": 543465,
+        "sha256": "836b9d673f993f3396650eec015b1ae2fc68ede705bdcd4dc9c1dccfaea6452a"
+      },
+      "/config/release-v4.json": {
+        "bytes": 1165,
+        "sha256": "8f36d5382fd701159facc69101e07edb281572893b3d4f84c9479770875d5bb3"
+      },
+      "/src/rich_identity.py": {
+        "bytes": 3234,
+        "sha256": "d1fb338dff6a0e72ab6558cfb6964aa41ef9f1bb2b684df5a3bdfbb386a5e6ec"
+      },
+      "/reports/name-family-birthplaces-2026-12-01/verification.json": {
+        "bytes": 147906,
+        "sha256": "7b61e4587db3cd4683d4432315bb607a8934a189bf3c8c5e51c67fb692d63e34"
+      },
+      "/reports/name-family-birthplaces-2026-12-01/model.json": {
+        "bytes": 8452,
+        "sha256": "6b41c55dccd74cd7ee83d1174f8564d05c821e10da9e5232638cede98b1f042d"
+      },
+      "/src/rich_religious_practice.py": {
+        "bytes": 9074,
+        "sha256": "3f43639cd7819c214d621cc2d70e4717c28d1fd8d3dd497ca4b58035783176f0"
+      },
+      "/src/rich_migration_joint.py": {
+        "bytes": 13397,
+        "sha256": "c8cf7e081f6ec199195e3cd7923f1855f425d823ffc1ac19f4808bc6a30533e4"
+      },
+      "/src/rich_work.py": {
+        "bytes": 18154,
+        "sha256": "3f7a242f2ed41f5d07e78bc5ed9cd7fde0a89ae475687e3adec95393a929ef93"
+      },
+      "/src/rich_birth_chronology.py": {
+        "bytes": 5121,
+        "sha256": "cf10d80e42864b4172c980e58d11027c3e9044d96fe3e906d8403757820d4263"
+      },
+      "/src/rich_reliability.py": {
+        "bytes": 7165,
+        "sha256": "7908ff6baf95b0c1137807c7819db249e58dfe179f6026470c606fdd9deb151b"
+      },
+      "/research/rich_personas/methods/writer_styleguide_sv_v1.txt": {
+        "bytes": 4848,
+        "sha256": "ac8e769ad1c722feaccce3d85155a5f6ea3127e5889bc73906dff6a09ce2b7b5"
+      },
+      "/reports/review-2026-11-30/report.html": {
+        "bytes": 217158,
+        "sha256": "bc28603713738e0f106bb2a34f55558424baac9c4cd4fa6adbd2accc5af09ed9"
+      },
+      "/hub_v3/README.md": {
+        "bytes": 11776,
+        "sha256": "8461911bfcf8e540f89edfcf6348140f45b67466715b78de5734e63cea33e77c"
+      },
+      "/reports/pipeline-anatomy-2026-11-30/report.html": {
+        "bytes": 10689714,
+        "sha256": "c336bdb3e6b7ddbb4751c54f8fe87c89126a05845cdf60c8bf22db8e4363b3a9"
+      },
+      "/reports/pipeline-anatomy-2026-11-30/verification.json": {
+        "bytes": 2658,
+        "sha256": "da8278f7d0c4501b5d59593063d39e65a37be1d0abd4fe50617d438dbef87913"
+      },
+      "/reports/name-family-birthplaces-2026-12-01/report.html": {
+        "bytes": 1160760,
+        "sha256": "c61e454c134b699262072388d16e86ef80d4f9effd260d3483b12bd829903f04"
+      },
+      "/src/rich_sampling.py": {
+        "bytes": 20530,
+        "sha256": "d4e00943e37ebf87096192fa09245a42cb090497cd1c37fc722ed08824577841"
+      },
+      "/src/rich_pipeline.py": {
+        "bytes": 104499,
+        "sha256": "52555cf89be3e849006cbc42176339d365cc1fc9bdd6ce2a6539e23ea4d35d46"
+      },
+      "/src/rich_generate.py": {
+        "bytes": 27561,
+        "sha256": "3e36035b06d32094c982c01353d3aee81a03caf96d35bfb1047be4d4c74c8669"
+      },
+      "/docs/RELEASE_NOTES_V4.md": {
+        "bytes": 33544,
+        "sha256": "8e3c21b27325610fb563fc87b25ec989c8ee59b5602d1d9ba7a6b279ae2b26d0"
+      },
+      "/reports/release-v4/population-acceptance.json": {
+        "bytes": 231690,
+        "sha256": "43dfe00ed027ee9bd51b2d9d8bb81f8dd5eac8bd924541847b120bafdf008ed2"
+      },
+      "/src/biography_polish.py": {
+        "bytes": 19881,
+        "sha256": "f243c7fef91d4af7d70e0782f46766e2debc422dcfab3b721f98501e6e12ccc2"
+      },
+      "/reports/release-v4/biography-checkpoint-34.json": {
+        "bytes": 11873,
+        "sha256": "ee0ed146df258ec6b17f1badbeb87b0aa771b8585ecac28cc2980b02be143758"
+      },
+      "/reports/release-v4/biography-checkpoint-55.json": {
+        "bytes": 25616,
+        "sha256": "f9af218608a14fa15af783a6b1ad61a0121abde01dd90f0ad8cd4b51f464212b"
+      },
+      "/docs/NAME_FAMILY_BIRTHPLACES.md": {
+        "bytes": 8358,
+        "sha256": "ce1805cf9df31020a400e1ed94895de9a135507869e4a19d908d0f05a716be36"
+      },
+      "/reports/name-family-birthplaces-2026-12-01/tests.json": {
+        "bytes": 592,
+        "sha256": "41d0b88ecc4fb65c39ede5b0918518e07c8d594b5e64cf3a4bbbd03d744f6153"
+      },
+      "/reports/release-v4/life-cycle-validation-tests.json": {
+        "bytes": 17834,
+        "sha256": "1ab73fec2df837fdf533bdf15f73f6ae01a14e97fc3fa3e7f21965bffdc97889"
+      },
+      "/src/rich_believability.py": {
+        "bytes": 3498,
+        "sha256": "626e921805bc08f0fa4cb4284e8fdda11efda285df99e8a5e92fddaad06685b0"
+      },
+      "/src/rich_temperament.py": {
+        "bytes": 2425,
+        "sha256": "cd12cb1182a1519f46c2ed34f38262dad6cb941b3a6d93e1e4cce54dccb47ff0"
+      },
+      "/src/rich_temperament_aspects.py": {
+        "bytes": 2824,
+        "sha256": "167257b7d5c8375229e6a65e64048f29826f46e0833e28f5d149af2177fa8f83"
+      },
+      "/src/rich_styleguide.py": {
+        "bytes": 15809,
+        "sha256": "3a8a99e18899eb76c19d9eb5aa80a918f4d8b018a3029d655041faa8554aeb6b"
+      },
+      "/src/rich_assessment.py": {
+        "bytes": 14618,
+        "sha256": "6928a510c930d7eeb97959f5a2d41b38ca0eec146d2f8d70cfa9f7a7fcc63016"
+      },
+      "/src/rich_model_policy.py": {
+        "bytes": 1043,
+        "sha256": "f1854ff56464431c64799f0fa7ef00b8c2da4b617625d58dbb17ca279ed4cd8d"
+      },
+      "/reports/release-v4/inference-usage.json": {
+        "bytes": 500694,
+        "sha256": "0143f32f15fa227b6e4580b3d21c21e62590ca3864b4b8192731951e1ae9dcc0"
+      },
+      "/reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json": {
+        "bytes": 82745,
+        "sha256": "d9ee8cd791774c0262c6812272177373a0a9e79d3ded009e2bd0c8b3a16838f1"
+      },
+      "/reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt": {
+        "bytes": 5861,
+        "sha256": "fa2037b83b20df3497cb5995434231f3c740660010273a84083e099d771d313b"
+      },
+      "/reports/release-v4/worked-example-ella.json": {
+        "bytes": 1170064,
+        "sha256": "f89926fb253eab45ca44ea559aaafd6a48ffbc9d9626ff30b5a81eb5636decd5"
+      },
+      "/docs/POPULATION_ACCEPTANCE_V4.md": {
+        "bytes": 14329,
+        "sha256": "736385013d9e8a18eb1d8c35634769fdc87b3d7180f0098aed47fd1e19161b66"
+      },
+      "/src/population_supplement.py": {
+        "bytes": 16543,
+        "sha256": "b85aeb9236201e07026ee1a4850b915e48101d51f12207677f20bb48a6892e1e"
+      },
+      "/src/population_fit_cache.py": {
+        "bytes": 16599,
+        "sha256": "01141d50d726ad5881c9a427e4968104dd69f41f1c9cb563e4576a1a5506c5ca"
+      },
+      "/report_v4/index.html": {
+        "bytes": 18693,
+        "sha256": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b"
+      },
+      "/docs/REPORT_UX.md": {
+        "bytes": 12924,
+        "sha256": "c25fbfaa26232a69b29d4ab953e985eefcf8428580b87f13d19e135c40b6ea99"
+      },
+      "/reports/release-v4/ui-fixture/checks.json": {
+        "bytes": 5846,
+        "sha256": "05af42edea638dd92ad16e80ada3036846ebeebc19725e0169473a1220dfa415"
+      },
+      "/reports/release-v4/population-api-acceptance.json": {
+        "bytes": 412188,
+        "sha256": "a8fc5db49ff88b5d15316635e62ff0c188575564512e0564223672eaa0a9ae36"
+      },
+      "/reports/release-v4/population-api-fixture-acceptance.json": {
+        "bytes": 398750,
+        "sha256": "43209e71490c8948f5597824b318b89c7860aa188a62bc20e9514a1e0b4055e0"
+      },
+      "/reports/release-v4/final-snapshot-test-suite-coverage.json": {
+        "bytes": 91817,
+        "sha256": "a247c6694bea84df0884f508cf60c13ce64a22f526e02dd010215347276a1c83"
+      },
+      "/reports/release-v4/own-child-flag-audit.json": {
+        "bytes": 90891,
+        "sha256": "9b6dbf340506306599737b7581db0070633831359bd906d807ee1e94d0a2179f"
+      },
+      "/reports/release-v4/grouped-child-health-scope-audit.json": {
+        "bytes": 16654,
+        "sha256": "b06d9b53f6a07d01b20dc02d30a2268aa08616671555cbebf8dbf0a03399c74d"
+      },
+      "/reports/release-v4/fixed100-activity-overlap-audit.json": {
+        "bytes": 75311,
+        "sha256": "0b08e411e6fd2a8618b9251ef33fcc5844f8a66e423e80ffb77899b078c5499f"
+      },
+      "/reports/release-v4/reading-overlap-integration-receipt.json": {
+        "bytes": 132527,
+        "sha256": "c06117a30366688892d75bd37e30756992388773f8b76e3ddc930c4f793c5913"
+      },
+      "/reports/release-v4/fixed100-activity-overlap-audit-four-comparisons-historical.json": {
+        "bytes": 40237,
+        "sha256": "65956829c543e238b735e257ed9bc079f979b4d1b0de89740be772ab96697fee"
+      },
+      "/reports/release-v4/automatic-production-runtime-tests.json": {
+        "bytes": 208158,
+        "sha256": "b2e9ed437dd265910768cc3e604422a546cee2e337e14afd0aa3beccc82b5a17"
+      },
+      "/reports/release-v4/population-property-coverage.json": {
+        "bytes": 5941,
+        "sha256": "e1967a164bc3e37df1e6897b3673c00513b1e475ca6d9eaa232724271db78426"
+      },
+      "/reports/release-v4/population-http-links.json": {
+        "bytes": 8570,
+        "sha256": "d72ce788d5484692537cd79e24411b81a00a3b3e4d8cfd84e5add42082120955"
+      },
+      "/config/population-api-evidence.schema.json": {
+        "bytes": 3300,
+        "sha256": "5afb600898505e19d360e1b0110da4def505de76568f25b5f7a244361fa34de1"
+      },
+      "/reports/release-v4/population-supervisor-guards.json": {
+        "bytes": 1673,
+        "sha256": "edca3db6a31049696140fa7dc52d1d5bc86300d2d9a7660a4f997764720f0bc1"
+      },
+      "/docs/PIPELINE_REPORT_V4.md": {
+        "bytes": 45561,
+        "sha256": "ba967168969a1083e667ca3c75ff1ea92a3631a145b560ae37eb508b1bb43457"
+      },
+      "/reports/pipeline-anatomy-2026-11-30/build-summary.json": {
+        "bytes": 120,
+        "sha256": "bf6172c0605b12fdcdeadcf2e93ec3b5154676b7ff21aa4e11aeb840acf90b71"
+      },
+      "/docs/CODE_STRUCTURE.md": {
+        "bytes": 13556,
+        "sha256": "95b8f0a516f3e0ecb3b96af0001ef9a92cdc2dba20a7fcd8174a3834f144a17f"
+      },
+      "/reports/release-v4/cleanup-audit.json": {
+        "bytes": 1713,
+        "sha256": "b9821da63bfe53bf960f2a7eaf997dbece01a02eef11c987ecc7186015b57b4c"
+      },
+      "/reports/release-v4/life-reference-repair-tests.json": {
+        "bytes": 4208,
+        "sha256": "984c5aecc07cfee1352782269514b996223676cb4a315707cf910b8866e40e42"
+      },
+      "/reports/release-v4/finalizer-focused-tests.json": {
+        "bytes": 6109,
+        "sha256": "d7c263ed320b0759e75b85ab262506d45c61ef49ef9f9324f0dd1546b6b2cdc4"
+      },
+      "/reports/release-v4/public-trace-compatibility-71.json": {
+        "bytes": 442569,
+        "sha256": "7e8604e1e3e2a778f962be89b1ec2a78a036c680302f0949d500767df17919b6"
+      },
+      "/docs/RELEASE_V4_POR.md": {
+        "bytes": 14756,
+        "sha256": "f1c82c360bbcd1495e5692a6b6f3c423c1da9c5d34cdae15a162d3899564f6d2"
+      },
+      "/docs/REVIEWING_V4.md": {
+        "bytes": 5004,
+        "sha256": "1c1ff5746cc098214a30804ffc5bb3c2cfd8a3e6699042f691240a13159e3ef9"
+      },
+      "/scripts/render_pipeline_report.py": {
+        "bytes": 8975,
+        "sha256": "1e7e7e38900af5302ddcd88c527e99355b8ff1f298504bc029a7cea18b0909f3"
+      },
+      "/styles.css": {
+        "bytes": 37653,
+        "sha256": "5d90b9b56c689966781bd491b1e4cab4171cacea2953cda42e6a0beb83ea212d"
+      },
+      "/app.js": {
+        "bytes": 62201,
+        "sha256": "93a299d2243a9d72722f08548bee5dd31f6bc46d5b9575181d6cd0c98176dccb"
+      },
+      "/index.html": {
+        "bytes": 18693,
+        "sha256": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b"
+      },
+      "/pipeline.html": {
+        "bytes": 56831,
+        "sha256": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d"
+      },
+      "docs/NAME_FAMILY_BIRTHPLACES.md": {
+        "bytes": 8358,
+        "sha256": "ce1805cf9df31020a400e1ed94895de9a135507869e4a19d908d0f05a716be36"
+      },
+      "docs/RELEASE_NOTES_V4.md": {
+        "bytes": 33544,
+        "sha256": "8e3c21b27325610fb563fc87b25ec989c8ee59b5602d1d9ba7a6b279ae2b26d0"
+      },
+      "reports/pipeline-anatomy-2026-11-30/report.html": {
+        "bytes": 10689714,
+        "sha256": "c336bdb3e6b7ddbb4751c54f8fe87c89126a05845cdf60c8bf22db8e4363b3a9"
+      },
+      "reports/name-family-birthplaces-2026-12-01/report.html": {
+        "bytes": 1160760,
+        "sha256": "c61e454c134b699262072388d16e86ef80d4f9effd260d3483b12bd829903f04"
+      },
+      "docs/RELEASE_V4_POR.md": {
+        "bytes": 14756,
+        "sha256": "f1c82c360bbcd1495e5692a6b6f3c423c1da9c5d34cdae15a162d3899564f6d2"
+      },
+      "docs/REPORT_UX.md": {
+        "bytes": 12924,
+        "sha256": "c25fbfaa26232a69b29d4ab953e985eefcf8428580b87f13d19e135c40b6ea99"
+      },
+      "hub_v3/README.md": {
+        "bytes": 11776,
+        "sha256": "8461911bfcf8e540f89edfcf6348140f45b67466715b78de5734e63cea33e77c"
+      },
+      "reports/pipeline-anatomy-2026-11-30/verification.json": {
+        "bytes": 2658,
+        "sha256": "da8278f7d0c4501b5d59593063d39e65a37be1d0abd4fe50617d438dbef87913"
+      },
+      "docs/HISTORICAL_FINDINGS_V4.md": {
+        "bytes": 26514,
+        "sha256": "76a243c7b7546d89f8cf9f83ec69792ce40cae017f3d20ad462957e3b504f1c8"
+      },
+      "src/rich_sampling.py": {
+        "bytes": 20530,
+        "sha256": "d4e00943e37ebf87096192fa09245a42cb090497cd1c37fc722ed08824577841"
+      },
+      "src/rich_pipeline.py": {
+        "bytes": 104499,
+        "sha256": "52555cf89be3e849006cbc42176339d365cc1fc9bdd6ce2a6539e23ea4d35d46"
+      },
+      "src/rich_generate.py": {
+        "bytes": 27561,
+        "sha256": "3e36035b06d32094c982c01353d3aee81a03caf96d35bfb1047be4d4c74c8669"
+      },
+      "reports/release-v4/historical-findings.json": {
+        "bytes": 145833,
+        "sha256": "072480e603e704eafee75e6d1e54674062a9916dd6ea0e484d014929f9aed0d8"
+      },
+      "reports/release-v4/population-acceptance.json": {
+        "bytes": 231690,
+        "sha256": "43dfe00ed027ee9bd51b2d9d8bb81f8dd5eac8bd924541847b120bafdf008ed2"
+      },
+      "docs/RELEASE_V4_STATUS.md": {
+        "bytes": 5973,
+        "sha256": "ad17c836a7f92dcb467b7106e29da302b885c0caf9f161c0130d4c3651855fb7"
+      },
+      "reports/release-v4/biography-review.json": {
+        "bytes": 543465,
+        "sha256": "836b9d673f993f3396650eec015b1ae2fc68ede705bdcd4dc9c1dccfaea6452a"
+      },
+      "src/biography_polish.py": {
+        "bytes": 19881,
+        "sha256": "f243c7fef91d4af7d70e0782f46766e2debc422dcfab3b721f98501e6e12ccc2"
+      },
+      "reports/release-v4/biography-checkpoint-34.json": {
+        "bytes": 11873,
+        "sha256": "ee0ed146df258ec6b17f1badbeb87b0aa771b8585ecac28cc2980b02be143758"
+      },
+      "reports/release-v4/biography-checkpoint-55.json": {
+        "bytes": 25616,
+        "sha256": "f9af218608a14fa15af783a6b1ad61a0121abde01dd90f0ad8cd4b51f464212b"
+      },
+      "reports/name-family-birthplaces-2026-12-01/tests.json": {
+        "bytes": 592,
+        "sha256": "41d0b88ecc4fb65c39ede5b0918518e07c8d594b5e64cf3a4bbbd03d744f6153"
+      },
+      "reports/name-family-birthplaces-2026-12-01/verification.json": {
+        "bytes": 147906,
+        "sha256": "7b61e4587db3cd4683d4432315bb607a8934a189bf3c8c5e51c67fb692d63e34"
+      },
+      "reports/release-v4/life-cycle-validation-tests.json": {
+        "bytes": 17834,
+        "sha256": "1ab73fec2df837fdf533bdf15f73f6ae01a14e97fc3fa3e7f21965bffdc97889"
+      },
+      "src/rich_believability.py": {
+        "bytes": 3498,
+        "sha256": "626e921805bc08f0fa4cb4284e8fdda11efda285df99e8a5e92fddaad06685b0"
+      },
+      "src/rich_temperament.py": {
+        "bytes": 2425,
+        "sha256": "cd12cb1182a1519f46c2ed34f38262dad6cb941b3a6d93e1e4cce54dccb47ff0"
+      },
+      "src/rich_temperament_aspects.py": {
+        "bytes": 2824,
+        "sha256": "167257b7d5c8375229e6a65e64048f29826f46e0833e28f5d149af2177fa8f83"
+      },
+      "src/rich_work.py": {
+        "bytes": 18154,
+        "sha256": "3f7a242f2ed41f5d07e78bc5ed9cd7fde0a89ae475687e3adec95393a929ef93"
+      },
+      "src/rich_styleguide.py": {
+        "bytes": 15809,
+        "sha256": "3a8a99e18899eb76c19d9eb5aa80a918f4d8b018a3029d655041faa8554aeb6b"
+      },
+      "src/rich_assessment.py": {
+        "bytes": 14618,
+        "sha256": "6928a510c930d7eeb97959f5a2d41b38ca0eec146d2f8d70cfa9f7a7fcc63016"
+      },
+      "src/rich_model_policy.py": {
+        "bytes": 1043,
+        "sha256": "f1854ff56464431c64799f0fa7ef00b8c2da4b617625d58dbb17ca279ed4cd8d"
+      },
+      "reports/release-v4/inference-usage.json": {
+        "bytes": 500694,
+        "sha256": "0143f32f15fa227b6e4580b3d21c21e62590ca3864b4b8192731951e1ae9dcc0"
+      },
+      "reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json": {
+        "bytes": 82745,
+        "sha256": "d9ee8cd791774c0262c6812272177373a0a9e79d3ded009e2bd0c8b3a16838f1"
+      },
+      "reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt": {
+        "bytes": 5861,
+        "sha256": "fa2037b83b20df3497cb5995434231f3c740660010273a84083e099d771d313b"
+      },
+      "reports/release-v4/worked-example-ella.json": {
+        "bytes": 1170064,
+        "sha256": "f89926fb253eab45ca44ea559aaafd6a48ffbc9d9626ff30b5a81eb5636decd5"
+      },
+      "docs/POPULATION_ACCEPTANCE_V4.md": {
+        "bytes": 14329,
+        "sha256": "736385013d9e8a18eb1d8c35634769fdc87b3d7180f0098aed47fd1e19161b66"
+      },
+      "src/population_supplement.py": {
+        "bytes": 16543,
+        "sha256": "b85aeb9236201e07026ee1a4850b915e48101d51f12207677f20bb48a6892e1e"
+      },
+      "src/population_fit_cache.py": {
+        "bytes": 16599,
+        "sha256": "01141d50d726ad5881c9a427e4968104dd69f41f1c9cb563e4576a1a5506c5ca"
+      },
+      "report_v4/index.html": {
+        "bytes": 18693,
+        "sha256": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b"
+      },
+      "reports/release-v4/ui-fixture/checks.json": {
+        "bytes": 5846,
+        "sha256": "05af42edea638dd92ad16e80ada3036846ebeebc19725e0169473a1220dfa415"
+      },
+      "reports/release-v4/population-api-acceptance.json": {
+        "bytes": 412188,
+        "sha256": "a8fc5db49ff88b5d15316635e62ff0c188575564512e0564223672eaa0a9ae36"
+      },
+      "reports/release-v4/population-api-fixture-acceptance.json": {
+        "bytes": 398750,
+        "sha256": "43209e71490c8948f5597824b318b89c7860aa188a62bc20e9514a1e0b4055e0"
+      },
+      "reports/release-v4/final-snapshot-test-suite-coverage.json": {
+        "bytes": 91817,
+        "sha256": "a247c6694bea84df0884f508cf60c13ce64a22f526e02dd010215347276a1c83"
+      },
+      "reports/release-v4/own-child-flag-audit.json": {
+        "bytes": 90891,
+        "sha256": "9b6dbf340506306599737b7581db0070633831359bd906d807ee1e94d0a2179f"
+      },
+      "reports/release-v4/grouped-child-health-scope-audit.json": {
+        "bytes": 16654,
+        "sha256": "b06d9b53f6a07d01b20dc02d30a2268aa08616671555cbebf8dbf0a03399c74d"
+      },
+      "reports/release-v4/fixed100-activity-overlap-audit.json": {
+        "bytes": 75311,
+        "sha256": "0b08e411e6fd2a8618b9251ef33fcc5844f8a66e423e80ffb77899b078c5499f"
+      },
+      "reports/release-v4/reading-overlap-integration-receipt.json": {
+        "bytes": 132527,
+        "sha256": "c06117a30366688892d75bd37e30756992388773f8b76e3ddc930c4f793c5913"
+      },
+      "reports/release-v4/fixed100-activity-overlap-audit-four-comparisons-historical.json": {
+        "bytes": 40237,
+        "sha256": "65956829c543e238b735e257ed9bc079f979b4d1b0de89740be772ab96697fee"
+      },
+      "docs/RUNNING_ON_SLURM.md": {
+        "bytes": 7422,
+        "sha256": "0103f5946e3cf69dddb5f8599f7ea861e577571ce315024b4c1229557551fabf"
+      },
+      "reports/release-v4/automatic-production-runtime-tests.json": {
+        "bytes": 208158,
+        "sha256": "b2e9ed437dd265910768cc3e604422a546cee2e337e14afd0aa3beccc82b5a17"
+      },
+      "docs/PIPELINE_REPORT_V4.md": {
+        "bytes": 45561,
+        "sha256": "ba967168969a1083e667ca3c75ff1ea92a3631a145b560ae37eb508b1bb43457"
+      }
+    }
+  },
+  "historical_projection": {
+    "original_source_sha256": {
+      "report.html": "532cfade07c85b04ba55aad57093ca587f205ad65e7cb9b59467c96cf9d5cc6b",
+      "report-data.json": "53faf98520fda1da8cab416405fc47ee618e9ed3be7eea0f1faf9076ff3befe6"
+    },
+    "served_sha256": {
+      "report.html": "c336bdb3e6b7ddbb4751c54f8fe87c89126a05845cdf60c8bf22db8e4363b3a9",
+      "report-data.json": "a6158c9dcaac2245ed15164f128efda19204aa624892991ae7c4fe262fce1bc9"
+    },
+    "original_files_unchanged": true,
+    "inline_and_downloaded_data_identical": true,
+    "local_only_tokenizer_rows": 5,
+    "repository_only_paths": [
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/receipt.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/methods/tokenizer/gemma4/calibration.json"
+    ],
+    "preserved_exact_replay_links": 118,
+    "preserved_replay_paths": [
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/education_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/education_national_2024_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/education_national_2024_raw.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_0_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_0_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_0_raw.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_1_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_1_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_1_raw.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_2_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_2_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_2_raw.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_3_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_3_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/fhm_3_raw.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/grounded_sources/manifest.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/health_source.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/background_by_county_age_sex_2025.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/birth_country_by_age_2025.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/education_by_county_age_sex_2025.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/given_names_2020.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/given_names_top100_by_birth_year.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/occupation4_by_education_age_sex_2024.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/occupation4_by_industry_2024.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/source.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb/surnames_2020.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb_county_age_sex_marital_2025.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/scb_municipality_2025.csv",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/data/source.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/components.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/dependency_evidence.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/raw/boating_2025.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/raw/boating_2025.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/raw/scb_economy_expanded.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/raw/scb_leisure_expanded.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/everyday/sources.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/LE0102T17_data.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/LE0102T17_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/LE0102T17_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/LE0102T17_receipt.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/child_background_definition.html",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/documents_receipt.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/family_definitions_2017.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/family_production_2025.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/family_quality_2025.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/family_followup/raw/household_definitions_2025.html",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/health_crime/child_health_candidate_2026-11-29.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/health_crime/child_health_evidence.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/health_crime/crime_history_evidence.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/health_crime/findings.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/health_crime/raw/fhm_hbsc_2021_22_national_results.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/health_crime/raw/fhm_health_report_2024_child_source_2026-11-29.html",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/housing_2025/raw/scb_housing_persons_data.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/housing_2025/raw/scb_housing_persons_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/housing_2025/raw/scb_housing_persons_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/activation_evidence.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/findings.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/LE0102T37_data.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/LE0102T37_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/LE0102T37_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/LE0102T37_receipt.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/download_receipts.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/pew_affiliation_2024_topline.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/pew_religion_2024_topline.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/pew_sweden_2024_methodology.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/scb_childlessness_2025.html",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/scb_childlessness_2025.receipt.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/scb_parity_2020.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/activation/som_religious_practice_2025.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_four_cohorts_2025.pdf",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_household_children_data.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_household_children_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_household_children_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_household_position_data.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_household_position_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_household_position_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_integration_data.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_integration_metadata.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/raw/scb_integration_query.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/identity/religious_attendance_2025.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/crime_relationship_extraction_2026-11-29.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/education_crosswalk_audit_2026-11-29.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/history_measurement_mappings_2026-11-29.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/piaac_big_five_moments.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/piaac_common_education_fit_2026-11-29.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/raw/sun2020_isced2011_isced97.xlsx",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/raw/sun2020_niva_old.xlsx",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/ssyk_piaac_crosswalk_audit_2026-11-29.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/research/rich_personas/personality/swiss_bfas_aspect_model.json",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/fetch_scb.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/fetch_scb_v2.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/grounded_population.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_assessment.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_birth_chronology.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_child_family.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_child_health.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_components.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_context.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_crime_history.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_export.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_generate.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_health_crime.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_household_assets.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_households.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_housing.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_life_history.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_material.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_personality_history_integration.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_pipeline.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_recondition_integration.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_religious_practice.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_request_budget.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_resources.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_salience.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_styleguide.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_work.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_budget.py",
+      "reports/pipeline-anatomy-2026-11-30/frozen-replay/src/rich_writer_interface.py"
+    ]
+  },
+  "test_results": [
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_encoded_traversal_and_symlinks_fail_closed",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_exact_new_reader_files_return_their_bytes_without_exposing_siblings",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_explicit_report_and_document_paths",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_historical_rendered_reports_and_exact_requests_remain_public",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_historical_tokenizer_rows_are_explicit_local_only_in_both_served_copies",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_historical_transport_envelope_exposes_public_fields_only",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_new_named_evidence_rejects_file_and_parent_symlinks",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_only_cited_non_tokenizer_replay_files_are_public",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_only_named_nested_release_evidence_is_public",
+      "status": "passed"
+    },
+    {
+      "id": "test_population_assets.PopulationAssetTests.test_uncited_historical_replay_and_unrendered_template_stay_local",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.AssignmentWarningTests.test_attach_projects_same_warning_into_biography_and_safe_trace_separately_from_findings",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.AssignmentWarningTests.test_duplicate_sample_members_cannot_be_hidden_by_matching_hashes",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.AssignmentWarningTests.test_exact_warning_projection_is_bounded_and_does_not_change_sample",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.AssignmentWarningTests.test_stale_bytes_canonical_hash_and_cohort_counts_are_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.AssignmentWarningTests.test_tampered_foreign_duplicate_or_omitted_warnings_are_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.JoinTests.test_changed_statistical_value_missingness_or_origin_is_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.JoinTests.test_complete_cohort_and_text_shape_are_required",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.JoinTests.test_delivery_requires_all_population_gates_and_exact_replay_cohort",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.JoinTests.test_demographics_components_selection_and_model_cannot_change",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.JoinTests.test_exact_join_and_complete_narratives",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.JoinTests.test_missing_projected_property_descriptor_is_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.RecoveryEvidenceTests.test_complete_recovery_chain_is_exposed_and_authenticated",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.RecoveryEvidenceTests.test_prior_outcome_marker_and_original_failure_tampering_is_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.TraceTests.test_failure_and_receipt_without_authenticated_recovery_are_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.TraceTests.test_provider_reasoning_and_raw_response_are_omitted_but_exact_prompt_is_kept",
+      "status": "passed"
+    },
+    {
+      "id": "test_report_delivery.TraceTests.test_trace_path_cannot_escape_delivery",
+      "status": "passed"
+    }
+  ]
+}

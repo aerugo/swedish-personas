@@ -1,0 +1,37 @@
+{
+  "retrieved": "2026-11-29",
+  "sources": [
+    {
+      "name": "mottus_2012_manuscript.pdf",
+      "url": "https://www.pure.ed.ac.uk/ws/files/15004863/Longitudinal_associations_of_cognitive_ability_personality_traits_and_school_grades_with_antisocial_behaviour.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "osf_au3cm_files.json",
+      "url": "https://api.osf.io/v2/nodes/au3cm/files/osfstorage/",
+      "final_url": "https://api.osf.io/v2/nodes/au3cm/files/osfstorage/",
+      "type": "application/vnd.api+json; charset=utf-8",
+      "bytes": 15537,
+      "sha256": "f985d9e864258a861a58ca281ec8254e06f774de86e63934c7b6173f171528f9",
+      "status": 200
+    },
+    {
+      "name": "swedish_ipip_prison_2010.pdf",
+      "url": "https://www.diva-portal.org/smash/get/diva2:354369/FULLTEXT01.pdf",
+      "final_url": "https://www.diva-portal.org/smash/get/diva2:354369/FULLTEXT01.pdf",
+      "type": "application/pdf",
+      "bytes": 311222,
+      "sha256": "57438b763b4a14dd0c0121743d1da323fb9167e012d867b9629190d0408fd910",
+      "status": 200
+    },
+    {
+      "name": "swedish_ipip_prison_2013.pdf",
+      "url": "https://hkr.diva-portal.org/smash/get/diva2:609311/FULLTEXT01.pdf",
+      "final_url": "https://hkr.diva-portal.org/smash/get/diva2:609311/FULLTEXT01.pdf",
+      "type": "application/pdf",
+      "bytes": 528420,
+      "sha256": "b1d305166b9fed597ba4de1ff4affde9a035a24cb0859ad2f40915ceabb44413",
+      "status": 200
+    }
+  ]
+}

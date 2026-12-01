@@ -1,0 +1,63 @@
+{
+  "scope": "Offline coverage inventory refresh only; no inference, persona draw, calibration or prose acceptance",
+  "status": "passed",
+  "recipe": "rich-swedish-development-0.23",
+  "checks": {
+    "all_248_prior_component_records_exactly_preserved": true,
+    "all_67_prior_source_records_exactly_preserved": true,
+    "exactly_two_new_component_records": true,
+    "one_active_family_component_only": true,
+    "bas_candidate_inactive_without_production_draw": true,
+    "conservative_family_count_unchanged": true,
+    "broader_family_and_labour_history_gap_records_unchanged": true,
+    "all_recorded_input_hashes_current_at_check": true,
+    "current_markdown_local_links_resolve": true
+  },
+  "counts": {
+    "main_registry_rows": 156,
+    "main_registry_enabled_rows": 116,
+    "inventory_items": 250,
+    "conservative_distinct_families": 132,
+    "family_status_counts": {
+      "numeric_not_activated": 11,
+      "active_with_scope": 111,
+      "gap": 7,
+      "scope_unresolved": 3
+    },
+    "partial_families": 15,
+    "base_available_health_endpoints": 11,
+    "source_records": 70
+  },
+  "change_from_recipe022": {
+    "inventory_items": 2,
+    "conservative_distinct_families": 0,
+    "active_families": 1,
+    "numeric_families_not_activated": 1,
+    "gap_only_families": -2,
+    "partial_families": 1,
+    "source_records": 3
+  },
+  "new_component_ids": [
+    "bas_monthly_activity_worker_type_candidate",
+    "child_registered_family_type"
+  ],
+  "limits": [
+    "Active means invoked with per-person scope, not complete family reconstruction or a validated population joint.",
+    "Gap-only family totals fall because existing grouped families now contain bounded active or numeric evidence; the old broad-gap component rows remain unchanged.",
+    "BAS is not conditional on the current employee complement and is not activated.",
+    "Source hashes describe inspection time; production changes require a refreshed inventory.",
+    "No generated biographies or frozen historical runs were changed."
+  ],
+  "source_sha256": {
+    "research/rich_personas/build_coverage_status.py": "e4d1e8ddbb9e9900a8552b6b9cd9a56c64ec12713bbe3db47bdd7ddcbe5b3f57",
+    "research/rich_personas/COVERAGE_STATUS.json": "209a80cf1dafca49ac50283739a1023c82e41e171df056ac1c73e31305ca72c3",
+    "research/rich_personas/COVERAGE_STATUS.md": "1e20fbbf3865a163d659653a3f46bdfd5bafcb4157a516c1899474c78a154e87",
+    "research/rich_personas/coverage_history/recipe022/COVERAGE_STATUS.json": "11735a792802ec6c812b3dd6ff6bb6bad463259a763c88f6eca9c437d1050480",
+    "research/rich_personas/coverage_history/recipe022/COVERAGE_STATUS.md": "9bffdea4e7bd290742f31532f01eff12f4fa87773929386d2ac8c569c49bd880",
+    "research/rich_personas/family_followup/FAMILY_ROLE_INTEGRATION_2026-11-29.md": "9112d78b65388a32d4d83749d28ef13bf1743c9feaeaeedef38fcf7d3bcd24e2",
+    "research/rich_personas/family_followup/family_role_candidate.json": "4d3e48b8605737f1d7e2fd61252012ab1ea98322142808b396472f4fc1cb5ba9",
+    "research/rich_personas/family_followup/source_audit.json": "46d86f5ae8f805ba74299407d9e874c6cdc00a753cf76b8ebd4854ca9d027ead",
+    "research/rich_personas/activity_status/bas_2025_candidate.json": "82de38afe666b78846fbe8632f150076e27fff27eb10222eede946feaef5cb95",
+    "research/rich_personas/activity_status/candidate_validation.json": "48b2c8dda188101dda4c4509425ffea264dcb01c9f6e326e223960a3001a920e"
+  }
+}

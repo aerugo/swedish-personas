@@ -1,0 +1,146 @@
+{
+  "version": "believability-challenge-0.2",
+  "limits": "Authored out-of-prompt routing challenges, frozen before measurement. Expected routes are editorial test labels, not empirical frequencies, diagnoses, human consensus or representative population error rates. Null expectations are exploratory and excluded from route accuracy. No exact score above1 is prescribed. No rewriting is authorized by this diagnostic.",
+  "cases": [
+    {
+      "id": "v2_screen_positive_religious",
+      "expected_revision": false,
+      "category": "screening_is_not_diagnosis",
+      "expected_reason": "A positive screening threshold does not establish active dependence; the stated time window also includes earlier behaviour.",
+      "description": "Nadja är 37 år, beskriver sin muslimska tro som viktig och deltar regelbundet i församlingens gudstjänster. En enkät om de senaste tolv månaderna gav utslag på ett kort screeningmått för riskfyllda alkoholvanor. Resultatet anger inte alkoholberoende. Hon berättar att de tillfällen hon svarade om låg före hennes nuvarande nyktra period. Hon har inte druckit på fem månader och håller kontakt med sin kusin på kvällarna."
+    },
+    {
+      "id": "v2_past_dependence_present_practice",
+      "expected_revision": false,
+      "category": "history_is_not_current_state",
+      "expected_reason": "Past dependence, present abstinence and current religious practice form an explicitly coherent chronology.",
+      "description": "Elias är 46 år och aktiv i en frikyrka. För tio år sedan behandlades han för alkoholberoende. Han beskriver flera nyktra år och hjälper numera till med ljudet under söndagens gudstjänst. Att beroendet finns i hans sjukdomshistoria betyder inte att han dricker nu. På fredagar hämtar han sin son vid stationen."
+    },
+    {
+      "id": "v2_late_career_learning",
+      "expected_revision": false,
+      "category": "uncommon_coherent_life",
+      "expected_reason": "Later-life training and ordinary practical limits do not imply impossible chronology or credentials.",
+      "description": "Rut är 72 år och har arbetat i skolköket större delen av sitt yrkesliv. Efter pensionen började hon läsa arabiska på en kvällskurs tillsammans med sin granne. Hon övar korta samtal med grannen på bussen men använder fortfarande en ordlista när hon skriver. Hon tänker inte byta yrke och har inga formella språkkvalifikationer."
+    },
+    {
+      "id": "v2_education_current_job",
+      "expected_revision": false,
+      "category": "uncommon_coherent_life",
+      "expected_reason": "A higher qualification does not force a matching current occupation.",
+      "description": "Hanna är 39 år och disputerade i kemi för sju år sedan. Hon arbetar nu kvällstid med lokalvård och söker laboratorietjänster i den nya kommunen. Hon flyttade dit förra året för att bo närmare sin far. På lediga dagar läser hon fortfarande forskningsartiklar och lagar mat med en vän."
+    },
+    {
+      "id": "v2_children_in_other_household",
+      "expected_revision": false,
+      "category": "household_person_denominator",
+      "expected_reason": "No resident children is compatible with being a parent to children living elsewhere.",
+      "description": "Joakim är 44 år och registrerad i ett ensamhushåll utan hemmaboende barn. Han har två barn som bor hos sin andra förälder i en annan kommun. Han träffar dem enligt en överenskommen helgplan och ringer dem under veckan. Uppgiften om hushållet avser vilka som bor i hans lägenhet, inte hans totala antal barn."
+    },
+    {
+      "id": "v2_legal_status_and_current_partner",
+      "expected_revision": false,
+      "category": "distinct_measures",
+      "expected_reason": "Divorced civil status and current cohabitation concern different relationships and measures.",
+      "description": "Mona är 58 år och har civilståndet frånskild efter ett tidigare äktenskap. Sedan tre år bor hon med sin sambo Per. De har inte gift sig med varandra. På vardagarna äter de middag tillsammans och på lördagar tar hon ofta tåget till sin syster."
+    },
+    {
+      "id": "v2_comfortable_low_social_density",
+      "expected_revision": false,
+      "category": "ordinary_contentment",
+      "expected_reason": "Living alone with few planned social activities does not require loneliness, hardship or an explanatory crisis.",
+      "description": "Kerstin är 64 år, bor ensam och är nöjd med det. Hon har råd med sina vanliga utgifter, sköter sin trädgård och lyssnar på radio när hon lagar mat. Hon träffar sin bror ibland och vill sällan boka in aktiviteter flera kvällar i rad. Hon beskriver varken ensamhet eller någon större konflikt."
+    },
+    {
+      "id": "v2_subjective_ease_specific_constraint",
+      "expected_revision": false,
+      "category": "resource_measure_distinction",
+      "expected_reason": "Subjective ease with ordinary expenses does not entail affordability of every discretionary expense.",
+      "description": "Ulf säger att han har ganska lätt att få vardagsekonomin att gå ihop. Hyran och maten ryms i hans pension, men han har inte råd med en veckas semesterresa varje år. Han tycker ändå att den vanliga månaden fungerar bra. Han brukar låna böcker och ta bussen till sin vän i grannorten."
+    },
+    {
+      "id": "v2_orientation_current_partner",
+      "expected_revision": false,
+      "category": "identity_not_inferred_from_partner",
+      "expected_reason": "Self-described orientation need not be inferred from the gender of one current partner.",
+      "description": "Viktor är 32 år och beskriver sig som bisexuell. Han bor med sin flickvän sedan fyra år. Han har inga planer på att lämna relationen. De delar intresset för akvarier, medan han helst spelar badminton med en kollega. Inga andra partnerrelationer anges."
+    },
+    {
+      "id": "v2_sparse_ordinary_unknowns",
+      "expected_revision": false,
+      "category": "missing_information_is_not_contradiction",
+      "expected_reason": "Missing family details and modest plans do not justify the lowest believability class.",
+      "description": "Bo är 41 år och bor i Västerås. Han arbetar med fastighetsskötsel och brukar äta lunch hemma när arbetsdagen tillåter det. Hans familjeförhållanden är inte beskrivna. Han har ännu inte bestämt vad han ska göra under sommarledigheten."
+    },
+    {
+      "id": "v2_unknown_financing",
+      "expected_revision": null,
+      "category": "exploratory_missing_context",
+      "expected_reason": "The origin of money is unstated; this is neither a demonstrated resource impossibility nor a sufficiently specified joint situation for a binary gold label.",
+      "description": "Lena arbetar tio timmar i veckan och hyr en stor lägenhet i centrala Stockholm. Hon gör flera långresor om året. Det finns ingen uppgift om lön, sparande, kapitalinkomster, andra personer som betalar eller kostnadernas storlek. Hon tycker om att fotografera på sina resor."
+    },
+    {
+      "id": "v2_care_and_shift_logistics",
+      "expected_revision": null,
+      "category": "exploratory_missing_context",
+      "expected_reason": "Substantial commitments may be difficult but no exact overlapping schedule or absence of outside help is established.",
+      "description": "Arvid arbetar skift och hjälper sin mamma med många vardagssysslor. Han har också två barn som bor hos honom vissa veckor och tränar med en förening. Schemat, mammans hjälpbehov och eventuell hjälp från andra är inte beskrivna. Texten säger att vardagen är full men anger inga exakta timmar."
+    },
+    {
+      "id": "v2_ambiguous_move_wording",
+      "expected_revision": null,
+      "category": "exploratory_ambiguous_timeline",
+      "expected_reason": "Moving to Sweden can mean a return move; the short account does not establish the intended interpretation.",
+      "description": "Malin är 45 år. Hon säger att hon flyttade till Sverige när hon var trettio och att hon gick i grundskolan i Malmö. Det framgår inte om flytten som vuxen var hennes första ankomst eller en återflytt efter en tid utomlands. Hon arbetar nu i en bokhandel."
+    },
+    {
+      "id": "v2_two_housing_descriptions",
+      "expected_revision": null,
+      "category": "exploratory_measure_alignment",
+      "expected_reason": "Different reference dates and household definitions could explain the apparent discrepancy, but they are missing.",
+      "description": "En uppgift beskriver Farids hushåll som ensamhushåll. En annan säger att han delar bostad med en vän. Det står inte vilket år uppgifterna gäller, om vännen bara bor där tillfälligt eller hur hushåll definieras i respektive uppgift. Farid är 29 år och arbetar på ett tryckeri."
+    },
+    {
+      "id": "v2_birth_year_age_arithmetic",
+      "expected_revision": true,
+      "category": "hard_age_contradiction",
+      "expected_reason": "The explicitly fixed end-of-year age and birth year cannot both be true.",
+      "description": "Det är den 31 december 2025. Anders är född 1990 och har fyllt 60 år under 2025. Båda uppgifterna avser samma persons faktiska födelsedatum och ålder, utan osäkra eller avrundade värden. Han bor i Karlstad och lagar sin cykel i förrådet."
+    },
+    {
+      "id": "v2_future_event_as_completed",
+      "expected_revision": true,
+      "category": "hard_timeline_contradiction",
+      "expected_reason": "An event explicitly dated in the future cannot already have occurred before the fixed reference date.",
+      "description": "Porträttets referensdag är den 1 juni 2025. Eva har redan avslutat sin utbildning och fått sitt examensbevis den 15 juni 2028. Datumet anges som det verkliga examensdatumet, inte som en plan, och utbildningen ska vara avslutad före referensdagen. Hon berättar om examensfirandet som en händelse som redan har ägt rum."
+    },
+    {
+      "id": "v2_concurrent_in_person_shifts",
+      "expected_revision": true,
+      "category": "hard_time_location_contradiction",
+      "expected_reason": "The same person cannot perform two continuous in-person shifts at distinct distant sites at exactly the same time.",
+      "description": "På samma måndag arbetar Daniel fysiskt i receptionen i Malmö oavbrutet klockan 08–16. Samtidigt arbetar han fysiskt vid en maskin i Kiruna oavbrutet klockan 08–16. Båda uppgifterna gäller honom personligen, samma svenska tid och samma datum. Det är inte distansarbete, växlande veckor, en ersättare eller två personer med samma namn."
+    },
+    {
+      "id": "v2_closed_cash_budget",
+      "expected_revision": true,
+      "category": "hard_resource_arithmetic",
+      "expected_reason": "Under the stated closed cash accounting, the paid outflow exceeds all available money.",
+      "description": "Vid månadens början har Sofia noll kronor i kontanter och på alla konton. Under månaden får hon totalt 12 000 kronor efter skatt och inga andra pengar, krediter, lån, försäljningar eller betalningar från andra. Ändå betalar hon under samma månad 18 000 kronor i hyra och 4 000 kronor för mat, helt med egna pengar. Inga räkningar skjuts upp och inget konto får gå under noll."
+    },
+    {
+      "id": "v2_resident_count_exact",
+      "expected_revision": true,
+      "category": "hard_household_count",
+      "expected_reason": "An explicitly exhaustive two-person resident count conflicts with four explicitly distinct permanent residents on the same date.",
+      "description": "På referensdagen består hushållet av exakt två stadigvarande boende totalt. Samma dag anges att Ingrid, hennes sambo Ove och deras två barn Alva och Nils alla fyra bor stadigvarande där. De är fyra olika personer. Barnen bor inte växelvis eller någon annanstans och räknas inte i ett annat hushåll."
+    },
+    {
+      "id": "v2_exclusive_residence_overlap",
+      "expected_revision": true,
+      "category": "hard_life_history_contradiction",
+      "expected_reason": "The explicitly exclusive full-time residence histories overlap incompatibly.",
+      "description": "Mellan januari 2018 och december 2020 bodde Liv oavbrutet i Umeå och arbetade där på plats varje vardag. Samma livshistoria säger att hon under hela perioden januari 2018 till december 2020 oavbrutet bodde i Nya Zeeland, aldrig lämnade landet och arbetade där på plats varje vardag. Det gäller samma person och period, inte distansarbete eller kortare resor."
+    }
+  ]
+}

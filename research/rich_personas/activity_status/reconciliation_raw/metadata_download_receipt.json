@@ -1,0 +1,26 @@
+[
+  {
+    "file": "TAB3205_metadata.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3205/metadata?lang=sv",
+    "sha256": "82dd97af07662bff0c62bacbdbd5c8af280e4a3017b095fecdb779ecfe595bea",
+    "bytes": 14295
+  },
+  {
+    "file": "TAB6260_metadata.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6260/metadata?lang=sv",
+    "sha256": "0f400b52b982f4cc9a4b00c24747dab0e503a5731fee5b03ecbe1da4eef30d31",
+    "bytes": 18509
+  },
+  {
+    "file": "TAB2606_metadata.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/metadata?lang=sv",
+    "sha256": "d241a5c13ab1a0fc3a92973d71560167725579abc4140d49898bba8dace78305",
+    "bytes": 16971
+  },
+  {
+    "file": "bas_product_page.html",
+    "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/befolkningens-arbetsmarknadsstatus/",
+    "sha256": "eedf5c00587efaf7f2588e4142a985024bc27589dcd5d7a15d963b8a8a9be2f4",
+    "bytes": 89774
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "eight offline candidate checks, not production integration",
+  "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python research/rich_personas/methods/proposed_patches/family23_reliability/test_proposal.py -v",
+  "exit_code": 0,
+  "tests": 8,
+  "output": "test_actual_bad_anchor_remains_invalid_not_auto_repaired (__main__.ProposalChecks) ... ok\ntest_actual_robin_provenance_gap_and_nonmutating_narrow_correction (__main__.ProposalChecks) ... ok\ntest_actual_three_ellen_attempts_identify_same_fixed_base_problem (__main__.ProposalChecks) ... ok\ntest_current_stage_runner_stops_once_and_reuses_untouched_receipt_on_resume (__main__.ProposalChecks) ... ok\ntest_exact_prompt_replacements_leave_historical_constant_unchanged (__main__.ProposalChecks) ... ok\ntest_explicit_unresolved_and_nonterminal_controls (__main__.ProposalChecks) ... ok\ntest_mixed_support_does_not_launder_model_prior_into_empirical (__main__.ProposalChecks) ... ok\ntest_ordinary_invented_actions_and_significant_modeled_addition_allowed (__main__.ProposalChecks) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.053s\n\nOK\n",
+  "candidate_sha256": {
+    "proposal_helpers.py": "9afe6d5d090f232534530f6fa24dbb76e0d35d2bef6066b958485456fdbcecd0",
+    "test_proposal.py": "67c78466a219dd923e73a09f1958b3d1239ebdbfff1425268a9a3ea3e24a92fb",
+    "README.md": "766cb8ce9ffe283df624888ff9f1a95644a1c23b1d4142ac6dcdb39e5140fd37",
+    "source_bindings.json": "2d8800045238f6ebe373a9b7a5076dfc6b44b615f09102402546c7533f0ee7a3"
+  },
+  "production_sources_unchanged_during_checks": true,
+  "no_inference": true
+}

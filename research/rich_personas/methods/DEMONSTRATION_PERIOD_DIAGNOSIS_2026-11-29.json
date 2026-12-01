@@ -1,0 +1,35 @@
+{
+  "status": "research_only_no_mutation_no_inference",
+  "person_id": "558f8d3f3c747768ec65a7cb2ed378bf",
+  "source_hashes": {
+    "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json": "22cd533f018864b24d8c8a424ad2fc17ac217a2f7332e3d29e9cdff74d00b6d7",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/558f8d3f3c747768ec65a7cb2ed378bf.json": "df3ddc941a831e1634d003430824c28027239940df32d34a6048a2ed67bd7129",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/558f8d3f3c747768ec65a7cb2ed378bf/prose.attempt1.json": "161e1393c6934f768e673b80dda10cc719368d0b796ef38b1f92ee11228a9e75",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/558f8d3f3c747768ec65a7cb2ed378bf/life.json": "92dfbde0ef89b0e792c09fed1856121481789a20d5131a82079425dfe6ef0e81",
+    "src/rich_components.py": "193cb3a040bb2f3706f040666f560b033377a22bc5be5a10deeb2ff232aee4bf",
+    "src/rich_pipeline.py": "731b43b2f8c6683582e3cbc6269297a15d94f3ecc224b24793ae4a66f09681b3",
+    "src/rich_context.py": "5679614ef400b31225d41bc65483cb5bda0a8c3c692ba95c19cc682175fe17c8",
+    "src/rich_selection.py": "67f624b1d2788620532e3f5f8878f6a983a962b2351fb922e62408da5b6f2ade",
+    "research/rich_personas/everyday/build_catalogue.py": "0e080a72f62cdac2ac6f2df3c88eaae46f46cbb17d94ff4dd526bd426d94292c",
+    "research/rich_personas/everyday/raw/som_trends_2025.json": "ce74c99d46473ee0d3819418389f3d234dd5effaa9a53e650d0582c5180d5ea1",
+    "research/rich_personas/everyday/raw/som_holidays_2024.json": "a464846ce4e447a2e421afed82efbba373a61063bbf892b64c0e4543cea02637"
+  },
+  "cohort_scan": {
+    "sampled": 48,
+    "with_both_assignments": 42,
+    "may_day_yes_demonstration_no": [
+      {
+        "id": "558f8d3f3c747768ec65a7cb2ed378bf",
+        "index": 22,
+        "name": "Oscar Kalkan"
+      }
+    ],
+    "interpretation": "Same-target-window check against saved assignments, not a prevalence estimate."
+  },
+  "current_component_constraints_result": [],
+  "writer_pointers": {
+    "positive": "/statistiska_ramar/innehall/26",
+    "negative": "/statistiska_ramar/endast_kontroll/27"
+  },
+  "meaning": "Source observation years2024/2025 differ. Current prompt explicitly treats these as source years, projects both into past12months for persona2025 and forbids turning source year into individual event year. The generated input therefore contains a same-window subset conflict. Exact target calendar endpoints are not recorded."
+}

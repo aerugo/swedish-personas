@@ -1,6 +1,10 @@
 """Release checks for generated data and its SCB source margins."""
 
 import csv
+import argparse
+import ast
+import hashlib
+import json
 from collections import Counter
 from pathlib import Path
 
@@ -77,7 +81,119 @@ def validate_structure(rows):
     assert all((r["occupation"] == "not_in_workforce") == (r["employment_status"] not in ("anställd", "egenföretagare")) for r in rows)
 
 
+def validate_grounded(path):
+    """Verify actual nullable outputs and replay their recorded source draws.
+
+    This is artifact/source-replay validation, not a representative-population
+    certificate or a native-Swedish review. It never invokes legacy health or
+    occupation defaults. Historic cohorts require their own recorded code.
+    """
+    from metrics import load_grounded
+    from grounded_population import PopulationSampler
+    from grounded_prose import FIELDS, LIST_FIELDS, digest, derived_lists, language_issues, validate_assessment, assessment_issues
+    from grounded_ulf import enrich_population, CACHE
+    path = Path(path)
+    rows, seeds = load_grounded(path)
+    lookup = {s["uuid"]: s for s in seeds}
+    sampler = PopulationSampler()
+    ulf_code = hashlib.sha256((ROOT / "src/grounded_ulf.py").read_bytes()).hexdigest()
+    ulf_manifest = hashlib.sha256((CACHE / "manifest.json").read_bytes()).hexdigest()
+    # Chunk the replay so release-size validation does not duplicate the entire
+    # source ledger in memory. Each module's original seed/index is preserved.
+    for start in range(0, len(seeds), 256):
+        chunk = seeds[start:start + 256]
+        recreated, extensions = {}, {}
+        for seed in chunk:
+            sampling = seed["grounded_dossier"].get("sampling", {})
+            if (sampling.get("algorithm") != "grounded-population-v1"
+                or sampling.get("code_sha256") != sampler.code_sha256
+                or sampling.get("source_manifest_sha256") != sampler.manifest_sha256):
+                raise ValueError("Grounded source replay requires the recorded sampler code and source manifest version")
+            if type(sampling.get("seed")) is not int or type(sampling.get("index")) is not int or sampling["index"] < 0:
+                raise ValueError("Invalid recorded sampling seed/index")
+            rebuilt = sampler.sample_one(sampling["seed"], sampling["index"])
+            recreated[seed["uuid"]] = rebuilt
+            extra = sampling.get("extensions", {})
+            if set(extra) - {"ulf"}:
+                raise ValueError("Unsupported sampling extension; use its recorded validator")
+            if "ulf" in extra:
+                extension = extra["ulf"]
+                if (extension.get("algorithm") != "ulf-sparse-observations-v1"
+                    or extension.get("code_sha256") != ulf_code or extension.get("manifest_sha256") != ulf_manifest
+                    or type(extension.get("seed")) is not int):
+                    raise ValueError("ULF source replay requires the recorded extension code, manifest and seed")
+                extensions.setdefault(extension["seed"], []).append(rebuilt)
+        for extension_seed, group in extensions.items():
+            enrich_population(group, extension_seed)
+        if any(digest(recreated[seed["uuid"]]) != digest(seed) for seed in chunk):
+            raise ValueError("Grounded seed differs from an exact replay of its source draws")
+    expected_ids = set(lookup)
+    for suffix in ("_seeds", "_conditions"):
+        companion = pq.read_table(path.with_name(path.stem + suffix + ".parquet")).to_pylist()
+        if suffix == "_conditions":
+            if companion:
+                raise ValueError("Grounded health self-reports must stay in the ledger, not a diagnosis companion")
+        elif len(companion) != len(seeds) or {r["uuid"] for r in companion} != expected_ids or any(
+            any(value != lookup[item["uuid"]].get(key) for key, value in item.items()) for item in companion):
+            raise ValueError("Grounded seed companion differs from its evidence ledger")
+    prose_path = path.with_name(path.stem + "_grounded_prose.jsonl")
+    if prose_path.exists():
+        prose = [json.loads(line) for line in prose_path.read_text().splitlines() if line.strip()]
+        if len(prose) != len(rows) or {r["uuid"] for r in prose} != expected_ids:
+            raise ValueError("Grounded prose receipt cohort is incomplete or duplicated")
+        prose_lookup = {r["uuid"]: r for r in prose}
+        for row in rows:
+            seed, receipt = lookup[row["uuid"]], prose_lookup[row["uuid"]]
+            evidence = receipt.get("grounded", {})
+            texts = {field: row[field] for field in FIELDS}
+            if "failed" in receipt or evidence.get("status") != "model_review_passed":
+                raise ValueError("Grounded delivery has failed or unreviewed prose")
+            if receipt.get("input_sha256") != digest(seed) or evidence.get("input_dossier") != seed["grounded_dossier"]:
+                raise ValueError("Grounded prose receipt does not bind the sampled input")
+            if any(receipt.get(field) != value for field, value in texts.items()) or any(
+                evidence.get(key) != digest(texts) for key in ("output_sha256", "semantic_assessment_output_sha256")):
+                raise ValueError("Grounded text differs from its assessed receipt")
+            for field, state in seed["grounded_dossier"]["field_states"].items():
+                if (state == "known") != bool(texts[field].strip()):
+                    raise ValueError("Grounded field state differs from delivered text")
+            if language_issues(seed, texts):
+                raise ValueError("Grounded delivered text fails the current deterministic language checks")
+            for key, values in derived_lists(seed).items():
+                try:
+                    delivered_values = ast.literal_eval(row[key])
+                except (ValueError, TypeError, SyntaxError):
+                    raise ValueError("Grounded auxiliary list is not a valid literal list: " + key) from None
+                if receipt.get(key) != values or delivered_values != values:
+                    raise ValueError("Grounded auxiliary list differs from its sourced labels")
+            assessment = evidence.get("semantic_assessment")
+            if validate_assessment(seed, texts, assessment) or assessment_issues(assessment):
+                raise ValueError("Grounded semantic receipt is invalid or has unresolved issues")
+        provenance = json.loads(path.with_name(path.stem + "_provenance.json").read_text())
+        if (provenance.get("rows") != len(rows) or provenance.get("dropped_records") != 0
+            or provenance.get("source_input_sha256") != digest(seeds)
+            or provenance.get("prose_sha256") != hashlib.sha256(prose_path.read_bytes()).hexdigest()
+            or provenance.get("parquet_sha256") != hashlib.sha256(path.read_bytes()).hexdigest()):
+            raise ValueError("Grounded delivery manifest differs from the saved artifacts")
+        stage = "merged_prose"
+    else:
+        if any(row[field] for row in rows for field in FIELDS) or any(row[key] != "[]" for row in rows for key in LIST_FIELDS):
+            raise ValueError("Grounded populated prose requires its _grounded_prose.jsonl reviewed receipt")
+        generation = json.loads(path.with_name(path.stem + "_generation.json").read_text())
+        if generation.get("size") != len(rows) or generation.get("cohort_sha256") != digest(seeds):
+            raise ValueError("Grounded generation manifest differs from the evidence cohort")
+        stage = "structured_only"
+    result = {"mode": "grounded", "stage": stage, "rows": len(rows), "source_draw_replay": "matched",
+              "artifact_integrity": "passed", "model_prose_receipts_checked": prose_path.exists(),
+              "population_release_approved": False, "native_swedish_review_verified": False}
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return result
+
+
 def validate(path=ROOT / "data/swedish_personas_100k.parquet"):
+    from metrics import is_grounded
+    path = Path(path)
+    if is_grounded(path):
+        return validate_grounded(path)
     rows = pq.read_table(path).to_pylist()
     with (ROOT / "data/scb_county_age_sex_marital_2025.csv").open(encoding="utf-8") as handle:
         source = list(csv.DictReader(handle))
@@ -110,4 +226,6 @@ def validate(path=ROOT / "data/swedish_personas_100k.parquet"):
 
 
 if __name__ == "__main__":
-    validate()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("path", nargs="?", type=Path, default=ROOT / "data/swedish_personas_100k.parquet")
+    validate(parser.parse_args().path)

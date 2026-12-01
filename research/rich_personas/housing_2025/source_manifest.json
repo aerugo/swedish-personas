@@ -1,0 +1,49 @@
+{
+  "accessed_utc": "2026-11-29T05:15:42.421404+00:00",
+  "table": "HushallT21B",
+  "reference_date": "2025-12-31",
+  "scope": "Sweden +21counties; both legal-sex categories and aggregate; all listed ages and housing forms for availability audit; count measure only",
+  "query": {
+    "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_query.json",
+    "sha256": "4a46476a206821c37ed28d17c1d69aabdc901bf60a42cf60916e97eb653cb3ee"
+  },
+  "receipts": [
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_data.json",
+      "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/HE/HE0111/HE0111A/HushallT21B",
+      "method": "POST",
+      "sha256": "e609881b14fb5e2b20d5c7309218b19a01b0c3cacbcdb03382b7ee19fd0ab57d",
+      "bytes": 71959
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/he0111_kd_2025_260417.pdf",
+      "url": "https://www.scb.se/contentassets/866982b77909451caf1adfc01409ee79/he0111_kd_2025_260417.pdf",
+      "method": "GET",
+      "sha256": "4b43b2cb23bb36bea32648a508336170972d4390c1a9cd9d63b45848b2226325",
+      "bytes": 360020
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_table.html",
+      "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__HE__HE0111__HE0111A/HushallT21B/",
+      "method": "GET",
+      "sha256": "a48387505e9fdd252095440911b0bc80a261b179f6ed82717f51a2d742db2643",
+      "bytes": 184757
+    },
+    {
+      "path": "research/rich_personas/housing_2025/raw/scb_housing_persons_metadata.json",
+      "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/HE/HE0111/HE0111A/HushallT21B",
+      "method": "GET",
+      "sha256": "4260b79987f5413a83362624f057f00fa7c4ae67b4284baba6a43a2788f0864c",
+      "bytes": 7345
+    }
+  ],
+  "production_integrated": false,
+  "availability_audit": {
+    "path": "research/rich_personas/housing_2025/table_audit.json",
+    "sha256": "6b5aaa1821003776d91f6e7ae46c2e4f55b659efff3e42964984ff85a3bc2910",
+    "sampling_cells": 4032,
+    "conditional_slices": 504,
+    "missing_cells": 0,
+    "production_integrated": false
+  }
+}

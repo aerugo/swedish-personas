@@ -1,0 +1,159 @@
+{
+  "schema_version": "base-population-milestone-documentation-1",
+  "recorded_utc": "2026-12-01T04:40:25.732411+00:00",
+  "status": "passed_scoped_documentation_checks",
+  "scope": "Current population status wording only. No runtime/configuration change, provider call, full browser run or final population/biography/release acceptance.",
+  "evidence_observed_utc": "2026-12-01T04:39:45.369645+00:00",
+  "source_evidence": {
+    "artifacts/releases/v4/population/progress.json": {
+      "sha256_at_read": "de394e0bc2edefd30c54e26381c920f4cf12ca6ac45db9218c356fa310981573",
+      "observed": {
+        "status": "complete",
+        "completed_rows": 10000000,
+        "elapsed_seconds": 12649.73,
+        "unique_ids": 10000000,
+        "identity_index_sha256": "925aba89fe2dadba24df9e715dc4409e35eda5c9135bb1ad937dd6ef79ce6c0a",
+        "population_contract_sha256": "08880a377b6bc26753218515d1dcc2874d528f52c3589c686a298381f9fd13e7"
+      }
+    },
+    "artifacts/releases/v4/population-supervisor/status.json": {
+      "sha256_at_read": "7981f277bf20f936b45b551db7b4fe535466131efa381ca798f2a99b4d3464a7",
+      "observed": {
+        "version": "population-acceptance-supervisor-1",
+        "pid": 63340,
+        "launch_sha256": "c1dc24d88745ac00ff7f056ced9c3a9e7dcea68f4de3b61c43dc8d3c15b45f9f",
+        "state": "supplement_running",
+        "started_utc": "2026-12-01T02:01:25.601329+00:00",
+        "stages": [
+          {
+            "name": "supplement",
+            "command": [
+              "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/.venv-names/bin/python",
+              "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/src/release_campaign.py",
+              "supplement",
+              "--output",
+              "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4",
+              "--workers",
+              "6"
+            ],
+            "log": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/population-supervisor/supplement.log",
+            "started_utc": "2026-12-01T04:33:43.428400+00:00",
+            "status": "running",
+            "frozen_inputs": {
+              "files": 217,
+              "bytes": 59193727,
+              "seconds": 0.73,
+              "verified_utc": "2026-12-01T04:33:43.428360+00:00"
+            },
+            "pid": 85395
+          }
+        ],
+        "updated_utc": "2026-12-01T04:33:43.433059+00:00",
+        "builder_status": "aggregating",
+        "completed_rows": 10000000,
+        "builder_pid": 53808,
+        "completion": {
+          "verified_utc": "2026-12-01T04:33:42.688168+00:00",
+          "materialized_rows": 10000000,
+          "shards": 1000,
+          "base_summary_properties": 283,
+          "summary_sha256": "74f72555027ddf3ddc14b5398c5208e375843043eefc84e5bf49cd32f4491fb9",
+          "identity_index_sha256": "925aba89fe2dadba24df9e715dc4409e35eda5c9135bb1ad937dd6ef79ce6c0a",
+          "identity_index_coverage": [
+            10000000,
+            0,
+            9999999
+          ],
+          "biography_sample_count": 100,
+          "progress": {
+            "status": "complete",
+            "completed_rows": 10000000,
+            "elapsed_seconds": 12649.73,
+            "unique_ids": 10000000,
+            "identity_index_sha256": "925aba89fe2dadba24df9e715dc4409e35eda5c9135bb1ad937dd6ef79ce6c0a",
+            "population_contract_sha256": "08880a377b6bc26753218515d1dcc2874d528f52c3589c686a298381f9fd13e7"
+          }
+        },
+        "current_stage": "supplement"
+      }
+    },
+    "artifacts/releases/v4/population/supplement/progress.json": {
+      "sha256_at_read": "c9adb45b6c2289e0d0c2d8b2114dc0df21116dde7c8fac8d52b1a59977308aef",
+      "observed": {
+        "status": "expanding",
+        "rows": 10000000,
+        "population_size": 10000000,
+        "seconds": 136.061
+      }
+    }
+  },
+  "interpretation": "Base progress.status=complete and supervisor.completion govern this milestone. The supervisor retained a stale top-level builder_status=aggregating; current state=supplement_running and the completion receipt establish the later transition. Live-file hashes bind the bytes read at the stated time, not a promise that running progress files remain unchanged.",
+  "changed_files": {
+    "docs/RELEASE_V4_STATUS.md": {
+      "before_sha256": "1d6ddcd5514144ef3cc2bed7f8425b2156c8a5a23e839ee726a6d0c6de34e4c0",
+      "after_sha256": "b3ddcc8f1bf663c4fee6b120c54326d2cf40156fa2f892c111b38b1ee7297039",
+      "bytes": 5997
+    },
+    "docs/PIPELINE_REPORT_V4.md": {
+      "before_sha256": "81df372e5170ac98a95b69b8d36def9730674be143585c5397342e8ee03ebd8c",
+      "after_sha256": "852d9d9205f783ca9f8723c268b747cca0c1bbd22c54da3ec7d172012b638016",
+      "bytes": 42677
+    },
+    "docs/RELEASE_NOTES_V4.md": {
+      "before_sha256": "eea37fc82900e3c64cee45eeaab7a15818bc2d76df3881416b04e3a507a6e432",
+      "after_sha256": "c61caf59c7b0035303d1b9f7e5c3d765c6696a069d456a68a63a71cadbe075ae",
+      "bytes": 29180
+    },
+    "report_v4/pipeline.html": {
+      "before_sha256": "ab5100a91878f428be34933aa9e2ad17cba8fca3ffa190e7106ebaf6b7a806a0",
+      "after_sha256": "02ed59b9d861942183978cc2cdf7773327fc27ffc75e54747d996ae264a22d6e",
+      "bytes": 53689
+    }
+  },
+  "unchanged_historical_and_reference_files": {
+    "README.md": "d9f23feec0040b81156c76fae7bd1a9135deebcc00b12691d4b30368dbbdd06a",
+    "docs/history/V4_EXECUTION_NOTES_2026-12-01.md": "a1748412ef2fbb1c81f4cd2e1295466fc7bdd6c13b5fdf62572a35b2fe1e3d7b",
+    "docs/history/README.md": "eb271dad00c88d4116b976468b1cab026dedb858302e598c3d633a74ca22e0cd",
+    "docs/RICH_PERSONAS_POR.md": "70c05d74801a3f5ddfe027799e954ad3049f7f4e869c276199f2527641781ec9",
+    "reports/release-v4/documentation-cleanup-validation.json": "e1b62aa16355aaeeeb826b4c8f233879c86ac8081877c4ce7f0a9e8284313c4c",
+    "reports/release-v4/biography-checkpoint-55.json": "f9af218608a14fa15af783a6b1ad61a0121abde01dd90f0ad8cd4b51f464212b",
+    "reports/release-v4/biography-review-checkpoint-55.json": "038d2bb37feea066b0764f0e195209509a28339e00fef45ba4d58151ba4349a6"
+  },
+  "unchanged_operational_files": {
+    "count": 130,
+    "selection": "All files recursively under src/, scripts/ and config/ with suffix .py, .json, .yaml, .yml or .toml, using repository-relative POSIX paths.",
+    "inventory_sha256": "e310f0fe1533ac0322dc9e8daff2ce2a1b4bc1514fc3cf0749f8a00dd5fc0a46",
+    "inventory_hash_encoding": "SHA256 of UTF-8 JSON mapping path to SHA256, sorted keys, compact separators; verified equal before and after the edit.",
+    "key_files": {
+      "src/report_assets.py": "35206ea917e7f17e27010e19a76a67b6e541557b01c5840b89912d55c7e70ef9",
+      "scripts/render_pipeline_report.py": "1e7e7e38900af5302ddcd88c527e99355b8ff1f298504bc029a7cea18b0909f3",
+      "scripts/supervise_population_acceptance.py": "9c43f2654dff830d345e012576c0f731aa22eaf6a9c583177dc402319217939e",
+      "config/release-v4.json": "8f36d5382fd701159facc69101e07edb281572893b3d4f84c9479770875d5bb3"
+    }
+  },
+  "validation": {
+    "markdown_local_link_occurrences": 95,
+    "rendered_html_local_links_and_anchors": 68,
+    "missing_local_targets": [],
+    "existing_pending_named_public_routes": [
+      "/config/release-v4.json",
+      "/docs/CODE_STRUCTURE.md",
+      "/docs/RELEASE_FINALIZATION.md",
+      "/docs/REVIEWING_V4.md",
+      "/experiments/archive/migration.json"
+    ],
+    "rendered_sections": 12,
+    "rendered_unique_ids": 13,
+    "updated_status_present": true,
+    "identical_bytes_after_rerender": true,
+    "renderer_sha256": "1e7e7e38900af5302ddcd88c527e99355b8ff1f298504bc029a7cea18b0909f3",
+    "no_layout_source_changed": true,
+    "full_browser_repeated": false,
+    "biography_counts_and_endpoint_boundary_unchanged": true
+  },
+  "pending": [
+    "Supplementary projection and full population validation/acceptance",
+    "Endpoint approval and remaining biography/correction stages",
+    "Canonical full-data API/browser checks and final release acceptance"
+  ]
+}

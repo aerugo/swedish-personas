@@ -1,0 +1,76 @@
+{
+  "schema_version": "editorial-queue-preparation-1",
+  "recorded_utc": "2026-12-01T07:12:01.753158+00:00",
+  "status": "prepared_not_launched",
+  "queue": {
+    "path": "artifacts/releases/v4/editorial-jobs-14.json",
+    "sha256": "8868eb45023d65c100cb1d0edc3847dccf0986a2a91cbf1a01713acbb890d22c"
+  },
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime-v2",
+    "source_files": 116,
+    "manifest_sha256": "124695d9efc1dfc45bb6a508620740cec6e83fa4ea05f41ab1fd592e2f68ab30"
+  },
+  "approval": {
+    "path": "reports/release-v4/inference-resume-approval.json",
+    "sha256": "68b7f8dd61edb6ffb71d73bffdbe22640380d7c1a2fc60cc2e2c0148c002f084"
+  },
+  "previous_queue_finished_log": {
+    "path": "artifacts/releases/v4/editorial-queue13.log",
+    "sha256": "3f3f26f420ecf33466c9c11127699b58e893603149ec954c96e5e006c0c18609"
+  },
+  "job_count": 1,
+  "finding_count": 5,
+  "severity_counts": {
+    "minor": 5
+  },
+  "review_sources_at_preparation": [
+    {
+      "path": "reports/release-v4/biography-review-root.json",
+      "sha256": "159bb05070a6eddc3b0f5a1c5b2894df9c58332605d000d4027ac6630ebccaf3"
+    },
+    {
+      "path": "reports/release-v4/biography-review-code-remaining.json",
+      "sha256": "951b8f79aa8c9a9d83ad62feb050c1259f57d835b7a433ec1745933b3ee9e170"
+    },
+    {
+      "path": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "sha256": "c3e10a3f6993b9a3243a8dc093a22cef2a0de32f88126ddd3944cd52d08e0277"
+    },
+    {
+      "path": "reports/release-v4/biography-review-population-remaining.json",
+      "sha256": "10c463936b9ac3af2c94f68f89e05272158df455868fd0c8162bb51759043201"
+    }
+  ],
+  "binding_policy": "Selected individual complete review entries, exact source file and profile hashes, exact findings and patch. Later appends for other profiles do not alter these bindings.",
+  "job_bindings": [
+    {
+      "id": "e46edf2c5796683e8f451dfd4a5bfb39",
+      "review_source": "reports/release-v4/biography-review-root.json",
+      "review_entry_sha256": "9af82438af32ea27092c90f96223fe347e7e97bf377fd80be2deb290734c9bea",
+      "source_profile_sha256": "2addc7b6978ab46778d40a0112ab1501478f27ace4df765ddad50e2977f1b6d6",
+      "source_file_sha256": "8395cff9cd156e4040741144b37c45185144d1483eaaedd178f9b0d8fdaa10fd",
+      "findings_sha256": "6204ec601f5126f2bd2ea353d358bd4e917fd59c5ae3f6eee970aa8105d703ad",
+      "expected_patch_sha256": "69951814090fc698eff4cf52b1070f812450ef985d6cef63fd6404d31fa9b322",
+      "finding_ids": [
+        "robert-varv-agreement",
+        "robert-game-name",
+        "robert-game-list",
+        "robert-photo-deletion",
+        "robert-cash-margin"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    }
+  ],
+  "all_destinations_absent": true,
+  "all_selected_original_profile_bytes_unchanged_during_preparation": true,
+  "provider_calls": 0,
+  "generator_executed": false,
+  "queue_launched": false,
+  "review_acceptance_performed": false,
+  "required_before_launch": "Verify runtime and all selected job bindings again; no simultaneous editorial queue. Existing explicit same-endpoint and fixed-sample correction approval applies.",
+  "required_after_generation": "Independent reading of all11 final texts and2 lists; exact patch/provenance and fixed-fact checks; record separate acceptance only after the actual complete read."
+}

@@ -1,0 +1,1966 @@
+{
+  "schema_version": "household-source-scope-audit-1",
+  "assessed_at_utc": "2026-12-01T01:20:29.944392+00:00",
+  "status": "current_generated_cohort_audited_not_final100",
+  "reviewer": "Codex source-scope editorial review",
+  "human_review_claimed": false,
+  "population_scope": "Current34 generated original biographies only; not the entire10M population and not final100 coverage. Re-audit newly arrived originals before final acceptance.",
+  "rules": {
+    "Bsamm": "Source label personer i samboförhållande is distinct from Bgift personer i gift par/ registrerad partner. A legally married person can have Bsamm; legal status alone does not identify a co-resident partner as the spouse.",
+    "BBarn": "Source notes explicitly define household-child position as living with a parent without a partner or child of one’s own in that household. Non-resident own children are possible.",
+    "no_regex_only_decisions": "Inventory selection used assignment codes. Confirmed findings were assessed against household members, role meanings and actual final prose. No mutation or automatic family rewrite performed."
+  },
+  "summary": {
+    "generated_originals": 34,
+    "targeted_profiles": 22,
+    "Bsamm": 12,
+    "BBarn": 10,
+    "confirmed_original_conflicts": 6,
+    "new_followup_profiles": 1,
+    "known_owner_findings_not_duplicated": 5,
+    "conflict_profiles_with_verified_separate_acceptance": 6
+  },
+  "profiles": [
+    {
+      "id": "03652c04e17383b4f41643f0067a9907",
+      "name": "Eva-Lena Ronström",
+      "source_path": "artifacts/releases/v4/biographies/profiles/03652c04e17383b4f41643f0067a9907.json",
+      "source_profile_sha256": "53a136a236889aa5849977eb3db5d178c157675fc00a21bb0e48b23b1370f14e",
+      "source_file_sha256": "32b5dec9565c7350146b9c047ed8ea40f4649c780ac0ebf06df45f4deac1d090",
+      "legal_civil_status": "änka eller änkling",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "090ee2a61bcd2c093d53dec5f718301d",
+      "name": "Khalil Andersson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/090ee2a61bcd2c093d53dec5f718301d.json",
+      "source_profile_sha256": "d9143149f4eb9652e026850015dc24f627cd7e8d3b41da54d63cdab7eb1c2847",
+      "source_file_sha256": "48dc44b694d83f5c090512bf8300c1baa2ee9878071199b036ee02db9c45f3ce",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "SMUB",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "confirmed_original_conflict",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Elin",
+          "relation": "fru",
+          "age": 40,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Sara",
+          "relation": "tidigare partner och barnens andra förälder",
+          "age": 42,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Leo",
+          "relation": "son",
+          "age": 20,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r4",
+          "name": "Maja",
+          "relation": "dotter",
+          "age": 17,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Noah",
+          "relation": "son",
+          "age": 14,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r6",
+          "name": "Alma",
+          "relation": "dotter",
+          "age": 11,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r7",
+          "name": "Jonas",
+          "relation": "svåger och delägare i hushållets båtarrangemang",
+          "age": 44,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited.",
+      "issue_kind": "Bsamm_spouse_linkage",
+      "correction_owner": "root",
+      "life_ledger_immutable_warning": "Original life relationships are inconsistent with the assigned household role. Retain the ledger and expose this issue; final-text correction does not change statistical assignments.",
+      "correction_acceptance": "separate_owner_review_receipts_verified",
+      "original_review_registers": [
+        "reports/release-v4/biography-review-root.json"
+      ],
+      "derived_acceptance_evidence": {
+        "verified_at_utc": "2026-12-01T01:38:45.270272+00:00",
+        "scope": "Independent verification of separately saved editorial acceptance receipts; does not replace the original source-scope finding or claim a new full reading by this audit. Fixed statistical facts and original life ledger remain unchanged.",
+        "profile_sha256": "5113e683a0e667c98cedc6fe29ae6b76eb88cd7beb01e81e4ad7aa1889ce3713",
+        "layers": [
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/090ee2a61bcd2c093d53dec5f718301d/review.json",
+            "review_sha256": "fe5c9b321d31008077aaff2006d5acda6f41a067a99a1efbdedc75f2c43fa65a",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex /root"
+            },
+            "resolved_findings": [
+              "khalil-parent-grammar",
+              "khalil-marriage-interval",
+              "khalil-meal-constraint",
+              "khalil-clothes-constraint"
+            ]
+          },
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/090ee2a61bcd2c093d53dec5f718301d/followups/090ee2a61bcd2c093d53dec5f718301d/review.json",
+            "review_sha256": "07716a4e436d3a502699d0b76b1e9a813bac6ee76b4cf1aca232137ed0af3832",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex /root"
+            },
+            "resolved_findings": [
+              "khalil-household-partner",
+              "khalil-household-marriage-link"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "173b68ab463aa11af59c437c3f0bc3ec",
+      "name": "Wilmer Sjöstrand",
+      "source_path": "artifacts/releases/v4/biographies/profiles/173b68ab463aa11af59c437c3f0bc3ec.json",
+      "source_profile_sha256": "ae0b51096c8292b17a159f2db674718b66d334bb1b235fadd8827e9820b7895c",
+      "source_file_sha256": "f374b536c888f68ddedaed6adeabbe29bd899115256ecca014199cd910d3ceaf",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "ESMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Wilmer Sjöstrand",
+          "relation": "huvudperson",
+          "age": 15,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Elin Sjöstrand",
+          "relation": "mor",
+          "age": 46,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Henrik Sjöstrand",
+          "relation": "far",
+          "age": 48,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "1d2a24d492d52ebfba986dba3a8c430a",
+      "name": "Ella Marklund",
+      "source_path": "artifacts/releases/v4/biographies/profiles/1d2a24d492d52ebfba986dba3a8c430a.json",
+      "source_profile_sha256": "d8946427cebe1d6b53c2c5f93c28c72fd13b7beed416b5855459f7d1407ded08",
+      "source_file_sha256": "a5e361dd350690474803b7495ba3ee675e58cb527377b786313ea4236dad81ee",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Ella Marklund",
+          "relation": "huvudperson",
+          "age": 28,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r1",
+          "name": "David",
+          "relation": "sambo",
+          "age": 32,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Alvar",
+          "relation": "sambons barn och Ellas sociala barn",
+          "age": 10,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Hedda",
+          "relation": "sambons barn och Ellas sociala barn",
+          "age": 7,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Nils",
+          "relation": "sambons barn och Ellas sociala barn",
+          "age": 4,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r5",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 58,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r6",
+          "name": "Björn",
+          "relation": "far",
+          "age": 61,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "2591015b6586ab86f862331330f3da34",
+      "name": "Fethi Hossain",
+      "source_path": "artifacts/releases/v4/biographies/profiles/2591015b6586ab86f862331330f3da34.json",
+      "source_profile_sha256": "8d218efa1e9a0ac7b7cdfb584b6b1bf49ca749f8bd3269917b9548bb01b2c62d",
+      "source_file_sha256": "b42e377d80807c91507cde684bb55b806f2571cc6d8f2d883ad1c5119318d50b",
+      "legal_civil_status": "skild",
+      "assigned_household_position": {
+        "household_type": "OVRIUB",
+        "position": "Bbild"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "259df3fd478fd6731379924dd18874d6",
+      "name": "Erik Persson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/259df3fd478fd6731379924dd18874d6.json",
+      "source_profile_sha256": "2d0fef9f1204774bbfd166116df589febbc60b047ddaa01ce2b9ca8a5e989238",
+      "source_file_sha256": "685850b03039973577be442f65a75f6ca0285c4f3acb0b1aebb2d0e92585a292",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "368b4cb9f8284a671928937c4726c740",
+      "name": "Karl Lindblad",
+      "source_path": "artifacts/releases/v4/biographies/profiles/368b4cb9f8284a671928937c4726c740.json",
+      "source_profile_sha256": "65b6716f0ca3863b38258d2aff218871adc17107787582db0b01b706e1bd7d10",
+      "source_file_sha256": "846e5be2e1b2319a1b0bda39b9f08cc2624da934baf3aff6a786ec0c5be14b54",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "SMUB",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "confirmed_original_conflict",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Karl Lindblad",
+          "relation": "huvudperson",
+          "age": 36,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Elin Lindblad",
+          "relation": "fru",
+          "age": 35,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Alva",
+          "relation": "dotter",
+          "age": 12,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r4",
+          "name": "Love",
+          "relation": "son",
+          "age": 9,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Sara",
+          "relation": "tidigare partner och barnens mamma",
+          "age": 37,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r6",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 64,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r7",
+          "name": "Bosse",
+          "relation": "far",
+          "age": 66,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited.",
+      "issue_kind": "Bsamm_spouse_linkage",
+      "correction_owner": "pipeline_docs",
+      "life_ledger_immutable_warning": "Original life relationships are inconsistent with the assigned household role. Retain the ledger and expose this issue; final-text correction does not change statistical assignments.",
+      "correction_acceptance": "separate_owner_review_receipts_verified",
+      "original_review_registers": [
+        "reports/release-v4/biography-review-pipeline-additional.json"
+      ],
+      "derived_acceptance_evidence": {
+        "verified_at_utc": "2026-12-01T01:38:45.562860+00:00",
+        "scope": "Independent verification of separately saved editorial acceptance receipts; does not replace the original source-scope finding or claim a new full reading by this audit. Fixed statistical facts and original life ledger remain unchanged.",
+        "profile_sha256": "af2b8a0fd03cf86dad6412a7c4f12e40ac4fed319bf74105fc9c00d47f746a75",
+        "layers": [
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/368b4cb9f8284a671928937c4726c740/review.json",
+            "review_sha256": "6c6c2ef6207abcf753a5bfec085c05fa61baeedd370ab004897e32c7f90398d6",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review"
+            },
+            "resolved_findings": [
+              "karl-cohabiting-role",
+              "karl-workbay",
+              "karl-welding-sleeve"
+            ]
+          },
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/368b4cb9f8284a671928937c4726c740/followups/368b4cb9f8284a671928937c4726c740/review.json",
+            "review_sha256": "e5e9d8505d36561f357ea503b0c89a640c20020e9eaea38941e41d279b2ea88c",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review"
+            },
+            "resolved_findings": [
+              "karl-second-read-glovebox"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "441a971de3df5148a151a61619b8d2d0",
+      "name": "Ann-Christin Kjellström",
+      "source_path": "artifacts/releases/v4/biographies/profiles/441a971de3df5148a151a61619b8d2d0.json",
+      "source_profile_sha256": "28ff22a75b9bb676c0b3f6f2c1be9af89010b7b74612b9c6490b3b27e589ee87",
+      "source_file_sha256": "206a15b48498e5ed236f2ab301e7b9ce728cb52b23159580b0ee6f99d7f07c07",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "463d12417586732a30181b1e914d257c",
+      "name": "Sara Nilsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/463d12417586732a30181b1e914d257c.json",
+      "source_profile_sha256": "b06475b72c728adc7087537b5085a132d7e62f88f85c36688f133e304653dc41",
+      "source_file_sha256": "9fea991b7d12eedb1d9f6dc499c888bdac99c91c3c047e72571ed2e45b6e1f32",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Sara Nilsson",
+          "relation": "huvudperson",
+          "age": 21,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Asha",
+          "relation": "mor",
+          "age": 49,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Mohamed",
+          "relation": "far",
+          "age": 54,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "507b2983cf651ba9540098a076c1afc2",
+      "name": "Sonja Rinde",
+      "source_path": "artifacts/releases/v4/biographies/profiles/507b2983cf651ba9540098a076c1afc2.json",
+      "source_profile_sha256": "4b033c25bb84f29901097bb1b9dc24c3072ee9916546de43cd6f8b2e76fbd483",
+      "source_file_sha256": "55b48d6f6d250218853842382013f2dbca6cb89f4dc4e171e32988b0795329e5",
+      "legal_civil_status": "skild",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "5152f09c77b3f33df071d820978a3d16",
+      "name": "Tea Wik",
+      "source_path": "artifacts/releases/v4/biographies/profiles/5152f09c77b3f33df071d820978a3d16.json",
+      "source_profile_sha256": "00930079660d78768cdc04dd9abf77753f086118c5f6bb3b0d5dcc1f4b6d63cb",
+      "source_file_sha256": "cd392c27e61dd08791764c5026f2991849a12558a1844af59e87aa931996571e",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB24",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "confirmed_original_conflict",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Tea Wik",
+          "relation": "huvudperson",
+          "age": 32,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Rami",
+          "relation": "partner",
+          "age": 36,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Nadia",
+          "relation": "mor",
+          "age": 60,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Layla",
+          "relation": "dotter",
+          "age": 11,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r4",
+          "name": "Omar",
+          "relation": "son",
+          "age": 8,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited.",
+      "issue_kind": "BBarn_own_partner_co_resident",
+      "correction_owner": "pipeline_docs",
+      "life_ledger_immutable_warning": "Original life relationships are inconsistent with the assigned household role. Retain the ledger and expose this issue; final-text correction does not change statistical assignments.",
+      "correction_acceptance": "separate_owner_review_receipts_verified",
+      "original_review_registers": [
+        "reports/release-v4/biography-review-pipeline-next.json"
+      ],
+      "derived_acceptance_evidence": {
+        "verified_at_utc": "2026-12-01T01:38:45.728418+00:00",
+        "scope": "Independent verification of separately saved editorial acceptance receipts; does not replace the original source-scope finding or claim a new full reading by this audit. Fixed statistical facts and original life ledger remain unchanged.",
+        "profile_sha256": "c2d1fac8c57c1163db527e32ed718e8d8f08f326a707ae7c90deee59f3839477",
+        "layers": [
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/5152f09c77b3f33df071d820978a3d16/review.json",
+            "review_sha256": "570cd3b0c59fec8ebe0480878d084a720486b11ee1f0fd807da886a6ef8f2dbc",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review"
+            },
+            "resolved_findings": [
+              "tea-household-child-scope",
+              "tea-health-syntax",
+              "tea-savings-sequence",
+              "tea-holiday-cost",
+              "tea-paid-activities"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "52b9ada1216c5e2746a7de8157f14d49",
+      "name": "Käthe Frick",
+      "source_path": "artifacts/releases/v4/biographies/profiles/52b9ada1216c5e2746a7de8157f14d49.json",
+      "source_profile_sha256": "1fd443a7cc434411a0a05e67987497c12ac4b38644aeaf1f6b3b243919beb045",
+      "source_file_sha256": "86250b289a2b5befcb330076f943276a2e9d8b7b084ad0f6a38935d5f46cdb02",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "SMUB",
+        "position": "Bgift"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "5e3db5796b57a49aabd3db468f6340cc",
+      "name": "Emil Wastensson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/5e3db5796b57a49aabd3db468f6340cc.json",
+      "source_profile_sha256": "d3a3dbddc451272e9ebab9cadf40dfeb727d28ad7b2f8312c2891f70279f6b0f",
+      "source_file_sha256": "9e8e27b3c05cebddc5276a00781821254bd98d29dc00cab66999293838870334",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Emil Wastensson",
+          "relation": "huvudperson",
+          "age": 8,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Sara",
+          "relation": "mor",
+          "age": 39,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Daniel",
+          "relation": "far",
+          "age": 41,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Tuva",
+          "relation": "syster",
+          "age": 11,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "685c7016046ca1f1e612a78b89b8b55c",
+      "name": "Kimmo Salo",
+      "source_path": "artifacts/releases/v4/biographies/profiles/685c7016046ca1f1e612a78b89b8b55c.json",
+      "source_profile_sha256": "9225d1d02ef8456fc2276aeafed3c4b81d54919da6b45fa66fb8e08d18dbcf07",
+      "source_file_sha256": "21c9b6af24b5fdde23c7a6b5f6555052af9c488a71df284f0d1679dee24c9f83",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "OVRIUB",
+        "position": "Bbild"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "6c936c4c1310d2471dfae1731f6b4436",
+      "name": "Anna Tumurbaatar",
+      "source_path": "artifacts/releases/v4/biographies/profiles/6c936c4c1310d2471dfae1731f6b4436.json",
+      "source_profile_sha256": "ac1c7e3384fd0b1cae039dcf4654e4044f271f62a00e5ed3cfda70bf040d9153",
+      "source_file_sha256": "7b3c1d3a376b9efe73d8fd83207b51abcf97310742eb94c78c418f20dbf471ff",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Johan",
+          "relation": "sambo",
+          "age": 39,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Ella",
+          "relation": "dotter",
+          "age": 12,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Noah",
+          "relation": "son",
+          "age": 8,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Liam",
+          "relation": "sambons son och Annas bonusbarn",
+          "age": 15,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r5",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 64,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "6e00115f63bcb80e293eccb61ae26a04",
+      "name": "Alice Nowén",
+      "source_path": "artifacts/releases/v4/biographies/profiles/6e00115f63bcb80e293eccb61ae26a04.json",
+      "source_profile_sha256": "13a5ff0121fd8b633b3410f0d05ef01dd22940db4dc1eed719d266d5ea40c46b",
+      "source_file_sha256": "1d7ed88a8eb439842f63f0d1746ac387c0f7d89e3660d45dd4512f386aad840e",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Alice Nowén",
+          "relation": "huvudperson",
+          "age": 2,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Sanna Nowén",
+          "relation": "mor",
+          "age": 35,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Erik Nowén",
+          "relation": "far",
+          "age": 37,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Leo Nowén",
+          "relation": "bror",
+          "age": 5,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Aino",
+          "relation": "mormor",
+          "age": 63,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Margareta",
+          "relation": "farmor",
+          "age": 68,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "745c175d440a70abf051838e2d88b558",
+      "name": "Bogumila Jönsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/745c175d440a70abf051838e2d88b558.json",
+      "source_profile_sha256": "3f7526a42037c370401d620fc5ff6f16eac628d9831e2b02c57f0ec26adf517f",
+      "source_file_sha256": "86afd37b67ad6b30cb8e87461ec391d204c5349ecc6cc8396730fab9a8e6f308",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "OVRIUB",
+        "position": "Bbild"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "779dc06960e39717f5358e469b88e066",
+      "name": "Ulla Andersson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/779dc06960e39717f5358e469b88e066.json",
+      "source_profile_sha256": "0e385e5569d13d3f9e2698c95888b3c496806ffca4557c3242b8a58c74ea0680",
+      "source_file_sha256": "49b37812f99de9d7a2ea62435a1aef140fa9b423bf63ee84580dca578ae77aef",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "815bd10a4780543f2c01c97ace8873b6",
+      "name": "Salme Alhaffar",
+      "source_path": "artifacts/releases/v4/biographies/profiles/815bd10a4780543f2c01c97ace8873b6.json",
+      "source_profile_sha256": "9e603f76adeeffcc2478f1496c328e65bdf2a7c08f6d26247ca5582090ac93a0",
+      "source_file_sha256": "40d7df38cb0d4900e74f39cf27ef451efa7f610c3692d307e39e795232a7f321",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "8c63d0c509dd6cb6bdd83c3c3e522f49",
+      "name": "Marie Amer",
+      "source_path": "artifacts/releases/v4/biographies/profiles/8c63d0c509dd6cb6bdd83c3c3e522f49.json",
+      "source_profile_sha256": "7b809aade0cc1ea92b97cb0bb83ab258bb86de9af572cd4b093eb640cc108e3f",
+      "source_file_sha256": "30f5e1b9d70d274c23bfd0ce7b7298a7be0461e4a3b9a2ed1af0ba737a9875d1",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Anders",
+          "relation": "sambo",
+          "age": 57,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Elis",
+          "relation": "sambons son och Maries sociala barn",
+          "age": 17,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "8c6edbd78708d3335a72a31c521a00a4",
+      "name": "Julia Djupfeldt",
+      "source_path": "artifacts/releases/v4/biographies/profiles/8c6edbd78708d3335a72a31c521a00a4.json",
+      "source_profile_sha256": "98fde6985d2263bff3b9cde3c87742f80a5567fd44782b5aeb8dcd9d66f3abc3",
+      "source_file_sha256": "edd59aea9dbdf766da299ce886dd0c9df8b1df707b50613b263ffa7bc127858f",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Julia Djupfeldt",
+          "relation": "huvudperson",
+          "age": 2,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Elin Djupfeldt",
+          "relation": "mamma",
+          "age": 34,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Anders Djupfeldt",
+          "relation": "pappa",
+          "age": 36,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Ingrid",
+          "relation": "mormor",
+          "age": 62,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "8f555a14ce1a56724dd59b722198429e",
+      "name": "Emma Östberg",
+      "source_path": "artifacts/releases/v4/biographies/profiles/8f555a14ce1a56724dd59b722198429e.json",
+      "source_profile_sha256": "fe22150632c33c738a3e32fe516a4c79916b193737dcbab740bc13b9e2927477",
+      "source_file_sha256": "f90ade12f1def57bf980f235335d9988c9a3e18e606eb2fd0e691e7ee3768472",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "ESMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Emma Östberg",
+          "relation": "huvudperson",
+          "age": 10,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Kajsa Östberg",
+          "relation": "mor",
+          "age": 40,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Nils Östberg",
+          "relation": "lillebror",
+          "age": 7,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Anders Östberg",
+          "relation": "far",
+          "age": 42,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "90dab070ac0f06ec29bccf257cc5e44c",
+      "name": "Johanna Edvinsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/90dab070ac0f06ec29bccf257cc5e44c.json",
+      "source_profile_sha256": "c712185ef1c276f37692115bbcdcccf414d9c0929a6892d02d43c70206505c45",
+      "source_file_sha256": "6a0bc45f9a092357148dd466ee85a2b73e6bae7a0c9e3a592aff8d5aee3f7387",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Johanna Edvinsson",
+          "relation": "huvudperson",
+          "age": 45,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r1",
+          "name": "Mikael",
+          "relation": "sambo och far till Johannas båda barn",
+          "age": 47,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Alva",
+          "relation": "dotter",
+          "age": 19,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Leo",
+          "relation": "son",
+          "age": 11,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 72,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Åke",
+          "relation": "far",
+          "age": 75,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "9931b8f2c347e80013ef9bebebdd66cf",
+      "name": "Ida Söderbergh",
+      "source_path": "artifacts/releases/v4/biographies/profiles/9931b8f2c347e80013ef9bebebdd66cf.json",
+      "source_profile_sha256": "323ff429b65a896e1bd2578f6a07be097af5bcd8bcfdc5ba153739f3c8611170",
+      "source_file_sha256": "474ba90670018cfc6d9089d734a77ec5931f3b133d9f09a29d16c28957dc2672",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "ESUB",
+        "position": "Bensm"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "b24a599093ba47dd8e3519d5068a5bc2",
+      "name": "Roger Bengtsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/b24a599093ba47dd8e3519d5068a5bc2.json",
+      "source_profile_sha256": "3807f8ea5581f057907f9187591afe6a57713d015792efe46bcf4fe318d26b99",
+      "source_file_sha256": "f61702dc7d73c89f3b684f3c8636fe63f4694cb9c59e3566d326dd9a93286ffa",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "ESMB25",
+        "position": "Bensf"
+      },
+      "in_target_scope": false,
+      "status": "outside_Bsamm_BBarn_scope"
+    },
+    {
+      "id": "b94815ab5c60a3b3eeb00b3e94f7a83f",
+      "name": "Furat Chinbat",
+      "source_path": "artifacts/releases/v4/biographies/profiles/b94815ab5c60a3b3eeb00b3e94f7a83f.json",
+      "source_profile_sha256": "6bea53f210111042869147d2b85bb1025b281370477cc78ef13c3cb492a74f9e",
+      "source_file_sha256": "aef9a7620f9ac621dc748f34277d908fc26085b817aa0d4551b82bd545b53941",
+      "legal_civil_status": "skild",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Furat Chinbat",
+          "relation": "huvudperson",
+          "age": 39,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Sara",
+          "relation": "sammanboende partner",
+          "age": 38,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r1",
+          "name": "Lo",
+          "relation": "egen dotter",
+          "age": 12,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Elvin",
+          "relation": "egen son",
+          "age": 8,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Malin",
+          "relation": "före detta hustru och barnens mor",
+          "age": 40,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 67,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r6",
+          "name": "Leif",
+          "relation": "far",
+          "age": 69,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "c031bec493bc7f57e047f554cd65f33c",
+      "name": "Ludvig Hansson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c031bec493bc7f57e047f554cd65f33c.json",
+      "source_profile_sha256": "699882479978ca8a0a6e395d4c2431158acaf7b3cdb90b3fcb587b0beb0f8d0d",
+      "source_file_sha256": "00a30a7240ad2d567eb4c25b18b78e9bb2cd82c36ea874a6192a45c003e5ea78",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Ludvig Hansson",
+          "relation": "huvudperson",
+          "age": 14,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Karin Hansson",
+          "relation": "mor",
+          "age": 43,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Anders Hansson",
+          "relation": "far",
+          "age": 45,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Maja Hansson",
+          "relation": "yngre syster",
+          "age": 11,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Ingrid",
+          "relation": "mormor",
+          "age": 71,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "c60c52b912a04c332da8029b1943a517",
+      "name": "Jan David",
+      "source_path": "artifacts/releases/v4/biographies/profiles/c60c52b912a04c332da8029b1943a517.json",
+      "source_profile_sha256": "7a5d28518bfafebac7b7337954c2bd3ffdfd0967398ce62c22643ab3da5610af",
+      "source_file_sha256": "a5b01dbd2664d58a1047cf71b0e9cf553856e42464c5fbfb061fcdeb0f2d930f",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "SMUB",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "confirmed_original_conflict",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Elisabet",
+          "relation": "maka",
+          "age": 75,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Karin",
+          "relation": "vuxen dotter",
+          "age": 48,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Oskar",
+          "relation": "vuxen son",
+          "age": 45,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited.",
+      "issue_kind": "Bsamm_spouse_linkage",
+      "correction_owner": "pipeline_docs",
+      "life_ledger_immutable_warning": "Original life relationships are inconsistent with the assigned household role. Retain the ledger and expose this issue; final-text correction does not change statistical assignments.",
+      "correction_acceptance": "separate_owner_review_receipts_verified",
+      "original_review_registers": [
+        "reports/release-v4/biography-review-pipeline-next.json"
+      ],
+      "derived_acceptance_evidence": {
+        "verified_at_utc": "2026-12-01T01:38:45.953670+00:00",
+        "scope": "Independent verification of separately saved editorial acceptance receipts; does not replace the original source-scope finding or claim a new full reading by this audit. Fixed statistical facts and original life ledger remain unchanged.",
+        "profile_sha256": "9d1f26849d16257e5445b1ea5a1c6ac2160ed316dedb89d76b96f090105d5ac4",
+        "layers": [
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/c60c52b912a04c332da8029b1943a517/review.json",
+            "review_sha256": "687d5b0ed4c1a1adbc00577449db5abd29f23e8a4a1bb78875a0762999416783",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review"
+            },
+            "resolved_findings": [
+              "jan-present-birth",
+              "jan-cohabiting-marriage-scope",
+              "jan-political-conversation",
+              "jan-weekly-friends"
+            ]
+          },
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/c60c52b912a04c332da8029b1943a517/followups/c60c52b912a04c332da8029b1943a517/review.json",
+            "review_sha256": "72b852a9d43a74df08d83122de3334d075bbda49b3b4f623368e548854c30818",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review"
+            },
+            "resolved_findings": [
+              "jan-second-read-spring-cleaning"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "d9ad2d7b79d0c7d62c81d6b929a9b836",
+      "name": "Khadar Nushi",
+      "source_path": "artifacts/releases/v4/biographies/profiles/d9ad2d7b79d0c7d62c81d6b929a9b836.json",
+      "source_profile_sha256": "b3d9a5a9bc6ba7139214a9398c2bad59bafbf02b6f8f8cb1890adf6887dd86b8",
+      "source_file_sha256": "ce83c452237e0aa6d3c2af6ba36c9a4231683112597ed7786f269d2c4f2dcd2e",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Khadar Nushi",
+          "relation": "huvudperson",
+          "age": 6,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Raha Nushi",
+          "relation": "mamma",
+          "age": 37,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Omid Nushi",
+          "relation": "pappa",
+          "age": 40,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Fariba",
+          "relation": "mormor",
+          "age": 66,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "db282da7d1039dc950a7b21a29434012",
+      "name": "Carina Rosander",
+      "source_path": "artifacts/releases/v4/biographies/profiles/db282da7d1039dc950a7b21a29434012.json",
+      "source_profile_sha256": "a9180b9eb0c343e1b69a9e8dc2a7e4f2e24eef2544228fd17dc80ac08a5733b6",
+      "source_file_sha256": "0518ac949c5aa3de5f30999c818f09328d397ef2a64cf49d68160cbfebf36e63",
+      "legal_civil_status": "skild",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Anders",
+          "relation": "sambo",
+          "age": 52,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Elsa",
+          "relation": "sambons dotter och Carinas bonusbarn",
+          "age": 22,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Leo",
+          "relation": "sambons son och Carinas bonusbarn",
+          "age": 19,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 78,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Åke",
+          "relation": "far",
+          "age": 80,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r6",
+          "name": "Maria",
+          "relation": "äldre syster",
+          "age": 53,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "e1ca4f8cf463d26a3f6137f28cab09f1",
+      "name": "Alexander Jernberg",
+      "source_path": "artifacts/releases/v4/biographies/profiles/e1ca4f8cf463d26a3f6137f28cab09f1.json",
+      "source_profile_sha256": "1627a8aa5673f79ecd12882a890a4757d9967a01fb6282e595b6b9fd8d664cb2",
+      "source_file_sha256": "09d831da987b1757ce0add14c18486d08af5e315a30bad889a0e9ff0d13282b5",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Alexander Jernberg",
+          "relation": "huvudperson",
+          "age": 36,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r1",
+          "name": "Sara",
+          "relation": "sambo",
+          "age": 35,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Elsa",
+          "relation": "sambons dotter och Alexanders sociala barn",
+          "age": 10,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Noah",
+          "relation": "gemensam son med Sara",
+          "age": 6,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 64,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Leif",
+          "relation": "far",
+          "age": 66,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "e33f146bcfcda3f5d6f9f7bdceac20db",
+      "name": "Vivianne Farman",
+      "source_path": "artifacts/releases/v4/biographies/profiles/e33f146bcfcda3f5d6f9f7bdceac20db.json",
+      "source_profile_sha256": "1822a849f44ca41f655944a45cfc2c3d70dfe7572eefd2896a1e81c906487f32",
+      "source_file_sha256": "587ece03a44e885879daf65bb1bb3ea0d4f459214ca6dc9b314dbe0931d6e105",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "confirmed_original_conflict",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Mikael",
+          "relation": "make",
+          "age": 58,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Elin",
+          "relation": "Viviannes dotter",
+          "age": 27,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r3",
+          "name": "Otto",
+          "relation": "Viviannes son",
+          "age": 24,
+          "co_resident": true,
+          "registered_own_child": true,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Leo",
+          "relation": "Mikaels son och Viviannes bonusson",
+          "age": 17,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited.",
+      "issue_kind": "Bsamm_spouse_linkage",
+      "correction_owner": "pipeline_docs",
+      "life_ledger_immutable_warning": "Original life relationships are inconsistent with the assigned household role. Retain the ledger and expose this issue; final-text correction does not change statistical assignments.",
+      "correction_acceptance": "separate_owner_review_receipts_verified",
+      "original_review_registers": [
+        "reports/release-v4/biography-review-pipeline-next.json"
+      ],
+      "derived_acceptance_evidence": {
+        "verified_at_utc": "2026-12-01T01:38:46.054476+00:00",
+        "scope": "Independent verification of separately saved editorial acceptance receipts; does not replace the original source-scope finding or claim a new full reading by this audit. Fixed statistical facts and original life ledger remain unchanged.",
+        "profile_sha256": "a6603cfa2e06a9bf796d5e37f25eef42fa60e993c60bb06b94e4694b2ede1a7f",
+        "layers": [
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/e33f146bcfcda3f5d6f9f7bdceac20db/review.json",
+            "review_sha256": "b225217432d736f853cd2a8bdf8bc4f3f192efeea3abf8c9139cb1e60c598a06",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review"
+            },
+            "resolved_findings": [
+              "vivianne-partner-role",
+              "vivianne-marriage-link",
+              "vivianne-rummikub",
+              "vivianne-meal-reminder"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "f30b48c09ec076689b77c29f333a3103",
+      "name": "Alma Möller",
+      "source_path": "artifacts/releases/v4/biographies/profiles/f30b48c09ec076689b77c29f333a3103.json",
+      "source_profile_sha256": "7890588e23e27708c4be911ec97cf693865baedea2e2c5abac4c533064e6712a",
+      "source_file_sha256": "a0b4c913c5959fc1bbd11574d8c2048ca8bf88923f469172a878aea6963d6483",
+      "legal_civil_status": "ogift",
+      "assigned_household_position": {
+        "household_type": "SBMB25",
+        "position": "BBarn"
+      },
+      "in_target_scope": true,
+      "status": "no_conflict_found_in_targeted_household_read",
+      "source_position_label": "barn",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "self",
+          "name": "Alma Möller",
+          "relation": "huvudperson",
+          "age": 4,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r1",
+          "name": "Sara Möller",
+          "relation": "mamma",
+          "age": 35,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Yonas Möller",
+          "relation": "pappa",
+          "age": 41,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Elliot Möller",
+          "relation": "storebror",
+          "age": 7,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": true
+        },
+        {
+          "id": "r4",
+          "name": "Kerstin",
+          "relation": "mormor",
+          "age": 65,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r5",
+          "name": "Alemnesh",
+          "relation": "farmor",
+          "age": 70,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited."
+    },
+    {
+      "id": "fc33fd7f416f25818d25b9fae1cc7ed7",
+      "name": "Ulrika Gustavsson",
+      "source_path": "artifacts/releases/v4/biographies/profiles/fc33fd7f416f25818d25b9fae1cc7ed7.json",
+      "source_profile_sha256": "f5841e95ac14f2b55113a95e85f24289292dc6dd7fda5d5493543cd77fc91f77",
+      "source_file_sha256": "b98263ababe8bed28796c642983cf6b7ce0e5b036c69c228b088eba8840aa616",
+      "legal_civil_status": "gift",
+      "assigned_household_position": {
+        "household_type": "SMUB",
+        "position": "Bsamm"
+      },
+      "in_target_scope": true,
+      "status": "confirmed_original_conflict",
+      "source_position_label": "personer i samboförhållande",
+      "comparison_label_Bgift": "personer i gift par/ registrerad partner",
+      "source_notes": [
+        "National household person rates conditional on age/registered sex; municipality dependence is unmeasured.",
+        "Registered-married-partner position excluded for nonmarried legal status; other household-position weights renormalized. This is a consistency assumption, not an observed civil-status conditional.",
+        "Child-count category joined conditional on age, registered sex and household type; remaining relation with household position is unobserved.",
+        "SCB household-child definition includes adult children living with a parent and no partner/child of their own in that household.",
+        "Register cohabitation inference may omit same-sex unmarried couples without shared children. Other household does not imply unrelated roommates.",
+        "Published cells are disclosure-controlled; sums of cells and published totals can differ."
+      ],
+      "household_members": [
+        {
+          "id": "r1",
+          "name": "Mats",
+          "relation": "make",
+          "age": 61,
+          "co_resident": true,
+          "registered_own_child": false,
+          "household_child_position": false
+        },
+        {
+          "id": "r2",
+          "name": "Erik",
+          "relation": "son",
+          "age": 30,
+          "co_resident": false,
+          "registered_own_child": true,
+          "household_child_position": false
+        },
+        {
+          "id": "r3",
+          "name": "Ingrid",
+          "relation": "mor",
+          "age": 84,
+          "co_resident": false,
+          "registered_own_child": false,
+          "household_child_position": false
+        }
+      ],
+      "read_scope": "Assigned definition and notes, full structured household and relationship evidence; manually read relevant complete prose paragraphs across final fields. Full11 prose read for flagged Ulrika/Karl and previously fully reviewed own8. This targeted audit does not replace full editorial review or claim all other source properties were audited.",
+      "issue_kind": "Bsamm_spouse_linkage",
+      "correction_owner": "code_audit",
+      "review_register": "reports/release-v4/biography-review-code-audit-followup.json",
+      "life_ledger_immutable_warning": "Original life relationships are inconsistent with the assigned household role. Retain the ledger and expose this issue; final-text correction does not change statistical assignments.",
+      "correction_acceptance": "separate_owner_review_receipts_verified",
+      "derived_acceptance_evidence": {
+        "verified_at_utc": "2026-12-01T01:38:46.297774+00:00",
+        "scope": "Independent verification of separately saved editorial acceptance receipts; does not replace the original source-scope finding or claim a new full reading by this audit. Fixed statistical facts and original life ledger remain unchanged.",
+        "profile_sha256": "6bbed2f78b950020fe3ccf0c309c4cf633f0421e9afe9be709478be9e3a35b95",
+        "layers": [
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/fc33fd7f416f25818d25b9fae1cc7ed7/review.json",
+            "review_sha256": "067d6afafb6cf4c8a45d7484b05b4a28608d0ea738a55a51a69f04a51ef338bd",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review (code_audit)"
+            },
+            "resolved_findings": [
+              "ulrika-opening-location",
+              "ulrika-own-child-scope",
+              "ulrika-heating-affordability",
+              "ulrika-introduce-alma",
+              "ulrika-travel-plan-meaning",
+              "ulrika-drink-coffee",
+              "ulrika-anxiety-measure-language"
+            ]
+          },
+          {
+            "review_path": "artifacts/releases/v4/reviewed-biographies/fc33fd7f416f25818d25b9fae1cc7ed7/followups/fc33fd7f416f25818d25b9fae1cc7ed7/review.json",
+            "review_sha256": "7f59b5228148bd8f8869d32998889ac4d1f67a546cc552757e594f6dcab7348e",
+            "reviewer": {
+              "kind": "codex_editorial_review",
+              "name": "Codex editorial review (code_audit)"
+            },
+            "resolved_findings": [
+              "ULRIKA-HOUSEHOLD-01",
+              "ULRIKA-HOUSEHOLD-02"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "acceptance_receipts_verified_at_utc": "2026-12-01T01:38:46.312664+00:00"
+}

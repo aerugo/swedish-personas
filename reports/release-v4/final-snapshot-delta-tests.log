@@ -1,0 +1,17 @@
+test_changed_statistical_value_missingness_or_origin_is_rejected (tests.test_report_delivery.JoinTests.test_changed_statistical_value_missingness_or_origin_is_rejected) ... ok
+test_complete_cohort_and_text_shape_are_required (tests.test_report_delivery.JoinTests.test_complete_cohort_and_text_shape_are_required) ... ok
+test_delivery_requires_all_population_gates_and_exact_replay_cohort (tests.test_report_delivery.JoinTests.test_delivery_requires_all_population_gates_and_exact_replay_cohort) ... ok
+test_demographics_components_selection_and_model_cannot_change (tests.test_report_delivery.JoinTests.test_demographics_components_selection_and_model_cannot_change) ... ok
+test_exact_join_and_complete_narratives (tests.test_report_delivery.JoinTests.test_exact_join_and_complete_narratives) ... ok
+test_missing_projected_property_descriptor_is_rejected (tests.test_report_delivery.JoinTests.test_missing_projected_property_descriptor_is_rejected) ... ok
+test_complete_recovery_chain_is_exposed_and_authenticated (tests.test_report_delivery.RecoveryEvidenceTests.test_complete_recovery_chain_is_exposed_and_authenticated) ... ok
+test_prior_outcome_marker_and_original_failure_tampering_is_rejected (tests.test_report_delivery.RecoveryEvidenceTests.test_prior_outcome_marker_and_original_failure_tampering_is_rejected) ... ok
+test_failure_and_receipt_without_authenticated_recovery_are_rejected (tests.test_report_delivery.TraceTests.test_failure_and_receipt_without_authenticated_recovery_are_rejected) ... ok
+test_provider_reasoning_and_raw_response_are_omitted_but_exact_prompt_is_kept (tests.test_report_delivery.TraceTests.test_provider_reasoning_and_raw_response_are_omitted_but_exact_prompt_is_kept) ... ok
+test_trace_path_cannot_escape_delivery (tests.test_report_delivery.TraceTests.test_trace_path_cannot_escape_delivery) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.099s
+
+OK
+{"tests_run": 11, "successful": true, "duration_seconds": 0.225, "source_changed_during_test": false}

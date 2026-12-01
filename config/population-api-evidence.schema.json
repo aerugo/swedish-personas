@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent population HTTP acceptance evidence",
+  "type": "object",
+  "required": ["version", "scope", "canonical_acceptance", "passed", "data", "implementation_sha256", "source_sha256", "bounds", "checks", "requests", "oracle_queries", "latency", "seconds"],
+  "properties": {
+    "version": {"const": "population-api-acceptance-1"},
+    "scope": {"enum": ["fixture", "canonical_10000000"]},
+    "canonical_acceptance": {"enum": ["pending", "passed", "failed"]},
+    "passed": {"type": "boolean"},
+    "data": {"type": "string"},
+    "url": {"type": "string"},
+    "contract_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "population_size": {"type": "integer", "minimum": 1},
+    "implementation_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_sha256": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "bounds": {"type": "object", "required": ["max_requests", "query_timeout_seconds", "budget_seconds", "max_api_seconds", "oracle_threads", "oracle_memory_limit", "oracle_temporary_disk_limit", "browser_csv_gate"]},
+    "checks": {"type": "array", "items": {"type": "object", "required": ["name", "passed", "actual", "expected"], "properties": {"name": {"type": "string"}, "passed": {"type": "boolean"}}}},
+    "requests": {"type": "array", "items": {"type": "object", "required": ["route", "parameters", "seconds", "status"], "properties": {"route": {"type": "string"}, "parameters": {"type": "object"}, "seconds": {"type": "number", "minimum": 0}, "status": {"type": ["integer", "null"]}, "bytes": {"type": "integer", "minimum": 0}}}},
+    "oracle_queries": {"type": "array", "items": {"type": "object", "required": ["seconds", "sql", "parameters", "result_rows"], "properties": {"seconds": {"type": "number", "minimum": 0}, "sql": {"type": "string"}, "parameters": {"type": "array"}, "result_rows": {"type": "integer", "minimum": 0}}}},
+    "property_coverage": {"type": "array", "items": {"type": "object", "required": ["id", "type", "domain", "physical_column", "assigned", "missing"], "properties": {"id": {"type": "string"}, "type": {"enum": ["categorical", "number", "boolean", "json"]}, "domain": {"type": "string"}, "physical_column": {"type": "boolean"}, "assigned": {"type": "integer", "minimum": 0}, "missing": {"type": "integer", "minimum": 0}}}},
+    "latency": {"type": "object", "required": ["requests", "median_seconds", "p95_seconds", "max_seconds", "method"]},
+    "seconds": {"type": "number", "minimum": 0},
+    "error": {"type": "object", "required": ["type", "message"]},
+    "temporary_server": {"type": "object", "required": ["pid", "log", "terminated"], "properties": {"terminated": {"type": "boolean"}}}
+  },
+  "allOf": [
+    {"if": {"properties": {"scope": {"const": "fixture"}}}, "then": {"properties": {"canonical_acceptance": {"const": "pending"}}}},
+    {"if": {"properties": {"scope": {"const": "canonical_10000000"}, "passed": {"const": true}}}, "then": {"required": ["population_size", "contract_sha256", "property_coverage"], "properties": {"population_size": {"const": 10000000}, "canonical_acceptance": {"const": "passed"}, "checks": {"items": {"properties": {"passed": {"const": true}}}}}}}
+  ]
+}

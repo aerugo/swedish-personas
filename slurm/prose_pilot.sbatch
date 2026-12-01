@@ -6,7 +6,8 @@
 #SBATCH -t 01:00:00
 # Prose pilot: Gemma 4 31B writes the task catalogue, work profiles and text fields.
 # Submit with the account, partition and log file on the command line, and set:
-#   WORK   folder holding prose_generate.py, the seeds file and ssyk4.json (outputs are written here)
+#   WORK   folder holding prose_generate.py, work_contracts.py, the seeds file and ssyk4.json
+#          (outputs are written here)
 #   IMAGE  vLLM container (.sif), MODEL  path to google/gemma-4-31B-it
 #   PYPATH optional extra PYTHONPATH inside the container (for a newer transformers)
 # Example: WORK=... IMAGE=... MODEL=... sbatch -A <account> -p <partition> -o <log> slurm/prose_pilot.sbatch

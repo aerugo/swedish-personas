@@ -6,7 +6,7 @@
 #SBATCH -t 03:00:00
 # Rewrites only healthcare_persona for all 100,000 personas (see src/health_rewrite.py). One array task per shard,
 # each with its own vLLM server on 2 GPUs. Resumable: submit again and finished personas are skipped.
-#   WORK   folder with health_rewrite.py, prose_generate.py and health_input.jsonl
+#   WORK   folder with health_rewrite.py, prose_generate.py, work_contracts.py and health_input.jsonl
 #   IMAGE  vLLM container (.sif), MODEL  path to google/gemma-4-31B-it, PYPATH optional, SHARDS (default 4)
 set -euo pipefail
 : "${WORK:?}" "${IMAGE:?}" "${MODEL:?}"

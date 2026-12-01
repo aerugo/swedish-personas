@@ -1,0 +1,363 @@
+setUpClass (test_adjacent_statistics_run.AdjacentRunTests) ... ERROR
+test_context_block_is_not_uncertain_dispatch (test_audit_broad48_execution.AuditTests.test_context_block_is_not_uncertain_dispatch) ... ERROR
+test_exact_normalization_usage_and_tamper (test_audit_broad48_execution.AuditTests.test_exact_normalization_usage_and_tamper) ... ERROR
+test_final_requires_finished_ledgers (test_audit_broad48_execution.AuditTests.test_final_requires_finished_ledgers) ... FAIL
+test_journal_does_not_turn_unknown_cost_into_zero_or_a_response (test_audit_broad48_execution.AuditTests.test_journal_does_not_turn_unknown_cost_into_zero_or_a_response) ... ERROR
+test_missing_receipt_is_pending_until_invocation_finished (test_audit_broad48_execution.AuditTests.test_missing_receipt_is_pending_until_invocation_finished) ... ERROR
+test_optional_journal_and_duplicate_failure_rows_are_preserved (test_audit_broad48_execution.AuditTests.test_optional_journal_and_duplicate_failure_rows_are_preserved) ... ERROR
+test_receipt_tampering_is_an_integrity_failure (test_audit_broad48_execution.AuditTests.test_receipt_tampering_is_an_integrity_failure) ... ERROR
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+test_accepted_stage_without_profile_recovers_without_new_client (test_portrait_composition_run.CompositionRunTests.test_accepted_stage_without_profile_recovers_without_new_client) ... ERROR
+test_invalid_response_is_terminal_without_format_retry (test_portrait_composition_run.CompositionRunTests.test_invalid_response_is_terminal_without_format_retry) ... FAIL
+test_orphan_receipt_and_uncertain_dispatch_are_terminal (test_portrait_composition_run.CompositionRunTests.test_orphan_receipt_and_uncertain_dispatch_are_terminal) ... ERROR
+test_preflight_twelve_responses_nonadherence_resume_and_report_loader (test_portrait_composition_run.CompositionRunTests.test_preflight_twelve_responses_nonadherence_resume_and_report_loader) ... ERROR
+test_tampered_frozen_input_or_completed_text_is_rejected (test_portrait_composition_run.CompositionRunTests.test_tampered_frozen_input_or_completed_text_is_rejected) ... ERROR
+test_factorial_changes_are_exact_and_independent (test_portrait_composition_run.PromptTests.test_factorial_changes_are_exact_and_independent) ... ok
+setUpClass (test_meaning22_writer_run.MeaningWriterTests) ... ERROR
+test_accepted_life_without_dispatched_writer_resumes_writer_only (test_continuous_life_run.ContinuousRunTests.test_accepted_life_without_dispatched_writer_resumes_writer_only) ... ERROR
+test_accepted_writer_profile_recovery_and_tamper_rejection (test_continuous_life_run.ContinuousRunTests.test_accepted_writer_profile_recovery_and_tamper_rejection) ... ERROR
+test_invalid_life_is_terminal_and_skips_writer_and_remaining_preflight (test_continuous_life_run.ContinuousRunTests.test_invalid_life_is_terminal_and_skips_writer_and_remaining_preflight) ... ERROR
+test_offline_overflow_and_provider_truncation_stop_protocol (test_continuous_life_run.ContinuousRunTests.test_offline_overflow_and_provider_truncation_stop_protocol) ... ERROR
+test_orphan_and_uncertain_dispatch_never_requery (test_continuous_life_run.ContinuousRunTests.test_orphan_and_uncertain_dispatch_never_requery) ... ERROR
+test_two_stage_preflight_full_cohort_exact_core_and_zero_call_resume (test_continuous_life_run.ContinuousRunTests.test_two_stage_preflight_full_cohort_exact_core_and_zero_call_resume) ... ERROR
+test_writer_context_gate_keeps_accepted_life_without_submitting_writer (test_continuous_life_run.ContinuousRunTests.test_writer_context_gate_keeps_accepted_life_without_submitting_writer) ... ERROR
+setUpClass (test_rich_child_family_integration.ChildFamilyIntegrationTests) ... ERROR
+setUpClass (test_rich_child_health_integration.ChildHealthIntegrationTests) ... ERROR
+setUpClass (test_rich_housing_integration.HousingIntegrationTests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (test_adjacent_statistics_run.AdjacentRunTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_adjacent_statistics_run.py", line 31, in setUpClass
+    runner.prepare(cls.template)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/adjacent_statistics_run.py", line 58, in prepare
+    require(source_qa['status'] == 'passed' and source_qa['source_code_hashes'] == source_code_hashes(),
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/writer_brief_run.py", line 43, in require
+    raise ValueError(message)
+ValueError: Offline source checks do not bind the current production code
+
+======================================================================
+ERROR: test_context_block_is_not_uncertain_dispatch (test_audit_broad48_execution.AuditTests.test_context_block_is_not_uncertain_dispatch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 112, in test_context_block_is_not_uncertain_dispatch
+    result = audit_module.audit(self.run, in_progress=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_exact_normalization_usage_and_tamper (test_audit_broad48_execution.AuditTests.test_exact_normalization_usage_and_tamper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 78, in test_exact_normalization_usage_and_tamper
+    result = audit_module.audit(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_journal_does_not_turn_unknown_cost_into_zero_or_a_response (test_audit_broad48_execution.AuditTests.test_journal_does_not_turn_unknown_cost_into_zero_or_a_response)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 163, in test_journal_does_not_turn_unknown_cost_into_zero_or_a_response
+    result = audit_module.audit(self.run, in_progress=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_missing_receipt_is_pending_until_invocation_finished (test_audit_broad48_execution.AuditTests.test_missing_receipt_is_pending_until_invocation_finished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 96, in test_missing_receipt_is_pending_until_invocation_finished
+    live = audit_module.audit(self.run, in_progress=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_optional_journal_and_duplicate_failure_rows_are_preserved (test_audit_broad48_execution.AuditTests.test_optional_journal_and_duplicate_failure_rows_are_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 138, in test_optional_journal_and_duplicate_failure_rows_are_preserved
+    result = audit_module.audit(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_receipt_tampering_is_an_integrity_failure (test_audit_broad48_execution.AuditTests.test_receipt_tampering_is_an_integrity_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 124, in test_receipt_tampering_is_an_integrity_failure
+    result = audit_module.audit(self.run)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/audit_broad48_execution.py", line 70, in audit
+    raise ValueError('This checkpoint auditor requires recipe0.16')
+ValueError: This checkpoint auditor requires recipe0.16
+
+======================================================================
+ERROR: test_accepted_stage_without_profile_recovers_without_new_client (test_portrait_composition_run.CompositionRunTests.test_accepted_stage_without_profile_recovers_without_new_client)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 139, in test_accepted_stage_without_profile_recovers_without_new_client
+    self.infer(True)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: test_orphan_receipt_and_uncertain_dispatch_are_terminal (test_portrait_composition_run.CompositionRunTests.test_orphan_receipt_and_uncertain_dispatch_are_terminal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 124, in test_orphan_receipt_and_uncertain_dispatch_are_terminal
+    self.infer(True)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: test_preflight_twelve_responses_nonadherence_resume_and_report_loader (test_portrait_composition_run.CompositionRunTests.test_preflight_twelve_responses_nonadherence_resume_and_report_loader)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 88, in test_preflight_twelve_responses_nonadherence_resume_and_report_loader
+    self.infer(True)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: test_tampered_frozen_input_or_completed_text_is_rejected (test_portrait_composition_run.CompositionRunTests.test_tampered_frozen_input_or_completed_text_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 154, in test_tampered_frozen_input_or_completed_text_is_rejected
+    self.infer(True)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 82, in infer
+    runner.infer(self.run, None, workers=3, preflight_only=preflight)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/portrait_composition_run.py", line 326, in infer
+    raise SystemExit(1)
+SystemExit: 1
+
+======================================================================
+ERROR: setUpClass (test_meaning22_writer_run.MeaningWriterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_meaning22_writer_run.py", line 30, in setUpClass
+    runner.prepare(cls.template, cls.prompt, cls.plan)
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/meaning22_writer_run.py", line 114, in prepare
+    bundle, cases = source_cases(source)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/meaning22_writer_run.py", line 73, in source_cases
+    require(manifest['recipe'] == SOURCE_RECIPE and pipeline.RECIPE == SOURCE_RECIPE,
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/meaning22_writer_run.py", line 37, in require
+    raise ValueError(message)
+ValueError: This experiment requires the fixed recipe21 source and implementation
+
+======================================================================
+ERROR: test_accepted_life_without_dispatched_writer_resumes_writer_only (test_continuous_life_run.ContinuousRunTests.test_accepted_life_without_dispatched_writer_resumes_writer_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: test_accepted_writer_profile_recovery_and_tamper_rejection (test_continuous_life_run.ContinuousRunTests.test_accepted_writer_profile_recovery_and_tamper_rejection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: test_invalid_life_is_terminal_and_skips_writer_and_remaining_preflight (test_continuous_life_run.ContinuousRunTests.test_invalid_life_is_terminal_and_skips_writer_and_remaining_preflight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: test_offline_overflow_and_provider_truncation_stop_protocol (test_continuous_life_run.ContinuousRunTests.test_offline_overflow_and_provider_truncation_stop_protocol)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: test_orphan_and_uncertain_dispatch_never_requery (test_continuous_life_run.ContinuousRunTests.test_orphan_and_uncertain_dispatch_never_requery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: test_two_stage_preflight_full_cohort_exact_core_and_zero_call_resume (test_continuous_life_run.ContinuousRunTests.test_two_stage_preflight_full_cohort_exact_core_and_zero_call_resume)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: test_writer_context_gate_keeps_accepted_life_without_submitting_writer (test_continuous_life_run.ContinuousRunTests.test_writer_context_gate_keeps_accepted_life_without_submitting_writer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_continuous_life_run.py", line 54, in setUp
+    writer_payload, _ = runner.stage_input(case, arm, 'prose', life)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/research/rich_personas/methods/continuous_life_run.py", line 55, in stage_input
+    return writer_payload(case['row'], assignments, life, case['anchors'], arm,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_life_account.py", line 266, in writer_payload
+    passages = passage_selection(row["id"], life, anchors, variant_seed=narrative_seed)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_salience.py", line 502, in passage_selection
+    raise ValueError("Anchor plan version mismatch")
+ValueError: Anchor plan version mismatch
+
+======================================================================
+ERROR: setUpClass (test_rich_child_family_integration.ChildFamilyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_rich_child_family_integration.py", line 33, in setUpClass
+    cls.rows, cls.registry = rp.sample_rich(30, cls.before["seed"])
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_pipeline.py", line 462, in sample_rich
+    sampler = PopulationSampler(root)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/grounded_population.py", line 122, in __init__
+    raise ValueError(f"Source integrity check failed: {relative}")
+ValueError: Source integrity check failed: data/scb_county_age_sex_marital_2025.csv
+
+======================================================================
+ERROR: setUpClass (test_rich_child_health_integration.ChildHealthIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_rich_child_health_integration.py", line 39, in setUpClass
+    cls.rows, cls.registry = rp.sample_rich(30, cls.old['seed'], include_child_family=False)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_pipeline.py", line 462, in sample_rich
+    sampler = PopulationSampler(root)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/grounded_population.py", line 122, in __init__
+    raise ValueError(f"Source integrity check failed: {relative}")
+ValueError: Source integrity check failed: data/scb_county_age_sex_marital_2025.csv
+
+======================================================================
+ERROR: setUpClass (test_rich_housing_integration.HousingIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_rich_housing_integration.py", line 46, in setUpClass
+    cls.rows, cls.registry = rp.sample_rich(30, cls.seed, include_child_health=False, include_child_family=False)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/rich_pipeline.py", line 462, in sample_rich
+    sampler = PopulationSampler(root)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/src/grounded_population.py", line 122, in __init__
+    raise ValueError(f"Source integrity check failed: {relative}")
+ValueError: Source integrity check failed: data/scb_county_age_sex_marital_2025.csv
+
+======================================================================
+FAIL: test_final_requires_finished_ledgers (test_audit_broad48_execution.AuditTests.test_final_requires_finished_ledgers)
+----------------------------------------------------------------------
+ValueError: This checkpoint auditor requires recipe0.16
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_audit_broad48_execution.py", line 69, in test_final_requires_finished_ledgers
+    with self.assertRaisesRegex(ValueError, 'finished invocation ledgers'):
+AssertionError: "finished invocation ledgers" does not match "This checkpoint auditor requires recipe0.16"
+
+======================================================================
+FAIL: test_invalid_response_is_terminal_without_format_retry (test_portrait_composition_run.CompositionRunTests.test_invalid_response_is_terminal_without_format_retry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xx/2qsl__5n2nn6zn7srr9v6nf80000gn/T/swedish-inherited-regression-v1izrdon/tests/test_portrait_composition_run.py", line 119, in test_invalid_response_is_terminal_without_format_retry
+    self.assertEqual(self.calls, [('control', runner.IDS[0])])
+AssertionError: Lists differ: [] != [('control', '6ae817a8c3c32d8710723db306e19254')]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('control', '6ae817a8c3c32d8710723db306e19254')
+
+- []
++ [('control', '6ae817a8c3c32d8710723db306e19254')]
+
+----------------------------------------------------------------------
+Ran 20 tests in 42.582s
+
+FAILED (failures=2, errors=22)

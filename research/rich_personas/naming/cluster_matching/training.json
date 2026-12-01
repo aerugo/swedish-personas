@@ -1,0 +1,158 @@
+{
+  "seed": 301193,
+  "device": "mps",
+  "training_records": 14948,
+  "calibration_records": 4039,
+  "test_records": 3949,
+  "test_any_reference_agreement": 0.7039756900481134,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.263154062174134,
+      "calibration_soft_target_loss": 2.3660264015197754,
+      "calibration_any_reference_agreement": 0.5233968804159446
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.131302005153591,
+      "calibration_soft_target_loss": 1.836437463760376,
+      "calibration_any_reference_agreement": 0.5778658083684081
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.3707309334965077,
+      "calibration_soft_target_loss": 1.519555926322937,
+      "calibration_any_reference_agreement": 0.6150037137905422
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.90103494110754,
+      "calibration_soft_target_loss": 1.3876488208770752,
+      "calibration_any_reference_agreement": 0.6479326565981679
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.579127158148814,
+      "calibration_soft_target_loss": 1.2958635091781616,
+      "calibration_any_reference_agreement": 0.6548650656102996
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.3386644468469133,
+      "calibration_soft_target_loss": 1.1955913305282593,
+      "calibration_any_reference_agreement": 0.6751671205743996
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.163738452782065,
+      "calibration_soft_target_loss": 1.1540424823760986,
+      "calibration_any_reference_agreement": 0.676652636791285
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.023614244945979,
+      "calibration_soft_target_loss": 1.1430217027664185,
+      "calibration_any_reference_agreement": 0.6759098786828422
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.9155596676519362,
+      "calibration_soft_target_loss": 1.1020857095718384,
+      "calibration_any_reference_agreement": 0.6811091854419411
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.8148852202851893,
+      "calibration_soft_target_loss": 1.126731514930725,
+      "calibration_any_reference_agreement": 0.6803664273334984
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.7441915657560705,
+      "calibration_soft_target_loss": 1.1077004671096802,
+      "calibration_any_reference_agreement": 0.6781381530081704
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.6659915265390428,
+      "calibration_soft_target_loss": 1.1218149662017822,
+      "calibration_any_reference_agreement": 0.6744243624659569
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.6154970496387806,
+      "calibration_soft_target_loss": 1.1219656467437744,
+      "calibration_any_reference_agreement": 0.6808615994057935
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.5576960555577681,
+      "calibration_soft_target_loss": 1.0762349367141724,
+      "calibration_any_reference_agreement": 0.6895271106709582
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.5150196350226968,
+      "calibration_soft_target_loss": 1.1267889738082886,
+      "calibration_any_reference_agreement": 0.6825947016588264
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.458215818566791,
+      "calibration_soft_target_loss": 1.0888559818267822,
+      "calibration_any_reference_agreement": 0.6900222827432533
+    },
+    {
+      "epoch": 17,
+      "train_loss": 1.4179368382793363,
+      "calibration_soft_target_loss": 1.097034215927124,
+      "calibration_any_reference_agreement": 0.6895271106709582
+    },
+    {
+      "epoch": 18,
+      "train_loss": 1.393507355350559,
+      "calibration_soft_target_loss": 1.117160439491272,
+      "calibration_any_reference_agreement": 0.6791284971527606
+    },
+    {
+      "epoch": 19,
+      "train_loss": 1.3524680541733565,
+      "calibration_soft_target_loss": 1.109692096710205,
+      "calibration_any_reference_agreement": 0.6838326318395642
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.3079681214639696,
+      "calibration_soft_target_loss": 1.104672908782959,
+      "calibration_any_reference_agreement": 0.6905174548155484
+    },
+    {
+      "epoch": 21,
+      "train_loss": 1.2813086610729412,
+      "calibration_soft_target_loss": 1.1177350282669067,
+      "calibration_any_reference_agreement": 0.6818519435503838
+    },
+    {
+      "epoch": 22,
+      "train_loss": 1.2554991417011971,
+      "calibration_soft_target_loss": 1.1247680187225342,
+      "calibration_any_reference_agreement": 0.6858133201287447
+    },
+    {
+      "epoch": 23,
+      "train_loss": 1.2303020570237757,
+      "calibration_soft_target_loss": 1.1420806646347046,
+      "calibration_any_reference_agreement": 0.682842287694974
+    },
+    {
+      "epoch": 24,
+      "train_loss": 1.201731022131645,
+      "calibration_soft_target_loss": 1.1527597904205322,
+      "calibration_any_reference_agreement": 0.6820995295865313
+    }
+  ],
+  "seconds": 131.0,
+  "meaning": "External locale-list association, not cultural accuracy; no test-tuned model selection",
+  "reference_sha256": "3b7152be51600a7b75e1ded024da14de9d27703afaa34396a34557976800e1c2",
+  "code_sha256": "f40b7b016aaf0753b25c2da6f822dbfecc9b34ec692e89d3856288f7bdb32187"
+}

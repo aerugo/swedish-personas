@@ -1,0 +1,57 @@
+{
+  "version": "swedish-religious-attendance-0.1",
+  "source": {
+    "id": "som_religious_practice_2025",
+    "title": "Religiösa konservativa unga män och andra aktuella myter",
+    "author": "Magnus Hagevi",
+    "publisher": "SOM-institutet, Göteborgs universitet",
+    "publication_year": 2026,
+    "reference_year": 2025,
+    "url": "https://www.gu.se/sites/default/files/2026-05/355-372%20Magnus%20Hagevi.pdf",
+    "population": "Swedish national SOM respondents aged 16+, valid item responses; not a census",
+    "reference_period": "past 12 months",
+    "locator": {
+      "printed_page": 357,
+      "pdf_page_1based": 3,
+      "figure": 1
+    },
+    "respondents_n_2025": null,
+    "respondents_n_across_years_range": [
+      1522,
+      5325
+    ],
+    "retrieved": "2026-11-29",
+    "sha256": "4ef7e956229e22bd18142e055f3eee178a65a101683b2198ea49caa1a9c61074"
+  },
+  "files": [
+    {
+      "path": "research/rich_personas/identity/raw/activation/som_religious_practice_2025.pdf",
+      "sha256": "4ef7e956229e22bd18142e055f3eee178a65a101683b2198ea49caa1a9c61074"
+    }
+  ],
+  "attendance": {
+    "percent": {
+      "at_least_monthly": 9,
+      "some_but_less_than_monthly": 30,
+      "none_in_year": 61
+    },
+    "partition": "Monthly/weekly/several-times-weekly; annual/half-yearly/quarterly; no visit in past12months. Printed endpoint labels inspected in rendered figure.",
+    "respondent_denominator": "Valid responses to attendance item. Missing answers are not sampled as no attendance."
+  },
+  "source_change": {
+    "replaces": "monthly_religious_attendance from som_trends_2025,8% monthly",
+    "replacement_monthly_percent": 9,
+    "previous_monthly_percent": 8,
+    "discrepancy": "Same reference year but different published estimates. Reason not established; no averaging or claim of exact equivalence. Complete partition is selected explicitly for this new recipe; old source and draw retained in receipt.",
+    "activation": "opt-in development recipe0.30 only"
+  },
+  "limitations": [
+    "Published rounded descriptive percentages; uncertainty and survey nonresponse remain. Do not interpret as exact Swedish population totals.",
+    "Adults16+ only; the whole-adult marginal is not an age-, sex-, origin- or denomination-specific estimate.",
+    "Reference period is the preceding twelve months, not lifelong practice or a future schedule.",
+    "None in year does not mean never attended, atheist, no spirituality or no religious affiliation.",
+    "Occasional participation does not imply a specific faith, congregation, belief, motive or Christian rite. Specific compatible circumstances may be fictional elaborations.",
+    "No joint relationship with affiliation, belief, ethnicity, personality or church membership is estimated by this partition. Preserve unusual combinations.",
+    "The chapter reports9% monthly attendance while Svenska trender1986–2025 reports8%. Cause not established. This release explicitly uses the complete9/30/61 partition, not a silently merged estimate."
+  ]
+}

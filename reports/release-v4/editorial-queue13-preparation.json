@@ -1,0 +1,143 @@
+{
+  "schema_version": "editorial-queue-preparation-1",
+  "recorded_utc": "2026-12-01T07:09:50.123829+00:00",
+  "status": "prepared_not_launched",
+  "queue": {
+    "path": "artifacts/releases/v4/editorial-jobs-13.json",
+    "sha256": "01ca9e360f7da055df523bca350490a9be32ffda9eb36888e863c5d30d21f63e"
+  },
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime-v2",
+    "source_files": 116,
+    "manifest_sha256": "124695d9efc1dfc45bb6a508620740cec6e83fa4ea05f41ab1fd592e2f68ab30"
+  },
+  "approval": {
+    "path": "reports/release-v4/inference-resume-approval.json",
+    "sha256": "68b7f8dd61edb6ffb71d73bffdbe22640380d7c1a2fc60cc2e2c0148c002f084"
+  },
+  "previous_queue_finished_log": {
+    "path": "artifacts/releases/v4/editorial-queue12.log",
+    "sha256": "87c0e5b4a0ee57a04ef1649179313e30d7e0c6a4f9ca3071b91753061e02f5f7"
+  },
+  "job_count": 5,
+  "finding_count": 11,
+  "severity_counts": {
+    "minor": 10,
+    "major": 1
+  },
+  "review_sources_at_preparation": [
+    {
+      "path": "reports/release-v4/biography-review-root.json",
+      "sha256": "d8671a667ca70d5ecbd8f90c115054b20d1f548f0fe426118a7c8a3ed195c864"
+    },
+    {
+      "path": "reports/release-v4/biography-review-code-remaining.json",
+      "sha256": "8054086baffb2dd43fd2c1c67f1bd5c8d7cb78f7703a7832e6c2378c2d95a0a8"
+    },
+    {
+      "path": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "sha256": "c3e10a3f6993b9a3243a8dc093a22cef2a0de32f88126ddd3944cd52d08e0277"
+    },
+    {
+      "path": "reports/release-v4/biography-review-population-remaining.json",
+      "sha256": "10c463936b9ac3af2c94f68f89e05272158df455868fd0c8162bb51759043201"
+    },
+    {
+      "path": "reports/release-v4/biography-review-root-kerstin-followup.json",
+      "sha256": "d41c0ed6fc6b6f66ffa74ca424c6c03581a52bbd55e53fd04874cab73ffdad7c"
+    }
+  ],
+  "binding_policy": "Selected individual complete review entries, exact source file and profile hashes, exact findings and patch. Later appends for other profiles do not alter these bindings.",
+  "job_bindings": [
+    {
+      "id": "728078521ddc54fa050288e6f42cc387",
+      "review_source": "reports/release-v4/biography-review-root.json",
+      "review_entry_sha256": "7f0ea6379b24cdabf74cb74923fc2dd8b13b831ef97bdde16164d9a35a7a40b7",
+      "source_profile_sha256": "31f54577039606a1b191ecbb2324c924a6b55a38b831fe215bbe3cd4e2b93e59",
+      "source_file_sha256": "cc26b43ba84352fdbc2dad2caab3c9445cc0f9a24c53a271ee9706042050f965",
+      "findings_sha256": "c8414162b975eb08f670e4e79f75740e77e410fdc41a9aff8fb1600d16f55875",
+      "expected_patch_sha256": "d54f91dabf2e85698fb65c959ee6d3ad540420f94a88b728f80a5067034bd04b",
+      "finding_ids": [
+        "daniel-sjostrom-politics-frequency",
+        "daniel-sjostrom-schedule-agreement",
+        "daniel-sjostrom-guitar-inflection"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "5c80f04ad9a008f810a9ae086705a1bd",
+      "review_source": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "review_entry_sha256": "8a1b6af3996ad3cc0b514e7ad141e44c130da2a1a62d21aec7caa4f359c99fad",
+      "source_profile_sha256": "d7fbe4907afb70d4364b43cf4b9d46ea6796ec51e3e06f2bd9eac553ad85df76",
+      "source_file_sha256": "1f7bc2ca7e021a301a70dabbbe7d55f97930961dc0c810e66df4a2e46d068b92",
+      "findings_sha256": "a190e2451e82ea08aa3e6eaaa94a02198d133ff3ef98adeb792fc626f7643ee1",
+      "expected_patch_sha256": "a2d793857dd04fd0d7e34d3141e5f81d5989eff69d56f461dcce87956383159f",
+      "finding_ids": [
+        "larsove-screening-gambling",
+        "larsove-screening-drugs"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "edc5d98747a390ff871a39a1f0e32204",
+      "review_source": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "review_entry_sha256": "3f9c4bde736cfb40e1f73beedc70f5b9173c8b528b48ffae99a3469ed8598a04",
+      "source_profile_sha256": "792779572a811bc882ded64045566b9d47d3d31c2c37cc58a5515998b0af1447",
+      "source_file_sha256": "766e1b703ca8aae55cc5e4c15371b777ee115609d4831a63c142e9bde27a3e60",
+      "findings_sha256": "1d50a69a2bf74a3d9b4acfb27cf780c8ec3e143c6d071797d5719e83cd15d188",
+      "expected_patch_sha256": "f34f1f56329b2b8103a5ea44f64b3f7b69f9a450281e971c916131c10b926430",
+      "finding_ids": [
+        "srboljub-practical-adverb"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "1f65d0937d2cb7587af21458704aebff",
+      "review_source": "reports/release-v4/biography-review-population-remaining.json",
+      "review_entry_sha256": "82a880187ab9e7c33d8606910461c0a3dc4af61690508608227ffb46688da11e",
+      "source_profile_sha256": "317243d6f6b01c927109ed31cb1062d4f9583ad461f17928674fd34be02c6f6c",
+      "source_file_sha256": "6fd49ef630608bc33c3b0ca2b14826abec717c097e90ae39bbf61e7523bf1460",
+      "findings_sha256": "58999259e0c2f1eedb1e48259c52969d77fe9bea53e1b7d5c1f9ead086858b28",
+      "expected_patch_sha256": "7a492a703ce772c31934af418fe27a2ddcf772b82bc403b6229b5c9165afe097",
+      "finding_ids": [
+        "jari-apartment-spelling",
+        "jari-cash-margin-window",
+        "jari-book-frequency-and-bedside",
+        "jari-social-affordability-scope"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "69097d01d42bb7623b07663090739e06",
+      "review_source": "reports/release-v4/biography-review-root-kerstin-followup.json",
+      "review_entry_sha256": "20f49e5beabcdbe38f9511dafb82b6a36ef16de2f044df449131d79ea9895348",
+      "source_profile_sha256": "7b88ead46a01f2aea458e10eb38631808f0d2e122ce510dc2ce3db6715792b24",
+      "source_file_sha256": "c724ac769fbf5d5bdba89d5cbd23c0bc4b6860841ed28f78f7f192a464b017da",
+      "findings_sha256": "bec8922bf044e92bcaad626bdecfae697d5a50520df92ebb912315e5b1f4bcc7",
+      "expected_patch_sha256": "ca360a80122c11e1c2cb984aadcaf8ddfdef8e7b4e32c405ee9cdf633695d60d",
+      "finding_ids": [
+        "kerstin-janson-daily-reserve"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    }
+  ],
+  "all_destinations_absent": true,
+  "all_selected_original_profile_bytes_unchanged_during_preparation": true,
+  "provider_calls": 0,
+  "generator_executed": false,
+  "queue_launched": false,
+  "review_acceptance_performed": false,
+  "required_before_launch": "Verify runtime and all selected job bindings again; no simultaneous editorial queue. Existing explicit same-endpoint and fixed-sample correction approval applies.",
+  "required_after_generation": "Independent reading of all11 final texts and2 lists; exact patch/provenance and fixed-fact checks; record separate acceptance only after the actual complete read."
+}

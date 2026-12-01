@@ -1,0 +1,319 @@
+{
+  "checked": "2026-11-28",
+  "scope": "Source extraction and measurement boundary checks only; no production distribution validation",
+  "checks": [
+    {
+      "check": "Distinct active evidence families",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All component source references exist",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/bra_convictions_2025.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/bra_school_2025.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/can242_2025.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/can242_2025.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/can242_cell_styles.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/can242_page.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/can242_tables.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/can242_tables_cells.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/ebm_performance.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/fhm_hlv_2024_definitions.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/fhm_mental_data.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/fhm_mental_metadata.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/fhm_mental_query.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/ntu2026_selected_cells.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/ntu2026_tables.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/rir2023_26.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: research/rich_personas/health_crime/raw/scb_disability_2025.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: data/health_folkhalsomyndigheten.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Source file hash: data/health_source.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All record percentages bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All extracted confidence intervals ordered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No empty numeric extraction for NTU table",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CAN table5 categorical sum Män",
+      "passed": true,
+      "detail": {
+        "sum": 99.99999999999999,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table5 categorical sum Kvinnor",
+      "passed": true,
+      "detail": {
+        "sum": 100.0,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table5 categorical sum Alla",
+      "passed": true,
+      "detail": {
+        "sum": 100.0,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table33 categorical sum Män",
+      "passed": true,
+      "detail": {
+        "sum": 100.0,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table33 categorical sum Kvinnor",
+      "passed": true,
+      "detail": {
+        "sum": 99.99000000000001,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table33 categorical sum Alla",
+      "passed": true,
+      "detail": {
+        "sum": 100.00999999999999,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table42 categorical sum Män",
+      "passed": true,
+      "detail": {
+        "sum": 100.00999999999999,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table42 categorical sum Kvinnor",
+      "passed": true,
+      "detail": {
+        "sum": 100.0,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table42 categorical sum Alla",
+      "passed": true,
+      "detail": {
+        "sum": 100.0,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table56 categorical sum Män",
+      "passed": true,
+      "detail": {
+        "sum": 100.01,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table56 categorical sum Kvinnor",
+      "passed": true,
+      "detail": {
+        "sum": 100.00999999999999,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table56 categorical sum Alla",
+      "passed": true,
+      "detail": {
+        "sum": 99.99000000000001,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table62 categorical sum Män",
+      "passed": true,
+      "detail": {
+        "sum": 99.99999999999999,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table62 categorical sum Kvinnor",
+      "passed": true,
+      "detail": {
+        "sum": 99.97,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN table62 categorical sum Alla",
+      "passed": true,
+      "detail": {
+        "sum": 100.0,
+        "tolerance_percentage_points": 0.051
+      }
+    },
+    {
+      "check": "CAN PGSI table64 categorical sum 18-29 år",
+      "passed": true,
+      "detail": {
+        "sum": 100.00000000000001
+      }
+    },
+    {
+      "check": "CAN PGSI table64 categorical sum 30-49 år",
+      "passed": true,
+      "detail": {
+        "sum": 100.01
+      }
+    },
+    {
+      "check": "CAN PGSI table64 categorical sum 50-64 år",
+      "passed": true,
+      "detail": {
+        "sum": 99.99
+      }
+    },
+    {
+      "check": "CAN PGSI table64 categorical sum 65-84 år",
+      "passed": true,
+      "detail": {
+        "sum": 100.0
+      }
+    },
+    {
+      "check": "CAN PGSI table65 categorical sum 18-29 år",
+      "passed": true,
+      "detail": {
+        "sum": 99.99000000000001
+      }
+    },
+    {
+      "check": "CAN PGSI table65 categorical sum 30-49 år",
+      "passed": true,
+      "detail": {
+        "sum": 100.0
+      }
+    },
+    {
+      "check": "CAN PGSI table65 categorical sum 50-64 år",
+      "passed": true,
+      "detail": {
+        "sum": 100.0
+      }
+    },
+    {
+      "check": "CAN PGSI table65 categorical sum 65-84 år",
+      "passed": true,
+      "detail": {
+        "sum": 100.00999999999998
+      }
+    },
+    {
+      "check": "Two impossible all-sex daily-vaping aggregates quarantined",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Small-cell formatting preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Evidence contains exactly the active sampler families",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 50,
+  "failed": 0
+}

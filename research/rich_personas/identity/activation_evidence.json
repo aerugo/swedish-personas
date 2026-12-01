@@ -1,0 +1,483 @@
+{
+  "schema": "rich-life-history-evidence-1",
+  "verified_on": "2026-11-28",
+  "sources": [
+    {
+      "id": "pew_sweden_religion_2024",
+      "title": "Pew Spring 2024 Sweden: current religion and importance",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/03/PR_2025.03.26_international-religious-switching_topline.pdf",
+      "reference_year": 2024,
+      "locator": "Affiliation topline p3, country response options p13; importance topline Q23 p2; methodology p5",
+      "population": "Adults18+ interviewed by telephone in Swedish; n1017, March7–May15 2024; landline26%, mobile74%; gender/age/education/region/selection weights; full-sample MoE4.0 percentage points, design effect1.66. Swedish-language coverage and small minority samples constrain population inference.",
+      "unit": "person",
+      "local_file": "research/rich_personas/identity/raw/activation/pew_affiliation_2024_topline.pdf",
+      "sha256": "a84076136120fd71846756e949875c04b1f1ac54ce7a233dd6fdd027dfbf6d30",
+      "retrieved_at_utc": "2026-11-28T22:14:11.559827+00:00",
+      "related_files": [
+        {
+          "file": "pew_religion_2024_topline.pdf",
+          "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/05/PR_2025.05.06_spirituality-around-the-world_topline.pdf",
+          "sha256": "9799732c96f0cf35523b3006ccccdc761728409ef6c86aaa9a7a103b7158bc96",
+          "bytes": 714543,
+          "retrieved_at_utc": "2026-11-28T22:14:11.044433+00:00"
+        },
+        {
+          "file": "pew_sweden_2024_methodology.pdf",
+          "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/06/SR_24.06.03_views-of-eu_methodology.pdf",
+          "sha256": "440df44f2617e6767b217910f06ab34dd6e2f08f8f2267bf9dbe74ce2958570b",
+          "bytes": 147073,
+          "retrieved_at_utc": "2026-11-28T22:14:10.756367+00:00"
+        }
+      ]
+    },
+    {
+      "id": "scb_parity_age43_2020",
+      "title": "SCB Migration, barnafödande och dödlighet",
+      "url": "https://www.scb.se/contentassets/554ae88527f64c6796513b37f7f38444/be0701_1970i2018_br_be51br2002korr20200915.pdf",
+      "reference_year": 2018,
+      "locator": "Diagram54, printed p77/PDF page78; report scope p8, data p102",
+      "population": "Sweden-born people in cohorts1970–74 and1975, observed at age43, grouped by registered sex and parents birthplace; registry childbearing counts, not resident children or children currently alive.",
+      "unit": "person",
+      "local_file": "research/rich_personas/identity/raw/activation/scb_parity_2020.pdf",
+      "sha256": "0b9e199cc7b0390717ebb58bff6fd24ba73a6580c6a3f6b25cc6932dad1282f2",
+      "retrieved_at_utc": "2026-11-28T22:14:12.508412+00:00"
+    },
+    {
+      "id": "scb_four_cohorts",
+      "title": "Fyra generationer och deras demografiska händelser",
+      "url": "https://www.scb.se/contentassets/1fddfb9a88f34226ae5bfa34278013d7/be0701_2025a01_br_be51br2505.pdf",
+      "reference_year": "birth cohorts 1975,1985,1995,2005 observed through 2023",
+      "population": "Sweden-born cohorts; each table's surviving/resident scope applies",
+      "method": "Linked Swedish register cohort study, published 2025",
+      "limitations": [
+        "Cohort estimates are not contemporary cross-sectional age rates",
+        "Extrapolation/interpolation to other birth cohorts must be labelled",
+        "Survival marginals do not identify joint loss of both parents"
+      ],
+      "locator": "Table8 printed p50/PDF page51; introduction printed p7",
+      "verified_on": "2026-11-28",
+      "verification": "Opened primary source; numeric text/table inspected",
+      "local_file": "research/rich_personas/identity/raw/scb_four_cohorts_2025.pdf",
+      "sha256": "8351422ece5bef7f88a3f9194f2e70db45a79b64f959c75bae59c286647538fd"
+    },
+    {
+      "id": "scb_childlessness_2025",
+      "title": "SCB På tal om kvinnor och män2026: Andel personer utan barn vid olika ålder",
+      "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/jamstalldhet/jamstalldhetsstatistik/produktrelaterat/rapporter/kvinnor-och-man-2026",
+      "reference_year": 2025,
+      "locator": "Födelsetal: Andel personer utan barn vid olika ålder, 2025 column; footnote foreign-born uncertain",
+      "population": "All Sweden-born people at exact ages25,30,35,40,45,50 by registered sex. Foreign-born figures explicitly too uncertain to publish.",
+      "unit": "person",
+      "local_file": "research/rich_personas/identity/raw/activation/scb_childlessness_2025.html",
+      "sha256": "4b95eab20c8529a9f53a2bac6227814aa8338578f0636a4c2b62737328255344",
+      "retrieved_at_utc": "2026-11-28T22:23:13.206965+00:00"
+    },
+    {
+      "id": "scb_parent_loss_stock_2025",
+      "title": "SCB children0–21 with one/both parents deceased during child life,2025",
+      "url": "https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__LE__LE0102__LE0102Q/LE0102T37/",
+      "api_url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/LE/LE0102/LE0102Q/LE0102T37",
+      "reference_year": 2025,
+      "locator": "LE0102T37/TAB4521: Kon×Alder×ForaldrarAvlidit; 000000V5 counts,000000V8 per1000; Tid2025",
+      "population": "Resident children/young adults0–21 at31December; registered-sex and age-band cells. Source wording during child life, not deaths during calendar year.",
+      "unit": "person",
+      "local_file": "research/rich_personas/identity/raw/activation/LE0102T37_data.json",
+      "sha256": "c261097fe3053f0c90d0f3c20a6ae9c2959d50b5e7bd50ed555e6046446ab219",
+      "query_sha256": "57332b7f83bfdafde110328d8d1d6c52e79a072fa57715dc949be74f87acaaa1",
+      "retrieved_at_utc": "2026-11-28T22:18:23.572935+00:00"
+    }
+  ],
+  "parent_loss_stock": {
+    "source_id": "scb_parent_loss_stock_2025",
+    "reference_year": 2025,
+    "registered_sex_codes": {
+      "Man": "5",
+      "Kvinna": "6"
+    },
+    "cells": {
+      "5+6": {
+        "0-5": {
+          "any_per1000": 1.7,
+          "counts": {
+            "any": 1063,
+            "mother_only": 310,
+            "father_only": 749,
+            "both": 4
+          }
+        },
+        "6-12": {
+          "any_per1000": 8.1,
+          "counts": {
+            "any": 6899,
+            "mother_only": 2001,
+            "father_only": 4855,
+            "both": 43
+          }
+        },
+        "13-17": {
+          "any_per1000": 17.9,
+          "counts": {
+            "any": 11341,
+            "mother_only": 3422,
+            "father_only": 7803,
+            "both": 116
+          }
+        },
+        "18-21": {
+          "any_per1000": 28.5,
+          "counts": {
+            "any": 14069,
+            "mother_only": 4405,
+            "father_only": 9495,
+            "both": 169
+          }
+        }
+      },
+      "5": {
+        "0-5": {
+          "any_per1000": 1.7,
+          "counts": {
+            "any": 545,
+            "mother_only": 163,
+            "father_only": 378,
+            "both": 4
+          }
+        },
+        "6-12": {
+          "any_per1000": 8,
+          "counts": {
+            "any": 3526,
+            "mother_only": 1037,
+            "father_only": 2464,
+            "both": 25
+          }
+        },
+        "13-17": {
+          "any_per1000": 17.9,
+          "counts": {
+            "any": 5839,
+            "mother_only": 1769,
+            "father_only": 4014,
+            "both": 56
+          }
+        },
+        "18-21": {
+          "any_per1000": 28.9,
+          "counts": {
+            "any": 7345,
+            "mother_only": 2307,
+            "father_only": 4945,
+            "both": 93
+          }
+        }
+      },
+      "6": {
+        "0-5": {
+          "any_per1000": 1.7,
+          "counts": {
+            "any": 518,
+            "mother_only": 147,
+            "father_only": 371,
+            "both": null
+          }
+        },
+        "6-12": {
+          "any_per1000": 8.1,
+          "counts": {
+            "any": 3373,
+            "mother_only": 964,
+            "father_only": 2391,
+            "both": 18
+          }
+        },
+        "13-17": {
+          "any_per1000": 17.9,
+          "counts": {
+            "any": 5502,
+            "mother_only": 1653,
+            "father_only": 3789,
+            "both": 60
+          }
+        },
+        "18-21": {
+          "any_per1000": 28.1,
+          "counts": {
+            "any": 6724,
+            "mother_only": 2098,
+            "father_only": 4550,
+            "both": 76
+          }
+        }
+      }
+    },
+    "partition_warning": "Mother-only/father-only interpretation follows exact count identity mother+father+both=any in every complete requested cell. Labels alone do not say only. Girl0–5 both is suppressed/null: pooled-sex conditional partition is an explicit fallback, not zero imputation.",
+    "annual_comparison": "LE0102T36 cached separately; annual4175/1.6per1000 ages0–21 is not lifetime-to-date prevalence and is not sampled again."
+  },
+  "adult_parent_loss": {
+    "source_id": "scb_four_cohorts",
+    "reference_year": 2023,
+    "locator": "Table8 p50; introduction p7 confirms Sweden-born cohort analysis",
+    "mother_father_alive_percent_at_age18": {
+      "1975": [
+        99,
+        97
+      ],
+      "1985": [
+        99,
+        97
+      ],
+      "1995": [
+        99,
+        98
+      ],
+      "2005": [
+        99,
+        98
+      ]
+    },
+    "rounding": "Whole-percent survival; e.g99 implies deaths about0.5–1.5%, not a precise1%.",
+    "joint_observed": false,
+    "transport": "Nearest birth cohort; outside1975–2005 and foreign-born use require explicit model transport. Only parental loss by age18; says nothing about later adult bereavement."
+  },
+  "childlessness": {
+    "source_id": "scb_childlessness_2025",
+    "states": [
+      "registered_female",
+      "registered_male"
+    ],
+    "age_rows": {
+      "25": [
+        90,
+        95
+      ],
+      "30": [
+        60,
+        75
+      ],
+      "35": [
+        29,
+        45
+      ],
+      "40": [
+        18,
+        29
+      ],
+      "45": [
+        14,
+        23
+      ],
+      "50": [
+        13,
+        20
+      ]
+    },
+    "existing_draw_policy": "Retain childlessness_by_age values and reference year; no replacement by2025 rate."
+  },
+  "own_child_parity": {
+    "source_id": "scb_parity_age43_2020",
+    "age": 43,
+    "states": [
+      "zero",
+      "one",
+      "two",
+      "three",
+      "four_or_more"
+    ],
+    "rows": {
+      "1970-1974": {
+        "Kvinna": {
+          "both_sweden": [
+            13,
+            13,
+            49,
+            19,
+            5
+          ],
+          "one_foreign": [
+            15,
+            16,
+            45,
+            19,
+            6
+          ],
+          "both_foreign": [
+            16,
+            16,
+            44,
+            17,
+            7
+          ]
+        },
+        "Man": {
+          "both_sweden": [
+            22,
+            15,
+            43,
+            16,
+            4
+          ],
+          "one_foreign": [
+            25,
+            17,
+            39,
+            15,
+            4
+          ],
+          "both_foreign": [
+            26,
+            16,
+            38,
+            15,
+            5
+          ]
+        }
+      },
+      "1975": {
+        "Kvinna": {
+          "both_sweden": [
+            13,
+            14,
+            50,
+            19,
+            5
+          ],
+          "one_foreign": [
+            14,
+            16,
+            45,
+            18,
+            6
+          ],
+          "both_foreign": [
+            17,
+            17,
+            43,
+            17,
+            7
+          ]
+        },
+        "Man": {
+          "both_sweden": [
+            22,
+            15,
+            43,
+            16,
+            4
+          ],
+          "one_foreign": [
+            24,
+            16,
+            41,
+            15,
+            5
+          ],
+          "both_foreign": [
+            28,
+            16,
+            37,
+            15,
+            5
+          ]
+        }
+      }
+    },
+    "rounding": "Rows sum99–101 from displayed whole percentages. Positive-parity cells are normalized conditional on having children; zero is supplied by existing draw/current age anchor.",
+    "limitations": [
+      "Historical cohort at age43, not a modern cross-sectional full age table.",
+      "Registry childbearing count does not establish children alive, co-resident, step-parenthood, or completed fertility.",
+      "Adoption treatment of this specific chart is not fully resolved in accessible report; do not claim all social/legal parenthood is represented."
+    ]
+  },
+  "religion": {
+    "source_id": "pew_sweden_religion_2024",
+    "affiliation_percent": {
+      "christian": 45,
+      "muslim": 2,
+      "jewish": 0,
+      "buddhist": 0,
+      "hindu": 0,
+      "other": 0,
+      "unaffiliated": 52,
+      "not_stated": 1
+    },
+    "rounded_zero_bounds_percent": [
+      0,
+      0.5
+    ],
+    "upper_bound_exclusive": true,
+    "importance_states": [
+      "very",
+      "somewhat",
+      "not_very",
+      "not_at_all",
+      "not_stated"
+    ],
+    "importance_percent": [
+      7,
+      14,
+      30,
+      49,
+      1
+    ],
+    "importance_conditionals_percent": {
+      "christian": [
+        12,
+        26,
+        42,
+        19,
+        1
+      ],
+      "unaffiliated": [
+        1,
+        3,
+        19,
+        76,
+        1
+      ]
+    },
+    "conditional_sample_sizes": {
+      "christian": 492,
+      "unaffiliated": 496
+    },
+    "normalization": "National importance displayed cells total101; divide by101. Conditional rows total100. Raking adjusted affiliation×importance joint to these marginals is model-based, not an observed cross-tab.",
+    "interpretation": [
+      "Affiliation self-description is distinct from institutional membership, belief, attendance and practice.",
+      "Very important measures stated personal importance, not extremism or adherence to every rule.",
+      "Rounded-zero category midpoint0.25% is a modeling sensitivity, not an observed prevalence.",
+      "No Sweden-specific conditional importance row published for minority faiths here.",
+      "Swedish-language coverage may miss recent migrants; no name/postcode/origin-to-faith mapping is measured.",
+      "Rounding bounds describe displayed survey point estimates, not confidence bounds for the population. Sampling error and language-frame undercoverage are substantially larger for minorities."
+    ]
+  },
+  "gaps": {
+    "ethnic_self_identification": {
+      "disposition": "Optional fictional self-description, not a nationally calibrated category in this module; origin variables remain separate.",
+      "source": "https://www.scb.se/contentassets/048c2c293c404f3e899e91b844b6b9c2/handledning-konsuppdelad-statistik_2023-02-21.pdf",
+      "boundary": "No usable Sweden-wide multi-category ethnic self-identification distribution found in consulted sources; do not infer one from birthplace or parents birthplace."
+    },
+    "adult_recent_parent_loss": "No current-age adult parent-survival model here; existing childhood-loss none is not both parents alive now.",
+    "minority_religion_joint": "Country-of-origin×affiliation×practice joint not identified; reviewer may use explicit model judgment and log edits, not treat name as evidence."
+  },
+  "cache_receipts": [
+    {
+      "file": "research/rich_personas/identity/raw/activation/LE0102T37_metadata.json",
+      "sha256": "b54525a699855d53a9b7f25f6d5db3990507b26836d0f2a1160159df794a2c45"
+    },
+    {
+      "file": "research/rich_personas/identity/raw/activation/LE0102T37_query.json",
+      "sha256": "57332b7f83bfdafde110328d8d1d6c52e79a072fa57715dc949be74f87acaaa1"
+    },
+    {
+      "file": "research/rich_personas/identity/raw/activation/LE0102T37_receipt.json",
+      "sha256": "782cab2dde8fb62b0467110065e5696d5e36d681cd77af151fba4248069a939f"
+    },
+    {
+      "file": "research/rich_personas/identity/raw/activation/scb_childlessness_2025.receipt.json",
+      "sha256": "dee36fb14685cf15ee3a882b0b7a25ed0fc7e42f02ccabe4721f80cf84868c0e"
+    },
+    {
+      "file": "research/rich_personas/identity/raw/activation/download_receipts.json",
+      "sha256": "d7403ca93ed6f8d6b25e69060cec60f5b6cd08304d2ae6217f29ea314d524586"
+    }
+  ]
+}

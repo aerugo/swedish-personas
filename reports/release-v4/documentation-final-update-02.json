@@ -1,0 +1,33 @@
+{
+  "schema_version": "documentation-update-1",
+  "recorded_utc": "2026-12-01T07:49:19.907079+00:00",
+  "status": "passed",
+  "scope": "One final wording batch after the prior browser run closed: final API latency, R11 module/review navigation and completed-delivery pipeline introduction. No runtime, population, biographies or prior receipts changed.",
+  "files": {
+    "docs/REPORT_UX.md": "d19b021cad2cbd1af51dc943af29b669d6e2561cdef613e4bd967a661967a2ca",
+    "docs/CODE_STRUCTURE.md": "95b8f0a516f3e0ecb3b96af0001ef9a92cdc2dba20a7fcd8174a3834f144a17f",
+    "docs/REVIEWING_V4.md": "1c1ff5746cc098214a30804ffc5bb3c2cfd8a3e6699042f691240a13159e3ef9",
+    "docs/PIPELINE_REPORT_V4.md": "ba967168969a1083e667ca3c75ff1ea92a3631a145b560ae37eb508b1bb43457",
+    "report_v4/pipeline.html": "386e097c5e288654e1f2002be1e9f0f5060da283b3acd37efec7fed9cb88f94d"
+  },
+  "preimages": {
+    "docs/REPORT_UX.md": "4309fc1ec2144678eabcd0d03c025972013cefc9a53984dad45d9488148eaab6",
+    "docs/CODE_STRUCTURE.md": "bfcbe94f068bf785a998599825b77f427f2622609496041f975d89aa7851af8a",
+    "docs/REVIEWING_V4.md": "a0ef7c6dcf07976b943e52414f32930230003793ca0e9d37a341f8f569ad9943",
+    "docs/PIPELINE_REPORT_V4.md": "65e2d87b7fffbb748df6fdd64480a49dba99d3ab0d48b7ddb9f1a449a9cf2947",
+    "report_v4/pipeline.html": "3bdd4227cae83416b923b584b31aa49716aa8b2ce4a6c71611359db191f2f61a"
+  },
+  "renderer": {
+    "path": "scripts/render_pipeline_report.py",
+    "sha256": "1e7e7e38900af5302ddcd88c527e99355b8ff1f298504bc029a7cea18b0909f3",
+    "unrelated_cwd": "/private/tmp",
+    "byte_deterministic": true
+  },
+  "evidence": {
+    "reports/release-v4/population-api-acceptance.json": "a8fc5db49ff88b5d15316635e62ff0c188575564512e0564223672eaa0a9ae36"
+  },
+  "previous_receipts_unchanged": {
+    "reports/release-v4/documentation-final-update.json": "722c6cb288b14b173f0c8a80eb31cc0502a72996606eccf9227690cd74b517c9",
+    "reports/release-v4/reader-link-validation-final.json": "a4e560f838f7edc730e28098be5ed59ce71b95dda86db81b1707059fe50cd56f"
+  }
+}

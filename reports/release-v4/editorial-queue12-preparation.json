@@ -1,0 +1,260 @@
+{
+  "schema_version": "editorial-queue-preparation-1",
+  "recorded_utc": "2026-12-01T07:04:01.526623+00:00",
+  "status": "prepared_not_launched",
+  "queue": {
+    "path": "artifacts/releases/v4/editorial-jobs-12.json",
+    "sha256": "8c0f78a845927e7657c5ca059ef3f30aac7d352e7c55f8b0f336b18ccd0f221d"
+  },
+  "runtime": {
+    "status": "verified",
+    "runtime": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/artifacts/releases/v4/review-runtime-v2",
+    "source_files": 116,
+    "manifest_sha256": "124695d9efc1dfc45bb6a508620740cec6e83fa4ea05f41ab1fd592e2f68ab30"
+  },
+  "approval": {
+    "path": "reports/release-v4/inference-resume-approval.json",
+    "sha256": "68b7f8dd61edb6ffb71d73bffdbe22640380d7c1a2fc60cc2e2c0148c002f084"
+  },
+  "previous_queue_finished_log": {
+    "path": "artifacts/releases/v4/editorial-queue11.log",
+    "sha256": "544acf80d860494c067a6117b4d2e56c060907c7aa9375034d86c3d317ad211e"
+  },
+  "job_count": 11,
+  "finding_count": 44,
+  "severity_counts": {
+    "minor": 36,
+    "major": 8
+  },
+  "review_sources_at_preparation": [
+    {
+      "path": "reports/release-v4/biography-review-root.json",
+      "sha256": "6371f3265561b8b06452ee0094205800999798705acaad3589219dd798d37fe5"
+    },
+    {
+      "path": "reports/release-v4/biography-review-code-remaining.json",
+      "sha256": "8054086baffb2dd43fd2c1c67f1bd5c8d7cb78f7703a7832e6c2378c2d95a0a8"
+    },
+    {
+      "path": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "sha256": "3e14d5832ced0c1c083d28aebe2564d5f47a8ad8b4c786318ab05508d88541bf"
+    },
+    {
+      "path": "reports/release-v4/biography-review-population-remaining.json",
+      "sha256": "5ec4d48575cb8aefbbf8ce06d1440343044549a4e398427af9d2230135186c57"
+    },
+    {
+      "path": "reports/release-v4/biography-review-root-lena-followup.json",
+      "sha256": "cc804e6bb53ceb3e3fa0d77d2c2d8417a31f98e5a45cd19b0e00bc2169ca5d04"
+    }
+  ],
+  "binding_policy": "Selected individual complete review entries, exact source file and profile hashes, exact findings and patch. Later appends for other profiles do not alter these bindings.",
+  "job_bindings": [
+    {
+      "id": "69097d01d42bb7623b07663090739e06",
+      "review_source": "reports/release-v4/biography-review-root.json",
+      "review_entry_sha256": "f5bcc2d6c4e26814efc87e7e7cd77afa7260a1ffe28acd73491f1f5d3db4341b",
+      "source_profile_sha256": "2c8e814c88654a493ad6ae27ec8c5e0427367d0a0643434a9d5f33f14ecfefed",
+      "source_file_sha256": "1000d600b5b8c09af1b0191bc9c0832d0786756ddc6087d8171ba76703bf1bef",
+      "findings_sha256": "41ca78598b161624f0b764726d3afbd1750179d949febade2a6faaedf57175df",
+      "expected_patch_sha256": "f29c0ed81717b618216f7a1b1f3628549c498884f4045536ed835b180c6f0762",
+      "finding_ids": [
+        "kerstin-janson-pear-phrase",
+        "kerstin-janson-religion-importance"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "5e039ebb9175e63da9311c77946be30f",
+      "review_source": "reports/release-v4/biography-review-code-remaining.json",
+      "review_entry_sha256": "fb8240c65539be234970518ed6627a6a562ecb484fac7bf868a0b940f57227c8",
+      "source_profile_sha256": "a06cf49c3278286fffcc689afd4eff881cd9c9bb446af6e0f80ca1afa1fae135",
+      "source_file_sha256": "02dccb8c1a7a9c7e8bf96173f011013a44b5d426f410e9a786ce1c4d009ef71e",
+      "findings_sha256": "ca2c7d09e13c712768fcf78e722e8eb750dac22ca9cbdb06962499d325edf335",
+      "expected_patch_sha256": "3ed67bd013ff1ca656934ba1fe00cf4f9da6f165a9d24f3779976757ad8963e2",
+      "finding_ids": [
+        "ILDIKO-01"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "77c81070e32ee296d97000644a5af118",
+      "review_source": "reports/release-v4/biography-review-code-remaining.json",
+      "review_entry_sha256": "d4ff451721cabc6dcf24a8f6395a3d88828bacd144a27ee7fe99ed2b84ccfe05",
+      "source_profile_sha256": "5f3565aa954ed4fca513dd674bd3f18455bc3112b862865776882a3e30ffa51e",
+      "source_file_sha256": "4c75459de0fb95eca4b3a9c8dc638f8b215adaf9eb0c94897eccdff39400c4c5",
+      "findings_sha256": "b9f2dfa82d2974802778dfd25054187f7a22ff4952bd66c43a9110a3e3435eaa",
+      "expected_patch_sha256": "65589a91ce0643e5b682ac3b62a6f50400887ece60026b325ad752d0f95e73d0",
+      "finding_ids": [
+        "SOPHIE-01",
+        "SOPHIE-02",
+        "SOPHIE-03",
+        "SOPHIE-04",
+        "SOPHIE-05"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "2163f9057912aa28038cc18ed327615e",
+      "review_source": "reports/release-v4/biography-review-code-remaining.json",
+      "review_entry_sha256": "ae95583bf2c2f6ad2d0746631928ce452dfeb4dbf5a80925eac1428f03257525",
+      "source_profile_sha256": "c82bbf031c698e4f43ca524eb8171af23806830a6536e31a33b3d194fcee3776",
+      "source_file_sha256": "d52b19aa663009c1e8cb9a4ead12aae3d41356a588c70b43e7d388e488119ab4",
+      "findings_sha256": "cacdd1eebbee6d4aa3b5ff82e8b50fffd623c69fea39c443af3e5839299fa4aa",
+      "expected_patch_sha256": "e8aada9b5e4fbfb9426f674f80870e53f340f91bd0d62b64be896d461a05e929",
+      "finding_ids": [
+        "KERSTIN-V-01",
+        "KERSTIN-V-02",
+        "KERSTIN-V-03",
+        "KERSTIN-V-04",
+        "KERSTIN-V-05"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "e051d75ec60a1c521a27fcd8b8f71980",
+      "review_source": "reports/release-v4/biography-review-code-remaining.json",
+      "review_entry_sha256": "cd8479b48d3a24f2e04871e10f3fbf87c8c19ce5964b59be2c99dae67f58a136",
+      "source_profile_sha256": "aa3d62459ab6ef83a4e2d8149f2edcff87f74045a45b00674c42db1266ba8048",
+      "source_file_sha256": "cba2792215057c66093a40cc883cd0ef547228675d77a98a37cb5195f2e51e2b",
+      "findings_sha256": "036f98776c251071c6ed2494446b77b1947756aedad8eba2dae3337663836f84",
+      "expected_patch_sha256": "e3420a41e03946d5d3a463bffbb534f9e4e5cc0c4790160e699976b63dfda7fb",
+      "finding_ids": [
+        "AGNES-01",
+        "AGNES-02",
+        "AGNES-03"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "9f62b9823e5202b48e3a55c140a6178a",
+      "review_source": "reports/release-v4/biography-review-pipeline-remaining.json",
+      "review_entry_sha256": "7195e799a906bffb3e91d2b237e684fe8ddcc0771382917f38ded10510fc37ec",
+      "source_profile_sha256": "1f03264712c925357a7e6cf8dc522e8db3205b8fd6f33c7d1a2e556959101408",
+      "source_file_sha256": "ed32b0e4ced0f19ff78e84611d20c6935a0d7163938f606a7c1d95d49db6e8e7",
+      "findings_sha256": "2b4e27aa5d8c5e55dfac6ee0a5e2b672e809db86fd7f0329b53813220cfa9f13",
+      "expected_patch_sha256": "c7bbed64e01f9bd1f21543ae81127813a634497f4a8562b7721316816bfdafbc",
+      "finding_ids": [
+        "robin-partner-link",
+        "robin-marriage-event",
+        "robin-wedding-anniversary",
+        "robin-current-work-persona",
+        "robin-current-work-paragraph",
+        "robin-drawing-work-link",
+        "robin-preschool-plan",
+        "robin-preschool-list",
+        "robin-parent-pronoun",
+        "robin-cat-food-agreement"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "c513657be03c7317fa0aab5f4a356a81",
+      "review_source": "reports/release-v4/biography-review-population-remaining.json",
+      "review_entry_sha256": "dab378b40b65c44e698046fef2779412ff0565a43496bed25ac01720c33a8d80",
+      "source_profile_sha256": "dc7416160ab6f5f7fd51eaa185315de8c27516e83f6010c907b1dbe026cb29e8",
+      "source_file_sha256": "f9202f9ad108e4c95b4f7ed05c6c23b7e73ba7548ce13108fe997febad4baa6b",
+      "findings_sha256": "17e9b6f33064349b0ae53a9063353778f372b79d363bab969672ec8ec4248366",
+      "expected_patch_sha256": "b803b34973c0266760153b9e55fdc0088017bb975081ae0ccde8b7ed771332ac",
+      "finding_ids": [
+        "william-cash-margin-threshold",
+        "william-facklig-member",
+        "william-exercise-scope"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "d5cdc02fb3992db7f028b8de859a016c",
+      "review_source": "reports/release-v4/biography-review-population-remaining.json",
+      "review_entry_sha256": "564f3f5fe3b24e3f29b349320dd04c485ccbe40fcbea7bec4fa5d6c77de6ef70",
+      "source_profile_sha256": "e99b794f91d0934ead519b6b4ac4142615301418143aa3e50828a36ad83fa83b",
+      "source_file_sha256": "b90feca8f4cfa6296f5ed6dc1b6e90278c9a3a675862860e568a304d340b13c9",
+      "findings_sha256": "fec6f2d987401ed71bb38dd6c01d4d466c482afb063a3937f08b1abcc3db5c68",
+      "expected_patch_sha256": "ebfe0d060d5c2a7317452258f602aa13d81404d33268ae0137aa7e20cdbe32d9",
+      "finding_ids": [
+        "susanna-cohabiting-role",
+        "susanna-cash-margin-window",
+        "susanna-shoe-plural",
+        "susanna-floorball-spelling",
+        "susanna-floorball-list-spelling",
+        "susanna-sewing-list",
+        "susanna-meal-affordability"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "4be65e8e9832e4b8e5c28bdd0fc14a5d",
+      "review_source": "reports/release-v4/biography-review-population-remaining.json",
+      "review_entry_sha256": "c696cd2f2f1d52f4ebace371c8c84a66f7ea040537a03dc0c5be03e1a78c2093",
+      "source_profile_sha256": "89ed9862d7141b7b5cdea55aa3904b53e553f926dca5fc0a816102553f3ac22c",
+      "source_file_sha256": "90783e8dc1c40bccd0558d2bad38e299b13e52958b27d5be81dfd30f3ee78816",
+      "findings_sha256": "2f8da5f6384b4295d35c548228e1e6cadfee078fbb62925eee70db8505a83226",
+      "expected_patch_sha256": "9590036cecb1b3946e94be83d67fd940ab5bb564debbe15e858e270fa3394c22",
+      "finding_ids": [
+        "mats-facade-spelling",
+        "mats-one-daughter",
+        "mats-parents-pronoun",
+        "mats-person-pronoun",
+        "mats-bounded-affordability",
+        "mats-cinema-scope"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "0e59985273c788ce8860952b3e6964a8",
+      "review_source": "reports/release-v4/biography-review-population-remaining.json",
+      "review_entry_sha256": "a7f64fe11eaf4fe4494e9eb08ea721931969b214b44e4c8faf4d3fa33c261521",
+      "source_profile_sha256": "a6a98e84a8199952989a9c420941c1d91ec602130ecd92ce0383019f7494a14a",
+      "source_file_sha256": "21cf79b1fc7a8584ca6a6bd75d629510ac9dcead5f3f5fcbab9345235a7417e4",
+      "findings_sha256": "c8ef1c3f7142a112283fae31b84c97e3f529d28dd63fbf3231e9a0e959114006",
+      "expected_patch_sha256": "fb01622c5e64b13a663c718f4fedd828f9fedff07a33b15f6ffa2d996fa396f3",
+      "finding_ids": [
+        "anders-cash-margin-boundary"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    },
+    {
+      "id": "9161a2977fa86ccd736f10dfdffb0d71",
+      "review_source": "reports/release-v4/biography-review-root-lena-followup.json",
+      "review_entry_sha256": "a0b4b41ec85dcbedb853a6a4377d4f71917f91639879b163346c21eac1ba5105",
+      "source_profile_sha256": "5106cf803ff08403148fd676525ff57a586720422cde20a56de0a1ba57f84050",
+      "source_file_sha256": "812396c4ffeb8b389d58086e339f6560c165af812896d5bf2571593d1b751452",
+      "findings_sha256": "5a1fd263102c503158c04d334b0921182bb8c7964b89df158607514c74e3bf70",
+      "expected_patch_sha256": "1b5834ab2d55c9226b1c3056816807012c26390edb4e248f5826204f46fdba17",
+      "finding_ids": [
+        "lena-potato-pronoun"
+      ],
+      "source_fields_verified": true,
+      "exact_patch_validation_passed": true,
+      "destination_absent": true
+    }
+  ],
+  "all_destinations_absent": true,
+  "all_selected_original_profile_bytes_unchanged_during_preparation": true,
+  "provider_calls": 0,
+  "generator_executed": false,
+  "queue_launched": false,
+  "review_acceptance_performed": false,
+  "required_before_launch": "Verify runtime and all selected job bindings again; no simultaneous editorial queue. Existing explicit same-endpoint and fixed-sample correction approval applies.",
+  "required_after_generation": "Independent reading of all11 final texts and2 lists; exact patch/provenance and fixed-fact checks; record separate acceptance only after the actual complete read."
+}

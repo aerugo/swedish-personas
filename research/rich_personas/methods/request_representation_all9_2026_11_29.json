@@ -1,0 +1,1323 @@
+{
+  "status": "offline_preservation_and_budget_probe_complete",
+  "created_utc": "2026-11-29T07:04:12.510767+00:00",
+  "representation_version": "json-whitespace-only-0.1",
+  "run": "artifacts/rich/gemma_v1_broad48_checkpoint",
+  "method": "Apply production payload_text to the full initial JSON user payload and production assistant_text to saved assistant responses. Keep system, feedback, settings and 8192 output allowance exact. Recount the complete conversation with the current pinned production estimator.",
+  "counts": {
+    "requests": 9,
+    "life_schema_retries": 8,
+    "initial_writers": 1,
+    "originally_allowed": 0,
+    "represented_allowed": 9,
+    "inference_requests": 0,
+    "original_artifacts_changed": 0
+  },
+  "cases": [
+    {
+      "id": "16f2f2bac8ac5c102fc2e8586b593e26",
+      "name": "Fredrik Holstensson",
+      "sample_index": 8,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/8",
+      "source_row_sha256": "96cd0f290f64f96266c6009afdad6d79e6e17454dcfc87c35536fd4aaffb30fd",
+      "archived_stage_input_sha256": "da66df7c1b7e7512bcefd80c67b74850b79aab5eacfd6324c60b9710f743b845",
+      "original_request_sha256": "2901160e92138c23791c2b027da13eca8421d2b03f88b721a28c9671680f2cf1",
+      "represented_request_sha256": "8958f1fd3667fd9c3814496e0fefbf5138fbc38132398bd453a4dd071beff463",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "2901160e92138c23791c2b027da13eca8421d2b03f88b721a28c9671680f2cf1",
+        "messages_sha256": "7c1f372a5d2414527beed3d38453ca2cb8c14a3a4b25b70e3e7dd6ce3c6709f8",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 24514,
+        "estimated_prompt_tokens": 24515,
+        "max_tokens": 8192,
+        "estimated_headroom": 61,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "8958f1fd3667fd9c3814496e0fefbf5138fbc38132398bd453a4dd071beff463",
+        "messages_sha256": "dd8e60619e59c01a754d8c113f02e2aa4b02d040b451f75ab2a059e87140d1e3",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 21074,
+        "estimated_prompt_tokens": 21075,
+        "max_tokens": 8192,
+        "estimated_headroom": 3501,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3440,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2253,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "4b4517ee3d3295a477805ad0ce42582b8a7716130f308c0b8dce858cad8946b1",
+            "after_text_sha256": "76ff260c3db1329a97e1a60e7f7bbb1d1e2083d48d608959e4b066843a823122",
+            "characters_removed": 2626
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "Self household_child_position conflicts with sampled household person position"
+      ],
+      "cause_buckets": [
+        "household_position_mismatch"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "9f0b631d7ac580aa1345b6fd0b5a0ee0",
+      "name": "Anneli Wennerdahl",
+      "sample_index": 9,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/9",
+      "source_row_sha256": "1895006e7199f9aef5ccc295550873455ef6dcb41e6440b68e3bfa442d4ceb8e",
+      "archived_stage_input_sha256": "cd4bbc99739b9eeb92bfcdcde4ebb0e9dffdec61a380aa8a920c71fd0397b617",
+      "original_request_sha256": "1ec7b9ae5aac7fd00699cf4990c1d5ba807431253d0bcd1a3fb32356e80ffada",
+      "represented_request_sha256": "987b7064d39b1464f510511f5e64c8fdeeb2ad36252fabb4fc2dd6a405d020a8",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "1ec7b9ae5aac7fd00699cf4990c1d5ba807431253d0bcd1a3fb32356e80ffada",
+        "messages_sha256": "59f926016c4213f177becc95bcdee6cfa177e22a3e70f7aa8486911f952097c6",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25489,
+        "estimated_prompt_tokens": 25490,
+        "max_tokens": 8192,
+        "estimated_headroom": -914,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "987b7064d39b1464f510511f5e64c8fdeeb2ad36252fabb4fc2dd6a405d020a8",
+        "messages_sha256": "12105b4222a12bcfe38a60ad7a10507a1be9e5a25780e79984d280ceb26daaa3",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 21709,
+        "estimated_prompt_tokens": 21710,
+        "max_tokens": 8192,
+        "estimated_headroom": 2866,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3780,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2292,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "aaf4b431f25bf3b2bd1aee6fabbe3d05ae23b56028cad55f5455876bccbf3410",
+            "after_text_sha256": "21f22146b05584dd5b8324ff96cc2e74b7f891928c8c3822543d9e0c0fe86e77",
+            "characters_removed": 3341
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "detail d19: derived requires at least one valid component/base id or other existing detail in anchor_ids. An ordinary invented detail should use origin fictional_elaboration and may leave anchor_ids empty.",
+        "timeline[4].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[5].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[6].family_event: birth age conflicts with current ages (allowing one year for birthdays)"
+      ],
+      "cause_buckets": [
+        "missing_provenance_reference",
+        "family_age_arithmetic"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "ffce3810e4caddde82d5ca26b98c38fc",
+      "name": "Magnus Ahmadi",
+      "sample_index": 15,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/ffce3810e4caddde82d5ca26b98c38fc/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/15",
+      "source_row_sha256": "3d31cde47a53a67f7e2e930aedfcf134a8b42df671c36ce879c8e6a4feb0a0c3",
+      "archived_stage_input_sha256": "76583a85d5d6a3b62d6a6fac9ca934c685236780f10184e626306d08754339a8",
+      "original_request_sha256": "59b6686f88753c7ded980b7acaab9b6ded6c971e0b1d505b1f19f830a80c7a1e",
+      "represented_request_sha256": "22b2d4042c3fc63e50ac9a38f488544840264bea4c0f9923138b281503e962c3",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "59b6686f88753c7ded980b7acaab9b6ded6c971e0b1d505b1f19f830a80c7a1e",
+        "messages_sha256": "1f394c718917f5a2575602ee0f1a582c81ab722577cfa78f5d134496b764318d",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25448,
+        "estimated_prompt_tokens": 25449,
+        "max_tokens": 8192,
+        "estimated_headroom": -873,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "22b2d4042c3fc63e50ac9a38f488544840264bea4c0f9923138b281503e962c3",
+        "messages_sha256": "71c90733713bb3c773ef72eb2f6e26afe4cdbe6fbc820d21105efdc02d87d95d",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 21984,
+        "estimated_prompt_tokens": 21985,
+        "max_tokens": 8192,
+        "estimated_headroom": 2591,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3464,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2372,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "f4f28283a7016c668a02d7d59530455360cf35cbb7b12001b6ee6770a02cd588",
+            "after_text_sha256": "6b6fbbefebd428beabd6308cbf612c012551d6f3cca884b9272f43cd8ce2ce8c",
+            "characters_removed": 2462
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "detail d16: derived requires at least one valid component/base id or other existing detail in anchor_ids. An ordinary invented detail should use origin fictional_elaboration and may leave anchor_ids empty.",
+        "major_attributes Hälsa: empirical_assignment needs the actual source id in component_ids. For known base facts use e.g. [base:marital_status] or [base:education_level]. Do not attach an unrelated household component or relabel a known fact as fiction.",
+        "timeline[0].family_event.type is unsupported",
+        "timeline[0].family_event.person_id must reference an existing member"
+      ],
+      "cause_buckets": [
+        "missing_provenance_reference",
+        "family_event_schema_and_reference"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "f766770596e75313701d7196008cb746",
+      "name": "Frida Välimäki",
+      "sample_index": 21,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/f766770596e75313701d7196008cb746/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/21",
+      "source_row_sha256": "a283e8425aa8c18d63be5023b40e8bde88205294308c73ec86e6c10a5353e5f6",
+      "archived_stage_input_sha256": "2b9998ebe8f7f72513876593dfd5b9558c34ceef1061c3a0288db25e3b20f947",
+      "original_request_sha256": "1401b4e90179a0de7ed33149b69034e87b660d54a926df41aca1d0d620595b95",
+      "represented_request_sha256": "ad3c1483a9b07024dcebd3bbb13f7d8efeae3bf16e6ecff51ff497677cf79240",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "1401b4e90179a0de7ed33149b69034e87b660d54a926df41aca1d0d620595b95",
+        "messages_sha256": "6f30b2d037d24b489adc1e4ca718f8df016bece57673554bc35ca2ea9fdbb662",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25270,
+        "estimated_prompt_tokens": 25271,
+        "max_tokens": 8192,
+        "estimated_headroom": -695,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "ad3c1483a9b07024dcebd3bbb13f7d8efeae3bf16e6ecff51ff497677cf79240",
+        "messages_sha256": "12a6e4c51fc99116b9d9fdc678f38e84aaccde20a7e949faf6dfcbfa672f93a4",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 21754,
+        "estimated_prompt_tokens": 21755,
+        "max_tokens": 8192,
+        "estimated_headroom": 2821,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3516,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2304,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "c84c8ccf3f1e0657c5b5f8168f40b3d640c032d57516dc9d6c2ef0ba7df08c8a",
+            "after_text_sha256": "82789337c9f23529267851c445eec28adb9c8fda99dcbfb765f2a3666ea27f5f",
+            "characters_removed": 2695
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "major_attributes Psykisk hälsa: empirical_assignment needs the actual source id in component_ids. For known base facts use e.g. [base:marital_status] or [base:education_level]. Do not attach an unrelated household component or relabel a known fact as fiction."
+      ],
+      "cause_buckets": [
+        "missing_provenance_reference"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "54cefb874bebf847beee3b9e998dbbe1",
+      "name": "Ali Berg",
+      "sample_index": 25,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/25",
+      "source_row_sha256": "02e3da76c5d11d86e94447bd4898fad306ccbce67d3f5a824a8417b0f604f908",
+      "archived_stage_input_sha256": "43134a6267b7f27646c47008df51c7aeb2260c0b34f94d21dfdcbf9f20fe49d5",
+      "original_request_sha256": "54cbec8360ce7edc508f3a369c4c42aef90fed7f3b87e5e95c3ea9087ebd5a6f",
+      "represented_request_sha256": "ce3aa3b60f411b8f60417e9867d74124f5a31d7556b05184fadd6b3e48872aec",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "54cbec8360ce7edc508f3a369c4c42aef90fed7f3b87e5e95c3ea9087ebd5a6f",
+        "messages_sha256": "fefa66af6a223c1a35e69d96b24af199e9a6fa7913452a90ef36ef062d5df2e7",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25462,
+        "estimated_prompt_tokens": 25463,
+        "max_tokens": 8192,
+        "estimated_headroom": -887,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "ce3aa3b60f411b8f60417e9867d74124f5a31d7556b05184fadd6b3e48872aec",
+        "messages_sha256": "64e976d3ccdce22bfaac14ddae80998aa015cf46936fa20e81d2f4163a699484",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 23131,
+        "estimated_prompt_tokens": 23132,
+        "max_tokens": 8192,
+        "estimated_headroom": 1444,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 2331,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2349,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": false,
+            "decoded_json_types_order_and_values_equal": null,
+            "strict_decode_limitation": "Duplicate JSON key: event",
+            "invalid_text_preserved_exactly": true,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "6f598b54dc9cb18ed16ee88e66c2e47f74230275cc63b6419a165636f0a2b15d",
+            "after_text_sha256": "6f598b54dc9cb18ed16ee88e66c2e47f74230275cc63b6419a165636f0a2b15d",
+            "characters_removed": 0
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "Duplicate JSON key: event"
+      ],
+      "cause_buckets": [
+        "duplicate_json_key"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "9155bca38a801fbe2650717a65b0be49",
+      "name": "Olof Johansson",
+      "sample_index": 29,
+      "stage": "prose",
+      "attempt": 1,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9155bca38a801fbe2650717a65b0be49/prose.budget1.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/29",
+      "source_row_sha256": "3cb790e91073dd2cbbb2c6f13921f012241eb03ecc0015ce0ea561608653f009",
+      "archived_stage_input_sha256": "92355485caa21ec8109b3b12f4b96b9bd5c9aee2202ad491b20a8a80229798f7",
+      "original_request_sha256": "fdfb7714c32f5b8af98650a083ded9e03f6d503a695d7efafb87612e1a4ffa8c",
+      "represented_request_sha256": "afdd1be81c1f26622a209b941a512cda6280ccfb1388cb28955246b182a0f704",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "fdfb7714c32f5b8af98650a083ded9e03f6d503a695d7efafb87612e1a4ffa8c",
+        "messages_sha256": "58f512a5249bcab7b439c827f77f11b3a8b96d4fe5fd48a5820eb2d00c7f0c78",
+        "message_count": 2,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25558,
+        "estimated_prompt_tokens": 25559,
+        "max_tokens": 8192,
+        "estimated_headroom": -983,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "afdd1be81c1f26622a209b941a512cda6280ccfb1388cb28955246b182a0f704",
+        "messages_sha256": "29be6f04703532420cbab2bb9db736e073663b8629bb438de0872756a5346e01",
+        "message_count": 2,
+        "roles": [
+          "system",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 22561,
+        "estimated_prompt_tokens": 22562,
+        "max_tokens": 8192,
+        "estimated_headroom": 2014,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 2997,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 3045,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": []
+      },
+      "original_validation_errors": [],
+      "cause_buckets": [
+        "initial_writer_payload_over_budget"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "5fefc11258dc758d07bcb2a278e2b870",
+      "name": "Johan Andersson",
+      "sample_index": 33,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/5fefc11258dc758d07bcb2a278e2b870/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/33",
+      "source_row_sha256": "5641001c1e15df257bb1c2108aa3847add94c91f97618482a4ea268b3260c07d",
+      "archived_stage_input_sha256": "f7e1e694d75147ebeabd145b1efde1722aa1f7b36ac7497cdfbdba42ed22f9bc",
+      "original_request_sha256": "24be848f70db1d7eb067186358ec6f198d7800b64de2523e318870f6c51b6b81",
+      "represented_request_sha256": "eac23bb2cb1644f41ea085f5b96360a4967e03deaa90083e7964f9cd02a90254",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "24be848f70db1d7eb067186358ec6f198d7800b64de2523e318870f6c51b6b81",
+        "messages_sha256": "9323997184b607e489de0edb927445d9779aa88c2f6fe22f7b0cad68b4afbd14",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25384,
+        "estimated_prompt_tokens": 25385,
+        "max_tokens": 8192,
+        "estimated_headroom": -809,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "eac23bb2cb1644f41ea085f5b96360a4967e03deaa90083e7964f9cd02a90254",
+        "messages_sha256": "c589639a25b0cfde77112264038f909b2ba951cccf0e6d214c63e9fe4d459e82",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 21774,
+        "estimated_prompt_tokens": 21775,
+        "max_tokens": 8192,
+        "estimated_headroom": 2801,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3610,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2331,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "6ba369f9f0e585b341e9bfdd30fc8908dcde3799f856b3b23da42facf0689c45",
+            "after_text_sha256": "992fae5a7430506f5605b89af734bfaf8ec457263b07bed011ab6afac601c75c",
+            "characters_removed": 2865
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "timeline[5].family_event: birth age conflicts with current ages (allowing one year for birthdays)"
+      ],
+      "cause_buckets": [
+        "family_age_arithmetic"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "81e38754719f2ecb8bbfb5084df522ec",
+      "name": "Sebastian Thomsen",
+      "sample_index": 39,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/81e38754719f2ecb8bbfb5084df522ec/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/39",
+      "source_row_sha256": "a65e152ad720c7bc3bfcfb4bf287f579404c310d2ccbf060351400ca29c1e425",
+      "archived_stage_input_sha256": "492a92fba18083cc7528b9b4797a962fe55a227ecb534ed3f3f940dfde144ade",
+      "original_request_sha256": "84af40c21077f0b9500de9668dcf0286271eefb0d50f18b15ee82216bfcf5c51",
+      "represented_request_sha256": "d27f44c38e7cff8be56760d712510522a697e26cee84189ba7b8af2a18bfc26e",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "84af40c21077f0b9500de9668dcf0286271eefb0d50f18b15ee82216bfcf5c51",
+        "messages_sha256": "07ed8186390d9b4e19b45b77352f8d6d4121bc26b5c351fb8667a455762c7e8c",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 25288,
+        "estimated_prompt_tokens": 25289,
+        "max_tokens": 8192,
+        "estimated_headroom": -713,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "d27f44c38e7cff8be56760d712510522a697e26cee84189ba7b8af2a18bfc26e",
+        "messages_sha256": "bda25b9953303eea7978f38c25e5dea0c91fee611952940ea1d4926397097098",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 21604,
+        "estimated_prompt_tokens": 21605,
+        "max_tokens": 8192,
+        "estimated_headroom": 2971,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3684,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2272,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "43aed9946418fc4892c58a16c16801bfbfff0afe521669174fb5d5a12b126cd2",
+            "after_text_sha256": "280e9bc83cae1c7d1b580dfd38fc776e43fe43cc642f643f653e113a71383d80",
+            "characters_removed": 3137
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "timeline[0].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[1].family_event: birth age conflicts with current ages (allowing one year for birthdays)"
+      ],
+      "cause_buckets": [
+        "family_age_arithmetic"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    },
+    {
+      "id": "cfac5de5ef52607b224ad250f45621b7",
+      "name": "Joakim Yaqobi",
+      "sample_index": 42,
+      "stage": "life",
+      "attempt": 2,
+      "source_budget_path": "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/life.budget2.json",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "source_row_pointer": "/42",
+      "source_row_sha256": "7df97999f13286b5d6a226bcfa2647c381d860e7e3ba1ded7e0d1224cb1a4325",
+      "archived_stage_input_sha256": "052e805dc237d0f291508fdc783621bf47a096928faee10b7edcde3d492ee2bb",
+      "original_request_sha256": "4458fd4bf4a3347298e05ffaf69939f2648e5aaa1541e2230a04b1535fb03cad",
+      "represented_request_sha256": "7ace620af39d3f196e6a82ea1ebde694ab54bcb323214cd4f42c05b4c273b037",
+      "before": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "4458fd4bf4a3347298e05ffaf69939f2648e5aaa1541e2230a04b1535fb03cad",
+        "messages_sha256": "57299d1189385394b21acc7138010d406b52d8578a591f1e37a467fdf32ac01a",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 26326,
+        "estimated_prompt_tokens": 26327,
+        "max_tokens": 8192,
+        "estimated_headroom": -1751,
+        "dispatch_allowed": false,
+        "blocking_reason": "Full request and unchanged output allowance exceed the configured context budget with safety reserve",
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "after": {
+        "version": "rich-request-budget-0.1",
+        "model": "nvidia/google/gemma-4-31b-it",
+        "endpoint": "https://inference-api.nvidia.com/v1",
+        "tokenizer_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "source_hashes": {
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+          "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+          "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+          "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+          "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8"
+        },
+        "runtime_versions": {
+          "tokenizers": "0.22.2",
+          "jinja2": "3.1.6"
+        },
+        "context_limit": 32768,
+        "safety_reserve": 64,
+        "calibrated_provider_offset": 1,
+        "provider_exact": false,
+        "limitation": "Pinned template count plus an observed one-token provider offset. Initial direct/thinking requests have matched saved provider receipts. Retry conversations use the same full template; their offset is not independently guaranteed. This is a conservative operational gate, not a service limit guarantee.",
+        "method": "pinned-gemma4-full-text-conversation-plus-offset-1",
+        "request_sha256": "7ace620af39d3f196e6a82ea1ebde694ab54bcb323214cd4f42c05b4c273b037",
+        "messages_sha256": "5b2011d213a1ffcecafffa134f1378a17b9931d3b14d591082efe0bf162feeef",
+        "message_count": 4,
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "user"
+        ],
+        "requested_enable_thinking": null,
+        "effective_template_enable_thinking": false,
+        "reasoning_effort": null,
+        "temperature": 0.7,
+        "local_template_tokens": 22548,
+        "estimated_prompt_tokens": 22549,
+        "max_tokens": 8192,
+        "estimated_headroom": 2027,
+        "dispatch_allowed": true,
+        "blocking_reason": null,
+        "messages_truncated": false,
+        "output_allowance_reduced": false
+      },
+      "estimated_input_tokens_saved": 3778,
+      "preservation": {
+        "decoded_initial_json_types_key_order_and_values_equal": true,
+        "initial_json_nonwhitespace_lexemes_equal": true,
+        "initial_string_lexemes_preserved": true,
+        "initial_string_lexeme_count": 2391,
+        "system_text_and_all_feedback_exact": true,
+        "unchanged_message_indices": [
+          0,
+          3
+        ],
+        "settings_exact": true,
+        "messages_dropped": false,
+        "assistant_checks": [
+          {
+            "message_index": 2,
+            "changed": true,
+            "decoded_json_types_order_and_values_equal": true,
+            "strict_decode_limitation": null,
+            "invalid_text_preserved_exactly": null,
+            "string_lexemes_preserved": true,
+            "fence_present": true,
+            "fence_prefix_suffix_preserved": true,
+            "before_text_sha256": "414b3e413a37faffacab94bd1031b74a4bfc18cd7a8105405385081834edc890",
+            "after_text_sha256": "41bb67a5e060de9c5c1baec57feb7b6955c89fa29c094b8c7f854bd982899c81",
+            "characters_removed": 3111
+          }
+        ]
+      },
+      "original_validation_errors": [
+        "major_attributes Hälsa: empirical_assignment needs the actual source id in component_ids. For known base facts use e.g. [base:marital_status] or [base:education_level]. Do not attach an unrelated household component or relabel a known fact as fiction."
+      ],
+      "cause_buckets": [
+        "missing_provenance_reference"
+      ],
+      "original_failure_type": null,
+      "dispatch_performed": false
+    }
+  ],
+  "source_sha256": {
+    "artifacts/rich/gemma_v1_broad48_checkpoint/failures_diagnosis.json": "4f0583b70835d83df8d0a9827d0e2e57090ba227c93f9ebbb41747c993e2ac40",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json": "22cd533f018864b24d8c8a424ad2fc17ac217a2f7332e3d29e9cdff74d00b6d7",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/manifest.json": "8f1b140ce0c29936064ac1379745f01f5dc2f0a33062d65272acb98e4a6d1c25",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.budget2.json": "4486e4a10b2f326e3f9862ed260dfe5d144d0fc9bc7a9c7a38bec40130e1f27f",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.failure2.json": "7c30f18138cfadb40ab0321c64b56b42a44cf292b5d38e24b436a71476c73f11",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/16f2f2bac8ac5c102fc2e8586b593e26/life.attempt1.json": "0dad95b7d7ac4cf31f88cb7c94e71a8ae04eda2f035e5ab078b0f250570a2b41",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.budget2.json": "aac836aa786d93ccb06819bcad968f0ce82b7cb26c8361a9f4aa7dbd6b3f0b49",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.failure2.json": "3015ec8031ef620b142a5d8b494aa44b16d9438e0f07e0758448d6ad6e3b8255",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.attempt1.json": "642f0b176825def0552429d3dd0849d8d7eb838df2d3ad5d96be94513394a92e",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/ffce3810e4caddde82d5ca26b98c38fc/life.budget2.json": "fcf9f7f5366e2f09be0e91798e7d237572fcc4b3d8a782a7674ccfa1cda764ea",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/ffce3810e4caddde82d5ca26b98c38fc/life.failure2.json": "c6d55acec2082b7f47ac1bea10fb8b437d59a732ea65230af28031c999d44a9c",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/ffce3810e4caddde82d5ca26b98c38fc/life.attempt1.json": "1066df2613e82e71fb13e744d9caaa1d3ecac07532ad128aa8e3fc6975109a77",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/f766770596e75313701d7196008cb746/life.budget2.json": "86ce2c3fd7b544f6ce06f0f0cc534a3dd77c8c567993af0c45a1fdb78d9208df",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/f766770596e75313701d7196008cb746/life.failure2.json": "04f2cf47aa7332fce458ba45b00e23a2970d40db0da5e9144515067e42706070",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/f766770596e75313701d7196008cb746/life.attempt1.json": "108822c8cab6688a165432023f10fd7174631e3b7a9a8ada970cdf1cc78420e5",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/life.budget2.json": "3097d44deeab9f9971b666d1f4231721187e92eaaad884663f2d51bccb32ba6e",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/life.failure2.json": "e13ae3827a829f50550262ea3bb5e0674a8f4effb358555dab0b42d028ee0a0a",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/life.attempt1.json": "6bbe0c145e7d8844770b0fd2a5781d68954ddcad9cb28cb17e9f94d399dde1d7",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9155bca38a801fbe2650717a65b0be49/prose.budget1.json": "21782d0bd9ef28d0c5cca4560407b8de4fa3d03512f143f431ede869d10226e6",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9155bca38a801fbe2650717a65b0be49/prose.failure1.json": "18561cdbc4c6dd8660cafd80154686e2381ce2f87c22905c70fe5fff9cbc3b0e",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/5fefc11258dc758d07bcb2a278e2b870/life.budget2.json": "7b97d04ed064131b5f5afecdcca77404966908581baa0574b472ea5789d63b3d",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/5fefc11258dc758d07bcb2a278e2b870/life.failure2.json": "4c65d0b67062302e383aa8091e679d416462700c44563988ba1dc544abd70531",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/5fefc11258dc758d07bcb2a278e2b870/life.attempt1.json": "6f7a8c339e785ef5f39402e21e4708315cbabc5af07214f9989f2f8d008775bc",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/81e38754719f2ecb8bbfb5084df522ec/life.budget2.json": "38a8a8a71ca96d2fd403ec0ebaed2e092ac2adf4d29a2e8a35cb93153589117e",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/81e38754719f2ecb8bbfb5084df522ec/life.failure2.json": "1a8d9b243d0d5daff025721ba70db0c6a5e1293c39ca92f98b9d63a781c23225",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/81e38754719f2ecb8bbfb5084df522ec/life.attempt1.json": "7599d71f181baaf5254597b66f3968116818113052f10b1b16f51a6ad11d1045",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/life.budget2.json": "be2d8664a2d691df061f4e445a4e49f62d607c230a126dabca527877a496d6f2",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/life.failure2.json": "19497aab832b23b99d6196fe5f39f97628306a6a8dcba645c7edbe8210c3e24f",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/life.attempt1.json": "a557367d9325e6e5c589d7a8b0b5a2627ca63acf31725a6f62106a769c63a5db",
+    "research/rich_personas/methods/tokenizer/gemma4/tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "research/rich_personas/methods/tokenizer/gemma4/tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+    "research/rich_personas/methods/tokenizer/gemma4/chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+    "research/rich_personas/methods/tokenizer/gemma4/receipt.json": "60846e1831dc7ca0217a8bc2b242e03854f73cec80bf543b302175bef4ecc165",
+    "research/rich_personas/methods/tokenizer/gemma4/calibration.json": "477873dd609f00ba713f5eb82008c0a7a77b7b9ff117a94e77970577502392f2",
+    "src/rich_request_budget.py": "aa090d27cda2dfb3162e99dc088e35ad66bba7944102a5bdc83a5223d14aeec8",
+    "src/rich_request_representation.py": "ab9b8329874437e1bfdc0a2d84017ee89b464bf2c84efb10a930ba1eed86f22a",
+    "src/inference_client.py": "0dc3d72c6497b62fa9b19b857f158f8ee4beea7c325effc03f9fd7d4be29335f",
+    "research/rich_personas/methods/probe_request_representation_all9.py": "8aea70c842aa35db440fdc43094eef04daa0e9a0948117edb0f6f9258bdb8292"
+  },
+  "limits": [
+    "This is an offline feasibility check, not a recovered response or proof of model behaviour equivalence.",
+    "The estimator is calibrated but not provider-exact, especially for retry conversations.",
+    "Original schema/family/source-reference errors remain unchanged; representation does not correct them.",
+    "Ali's duplicate-key assistant text cannot support a strict decoded-JSON comparison; it is retained byte-for-byte instead.",
+    "The two interrupted dispatches without receipts are excluded and must not be silently resubmitted.",
+    "These are existing development failures, not untouched evaluation examples or population estimates."
+  ]
+}

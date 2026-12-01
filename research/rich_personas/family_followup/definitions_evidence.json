@@ -1,0 +1,70 @@
+{
+  "status": "source_definitions_review_not_joint_distribution_validation",
+  "retrieval_date": "2026-11-29",
+  "claims": [
+    {
+      "id": "original_parents",
+      "path": "research/rich_personas/family_followup/raw/family_definitions_2017.pdf",
+      "url": "https://www.scb.se/contentassets/ddfcaaff5e2f4f7ba4fb7c09a4655808/le0102_2015i16_br_be96br1701.pdf",
+      "sha256": "a04c89a6544f946fb0dba7438c3868e078a9cf24fca36c5b8a7338d87d7a06ac",
+      "locator": "printed page7 (PDF page6), paragraph starting Andelen barn",
+      "bounded_interpretation": "Original parents include biological or adoptive parents; do not narrow to biological parents."
+    },
+    {
+      "id": "register_family_not_actual_residence",
+      "path": "research/rich_personas/family_followup/raw/family_definitions_2017.pdf",
+      "url": "https://www.scb.se/contentassets/ddfcaaff5e2f4f7ba4fb7c09a4655808/le0102_2015i16_br_be96br1701.pdf",
+      "sha256": "a04c89a6544f946fb0dba7438c3868e078a9cf24fca36c5b8a7338d87d7a06ac",
+      "locator": "printed page8 (PDF page7), last paragraph",
+      "bounded_interpretation": "Registration may differ from actual living arrangements; shared residence requires a survey."
+    },
+    {
+      "id": "family_vs_household",
+      "path": "research/rich_personas/family_followup/raw/family_definitions_2017.pdf",
+      "url": "https://www.scb.se/contentassets/ddfcaaff5e2f4f7ba4fb7c09a4655808/le0102_2015i16_br_be96br1701.pdf",
+      "sha256": "a04c89a6544f946fb0dba7438c3868e078a9cf24fca36c5b8a7338d87d7a06ac",
+      "locator": "printed pages9–11 (PDF pages8–10)",
+      "bounded_interpretation": "Register families are relational groups within households; other/multigeneration household is not evidence of absent parents."
+    },
+    {
+      "id": "bbarn_parental_role",
+      "path": "research/rich_personas/family_followup/raw/household_definitions_2025.html",
+      "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101S/HushallT06CKM/",
+      "sha256": "6857e0498a6253577402fb45d0b7478b319772a7fd1effc639aa4580773499af",
+      "locator": "Viktiga fotnoter; En person definieras som barn",
+      "bounded_interpretation": "Household parental relation may be biological/adoptive, guardian, foster parent or other adult relative. Annan must not be structurally excluded by BBarn."
+    },
+    {
+      "id": "register_pair_inference_limit",
+      "path": "research/rich_personas/family_followup/raw/household_definitions_2025.html",
+      "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__BE__BE0101__BE0101S/HushallT06CKM/",
+      "sha256": "6857e0498a6253577402fb45d0b7478b319772a7fd1effc639aa4580773499af",
+      "locator": "Viktiga fotnoter; Personer som har gemensamt barn",
+      "bounded_interpretation": "Inference of unmarried pairs without shared children uses restricted register heuristics; do not convert these to fictional relationship prohibitions."
+    },
+    {
+      "id": "background_crosswalk",
+      "path": "research/rich_personas/family_followup/raw/child_background_definition.html",
+      "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/barn-och-familjestatistik/pong/statistiknyhet/barnfamiljers-ekonomi-20142023/",
+      "sha256": "83ad158ea8060009b085cef99bfdbe4ace513cfe1eb7198966e540057c1d24c9",
+      "locator": "Definitioner och förklaringar; Barn med utländsk bakgrund",
+      "bounded_interpretation": "Foreign-born or Sweden-born with two foreign-born parents maps to foreign background; Sweden-born with at least one Sweden-born parent maps to Swedish background."
+    },
+    {
+      "id": "family_and_death_measurement",
+      "path": "research/rich_personas/family_followup/raw/family_quality_2025.pdf",
+      "url": "https://www.scb.se/contentassets/7ba82395dcad4a00801226fa9dfb03e5/le0102_kd_2025_v3_260625.pdf",
+      "sha256": "2893e1d5fb466ae96e9c4adc10cd723f6a2d2a629ea4d51cdc735e4bf1748b84",
+      "locator": "page4; Familjer/Familjetyp and Barn vars föräldrar avlidit",
+      "bounded_interpretation": "Family type uses civil status, parenthood and registration; parental death uses historical death dates. These statements do not resolve the biological/adoptive parent identity join."
+    },
+    {
+      "id": "year_documentation_inconsistency",
+      "path": "research/rich_personas/family_followup/raw/family_quality_2025.pdf",
+      "url": "https://www.scb.se/contentassets/7ba82395dcad4a00801226fa9dfb03e5/le0102_kd_2025_v3_260625.pdf",
+      "sha256": "2893e1d5fb466ae96e9c4adc10cd723f6a2d2a629ea4d51cdc735e4bf1748b84",
+      "locator": "cover and section1.2.5 page5",
+      "bounded_interpretation": "Cover gives2025 and31December2025; section1.2.5 retains2024/2023 wording. Actual table query/response reference2025 is authoritative for extracted counts."
+    }
+  ]
+}

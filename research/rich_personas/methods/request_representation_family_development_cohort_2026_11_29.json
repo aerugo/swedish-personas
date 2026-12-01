@@ -1,0 +1,339 @@
+{
+  "status": "proposed_development_cohort_not_dispatched",
+  "created_utc": "2026-11-29T07:03:51.773905+00:00",
+  "selection": "Root-proposed eight indices independently checked against archived records; adopted before any new generation. Existing development examples, not untouched held-out evaluation.",
+  "source_run": "artifacts/rich/gemma_v1_broad48_checkpoint",
+  "source_seed": 2026112931,
+  "source_narrative_seed": 0,
+  "source_pool_size": 48,
+  "development_indices": [
+    9,
+    11,
+    17,
+    25,
+    29,
+    32,
+    41,
+    42
+  ],
+  "cases": [
+    {
+      "sample_index": 9,
+      "id": "9f0b631d7ac580aa1345b6fd0b5a0ee0",
+      "name": "Anneli Wennerdahl",
+      "age": 65,
+      "category": "blocked_family_and_provenance",
+      "reason_for_inclusion": "Three linked child-birth ages differ by seven years; derived high-blood-pressure detail has no anchor despite the fact existing in the base dossier. Check complete family arithmetic and retained source attribution.",
+      "original_row_pointer": "/9",
+      "original_row_sha256": "1895006e7199f9aef5ccc295550873455ef6dcb41e6440b68e3bfa442d4ceb8e",
+      "original_base_sha256": "93a8ab779b60697ba75a9aa51acbbd7fc316435d6649bb01870dcb61f6f42856",
+      "original_components_sha256": "1968f0f30f21f8ebd586e2acba98cafa41964ea83d837ba2eb5b075c843b998c",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_stage": "life",
+      "original_blocked_attempt": 2,
+      "original_validation_errors": [
+        "detail d19: derived requires at least one valid component/base id or other existing detail in anchor_ids. An ordinary invented detail should use origin fictional_elaboration and may leave anchor_ids empty.",
+        "timeline[4].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[5].family_event: birth age conflicts with current ages (allowing one year for birthdays)",
+        "timeline[6].family_event: birth age conflicts with current ages (allowing one year for birthdays)"
+      ],
+      "original_context_error": {
+        "estimated_prompt_tokens": 25490,
+        "estimated_headroom": -914,
+        "safety_reserve": 64,
+        "retained_max_tokens": 8192
+      },
+      "existing_work_profile_available": false
+    },
+    {
+      "sample_index": 11,
+      "id": "004897374f1d38220ddd4a544481e499",
+      "name": "Christer Harambasic",
+      "age": 72,
+      "category": "accepted_but_missed_family_error",
+      "reason_for_inclusion": "Birth metadata is nested in event instead of family_event. Age72 and daughter41 imply parental birth age31; timeline22 differs by nine years. Original linked-event diagnostic checked zero events.",
+      "original_row_pointer": "/11",
+      "original_row_sha256": "3701c7eedabcd52f0e9705a99336c948e955209b3b11ccbdb63e7e896d370958",
+      "original_base_sha256": "7750ece2664c05b767952f72012992abc01c8dc0b250e881251681f93a8b52c4",
+      "original_components_sha256": "e2901dfbd7800e2d9b9fa68fc05d590c69fd955127ce7e2b5173826ba99f2b89",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_validation_errors": [],
+      "original_life_attempt_count": 1,
+      "original_profile_path": "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/004897374f1d38220ddd4a544481e499.json",
+      "whole_portrait_comparator_not_acceptance": true,
+      "original_validator_missed_shape": true,
+      "original_linked_events_checked": 0,
+      "original_timeline": [
+        {
+          "age": 0,
+          "event": "Född i Sverige"
+        },
+        {
+          "age": 22,
+          "event": {
+            "type": "birth",
+            "person_id": "r1"
+          },
+          "description": "Dottern Karin föds"
+        },
+        {
+          "age": 25,
+          "event": "Avslutar sin eftergymnasiala utbildning efter tre års studier"
+        }
+      ],
+      "current_member_ages": {
+        "self": 72,
+        "r1": 41
+      },
+      "existing_work_profile_available": false
+    },
+    {
+      "sample_index": 17,
+      "id": "6def08c10a9353711fd04ba74a761e5e",
+      "name": "Elias Karlsson",
+      "age": 11,
+      "category": "completed_recovered_child_comparator",
+      "reason_for_inclusion": "An eleven-year-old with siblings and migration history. Original life attempt1 failed a linked birth-age check; attempt2 completed with a coherent sibling birth age. Preserve child perspective and relational detail without another compulsory adult-style arc.",
+      "original_row_pointer": "/17",
+      "original_row_sha256": "3d7ae592f37eab61f4542b381112d52ce9457450cd13a3eb1d4ac31ccdf0cda2",
+      "original_base_sha256": "78a9aa3ea6c2cba6e07787efdde43454837529cbd8284127d9c9de78fea133b7",
+      "original_components_sha256": "62527ee8ebec3ade1abc626e41a5510fc4b08e68a083106ff1e43374f2887c72",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_validation_errors": [
+        "timeline[3].family_event: birth age conflicts with current ages (allowing one year for birthdays)"
+      ],
+      "original_life_attempt_count": 2,
+      "original_profile_path": "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/6def08c10a9353711fd04ba74a761e5e.json",
+      "whole_portrait_comparator_not_acceptance": true,
+      "original_first_attempt_validation_feedback": "Rätta JSON-resultatet. Behåll fungerande innehåll. Fel: [\"timeline[3].family_event: birth age conflicts with current ages (allowing one year for birthdays)\"]",
+      "existing_work_profile_available": false
+    },
+    {
+      "sample_index": 25,
+      "id": "54cefb874bebf847beee3b9e998dbbe1",
+      "name": "Ali Berg",
+      "age": 51,
+      "category": "blocked_duplicate_key_response",
+      "reason_for_inclusion": "A timeline entry repeats event, once as a mapping and once as a string. Strict parsing rejected Duplicate JSON key: event. Representation must keep the ambiguous assistant text byte-for-byte for model correction, never silently choose one key.",
+      "original_row_pointer": "/25",
+      "original_row_sha256": "02e3da76c5d11d86e94447bd4898fad306ccbce67d3f5a824a8417b0f604f908",
+      "original_base_sha256": "589491468025788b67a6b01225f778cfbe12f842425d4a490dc470f7d5acfbf8",
+      "original_components_sha256": "61a9dace4695514c21fabe419ae43667d1601b4282ff08ef8f7d74b9bc7f1db0",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_stage": "life",
+      "original_blocked_attempt": 2,
+      "original_validation_errors": [
+        "Duplicate JSON key: event"
+      ],
+      "original_context_error": {
+        "estimated_prompt_tokens": 25463,
+        "estimated_headroom": -887,
+        "safety_reserve": 64,
+        "retained_max_tokens": 8192
+      },
+      "existing_work_profile_available": true
+    },
+    {
+      "sample_index": 29,
+      "id": "9155bca38a801fbe2650717a65b0be49",
+      "name": "Olof Johansson",
+      "age": 23,
+      "category": "blocked_initial_writer",
+      "reason_for_inclusion": "Upstream life completed, but the initial prose request estimated25559 input tokens:25559+8192=33751 before the64-token reserve. No initial writer response was obtained. Check full downstream budget after new life as well as life budgets.",
+      "original_row_pointer": "/29",
+      "original_row_sha256": "3cb790e91073dd2cbbb2c6f13921f012241eb03ecc0015ce0ea561608653f009",
+      "original_base_sha256": "2aa09edf5764560537fa25e79aafacd8f042fa26153269167641b76d12da51f4",
+      "original_components_sha256": "71fde437d2f8b836f5dd04535d2dc6d0283da1a2cfc9aeb7508fcefc3c6e6e17",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_stage": "prose",
+      "original_blocked_attempt": 1,
+      "original_validation_errors": [],
+      "original_context_error": {
+        "estimated_prompt_tokens": 25559,
+        "estimated_headroom": -983,
+        "safety_reserve": 64,
+        "retained_max_tokens": 8192
+      },
+      "existing_work_profile_available": true
+    },
+    {
+      "sample_index": 32,
+      "id": "d0bb885ffed450c0ff1b9b655d2fa994",
+      "name": "Camilla Larsson",
+      "age": 51,
+      "category": "accepted_but_missed_family_error",
+      "reason_for_inclusion": "Both birth mappings occur under event. Age51 with children22 and16 implies birth ages29 and35; stored39 and45 are each ten years too late. Original family diagnostic checked zero linked events.",
+      "original_row_pointer": "/32",
+      "original_row_sha256": "c29de3f604813a58684087593e14ee1d13e77a8020d4c73e5c94c8edf491663d",
+      "original_base_sha256": "4d17ffa556c87f578504108e999c6e274ed9fd9ada577e34860b8e4d3b02083e",
+      "original_components_sha256": "f61ae460d73293b97d9b0e5fe70c95f8ba763ac798cb5d2cb238f4a57fe9144c",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_validation_errors": [],
+      "original_life_attempt_count": 1,
+      "original_profile_path": "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/d0bb885ffed450c0ff1b9b655d2fa994.json",
+      "whole_portrait_comparator_not_acceptance": true,
+      "original_validator_missed_shape": true,
+      "original_linked_events_checked": 0,
+      "original_timeline": [
+        {
+          "age": 39,
+          "event": {
+            "type": "birth",
+            "person_id": "r2"
+          },
+          "description": "Sonen Marcus föds."
+        },
+        {
+          "age": 45,
+          "event": {
+            "type": "birth",
+            "person_id": "r1"
+          },
+          "description": "Dottern Elena föds."
+        },
+        {
+          "age": 47,
+          "event": "separation från make/partner",
+          "description": "Camilla blir skild."
+        }
+      ],
+      "current_member_ages": {
+        "self": 51,
+        "r1": 16,
+        "r2": 22
+      },
+      "existing_work_profile_available": true
+    },
+    {
+      "sample_index": 41,
+      "id": "1d285fdc7515ff17fe7192f99fd55633",
+      "name": "Johanna Åhlberg",
+      "age": 32,
+      "category": "completed_correct_arithmetic_portrait_comparator",
+      "reason_for_inclusion": "The two birth objects are misplaced under event, but ages are correct:32-28=4 and32-30=2. Correct schema handling should preserve this coherent family and the richer portrait; this is not a schema-clean control.",
+      "original_row_pointer": "/41",
+      "original_row_sha256": "d7d31163facad3072661adb0c150a247594d6bbec5aafa0c31b67a55346ab53e",
+      "original_base_sha256": "193ddacdfb473765f8dcc87598d07e8e320314bdb13dbbfbdabacbe9ed4fddce",
+      "original_components_sha256": "9be2baf67b37e8debe32ad58fe83f2928fdc38f6854619f279f727e0367f045b",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_validation_errors": [],
+      "original_life_attempt_count": 1,
+      "original_profile_path": "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/1d285fdc7515ff17fe7192f99fd55633.json",
+      "whole_portrait_comparator_not_acceptance": true,
+      "original_validator_missed_shape": true,
+      "original_linked_events_checked": 0,
+      "original_timeline": [
+        {
+          "age": 28,
+          "event": {
+            "type": "birth",
+            "person_id": "r2"
+          }
+        },
+        {
+          "age": 30,
+          "event": {
+            "type": "birth",
+            "person_id": "r3"
+          }
+        }
+      ],
+      "current_member_ages": {
+        "self": 32,
+        "r1": 35,
+        "r2": 4,
+        "r3": 2
+      },
+      "existing_work_profile_available": true
+    },
+    {
+      "sample_index": 42,
+      "id": "cfac5de5ef52607b224ad250f45621b7",
+      "name": "Joakim Yaqobi",
+      "age": 37,
+      "category": "blocked_missing_provenance",
+      "reason_for_inclusion": "Allergy exists in the base dossier, but an empirical health major attribute has empty component_ids. This is a reference failure, not an invented allergy. It is the largest original blocked retry input at26327 tokens.",
+      "original_row_pointer": "/42",
+      "original_row_sha256": "7df97999f13286b5d6a226bcfa2647c381d860e7e3ba1ded7e0d1224cb1a4325",
+      "original_base_sha256": "c93ad63d8a4b8e7e9a643766ce32e5b48afe82bb47599471f22cacdc297793b9",
+      "original_components_sha256": "a29052cc96e71e4ffe492447dec041b78e4597946efeb4de6b1790f5b3a53cd8",
+      "source_row_file": "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json",
+      "original_stage": "life",
+      "original_blocked_attempt": 2,
+      "original_validation_errors": [
+        "major_attributes Hälsa: empirical_assignment needs the actual source id in component_ids. For known base facts use e.g. [base:marital_status] or [base:education_level]. Do not attach an unrelated household component or relabel a known fact as fiction."
+      ],
+      "original_context_error": {
+        "estimated_prompt_tokens": 26327,
+        "estimated_headroom": -1751,
+        "safety_reserve": 64,
+        "retained_max_tokens": 8192
+      },
+      "existing_work_profile_available": true
+    }
+  ],
+  "selection_counts": {
+    "people": 8,
+    "context_blocked": 4,
+    "previously_accepted_with_wrong_nested_birth_ages": 2,
+    "completed_comparators": 2,
+    "original_work_profiles_available": 5
+  },
+  "execution_requirements": [
+    "Generate the complete original48-row pool with the same sampling seed, then select these exact zero-based indices; compare each entire row/base/components digest before dispatch. Do not resample an eight-row pool or edit rows.",
+    "Run in a new development directory and preserve the archived run. Use current declared representation/family-shape versions; keep v1 writer, model, temperature and8192 allowance fixed except for the intended declared source/schema changes.",
+    "Archive exact requests, every returned response and every budget/dispatch marker. Do not bypass an over-budget check or retry an uncertain dispatch automatically.",
+    "Keep all outcomes, including failures. Inspect all eleven final fields, two lists and work coherence where applicable; do not use another judge/editor stage or select a best candidate.",
+    "Count operational completion, family/source correctness and portrait richness separately. Representation preserves source meaning but may change model behavior."
+  ],
+  "uncovered_live_mechanisms": [
+    "Fredrik Holstensson index8: focal household-position mismatch and full household reconciliation.",
+    "Magnus Ahmadi index15: unsupported death family_event type and dangling family reference.",
+    "The other arithmetic/provenance failures remain covered by the all-nine offline representation probe only.",
+    "Two interrupted receipt-less requests are excluded; their unknown original usage remains unresolved."
+  ],
+  "suggested_decision_boundary": [
+    "A retry that now fits is not a successful schema correction until an actual validated response exists.",
+    "Wrongly nested birth metadata must no longer pass with zero checked events; correct chronology must not be invented away when normalizing shape.",
+    "No acceptance claim from eight targeted development people. Read whole portraits and retain compatible fiction, ordinary comfort, relationships and detail."
+  ],
+  "source_sha256": {
+    "artifacts/rich/gemma_v1_broad48_checkpoint/sampled.json": "22cd533f018864b24d8c8a424ad2fc17ac217a2f7332e3d29e9cdff74d00b6d7",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/manifest.json": "8f1b140ce0c29936064ac1379745f01f5dc2f0a33062d65272acb98e4a6d1c25",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/failures_diagnosis.json": "4f0583b70835d83df8d0a9827d0e2e57090ba227c93f9ebbb41747c993e2ac40",
+    "research/rich_personas/methods/request_representation_all9_2026_11_29.json": "24dea296cb5c32305b6b1b6c99ce25196fe78ea6a5e5644268763034ceffb98f",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.budget2.json": "aac836aa786d93ccb06819bcad968f0ce82b7cb26c8361a9f4aa7dbd6b3f0b49",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/life.failure2.json": "3015ec8031ef620b142a5d8b494aa44b16d9438e0f07e0758448d6ad6e3b8255",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9f0b631d7ac580aa1345b6fd0b5a0ee0/work_record.json": "f9757884650e8acc73868569ee7b05f5fc5f26581a44759d7b19409f3dc19ea2",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/004897374f1d38220ddd4a544481e499.json": "75f1c8b5e57114e2924c0abd6f9c62f46b68c893f0e8ef083a1873237bb1739d",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/004897374f1d38220ddd4a544481e499/life.json": "789360a05c67ace56d43ddef2022a8110e6808e511abe333c1610c0ed4aeb1fb",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/004897374f1d38220ddd4a544481e499/prose.json": "a768fb5728186c7c19168f22f35dc94fa99c7baf58dd4cb892cea50ac37ce44b",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/editorial_reviews/slice3/004897374f1d38220ddd4a544481e499.json": "1d1c5e721fd169ee34d89a80e39a2df758d328a8e9da7ab34ef3a350496a367a",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/004897374f1d38220ddd4a544481e499/work_record.json": "ee286af080c871637a64887f91e19bc2c9c74079ce75e678ba0c8a71205fc376",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/6def08c10a9353711fd04ba74a761e5e.json": "8c409f8f1f9ccf9f4337e6310f43d96580a14666e3d65ea250c99080189cf047",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/6def08c10a9353711fd04ba74a761e5e/life.json": "8d181c3e06985db473e0a2cc6aab847b02eda9d617132084a432563ae38645b6",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/6def08c10a9353711fd04ba74a761e5e/prose.json": "46061828e5826ba0815f0e6ffb32f1843b02d4571ab063daaaae20ce1a3bcbd1",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/6def08c10a9353711fd04ba74a761e5e/life.attempt2.json": "b416227b6aa31a8dab86349e63a0057346cfe5f9da98faecce9ff4b255d335b0",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/editorial_reviews/slice3/6def08c10a9353711fd04ba74a761e5e.json": "9e5539fd3681869690354a963c77da335778454f49eaa8f2e44a1ab6a1e924b4",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/6def08c10a9353711fd04ba74a761e5e/work_record.json": "32d569de7cfc19f68b242f02b17363d9df90b1ae6fd60526c7b821d01ddc7421",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/life.budget2.json": "3097d44deeab9f9971b666d1f4231721187e92eaaad884663f2d51bccb32ba6e",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/life.failure2.json": "e13ae3827a829f50550262ea3bb5e0674a8f4effb358555dab0b42d028ee0a0a",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/54cefb874bebf847beee3b9e998dbbe1/work_record.json": "344e17463470778bf0a11bf57e0f73af27103279569d7d87c0ad0d1b63aef7ea",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9155bca38a801fbe2650717a65b0be49/prose.budget1.json": "21782d0bd9ef28d0c5cca4560407b8de4fa3d03512f143f431ede869d10226e6",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9155bca38a801fbe2650717a65b0be49/prose.failure1.json": "18561cdbc4c6dd8660cafd80154686e2381ce2f87c22905c70fe5fff9cbc3b0e",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/9155bca38a801fbe2650717a65b0be49/work_record.json": "dcad791cc6e5145e2c3346c202b4691e311d9589654c7696d6d793d966840ef1",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/d0bb885ffed450c0ff1b9b655d2fa994.json": "792b71f9785eeab4eebd233ec5286721845ecc5ce92e83a282dba65d6a48d330",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/d0bb885ffed450c0ff1b9b655d2fa994/life.json": "b1fcf777f8950f553dd4ced1e70ff6d334a5259c4ad75b7e4134adeaafe3de98",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/d0bb885ffed450c0ff1b9b655d2fa994/prose.json": "4509abc4648598b12c11270d2be89f4559e25863d784f4de83042f4ee0349d27",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/editorial_reviews/slice3/d0bb885ffed450c0ff1b9b655d2fa994.json": "2695ca25b900f94e12bfe6459d96432931c9cf9dc4b4c4f1868204445cec7c0b",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/d0bb885ffed450c0ff1b9b655d2fa994/work_record.json": "60787412815a4680dbc20f05d36642a17594d464f76949fd9822aa1368a8103c",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/profiles/1d285fdc7515ff17fe7192f99fd55633.json": "c48c07b5c94c823ee5d12da7352b4d452cd9c2ef39d03cde78d0ac2fb5142bda",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/1d285fdc7515ff17fe7192f99fd55633/life.json": "a51bcfe6d71c405e237b5315db4b9bc643d7af9618b0c3a6c39b3ba27864a00a",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/1d285fdc7515ff17fe7192f99fd55633/prose.json": "bddce654d247d759418990dafe6bb4598803a721471eaac9c74750bea8610b25",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/editorial_reviews/slice3/1d285fdc7515ff17fe7192f99fd55633.json": "ff4ebcb67d924b22249b6a40a50dddfde91af24af6394f7278ce8b33ff5b8fa7",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/1d285fdc7515ff17fe7192f99fd55633/work_record.json": "c209cf97de649c49a3210a599eff9cb5fdbfb27926625bf35509fbd246bfb802",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/life.budget2.json": "be2d8664a2d691df061f4e445a4e49f62d607c230a126dabca527877a496d6f2",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/life.failure2.json": "19497aab832b23b99d6196fe5f39f97628306a6a8dcba645c7edbe8210c3e24f",
+    "artifacts/rich/gemma_v1_broad48_checkpoint/stages/cfac5de5ef52607b224ad250f45621b7/work_record.json": "4ffbefca2d37f59c38f8f5eae9f4c0c974802f52047547214a27199f2b092211"
+  }
+}

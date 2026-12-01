@@ -1,0 +1,24 @@
+{
+  "scope": "Independent source-focused adapter reading and offline extraction comparison; no inference or portrait acceptance",
+  "status": "no_blocking_source_semantic_issue_found",
+  "checks": {
+    "all_72_adapter_source_distributions_equal_independent_extraction": true,
+    "six_source_state_labels_preserved": true,
+    "original_parents_include_biological_or_adoptive": true,
+    "Annan_retained_in_both_household_supports": true,
+    "source_probabilities_separate_from_model_restriction": true,
+    "positive_or_missing_parental_loss_deferred_without_changing_prior_draws": true,
+    "no_loss_transport_explicitly_unmeasured": true,
+    "definition_document_hashes_bound": true
+  },
+  "limits": [
+    "Support restriction is a declared modeling decision, not an observed household-by-family joint.",
+    "Reading does not certify generated household-role fidelity or full pipeline behavior."
+  ],
+  "source_sha256": {
+    "src/rich_child_family.py": "fedb9fddb9748e8d9cf47c70c86d73c2c59d5040e03783ce23607043f76cc5c0",
+    "research/rich_personas/family_followup/family_role_candidate.json": "4d3e48b8605737f1d7e2fd61252012ab1ea98322142808b396472f4fc1cb5ba9",
+    "research/rich_personas/family_followup/definitions_evidence.json": "f37128c1523363330290c41cda1c885d2f6d066f82ae75318cdcc831b8d1e75b",
+    "research/rich_personas/family_followup/source_audit.json": "46d86f5ae8f805ba74299407d9e874c6cdc00a753cf76b8ebd4854ca9d027ead"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "v3_commit": "52f3388b0eeee1bb0c420664d9e55b48bec1b870",
+  "extracted_definitions": [
+    {
+      "definition": "SCHEMA",
+      "old_path": "src/generate.py",
+      "old_line": 26,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 11,
+      "ast_sha256": "776d8b00bcccce9deafaf66a58e4b9bdca4041a2a6d90de628208f8f8c137e1a",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "CONDITION_SCHEMA",
+      "old_path": "src/generate.py",
+      "old_line": 58,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 42,
+      "ast_sha256": "3e9a016ca1485c86a9c84e42dd034b436867ceb571273d86256e8021545d9941",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "SEED_SCHEMA",
+      "old_path": "src/generate.py",
+      "old_line": 62,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 44,
+      "ast_sha256": "effb1fbdfd0e7da7cf3a5f2629b251aa9b5a4054260ae8f9bb039f9567d1b1b5",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "STRUCTURED",
+      "old_path": "src/export_hub_v3.py",
+      "old_line": 22,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 52,
+      "ast_sha256": "3d0993e1df8cedd133e3f331c4f469d00c6e02cc970c71ff60df7efda9607ad0",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "SEED",
+      "old_path": "src/export_hub_v3.py",
+      "old_line": 24,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 55,
+      "ast_sha256": "477cc4107e7285affac10e6a53a676d18b418cf390bc6ae9ce15309c4b520e7d",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "TEXT",
+      "old_path": "src/export_hub_v3.py",
+      "old_line": 25,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 57,
+      "ast_sha256": "65c50be5f85017f8bf8ed32e28fe17ffe6f8fd15af4d78de0b915c58483bdb38",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "INTS",
+      "old_path": "src/export_hub_v3.py",
+      "old_line": 28,
+      "new_path": "src/dataset_schema.py",
+      "new_line": 61,
+      "ast_sha256": "d87276b688d263f7d4c8010a348f8d8c86d845c045b8eaa4bfc819f31de60e2d",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "WORK_SYSTEM",
+      "old_path": "src/prose_generate.py",
+      "old_line": 40,
+      "new_path": "src/work_contracts.py",
+      "new_line": 10,
+      "ast_sha256": "9da43edc7135e9b76ce3f84f43ab7055c6ec2a9e038eb6112790cb90fc97e6e2",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "COMPUTER",
+      "old_path": "src/prose_generate.py",
+      "old_line": 61,
+      "new_path": "src/work_contracts.py",
+      "new_line": 12,
+      "ast_sha256": "9679e92ae80e608e4628c6de2b69d034ea1c29df53fb2a8b9803a1dd73adfa2f",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "SENIORITY",
+      "old_path": "src/prose_generate.py",
+      "old_line": 62,
+      "new_path": "src/work_contracts.py",
+      "new_line": 14,
+      "ast_sha256": "f8f9fadcdd2aa16e5bef7775d7938fd9dad7cc4e5d260bb89b185a606d13a374",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "TEXT",
+      "old_path": "src/prose_generate.py",
+      "old_line": 63,
+      "new_path": "src/work_contracts.py",
+      "new_line": 16,
+      "ast_sha256": "b85dfbbe5df372a4e10532cb829e8f6be399ad694f9bfdee6133fd864bf31d67",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "strings",
+      "old_path": "src/prose_generate.py",
+      "old_line": 66,
+      "new_path": "src/work_contracts.py",
+      "new_line": 19,
+      "ast_sha256": "b7b2322f9045a271a2494baf48a210678e280e6722ca6b241028dee441ce54a1",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "obj",
+      "old_path": "src/prose_generate.py",
+      "old_line": 70,
+      "new_path": "src/work_contracts.py",
+      "new_line": 23,
+      "ast_sha256": "482591b7bbd528efc13575c1703047497511b57a51c071ce281e5f161660fa05",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "profile_schema",
+      "old_path": "src/prose_generate.py",
+      "old_line": 82,
+      "new_path": "src/work_contracts.py",
+      "new_line": 27,
+      "ast_sha256": "d107f972d208181d4f7b163f2d4fcffa7735267a5e92c140f8dd70c96273a94b",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "group",
+      "old_path": "src/prose_generate.py",
+      "old_line": 130,
+      "new_path": "src/work_contracts.py",
+      "new_line": 36,
+      "ast_sha256": "6df26c159500e32d6dd6e103a3aa8e0db25aba867298577c2e3c438065b3b8e2",
+      "ast_exactly_equal": true
+    },
+    {
+      "definition": "work_profile",
+      "old_path": "src/prose_generate.py",
+      "old_line": 247,
+      "new_path": "src/work_contracts.py",
+      "new_line": 46,
+      "ast_sha256": "fe5c841b0ae6550de9e6eb115968454b3a0bc459434f3681c3918275229e0724",
+      "ast_exactly_equal": true
+    }
+  ],
+  "total": 16,
+  "semantics": "AST exact including strings, request construction, rounding and validation; filenames/import boundaries changed."
+}

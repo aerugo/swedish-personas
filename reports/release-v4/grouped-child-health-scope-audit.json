@@ -1,0 +1,396 @@
+{
+  "schema_version": "grouped-child-health-scope-audit-1",
+  "assessed_utc": "2026-12-01T02:11:33.610116+00:00",
+  "status": "bounded55_originals_not_final100",
+  "reviewer": "Codex source-scope editorial audit",
+  "human_review_claimed": false,
+  "scope_limit": "Current55 completed original biographies only. Component eligibility uses exact ages11,13,15; this is not a population-wide10M text audit. Repeat after remaining originals arrive.",
+  "summary": {
+    "originals_in_snapshot": 55,
+    "component_assigned_profiles": 2,
+    "confirmed_exact_category_narrowings": 2,
+    "newly_located_earlier_omissions": 1,
+    "already_owned_new_review_issue": 1
+  },
+  "method": "Select records by actual component presence, read full life and narrative content for both selected records, compare wording to explicit grouped-response semantics. No regex-only decisions, model requests, register edits or source changes.",
+  "profiles": [
+    {
+      "id": "173b68ab463aa11af59c437c3f0bc3ec",
+      "name": "Wilmer Sjöstrand",
+      "source_path": "artifacts/releases/v4/biographies/profiles/173b68ab463aa11af59c437c3f0bc3ec.json",
+      "source_file_sha256": "f374b536c888f68ddedaed6adeabbe29bd899115256ecca014199cd910d3ceaf",
+      "source_profile_sha256": "ae0b51096c8292b17a159f2db674718b66d334bb1b235fadd8827e9820b7895c",
+      "assigned_group": "good_or_very_good",
+      "component_sha256": "4635ea32f1ae6ecabe523089ba1012bcb04307e89f2d30ec923f3d69055bd1b0",
+      "measurement_policy": "Barnets egen skattning gäller den allmänna hälsan nu. Bra eller mycket bra betyder inte att barnet saknar sjukdom, symtom, funktionsnedsättning eller vårdbehov. Ganska dålig eller dålig anger ingen bestämd orsak eller diagnos. Vilket av de två svaren inom den valda gruppen barnet gav är inte fastställt. Båda grupperna är uppgifter om självskattad hälsa, inte frånvaro av en egenskap. Måttet måste inte nämnas i biografin.",
+      "status": "confirmed_exact_category_narrowing_routed_to_existing_reviewer",
+      "owner": "pipeline_docs",
+      "field": "texts.healthcare_persona",
+      "quote": "Wilmer upplever sin allmänna hälsa som bra.",
+      "suggested_exact_replacement": "Wilmer ger en positiv skattning av sin allmänna hälsa.",
+      "finding": "The grouped assignment does not establish which response inside that group was selected. This wording asserts one exact response. Preserve the direction of the self-assessment without choosing an unassigned category.",
+      "review_scope": "Read the full original life record, eleven final texts and both lists; inspected the assigned component policy and notes directly. This bounded audit is not a new independent full editorial-review register.",
+      "registers_changed": false,
+      "originals_changed": false,
+      "existing_derived": {
+        "path": "artifacts/releases/v4/reviewed-biographies/173b68ab463aa11af59c437c3f0bc3ec/profile.json",
+        "file_sha256": "6ad64a8e383c73a87bdbee9d690ba5cfc5b4b8f2bfb4c171abe6d78e4c32acc4",
+        "profile_sha256": "de5bc6c3c4d900e4b35aad3097d69c4a5d059d2bf4e332e4796d298422360fdb",
+        "same_quote_still_present": true,
+        "separate_followup_required": true
+      }
+    },
+    {
+      "id": "e1fd4ceae1989e8d6b12e97de5fe6b3a",
+      "name": "Mohammad Lind",
+      "source_path": "artifacts/releases/v4/biographies/profiles/e1fd4ceae1989e8d6b12e97de5fe6b3a.json",
+      "source_file_sha256": "8ddf1124c8c7f8de5b3e1d7325886490419a2bf39fbbe78b491d2035faa4eb3a",
+      "source_profile_sha256": "fae35c776065d467b446851fa80cb1b3483adf322cb0bc6ad310585c72806641",
+      "assigned_group": "fairly_poor_or_poor",
+      "component_sha256": "39d48fd359d32bf162607e20fa3843e202b27585143c9c4707b032c62de32504",
+      "measurement_policy": "Barnets egen skattning gäller den allmänna hälsan nu. Bra eller mycket bra betyder inte att barnet saknar sjukdom, symtom, funktionsnedsättning eller vårdbehov. Ganska dålig eller dålig anger ingen bestämd orsak eller diagnos. Vilket av de två svaren inom den valda gruppen barnet gav är inte fastställt. Båda grupperna är uppgifter om självskattad hälsa, inte frånvaro av en egenskap. Måttet måste inte nämnas i biografin.",
+      "status": "confirmed_exact_category_narrowing_routed_to_existing_reviewer",
+      "owner": "root",
+      "field": "texts.healthcare_persona",
+      "quote": "Mohammad beskriver sin allmänna hälsa som ganska dålig.",
+      "suggested_exact_replacement": "Mohammad ger en låg skattning av sin allmänna hälsa.",
+      "finding": "The grouped assignment does not establish which response inside that group was selected. This wording asserts one exact response. Preserve the direction of the self-assessment without choosing an unassigned category.",
+      "review_scope": "Read the full original life record, eleven final texts and both lists; inspected the assigned component policy and notes directly. This bounded audit is not a new independent full editorial-review register.",
+      "registers_changed": false,
+      "originals_changed": false,
+      "original_life_warning": "life_record.details[d07] also selects ganska dålig; parent reviewer preserves the original ledger and records its source-scope limitation."
+    }
+  ],
+  "inventory": [
+    {
+      "id": "00a7dc67e4ee0ce64e2d5f9c142e3f97",
+      "age": 1,
+      "source_file_sha256": "e4e4a1a2851da8d74e94f7f34c9f843ae0bfdf43a2a0f93a73dac5d9511a778c",
+      "component_present": false
+    },
+    {
+      "id": "03652c04e17383b4f41643f0067a9907",
+      "age": 75,
+      "source_file_sha256": "32b5dec9565c7350146b9c047ed8ea40f4649c780ac0ebf06df45f4deac1d090",
+      "component_present": false
+    },
+    {
+      "id": "090ee2a61bcd2c093d53dec5f718301d",
+      "age": 41,
+      "source_file_sha256": "48dc44b694d83f5c090512bf8300c1baa2ee9878071199b036ee02db9c45f3ce",
+      "component_present": false
+    },
+    {
+      "id": "097844c90653e794d5b5ff8907bee11c",
+      "age": 77,
+      "source_file_sha256": "6e2eb9066319df1c02838bc259f3d28d9a5bf6967ccf515e0d0d519a6ad5cc0d",
+      "component_present": false
+    },
+    {
+      "id": "1694cff6c74d3824a439a3dcdff2a12f",
+      "age": 10,
+      "source_file_sha256": "4af883cd3e18d8231d44804b494ae4c2caac82105743f11aae699d48789a3891",
+      "component_present": false
+    },
+    {
+      "id": "173b68ab463aa11af59c437c3f0bc3ec",
+      "age": 15,
+      "source_file_sha256": "f374b536c888f68ddedaed6adeabbe29bd899115256ecca014199cd910d3ceaf",
+      "component_present": true
+    },
+    {
+      "id": "1d2a24d492d52ebfba986dba3a8c430a",
+      "age": 28,
+      "source_file_sha256": "a5e361dd350690474803b7495ba3ee675e58cb527377b786313ea4236dad81ee",
+      "component_present": false
+    },
+    {
+      "id": "2485d9361f199053fc607c1cc5517bc0",
+      "age": 28,
+      "source_file_sha256": "16086af33783be6b0f0ec37c962148f021a31af65ccd81383312fa610d1d37f3",
+      "component_present": false
+    },
+    {
+      "id": "2591015b6586ab86f862331330f3da34",
+      "age": 55,
+      "source_file_sha256": "b42e377d80807c91507cde684bb55b806f2571cc6d8f2d883ad1c5119318d50b",
+      "component_present": false
+    },
+    {
+      "id": "259df3fd478fd6731379924dd18874d6",
+      "age": 72,
+      "source_file_sha256": "685850b03039973577be442f65a75f6ca0285c4f3acb0b1aebb2d0e92585a292",
+      "component_present": false
+    },
+    {
+      "id": "368b4cb9f8284a671928937c4726c740",
+      "age": 36,
+      "source_file_sha256": "846e5be2e1b2319a1b0bda39b9f08cc2624da934baf3aff6a786ec0c5be14b54",
+      "component_present": false
+    },
+    {
+      "id": "3a9c4b546ae3676aac48d1f347308e3f",
+      "age": 73,
+      "source_file_sha256": "baf915693bbb657e94c1500491a2288afb221e3b79b5385dc87d5c0eea2e178b",
+      "component_present": false
+    },
+    {
+      "id": "441a971de3df5148a151a61619b8d2d0",
+      "age": 80,
+      "source_file_sha256": "206a15b48498e5ed236f2ab301e7b9ce728cb52b23159580b0ee6f99d7f07c07",
+      "component_present": false
+    },
+    {
+      "id": "463d12417586732a30181b1e914d257c",
+      "age": 21,
+      "source_file_sha256": "9fea991b7d12eedb1d9f6dc499c888bdac99c91c3c047e72571ed2e45b6e1f32",
+      "component_present": false
+    },
+    {
+      "id": "4a149f7242aefac15c10960c1bf9264f",
+      "age": 7,
+      "source_file_sha256": "00f5fe8c62d591bec472efebd5541b908595a588e69c91cfb254e9116d594a61",
+      "component_present": false
+    },
+    {
+      "id": "507b2983cf651ba9540098a076c1afc2",
+      "age": 77,
+      "source_file_sha256": "55b48d6f6d250218853842382013f2dbca6cb89f4dc4e171e32988b0795329e5",
+      "component_present": false
+    },
+    {
+      "id": "5152f09c77b3f33df071d820978a3d16",
+      "age": 32,
+      "source_file_sha256": "cd392c27e61dd08791764c5026f2991849a12558a1844af59e87aa931996571e",
+      "component_present": false
+    },
+    {
+      "id": "52b9ada1216c5e2746a7de8157f14d49",
+      "age": 81,
+      "source_file_sha256": "86250b289a2b5befcb330076f943276a2e9d8b7b084ad0f6a38935d5f46cdb02",
+      "component_present": false
+    },
+    {
+      "id": "5553823d2d70f7e0ab8508076d145d4c",
+      "age": 83,
+      "source_file_sha256": "8104abbcf6c77c873af2b4301d422e8382e76e372a8885714ebeffa10b9c2611",
+      "component_present": false
+    },
+    {
+      "id": "5e3db5796b57a49aabd3db468f6340cc",
+      "age": 8,
+      "source_file_sha256": "9e8e27b3c05cebddc5276a00781821254bd98d29dc00cab66999293838870334",
+      "component_present": false
+    },
+    {
+      "id": "685c7016046ca1f1e612a78b89b8b55c",
+      "age": 40,
+      "source_file_sha256": "21c9b6af24b5fdde23c7a6b5f6555052af9c488a71df284f0d1679dee24c9f83",
+      "component_present": false
+    },
+    {
+      "id": "699c669586afe4da0c02473afc4d79b5",
+      "age": 39,
+      "source_file_sha256": "bbb607f1f70b0e26033570bce7d4ec501ce091ce1ff848de18ae83e8f628cb16",
+      "component_present": false
+    },
+    {
+      "id": "6c495bfbd431bc8d24f805044f5663e8",
+      "age": 70,
+      "source_file_sha256": "285de4d70d7c7ca47b545bc36c0cc5ffdb422b747f98f875878d79d70a6631df",
+      "component_present": false
+    },
+    {
+      "id": "6c936c4c1310d2471dfae1731f6b4436",
+      "age": 37,
+      "source_file_sha256": "7b3c1d3a376b9efe73d8fd83207b51abcf97310742eb94c78c418f20dbf471ff",
+      "component_present": false
+    },
+    {
+      "id": "6e00115f63bcb80e293eccb61ae26a04",
+      "age": 2,
+      "source_file_sha256": "1d7ed88a8eb439842f63f0d1746ac387c0f7d89e3660d45dd4512f386aad840e",
+      "component_present": false
+    },
+    {
+      "id": "6ff8e50c22882233fd61bfdf7192609d",
+      "age": 56,
+      "source_file_sha256": "a8850543483691cada4d5e5ea4a4e79432c4983cf681a92db1166604d7196883",
+      "component_present": false
+    },
+    {
+      "id": "745c175d440a70abf051838e2d88b558",
+      "age": 74,
+      "source_file_sha256": "86afd37b67ad6b30cb8e87461ec391d204c5349ecc6cc8396730fab9a8e6f308",
+      "component_present": false
+    },
+    {
+      "id": "779dc06960e39717f5358e469b88e066",
+      "age": 79,
+      "source_file_sha256": "49b37812f99de9d7a2ea62435a1aef140fa9b423bf63ee84580dca578ae77aef",
+      "component_present": false
+    },
+    {
+      "id": "815bd10a4780543f2c01c97ace8873b6",
+      "age": 80,
+      "source_file_sha256": "40d7df38cb0d4900e74f39cf27ef451efa7f610c3692d307e39e795232a7f321",
+      "component_present": false
+    },
+    {
+      "id": "8c63d0c509dd6cb6bdd83c3c3e522f49",
+      "age": 58,
+      "source_file_sha256": "30f5e1b9d70d274c23bfd0ce7b7298a7be0461e4a3b9a2ed1af0ba737a9875d1",
+      "component_present": false
+    },
+    {
+      "id": "8c6edbd78708d3335a72a31c521a00a4",
+      "age": 2,
+      "source_file_sha256": "edd59aea9dbdf766da299ce886dd0c9df8b1df707b50613b263ffa7bc127858f",
+      "component_present": false
+    },
+    {
+      "id": "8f555a14ce1a56724dd59b722198429e",
+      "age": 10,
+      "source_file_sha256": "f90ade12f1def57bf980f235335d9988c9a3e18e606eb2fd0e691e7ee3768472",
+      "component_present": false
+    },
+    {
+      "id": "90dab070ac0f06ec29bccf257cc5e44c",
+      "age": 45,
+      "source_file_sha256": "6a0bc45f9a092357148dd466ee85a2b73e6bae7a0c9e3a592aff8d5aee3f7387",
+      "component_present": false
+    },
+    {
+      "id": "9931b8f2c347e80013ef9bebebdd66cf",
+      "age": 29,
+      "source_file_sha256": "474ba90670018cfc6d9089d734a77ec5931f3b133d9f09a29d16c28957dc2672",
+      "component_present": false
+    },
+    {
+      "id": "a4a09055a9bf68967e8342cedabd4115",
+      "age": 70,
+      "source_file_sha256": "a2c4bc3898c04575763977ac91e9a65e99d0af61aaa951fbc974e80578194fe4",
+      "component_present": false
+    },
+    {
+      "id": "a508d6b680173d0c04bef2c64311f67b",
+      "age": 34,
+      "source_file_sha256": "dc35e1559ff64a3667c5fcd730c5b6e950e8aea1063a8e400e43003615e82a1e",
+      "component_present": false
+    },
+    {
+      "id": "b24a599093ba47dd8e3519d5068a5bc2",
+      "age": 56,
+      "source_file_sha256": "f61702dc7d73c89f3b684f3c8636fe63f4694cb9c59e3566d326dd9a93286ffa",
+      "component_present": false
+    },
+    {
+      "id": "b3448bd1f9a104668d48983e14f82f0e",
+      "age": 48,
+      "source_file_sha256": "9a0a96dd4e6e4e103bb2b2b3eb5e868fb70d33f574d93261e43c2c263069c08a",
+      "component_present": false
+    },
+    {
+      "id": "b7f6a1c35c4a61178ec9e4bd4a174821",
+      "age": 46,
+      "source_file_sha256": "2e32a555cf8bcc5e4459010cd040c45886d863e425cc7d84771c6efcf92d49fa",
+      "component_present": false
+    },
+    {
+      "id": "b94815ab5c60a3b3eeb00b3e94f7a83f",
+      "age": 39,
+      "source_file_sha256": "aef9a7620f9ac621dc748f34277d908fc26085b817aa0d4551b82bd545b53941",
+      "component_present": false
+    },
+    {
+      "id": "b9d283dcf933e2d709b75403332abf08",
+      "age": 8,
+      "source_file_sha256": "3192ded93af5e02e663c29be5f85702919692eb52b40d11433d59758a3923c91",
+      "component_present": false
+    },
+    {
+      "id": "b9f2abe3cc0b5db90757761bc8d3b0df",
+      "age": 59,
+      "source_file_sha256": "1dcf98a2c32650bd721da8e76f99f9d01474d0353466f3b97ca0a3a562a69d67",
+      "component_present": false
+    },
+    {
+      "id": "c031bec493bc7f57e047f554cd65f33c",
+      "age": 14,
+      "source_file_sha256": "00a30a7240ad2d567eb4c25b18b78e9bb2cd82c36ea874a6192a45c003e5ea78",
+      "component_present": false
+    },
+    {
+      "id": "c60c52b912a04c332da8029b1943a517",
+      "age": 77,
+      "source_file_sha256": "a5b01dbd2664d58a1047cf71b0e9cf553856e42464c5fbfb061fcdeb0f2d930f",
+      "component_present": false
+    },
+    {
+      "id": "c7fabccfc04e6cf2a805d09e2712091d",
+      "age": 59,
+      "source_file_sha256": "8fad90db95a0e84ba2d430b06e0a6dc406d942d13a638d3c7e9804c72d65e44d",
+      "component_present": false
+    },
+    {
+      "id": "d7a38bd8e18220debf751171c10d9d7c",
+      "age": 45,
+      "source_file_sha256": "d70e20442d666f03742ecc31a4a099ec3a3d05376679fc9f092d61866d68bd26",
+      "component_present": false
+    },
+    {
+      "id": "d9ad2d7b79d0c7d62c81d6b929a9b836",
+      "age": 6,
+      "source_file_sha256": "ce83c452237e0aa6d3c2af6ba36c9a4231683112597ed7786f269d2c4f2dcd2e",
+      "component_present": false
+    },
+    {
+      "id": "db282da7d1039dc950a7b21a29434012",
+      "age": 50,
+      "source_file_sha256": "0518ac949c5aa3de5f30999c818f09328d397ef2a64cf49d68160cbfebf36e63",
+      "component_present": false
+    },
+    {
+      "id": "e1ca4f8cf463d26a3f6137f28cab09f1",
+      "age": 36,
+      "source_file_sha256": "09d831da987b1757ce0add14c18486d08af5e315a30bad889a0e9ff0d13282b5",
+      "component_present": false
+    },
+    {
+      "id": "e1fd4ceae1989e8d6b12e97de5fe6b3a",
+      "age": 11,
+      "source_file_sha256": "8ddf1124c8c7f8de5b3e1d7325886490419a2bf39fbbe78b491d2035faa4eb3a",
+      "component_present": true
+    },
+    {
+      "id": "e33f146bcfcda3f5d6f9f7bdceac20db",
+      "age": 56,
+      "source_file_sha256": "587ece03a44e885879daf65bb1bb3ea0d4f459214ca6dc9b314dbe0931d6e105",
+      "component_present": false
+    },
+    {
+      "id": "e9e8f079122518a6addb9c5a4ad56b1c",
+      "age": 86,
+      "source_file_sha256": "0908378feab7022a2b43d959fe6aaa5dfd350edd9c8819b74bddb5f1882119f6",
+      "component_present": false
+    },
+    {
+      "id": "eba03e2736455211e40e3253721ac262",
+      "age": 18,
+      "source_file_sha256": "191203d67f5e0a7ee638940b9153d6301c68bafb094dba732741578bbea9285b",
+      "component_present": false
+    },
+    {
+      "id": "f30b48c09ec076689b77c29f333a3103",
+      "age": 4,
+      "source_file_sha256": "a0b4c913c5959fc1bbd11574d8c2048ca8bf88923f469172a878aea6963d6483",
+      "component_present": false
+    },
+    {
+      "id": "fc33fd7f416f25818d25b9fae1cc7ed7",
+      "age": 58,
+      "source_file_sha256": "b98263ababe8bed28796c642983cf6b7ce0e5b036c69c228b088eba8840aa616",
+      "component_present": false
+    }
+  ]
+}

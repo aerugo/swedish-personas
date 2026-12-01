@@ -1,0 +1,82 @@
+{
+  "schema_version": "scoped-python-tests-1",
+  "recorded_utc": "2026-12-01T07:35:25.984446+00:00",
+  "status": "passed",
+  "exit_code": 0,
+  "test_count": 44,
+  "test_ids": [
+    "test_finalize_release.FinalizeReleaseTests.test_all_missing_nonphysical_property_is_valid_but_assigned_value_is_not.test_all_missing_nonphysical_property_is_valid_but_assigned_value_is_not",
+    "test_finalize_release.FinalizeReleaseTests.test_api_coverage_still_rejects_missing_duplicate_and_bad_denominator.test_api_coverage_still_rejects_missing_duplicate_and_bad_denominator",
+    "test_finalize_release.FinalizeReleaseTests.test_api_coverage_uses_same_merged_and_enriched_catalog_as_server.test_api_coverage_uses_same_merged_and_enriched_catalog_as_server",
+    "test_finalize_release.FinalizeReleaseTests.test_authored_historical_analysis_requires_exact_origin_binding.test_authored_historical_analysis_requires_exact_origin_binding",
+    "test_finalize_release.FinalizeReleaseTests.test_automatic_production_check_cannot_be_sealed_after_source_drift.test_automatic_production_check_cannot_be_sealed_after_source_drift",
+    "test_finalize_release.FinalizeReleaseTests.test_automatic_production_gate_binds_sources_and_separate_test_evidence_read_only.test_automatic_production_gate_binds_sources_and_separate_test_evidence_read_only",
+    "test_finalize_release.FinalizeReleaseTests.test_automatic_production_missing_failed_or_extra_case_cannot_pass.test_automatic_production_missing_failed_or_extra_case_cannot_pass",
+    "test_finalize_release.FinalizeReleaseTests.test_automatic_production_null_or_malformed_hash_is_not_a_current_file_binding.test_automatic_production_null_or_malformed_hash_is_not_a_current_file_binding",
+    "test_finalize_release.FinalizeReleaseTests.test_automatic_production_refuses_missing_receipt_scope_or_evidence.test_automatic_production_refuses_missing_receipt_scope_or_evidence",
+    "test_finalize_release.FinalizeReleaseTests.test_automatic_production_source_or_test_evidence_tampering_is_rejected.test_automatic_production_source_or_test_evidence_tampering_is_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_changed_ui_after_browser_run_is_rejected.test_changed_ui_after_browser_run_is_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_complete_receipts_seal_and_register_binds_exact_manifest.test_complete_receipts_seal_and_register_binds_exact_manifest",
+    "test_finalize_release.FinalizeReleaseTests.test_fixture_api_or_browser_evidence_is_never_canonical.test_fixture_api_or_browser_evidence_is_never_canonical",
+    "test_finalize_release.FinalizeReleaseTests.test_inventory_enumerates_exact_miscellaneous_reader_files_only.test_inventory_enumerates_exact_miscellaneous_reader_files_only",
+    "test_finalize_release.FinalizeReleaseTests.test_marker_cannot_replace_frozen_hashes_and_tampering_blocks_seal.test_marker_cannot_replace_frozen_hashes_and_tampering_blocks_seal",
+    "test_finalize_release.FinalizeReleaseTests.test_missing_explicit_review_does_not_infer_document_acceptance.test_missing_explicit_review_does_not_infer_document_acceptance",
+    "test_finalize_release.FinalizeReleaseTests.test_missing_one_trace_or_foreign_trace_is_rejected.test_missing_one_trace_or_foreign_trace_is_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_model_substitution_and_wrong_contract_are_rejected.test_model_substitution_and_wrong_contract_are_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_new_dispatch_or_changed_outcome_invalidates_accounting.test_new_dispatch_or_changed_outcome_invalidates_accounting",
+    "test_finalize_release.FinalizeReleaseTests.test_new_named_historical_witness_invalidates_prior_public_audit.test_new_named_historical_witness_invalidates_prior_public_audit",
+    "test_finalize_release.FinalizeReleaseTests.test_new_public_file_requires_fresh_audit_but_explicit_control_receipts_do_not.test_new_public_file_requires_fresh_audit_but_explicit_control_receipts_do_not",
+    "test_finalize_release.FinalizeReleaseTests.test_old_public_audit_pending_scope_cannot_satisfy_final_gate.test_old_public_audit_pending_scope_cannot_satisfy_final_gate",
+    "test_finalize_release.FinalizeReleaseTests.test_original_no_marker_freeze_is_valid_only_with_complete_bound_inputs.test_original_no_marker_freeze_is_valid_only_with_complete_bound_inputs",
+    "test_finalize_release.FinalizeReleaseTests.test_partial_population_and_partial_biographies_cannot_seal.test_partial_population_and_partial_biographies_cannot_seal",
+    "test_finalize_release.FinalizeReleaseTests.test_passed_audit_status_does_not_override_secret_or_unclassified_reasoning.test_passed_audit_status_does_not_override_secret_or_unclassified_reasoning",
+    "test_finalize_release.FinalizeReleaseTests.test_population_registry_sample_and_supplement_snapshot_are_bound.test_population_registry_sample_and_supplement_snapshot_are_bound",
+    "test_finalize_release.FinalizeReleaseTests.test_public_prose_mutation_fails_even_with_matching_offline_copy_and_fresh_hashes.test_public_prose_mutation_fails_even_with_matching_offline_copy_and_fresh_hashes",
+    "test_finalize_release.FinalizeReleaseTests.test_repair_case_requires_all_six_files_and_three_hash_receipts.test_repair_case_requires_all_six_files_and_three_hash_receipts",
+    "test_finalize_release.FinalizeReleaseTests.test_repair_case_sources_are_bound_as_private_provenance.test_repair_case_sources_are_bound_as_private_provenance",
+    "test_finalize_release.FinalizeReleaseTests.test_repair_helper_drift_is_rejected_against_each_reviewed_hash.test_repair_helper_drift_is_rejected_against_each_reviewed_hash",
+    "test_finalize_release.FinalizeReleaseTests.test_repair_helper_null_hash_and_symlink_cannot_escape_binding.test_repair_helper_null_hash_and_symlink_cannot_escape_binding",
+    "test_finalize_release.FinalizeReleaseTests.test_same_finalizer_rejects_unpinned_case_file_drift_between_check_and_seal.test_same_finalizer_rejects_unpinned_case_file_drift_between_check_and_seal",
+    "test_finalize_release.FinalizeReleaseTests.test_seal_detects_large_data_corruption_deferred_by_check.test_seal_detects_large_data_corruption_deferred_by_check",
+    "test_finalize_release.FinalizeReleaseTests.test_source_path_escape_symlink_and_self_reference_are_rejected.test_source_path_escape_symlink_and_self_reference_are_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_stale_reconstruction_and_unreviewed_new_source_are_rejected.test_stale_reconstruction_and_unreviewed_new_source_are_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_trace_editorial_metadata_must_match_exact_review.test_trace_editorial_metadata_must_match_exact_review",
+    "test_finalize_release.FinalizeReleaseTests.test_unapproved_life_repair_marker_is_rejected_by_existing_checker.test_unapproved_life_repair_marker_is_rejected_by_existing_checker",
+    "test_finalize_release.FinalizeReleaseTests.test_unavailable_recorded_git_history_cannot_pass_r01.test_unavailable_recorded_git_history_cannot_pass_r01",
+    "test_finalize_release.FinalizeReleaseTests.test_unchanged_v3_file_absent_from_capture_and_change_list_is_bound.test_unchanged_v3_file_absent_from_capture_and_change_list_is_bound",
+    "test_finalize_release.FinalizeReleaseTests.test_unchanged_v3_file_tampering_and_removal_are_rejected.test_unchanged_v3_file_tampering_and_removal_are_rejected",
+    "test_finalize_release.FinalizeReleaseTests.test_usage_unknown_outcome_blocks_but_recorded_http500_unknown_usage_is_preserved.test_usage_unknown_outcome_blocks_but_recorded_http500_unknown_usage_is_preserved",
+    "test_finalize_release.V3SourceHashTests.test_exact_commit_selected_blobs_and_read_only_git_options.test_exact_commit_selected_blobs_and_read_only_git_options",
+    "test_finalize_release.V3SourceHashTests.test_missing_git_or_unavailable_object_is_a_clear_failure.test_missing_git_or_unavailable_object_is_a_clear_failure",
+    "test_finalize_release.V3SourceHashTests.test_symbolic_revision_noncommit_and_selected_symlink_are_rejected.test_symbolic_revision_noncommit_and_selected_symlink_are_rejected"
+  ],
+  "source_files_sha256": {
+    "scripts/finalize_release.py": "92a48e224128d679a5a25c5dac328599721850484a8bd4bf12aa0404fe176cbb",
+    "tests/test_finalize_release.py": "9d90cf7e2ea7eb0ad443da3e42a64481d64405709fd6c34f16986bab7e974d38"
+  },
+  "source_files_sha256_after": {
+    "scripts/finalize_release.py": "92a48e224128d679a5a25c5dac328599721850484a8bd4bf12aa0404fe176cbb",
+    "tests/test_finalize_release.py": "9d90cf7e2ea7eb0ad443da3e42a64481d64405709fd6c34f16986bab7e974d38"
+  },
+  "bound_sources_unchanged_during_tests": true,
+  "command": [
+    "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/.venv-names/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_finalize_release.py",
+    "-v"
+  ],
+  "log": {
+    "path": "reports/release-v4/finalizer-r11-integrity-tests.log",
+    "sha256": "993a7c5ed1af6b8c9f66d9825a02efe1f10c535a4b70a298060d920aa637005d"
+  },
+  "scope": "44 distinct finalizer evidence-contract tests:38existing+6R11 cases. Temporary opaque upstream evidence fixtures only; no real release seal, provider calls, cluster execution or full-suite claim. Supersedes prior43 overlapping run without adding its count.",
+  "supersedes": {
+    "path": "reports/release-v4/finalizer-r11-focused-tests.json",
+    "sha256": "a19fe844da28727200cb6c7e2232f7087755a6493cca254b494f2e8f322fd4b4"
+  }
+}

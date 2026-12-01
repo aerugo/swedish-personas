@@ -1,0 +1,32 @@
+[
+  {
+    "file": "TAB6666_metadata.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB6666/metadata?lang=sv",
+    "sha256": "46f6fcd8ab902578386e4aa6d6800c0016fab8d26106b04322f1c600c5f17928"
+  },
+  {
+    "file": "TAB2606_metadata.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/metadata?lang=sv",
+    "sha256": "d241a5c13ab1a0fc3a92973d71560167725579abc4140d49898bba8dace78305"
+  },
+  {
+    "file": "TAB3200_metadata.json",
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB3200/metadata?lang=sv",
+    "sha256": "16bb3535f39897609ac2e7ccfc80aabb50eb1db2e1dc90873d6c33bf16423f04"
+  },
+  {
+    "file": "bas_2026_method.pdf",
+    "url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2026.pdf",
+    "sha256": "0dfd5501304d042b32de40f6e164fbdcfcefe4d79c4037d0bd95df22e4d1e2b6"
+  },
+  {
+    "file": "bas_2025_method.pdf",
+    "url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2025_prel_man_20250331.pdf",
+    "sha256": "bcf3861a4adb06d74616e8d0f47398e8e7c211be5379d06082ca6f0494ceef09"
+  },
+  {
+    "file": "bas_preliminary_revision_2026.pdf",
+    "url": "https://www.scb.se/contentassets/f7fc10dacfef4075a98be3b56724f7e6/revidering-i-preliminar-bas-statistik.pdf",
+    "sha256": "b3b62ce8f346c873654a89e2f87784a336128c553c0a286eda3479825b5b61bd"
+  }
+]

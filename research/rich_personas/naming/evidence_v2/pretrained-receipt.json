@@ -1,0 +1,7 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "weights": "model.safetensors",
+  "path": "/Users/hugi/Documents/ChatGPT/Lab Work/swedish-personas/research/rich_personas/naming/evidence_v2/pretrained",
+  "purpose": "Frozen generic multilingual baseline, not a name classifier"
+}

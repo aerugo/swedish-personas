@@ -1,0 +1,11 @@
+{
+  "dataset": "RenaissanceLabsEU/swedish-personas-v3",
+  "revision": "0e3a2d624e357dedf68325434c9938dd6183fe02",
+  "source_url": "https://huggingface.co/datasets/RenaissanceLabsEU/swedish-personas-v3/resolve/0e3a2d624e357dedf68325434c9938dd6183fe02/data/task_catalogue.parquet",
+  "sha256": "0e5b405cb134e42a24f0f37e0e3b6c617a5652f29ec2af777a7cb2cc04a63c47",
+  "bytes": 424993,
+  "accessed_utc": "2026-11-28T22:10:47.065091+00:00",
+  "license": "cc-by-4.0",
+  "attribution": "Swedish Personas v3, Renaissance Labs EU / Birger Moell",
+  "scope": "Published v3 model-written task catalogue derived from JobTech Taxonomy; not direct observations of worker task frequency."
+}

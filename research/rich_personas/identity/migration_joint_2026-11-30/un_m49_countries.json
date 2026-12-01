@@ -1,0 +1,1490 @@
+{
+  "DZ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Algeria",
+    "m49": "012"
+  },
+  "EG": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Egypt",
+    "m49": "818"
+  },
+  "LY": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Libya",
+    "m49": "434"
+  },
+  "MA": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Morocco",
+    "m49": "504"
+  },
+  "SD": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Sudan",
+    "m49": "729"
+  },
+  "TN": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Tunisia",
+    "m49": "788"
+  },
+  "EH": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Western Sahara",
+    "m49": "732"
+  },
+  "IO": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "British Indian Ocean Territory",
+    "m49": "086"
+  },
+  "BI": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Burundi",
+    "m49": "108"
+  },
+  "KM": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Comoros",
+    "m49": "174"
+  },
+  "DJ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Djibouti",
+    "m49": "262"
+  },
+  "ER": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Eritrea",
+    "m49": "232"
+  },
+  "ET": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Ethiopia",
+    "m49": "231"
+  },
+  "TF": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "French Southern Territories",
+    "m49": "260"
+  },
+  "KE": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Kenya",
+    "m49": "404"
+  },
+  "MG": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Madagascar",
+    "m49": "450"
+  },
+  "MW": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Malawi",
+    "m49": "454"
+  },
+  "MU": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Mauritius",
+    "m49": "480"
+  },
+  "YT": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Mayotte",
+    "m49": "175"
+  },
+  "MZ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Mozambique",
+    "m49": "508"
+  },
+  "RE": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Réunion",
+    "m49": "638"
+  },
+  "RW": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Rwanda",
+    "m49": "646"
+  },
+  "SC": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Seychelles",
+    "m49": "690"
+  },
+  "SO": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Somalia",
+    "m49": "706"
+  },
+  "SS": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "South Sudan",
+    "m49": "728"
+  },
+  "UG": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Uganda",
+    "m49": "800"
+  },
+  "TZ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "United Republic of Tanzania",
+    "m49": "834"
+  },
+  "ZM": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Zambia",
+    "m49": "894"
+  },
+  "ZW": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Zimbabwe",
+    "m49": "716"
+  },
+  "AO": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Angola",
+    "m49": "024"
+  },
+  "CM": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Cameroon",
+    "m49": "120"
+  },
+  "CF": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Central African Republic",
+    "m49": "140"
+  },
+  "TD": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Chad",
+    "m49": "148"
+  },
+  "CG": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Congo",
+    "m49": "178"
+  },
+  "CD": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Democratic Republic of the Congo",
+    "m49": "180"
+  },
+  "GQ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Equatorial Guinea",
+    "m49": "226"
+  },
+  "GA": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Gabon",
+    "m49": "266"
+  },
+  "ST": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Sao Tome and Principe",
+    "m49": "678"
+  },
+  "BW": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Botswana",
+    "m49": "072"
+  },
+  "SZ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Eswatini",
+    "m49": "748"
+  },
+  "LS": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Lesotho",
+    "m49": "426"
+  },
+  "NA": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Namibia",
+    "m49": "516"
+  },
+  "ZA": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "South Africa",
+    "m49": "710"
+  },
+  "BJ": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Benin",
+    "m49": "204"
+  },
+  "BF": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Burkina Faso",
+    "m49": "854"
+  },
+  "CV": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Cabo Verde",
+    "m49": "132"
+  },
+  "CI": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Côte d’Ivoire",
+    "m49": "384"
+  },
+  "GM": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Gambia",
+    "m49": "270"
+  },
+  "GH": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Ghana",
+    "m49": "288"
+  },
+  "GN": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Guinea",
+    "m49": "324"
+  },
+  "GW": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Guinea-Bissau",
+    "m49": "624"
+  },
+  "LR": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Liberia",
+    "m49": "430"
+  },
+  "ML": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Mali",
+    "m49": "466"
+  },
+  "MR": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Mauritania",
+    "m49": "478"
+  },
+  "NE": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Niger",
+    "m49": "562"
+  },
+  "NG": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Nigeria",
+    "m49": "566"
+  },
+  "SH": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Saint Helena",
+    "m49": "654"
+  },
+  "SN": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Senegal",
+    "m49": "686"
+  },
+  "SL": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Sierra Leone",
+    "m49": "694"
+  },
+  "TG": {
+    "region_code": "002",
+    "region_name": "Africa",
+    "country": "Togo",
+    "m49": "768"
+  },
+  "AI": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Anguilla",
+    "m49": "660"
+  },
+  "AG": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Antigua and Barbuda",
+    "m49": "028"
+  },
+  "AW": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Aruba",
+    "m49": "533"
+  },
+  "BS": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Bahamas",
+    "m49": "044"
+  },
+  "BB": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Barbados",
+    "m49": "052"
+  },
+  "BQ": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Bonaire, Sint Eustatius and Saba",
+    "m49": "535"
+  },
+  "VG": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "British Virgin Islands",
+    "m49": "092"
+  },
+  "KY": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Cayman Islands",
+    "m49": "136"
+  },
+  "CU": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Cuba",
+    "m49": "192"
+  },
+  "CW": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Curaçao",
+    "m49": "531"
+  },
+  "DM": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Dominica",
+    "m49": "212"
+  },
+  "DO": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Dominican Republic",
+    "m49": "214"
+  },
+  "GD": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Grenada",
+    "m49": "308"
+  },
+  "GP": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Guadeloupe",
+    "m49": "312"
+  },
+  "HT": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Haiti",
+    "m49": "332"
+  },
+  "JM": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Jamaica",
+    "m49": "388"
+  },
+  "MQ": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Martinique",
+    "m49": "474"
+  },
+  "MS": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Montserrat",
+    "m49": "500"
+  },
+  "PR": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Puerto Rico",
+    "m49": "630"
+  },
+  "BL": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Saint Barthélemy",
+    "m49": "652"
+  },
+  "KN": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Saint Kitts and Nevis",
+    "m49": "659"
+  },
+  "LC": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Saint Lucia",
+    "m49": "662"
+  },
+  "MF": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Saint Martin (French Part)",
+    "m49": "663"
+  },
+  "VC": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Saint Vincent and the Grenadines",
+    "m49": "670"
+  },
+  "SX": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Sint Maarten (Dutch part)",
+    "m49": "534"
+  },
+  "TT": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Trinidad and Tobago",
+    "m49": "780"
+  },
+  "TC": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Turks and Caicos Islands",
+    "m49": "796"
+  },
+  "VI": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "United States Virgin Islands",
+    "m49": "850"
+  },
+  "BZ": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Belize",
+    "m49": "084"
+  },
+  "CR": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Costa Rica",
+    "m49": "188"
+  },
+  "SV": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "El Salvador",
+    "m49": "222"
+  },
+  "GT": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Guatemala",
+    "m49": "320"
+  },
+  "HN": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Honduras",
+    "m49": "340"
+  },
+  "MX": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Mexico",
+    "m49": "484"
+  },
+  "NI": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Nicaragua",
+    "m49": "558"
+  },
+  "PA": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Panama",
+    "m49": "591"
+  },
+  "AR": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Argentina",
+    "m49": "032"
+  },
+  "BO": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Bolivia (Plurinational State of)",
+    "m49": "068"
+  },
+  "BV": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Bouvet Island",
+    "m49": "074"
+  },
+  "BR": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Brazil",
+    "m49": "076"
+  },
+  "CL": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Chile",
+    "m49": "152"
+  },
+  "CO": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Colombia",
+    "m49": "170"
+  },
+  "EC": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Ecuador",
+    "m49": "218"
+  },
+  "FK": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Falkland Islands (Malvinas)",
+    "m49": "238"
+  },
+  "GF": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "French Guiana",
+    "m49": "254"
+  },
+  "GY": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Guyana",
+    "m49": "328"
+  },
+  "PY": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Paraguay",
+    "m49": "600"
+  },
+  "PE": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Peru",
+    "m49": "604"
+  },
+  "GS": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "South Georgia and the South Sandwich Islands",
+    "m49": "239"
+  },
+  "SR": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Suriname",
+    "m49": "740"
+  },
+  "UY": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Uruguay",
+    "m49": "858"
+  },
+  "VE": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Venezuela (Bolivarian Republic of)",
+    "m49": "862"
+  },
+  "BM": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Bermuda",
+    "m49": "060"
+  },
+  "CA": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Canada",
+    "m49": "124"
+  },
+  "GL": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Greenland",
+    "m49": "304"
+  },
+  "PM": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "Saint Pierre and Miquelon",
+    "m49": "666"
+  },
+  "US": {
+    "region_code": "019",
+    "region_name": "Americas",
+    "country": "United States of America",
+    "m49": "840"
+  },
+  "AQ": {
+    "region_code": "",
+    "region_name": "",
+    "country": "Antarctica",
+    "m49": "010"
+  },
+  "KZ": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Kazakhstan",
+    "m49": "398"
+  },
+  "KG": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Kyrgyzstan",
+    "m49": "417"
+  },
+  "TJ": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Tajikistan",
+    "m49": "762"
+  },
+  "TM": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Turkmenistan",
+    "m49": "795"
+  },
+  "UZ": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Uzbekistan",
+    "m49": "860"
+  },
+  "CN": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "China",
+    "m49": "156"
+  },
+  "HK": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "China, Hong Kong Special Administrative Region",
+    "m49": "344"
+  },
+  "MO": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "China, Macao Special Administrative Region",
+    "m49": "446"
+  },
+  "KP": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Democratic People's Republic of Korea",
+    "m49": "408"
+  },
+  "JP": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Japan",
+    "m49": "392"
+  },
+  "MN": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Mongolia",
+    "m49": "496"
+  },
+  "KR": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Republic of Korea",
+    "m49": "410"
+  },
+  "BN": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Brunei Darussalam",
+    "m49": "096"
+  },
+  "KH": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Cambodia",
+    "m49": "116"
+  },
+  "ID": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Indonesia",
+    "m49": "360"
+  },
+  "LA": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Lao People's Democratic Republic",
+    "m49": "418"
+  },
+  "MY": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Malaysia",
+    "m49": "458"
+  },
+  "MM": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Myanmar",
+    "m49": "104"
+  },
+  "PH": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Philippines",
+    "m49": "608"
+  },
+  "SG": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Singapore",
+    "m49": "702"
+  },
+  "TH": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Thailand",
+    "m49": "764"
+  },
+  "TL": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Timor-Leste",
+    "m49": "626"
+  },
+  "VN": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Viet Nam",
+    "m49": "704"
+  },
+  "AF": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Afghanistan",
+    "m49": "004"
+  },
+  "BD": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Bangladesh",
+    "m49": "050"
+  },
+  "BT": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Bhutan",
+    "m49": "064"
+  },
+  "IN": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "India",
+    "m49": "356"
+  },
+  "IR": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Iran (Islamic Republic of)",
+    "m49": "364"
+  },
+  "MV": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Maldives",
+    "m49": "462"
+  },
+  "NP": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Nepal",
+    "m49": "524"
+  },
+  "PK": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Pakistan",
+    "m49": "586"
+  },
+  "LK": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Sri Lanka",
+    "m49": "144"
+  },
+  "AM": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Armenia",
+    "m49": "051"
+  },
+  "AZ": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Azerbaijan",
+    "m49": "031"
+  },
+  "BH": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Bahrain",
+    "m49": "048"
+  },
+  "CY": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Cyprus",
+    "m49": "196"
+  },
+  "GE": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Georgia",
+    "m49": "268"
+  },
+  "IQ": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Iraq",
+    "m49": "368"
+  },
+  "IL": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Israel",
+    "m49": "376"
+  },
+  "JO": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Jordan",
+    "m49": "400"
+  },
+  "KW": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Kuwait",
+    "m49": "414"
+  },
+  "LB": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Lebanon",
+    "m49": "422"
+  },
+  "OM": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Oman",
+    "m49": "512"
+  },
+  "QA": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Qatar",
+    "m49": "634"
+  },
+  "SA": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Saudi Arabia",
+    "m49": "682"
+  },
+  "PS": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "State of Palestine",
+    "m49": "275"
+  },
+  "SY": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Syrian Arab Republic",
+    "m49": "760"
+  },
+  "TR": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Türkiye",
+    "m49": "792"
+  },
+  "AE": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "United Arab Emirates",
+    "m49": "784"
+  },
+  "YE": {
+    "region_code": "142",
+    "region_name": "Asia",
+    "country": "Yemen",
+    "m49": "887"
+  },
+  "BY": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Belarus",
+    "m49": "112"
+  },
+  "BG": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Bulgaria",
+    "m49": "100"
+  },
+  "CZ": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Czechia",
+    "m49": "203"
+  },
+  "HU": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Hungary",
+    "m49": "348"
+  },
+  "PL": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Poland",
+    "m49": "616"
+  },
+  "MD": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Republic of Moldova",
+    "m49": "498"
+  },
+  "RO": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Romania",
+    "m49": "642"
+  },
+  "RU": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Russian Federation",
+    "m49": "643"
+  },
+  "SK": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Slovakia",
+    "m49": "703"
+  },
+  "UA": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Ukraine",
+    "m49": "804"
+  },
+  "AX": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Åland Islands",
+    "m49": "248"
+  },
+  "DK": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Denmark",
+    "m49": "208"
+  },
+  "EE": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Estonia",
+    "m49": "233"
+  },
+  "FO": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Faroe Islands",
+    "m49": "234"
+  },
+  "FI": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Finland",
+    "m49": "246"
+  },
+  "GG": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Guernsey",
+    "m49": "831"
+  },
+  "IS": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Iceland",
+    "m49": "352"
+  },
+  "IE": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Ireland",
+    "m49": "372"
+  },
+  "IM": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Isle of Man",
+    "m49": "833"
+  },
+  "JE": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Jersey",
+    "m49": "832"
+  },
+  "LV": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Latvia",
+    "m49": "428"
+  },
+  "LT": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Lithuania",
+    "m49": "440"
+  },
+  "NO": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Norway",
+    "m49": "578"
+  },
+  "SJ": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Svalbard and Jan Mayen Islands",
+    "m49": "744"
+  },
+  "SE": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Sweden",
+    "m49": "752"
+  },
+  "GB": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "m49": "826"
+  },
+  "AL": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Albania",
+    "m49": "008"
+  },
+  "AD": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Andorra",
+    "m49": "020"
+  },
+  "BA": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Bosnia and Herzegovina",
+    "m49": "070"
+  },
+  "HR": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Croatia",
+    "m49": "191"
+  },
+  "GI": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Gibraltar",
+    "m49": "292"
+  },
+  "GR": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Greece",
+    "m49": "300"
+  },
+  "VA": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Holy See",
+    "m49": "336"
+  },
+  "IT": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Italy",
+    "m49": "380"
+  },
+  "MT": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Malta",
+    "m49": "470"
+  },
+  "ME": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Montenegro",
+    "m49": "499"
+  },
+  "MK": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "North Macedonia",
+    "m49": "807"
+  },
+  "PT": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Portugal",
+    "m49": "620"
+  },
+  "SM": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "San Marino",
+    "m49": "674"
+  },
+  "RS": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Serbia",
+    "m49": "688"
+  },
+  "SI": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Slovenia",
+    "m49": "705"
+  },
+  "ES": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Spain",
+    "m49": "724"
+  },
+  "AT": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Austria",
+    "m49": "040"
+  },
+  "BE": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Belgium",
+    "m49": "056"
+  },
+  "FR": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "France",
+    "m49": "250"
+  },
+  "DE": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Germany",
+    "m49": "276"
+  },
+  "LI": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Liechtenstein",
+    "m49": "438"
+  },
+  "LU": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Luxembourg",
+    "m49": "442"
+  },
+  "MC": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Monaco",
+    "m49": "492"
+  },
+  "NL": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Netherlands (Kingdom of the)",
+    "m49": "528"
+  },
+  "CH": {
+    "region_code": "150",
+    "region_name": "Europe",
+    "country": "Switzerland",
+    "m49": "756"
+  },
+  "AU": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Australia",
+    "m49": "036"
+  },
+  "CX": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Christmas Island",
+    "m49": "162"
+  },
+  "CC": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Cocos (Keeling) Islands",
+    "m49": "166"
+  },
+  "HM": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Heard Island and McDonald Islands",
+    "m49": "334"
+  },
+  "NZ": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "New Zealand",
+    "m49": "554"
+  },
+  "NF": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Norfolk Island",
+    "m49": "574"
+  },
+  "FJ": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Fiji",
+    "m49": "242"
+  },
+  "NC": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "New Caledonia",
+    "m49": "540"
+  },
+  "PG": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Papua New Guinea",
+    "m49": "598"
+  },
+  "SB": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Solomon Islands",
+    "m49": "090"
+  },
+  "VU": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Vanuatu",
+    "m49": "548"
+  },
+  "GU": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Guam",
+    "m49": "316"
+  },
+  "KI": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Kiribati",
+    "m49": "296"
+  },
+  "MH": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Marshall Islands",
+    "m49": "584"
+  },
+  "FM": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Micronesia (Federated States of)",
+    "m49": "583"
+  },
+  "NR": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Naoero",
+    "m49": "520"
+  },
+  "MP": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Northern Mariana Islands",
+    "m49": "580"
+  },
+  "PW": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Palau",
+    "m49": "585"
+  },
+  "UM": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "United States Minor Outlying Islands",
+    "m49": "581"
+  },
+  "AS": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "American Samoa",
+    "m49": "016"
+  },
+  "CK": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Cook Islands",
+    "m49": "184"
+  },
+  "PF": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "French Polynesia",
+    "m49": "258"
+  },
+  "NU": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Niue",
+    "m49": "570"
+  },
+  "PN": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Pitcairn",
+    "m49": "612"
+  },
+  "WS": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Samoa",
+    "m49": "882"
+  },
+  "TK": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Tokelau",
+    "m49": "772"
+  },
+  "TO": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Tonga",
+    "m49": "776"
+  },
+  "TV": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Tuvalu",
+    "m49": "798"
+  },
+  "WF": {
+    "region_code": "009",
+    "region_name": "Oceania",
+    "country": "Wallis and Futuna Islands",
+    "m49": "876"
+  }
+}

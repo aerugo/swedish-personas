@@ -1,0 +1,334 @@
+{
+  "version": "personality-instrument-bridge-availability-0.1",
+  "reviewed": "2026-11-29",
+  "source_doi": "10.1177/08902070211026793",
+  "source_url": "https://osf.io/download/zv7mb/",
+  "source_file": "crime_links_sources/bridge_data_ma_big5_hexaco.csv",
+  "sha256": "a7ed6c56d457e6453b4fb5cfaeedd73a158c54028ed1b91b64651fb7de93d561",
+  "coding_guide": "crime_links_sources/bridge_coding_scheme.pdf",
+  "rows_are": "Study-level reported correlation effects, not individual respondents; overlapping effects must not be counted as independent people or samples.",
+  "effect_rows_total": 6828,
+  "effect_type": "observed Pearson correlations per coding guide",
+  "nordic_effect_rows": 100,
+  "nordic_groups": [
+    {
+      "reference_id": "798W95RX",
+      "study": "0",
+      "subgroup": "senders",
+      "country": "is",
+      "authors": "Gylfason et al.",
+      "year": "2016",
+      "reported_N": "246",
+      "effect_rows": 15,
+      "big_five_instruments": [
+        "neo-ffi"
+      ],
+      "hexaco_instruments": [
+        "ipip-hexaco"
+      ],
+      "pairs": [
+        [
+          "hex hh",
+          "big5 ag"
+        ],
+        [
+          "hex hh",
+          "big5 co"
+        ],
+        [
+          "hex hh",
+          "big5 ex"
+        ],
+        [
+          "hex hh",
+          "big5 ne"
+        ],
+        [
+          "hex hh",
+          "big5 op"
+        ]
+      ]
+    },
+    {
+      "reference_id": "PUCNCMW5",
+      "study": "0",
+      "subgroup": "0",
+      "country": "se",
+      "authors": "Kajonius & Daderman",
+      "year": "2014",
+      "reported_N": "202",
+      "effect_rows": 15,
+      "big_five_instruments": [
+        "fipi"
+      ],
+      "hexaco_instruments": [
+        "hex-200"
+      ],
+      "pairs": [
+        [
+          "hex hh",
+          "big5 ag"
+        ],
+        [
+          "hex hh",
+          "big5 co"
+        ],
+        [
+          "hex hh",
+          "big5 ex"
+        ],
+        [
+          "hex hh",
+          "big5 ne"
+        ],
+        [
+          "hex hh",
+          "big5 op"
+        ]
+      ]
+    },
+    {
+      "reference_id": "AKT6JEGY",
+      "study": "0",
+      "subgroup": "0",
+      "country": "no",
+      "authors": "Ørnfjord",
+      "year": "2018",
+      "reported_N": "484",
+      "effect_rows": 55,
+      "big_five_instruments": [
+        "bfi"
+      ],
+      "hexaco_instruments": [
+        "hex-100"
+      ],
+      "pairs": [
+        [
+          "hex ag",
+          "big5 ag"
+        ],
+        [
+          "hex ag",
+          "big5 co"
+        ],
+        [
+          "hex ag",
+          "big5 ex"
+        ],
+        [
+          "hex ag",
+          "big5 ne"
+        ],
+        [
+          "hex ag",
+          "big5 op"
+        ],
+        [
+          "hex co",
+          "big5 ag"
+        ],
+        [
+          "hex co",
+          "big5 co"
+        ],
+        [
+          "hex co",
+          "big5 ex"
+        ],
+        [
+          "hex co",
+          "big5 ne"
+        ],
+        [
+          "hex co",
+          "big5 op"
+        ],
+        [
+          "hex em",
+          "big5 ag"
+        ],
+        [
+          "hex em",
+          "big5 co"
+        ],
+        [
+          "hex em",
+          "big5 ex"
+        ],
+        [
+          "hex em",
+          "big5 ne"
+        ],
+        [
+          "hex em",
+          "big5 op"
+        ],
+        [
+          "hex ex",
+          "big5 ag"
+        ],
+        [
+          "hex ex",
+          "big5 co"
+        ],
+        [
+          "hex ex",
+          "big5 ex"
+        ],
+        [
+          "hex ex",
+          "big5 ne"
+        ],
+        [
+          "hex ex",
+          "big5 op"
+        ],
+        [
+          "hex hh",
+          "big5 ag"
+        ],
+        [
+          "hex hh",
+          "big5 co"
+        ],
+        [
+          "hex hh",
+          "big5 ex"
+        ],
+        [
+          "hex hh",
+          "big5 ne"
+        ],
+        [
+          "hex hh",
+          "big5 op"
+        ],
+        [
+          "hex op",
+          "big5 ag"
+        ],
+        [
+          "hex op",
+          "big5 co"
+        ],
+        [
+          "hex op",
+          "big5 ex"
+        ],
+        [
+          "hex op",
+          "big5 ne"
+        ],
+        [
+          "hex op",
+          "big5 op"
+        ]
+      ]
+    },
+    {
+      "reference_id": "kajonius2014c",
+      "study": "0",
+      "subgroup": "0",
+      "country": "se",
+      "authors": "Kajonius",
+      "year": "2014",
+      "reported_N": "84",
+      "effect_rows": 15,
+      "big_five_instruments": [
+        "bfi"
+      ],
+      "hexaco_instruments": [
+        "hex-200"
+      ],
+      "pairs": [
+        [
+          "hex hh",
+          "big5 ag"
+        ],
+        [
+          "hex hh",
+          "big5 co"
+        ],
+        [
+          "hex hh",
+          "big5 ex"
+        ],
+        [
+          "hex hh",
+          "big5 ne"
+        ],
+        [
+          "hex hh",
+          "big5 op"
+        ]
+      ]
+    }
+  ],
+  "bfi2_hex60_selfreport_cross_instrument_rows": 130,
+  "bfi2_hex60_selfreport_conscientiousness_rows": [
+    {
+      "RefID": "NFQDEZIJ",
+      "StudyNr": "0",
+      "Subgroup": "0",
+      "StudyCountry": "us",
+      "N": "181",
+      "n": "181",
+      "Age_M": "20.31",
+      "Predictor": "hex co",
+      "Criterion": "big5 co",
+      "AlphaX": "1",
+      "AlphaY": "1",
+      "observed_r": 0.648
+    },
+    {
+      "RefID": "28LT2ZFS",
+      "StudyNr": "0",
+      "Subgroup": "0",
+      "StudyCountry": "ca",
+      "N": "700",
+      "n": "700",
+      "Age_M": "19",
+      "Predictor": "hex co",
+      "Criterion": "big5 co",
+      "AlphaX": "0.79",
+      "AlphaY": "0.86",
+      "observed_r": 0.79
+    },
+    {
+      "RefID": "kandler2019",
+      "StudyNr": "sr sample",
+      "Subgroup": "0",
+      "StudyCountry": "de",
+      "N": "2288",
+      "n": "2288",
+      "Age_M": "40.46",
+      "Predictor": "hex co",
+      "Criterion": "big5 co",
+      "AlphaX": "0.765",
+      "AlphaY": "0.876",
+      "observed_r": 0.691
+    },
+    {
+      "RefID": "schäfer2019",
+      "StudyNr": "0",
+      "Subgroup": "0",
+      "StudyCountry": "de",
+      "N": "275",
+      "n": "275",
+      "Age_M": "39.63",
+      "Predictor": "hex co",
+      "Criterion": "big5 co",
+      "AlphaX": "0.72",
+      "AlphaY": "0.88",
+      "observed_r": 0.65
+    }
+  ],
+  "exact_xs_labels_found": [],
+  "limitations": [
+    "No exact BFI-2-XS inventory label in this source file; full BFI-2 observations do not establish an XS bridge.",
+    "Instrument-specific, country-specific and self/observer differences require separate inspection before pooling.",
+    "Raw observed correlations and reliability-corrected meta-analysis estimates are different quantities; neither is a logistic coefficient multiplier.",
+    "No bridge has been fitted or accepted by this availability audit."
+  ],
+  "production_changes": false
+}

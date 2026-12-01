@@ -1,0 +1,30 @@
+[
+  [
+    "A1:Instrument",
+    "B1:Scaling",
+    "C1:English",
+    "D1:German",
+    "E1:French",
+    "F1:Italian"
+  ],
+  [
+    "A2:BFAS, HEXACO-PI-R, RSES, SWLS",
+    "B2:1\n2\n3\n4\n5",
+    "C2:Strongly disagree\nDisagree\nNeutral (neither agree nor disagree)\nAgree\nStrongly agree",
+    "D2:Stimme überhaupt nicht zu\nStimme nicht zu\nNeutral (stimme weder zu noch nicht zu)\nStimme zu\nStimme voll und ganz zu",
+    "E2:Tout à fait en désaccord\nPlutôt en désaccord\nNeutre (ni d’accord, ni en désaccord)\nPlutôt d'accord\nTout à fait d’accord",
+    "F2:Completamente in disaccordo\nMolto in disaccordo\nNeutro (né d’accordo né in disaccordo)\nMolto d’accordo \nCompletamente d’accordo"
+  ],
+  [
+    "A3:C-BFAS",
+    "B3:1\n2\n3\n4\n5",
+    "C3:Much less than I currently am\nLess than I currently am\nI do not want to change in this trait\nMore than I currently am\nMuch more than I currently am",
+    "D3:Viel weniger als ich derzeit bin\nWeniger als ich derzeit bin\nIch möchte mich in dieser Eigenschaft nicht ändern\nMehr als ich derzeit bin\nViel mehr als ich derzeit bin",
+    "E3:Beaucoup moins que ce que je suis actuellement\nMoins que ce que je suis actuellement\nJe ne veux pas changer dans ce trait\nPlus que ce que je suis actuellement\nBeaucoup plus que ce que je suis actuellement",
+    "F3:Molto meno di quanto sono attualmente\nMeno di quanto sono attualmente\nNon voglio cambiare in questa caratteristica\nPiù di quanto sono attualmente\nMolto più di quanto sono attualmente"
+  ],
+  [
+    "A4:ICAR16, Civic engagement, demographics, life events, self-help products",
+    "B4:Scaling is described in the respective sheets"
+  ]
+]

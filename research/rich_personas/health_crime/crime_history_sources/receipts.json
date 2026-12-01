@@ -1,0 +1,154 @@
+[
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_page.html",
+    "url": "https://bra.se/rapporter/arkiv/2025-12-02-fodelsekohortstatistik",
+    "sha256": "9a23d1b20a6f98efd7e62472de0dcf6807ed6125322e6f784a00de127bc8f441",
+    "bytes": 105599,
+    "content_type": "text/html;charset=UTF-8",
+    "retrieved_utc": "2026-11-28T22:24:00.268642+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_report.pdf",
+    "url": "https://bra.se/download/18.121c12819a7bb0f9a5333cc/1773137354685/2025_F%C3%B6delsekohortstatistik.pdf",
+    "sha256": "569cc4640e2e76299c3f6e0d9d068fdfa41b18e56f3a04070b92eee6130a98fc",
+    "bytes": 3258819,
+    "content_type": "application/pdf",
+    "retrieved_utc": "2026-11-28T22:24:01.356163+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/stockholm_1953_article.html",
+    "url": "https://link.springer.com/article/10.1007/s40865-021-00172-w",
+    "sha256": "e7f9aac11ed58ea7e162da71281f72dce0beaff4d35e529bdacc13ce9e573dfe",
+    "bytes": 485330,
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_utc": "2026-11-28T22:24:02.940751+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_01.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122773/1764147462434/Tabell%201-3.%20Brottsdeltagande,%20antal%20brott%20per%20person%20och%20brottsf%C3%B6rdelning.xlsx",
+    "sha256": "191f1a98260ac816209eba7b9c57e034920589c634f6b1ce97870c7506761fde",
+    "bytes": 40087,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:03.157341+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_02.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122774/1764147462460/Tabell%204.%20F%C3%B6rsta%20lagf%C3%B6ringen.xlsx",
+    "sha256": "4d381d29fef0b6b688098fe2fcfb7a6ed12496ead5554889152bb9b786343015",
+    "bytes": 71233,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:03.757149+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_03.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122775/1764147462486/Tabell%205.%20Fj%C3%A4rde%20lagf%C3%B6ringen.xlsx",
+    "sha256": "c42b1ba4ebcb9a70201495c6bbe81e0d5cde504d565f2c438628494c75273575",
+    "bytes": 68578,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:04.197651+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_04.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122776/1764147462528/Tabell%206.%20F%C3%B6rsta%20v%C3%A5ldsbrottet.xlsx",
+    "sha256": "faaa1e78faf69dd524893b1192311178c8a762c1ba557f3768d6e7f568e1c6d8",
+    "bytes": 69368,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:04.374817+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_05.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122777/1764147462555/Tabell%207.%20F%C3%B6rsta%20st%C3%B6ldbrottet.xlsx",
+    "sha256": "1517e48b16771ae978fe84b15068b5f8234eb07c61f361190900ec8f71d55432",
+    "bytes": 70469,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:04.538019+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_06.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122778/1764147462583/Tabell%208.%20F%C3%B6rsta%20bedr%C3%A4geribrottet.xlsx",
+    "sha256": "c3f103a56b086d7da85da81086ecb2e4a6e2bcf33db28d848afe83f193403d8c",
+    "bytes": 67744,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:04.689039+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_07.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b1122779/1764147462610/Tabell%209.%20F%C3%B6rsta%20ringa%20narkotikabrottet.xlsx",
+    "sha256": "f4fb96eb0f2ecdc92254e80bb623147d254cfe8b1c0f37f41e8efb4edd0439b6",
+    "bytes": 69274,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:04.910384+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_08.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b112277a/1764147462637/Tabell%2010.%20F%C3%B6rsta%20narkotikabrottet%20som%20inte%20%C3%A4r%20ringa.xlsx",
+    "sha256": "690f22414d6d096972716ada213d31337879ab0871e746b33aae774ebf26d8e3",
+    "bytes": 67476,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:05.162720+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_09.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b112277b/1764147462665/Tabell%2011.%20F%C3%B6rsta%20brottet%20mot%20trafikbrottslagen.xlsx",
+    "sha256": "4d241e7b560e4ba51549a2f4492cccd8b6833c7dba578ec86ffda12effa10b73",
+    "bytes": 69529,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:05.312213+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_10.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b112277c/1764147462695/Tabell%2012.%20F%C3%B6rsta%20frihetsber%C3%B6vande%20p%C3%A5f%C3%B6ljden.xlsx",
+    "sha256": "e17b686006fc38574f8e826969a5ca59d613cf11c7dfdd06255ee51a3d091249",
+    "bytes": 66371,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:05.446721+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_11.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b112277d/1764147462723/Tabell%2013.%20Tredje%20frihetsber%C3%B6vande%20p%C3%A5f%C3%B6ljden.xlsx",
+    "sha256": "bd4e2bf26db303df83011c34fb2b14be1c15d7a9f228059d7ce06d08628be01a",
+    "bytes": 65001,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:05.591011+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_12.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b112277e/1764147462752/Tabell%2014.%20F%C3%B6rsta%20utd%C3%B6mda%20f%C3%A4ngelsestraffet%20p%C3%A5%20minst%202%20%C3%A5r.xlsx",
+    "sha256": "9d387901a296384ae22a76b97c4f7edb06305a21b79dd9eb371b61b60b6c772a",
+    "bytes": 64731,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:05.740543+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/bra_cohort_table_13.xlsx",
+    "url": "https://bra.se/download/18.77c33f5819a7ba49b112277f/1764147462779/Tabell%2015.%20Antal%20lagf%C3%B6ringar%20per%20100%20personer.xlsx",
+    "sha256": "03d33a99ed2fd1c1c86b985a3510c2b1c87bb7f6d841a0a7faae4f28a9e3145f",
+    "bytes": 71962,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "retrieved_utc": "2026-11-28T22:24:05.947840+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/stockholm_1953_table2.html",
+    "url": "https://link.springer.com/article/10.1007/s40865-021-00172-w/tables/2",
+    "sha256": "e9f8e9f69dc62bd12dc1ee8885d925139fb86a5a55ace3558365360dc2ef8bcc",
+    "bytes": 223237,
+    "content_type": "text/html; charset=utf-8",
+    "retrieved_utc": "2026-11-28T22:32:53.558887+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/skatteverket_tax_gap_2022.pdf",
+    "url": "https://www.skatteverket.se/download/18.48cfd212185efbb440b53b4/1678704377854/skattefelsrapport-2022.pdf",
+    "sha256": "bad70ff82c1080d3f8e35b5fd9b988642c1f118ee2307be1fc70e06beef2223a",
+    "bytes": 1236764,
+    "content_type": "application/pdf",
+    "retrieved_utc": "2026-11-28T22:32:54.857365+00:00"
+  },
+  {
+    "file": "research/rich_personas/health_crime/crime_history_sources/sou_2020_52_rut_older_people.pdf",
+    "url": "https://www.regeringen.se/contentassets/4cc2bc5824094c269269db5313d3d88f/rutavdrag-for-aldre-sou-202052.pdf",
+    "sha256": "b5e14b5d3dddf0fbf07b7ac604df4644330e2748c8f0e51cf55031e97ec3b057",
+    "bytes": 2754840,
+    "content_type": "application/pdf",
+    "retrieved_utc": "2026-11-28T22:32:55.932028+00:00"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "status": "passed_development_browser_and_manual_mobile_guide_review",
+  "reviewed_utc": "2026-12-01T03:58:14.637958+00:00",
+  "reviewer_kind": "codex",
+  "human_review_claimed": false,
+  "fixture_records": 120,
+  "fixture_biographies": 0,
+  "browser_checks": 28,
+  "browser_receipt_sha256": "ed57950e916c5b106d43043112975ed91e321d8d34a926b3d686e3482dd5e988",
+  "source_sha256": {
+    "scripts/check_report_browser.mjs": "c1e8ae1b4d14b8b67dc34d8d7c0feeb9c6a677aeab4311691b0e443a3e48d3ee",
+    "report_v4/app.js": "621cc6cf37816d0c42a1fe2f26a55da8e1551c57edd60d239ff8597e3fb95b8b",
+    "report_v4/styles.css": "5d90b9b56c689966781bd491b1e4cab4171cacea2953cda42e6a0beb83ea212d",
+    "report_v4/index.html": "6b5bea9c5884fa69a32144458edf33e5c58d023a67710a3ea3d9ba000bc4af7b",
+    "report_v4/pipeline.html": "9978c46826faa7ac39ad314ec1fdb3568f01ab9d46cb0fdb83464178d7b007e9",
+    "docs/PIPELINE_REPORT_V4.md": "2759d89f3be2df292a6ebf7f31f18ae3437e4cc2ef9483b5275f0fe5f519fb46"
+  },
+  "manual_viewed_image": "reports/release-v4/ui-guide-fixture/mobile-pipeline.png",
+  "manual_viewed_image_sha256": "af8c88183cc0bc44dbd0647a4ac97cf6e26b2206729eb3ed3ec265f6a672782b",
+  "observations": [
+    "Mobile guide header, typography, table of contents and opening paragraphs are legible with no horizontal clipping.",
+    "Browser verified the expanded guide has at least ten sections, no mobile overflow and resolving served links."
+  ],
+  "scope": "Current expanded guide fixture verification only. No canonical10M performance or completed100 biography acceptance is claimed."
+}

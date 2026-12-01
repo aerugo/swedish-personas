@@ -1,0 +1,15 @@
+{
+  "version": "evidence-names-2.0",
+  "provisional_label_influence": 0.35,
+  "suffix_heuristic_influence": 0.1,
+  "reviewed_association_influence": 0.85,
+  "pair_prior_strength": 25.0,
+  "pair_source_population": "Sweden",
+  "fit_tolerance": 1e-11,
+  "fit_max_iterations": 4000,
+  "encoder_predictions_enabled_for_pairing": false,
+  "calibration_required": "independent grouped unseen-name evaluation",
+  "frequencies": "Preserve the v1 contextual marginals exactly; they remain modeled historical marginals.",
+  "influence_meaning": "Explicit compatibility sensitivity weights, not calibrated classification probabilities.",
+  "generation_admission": "Only original SCB stock entries; classification does not expand the vocabulary."
+}

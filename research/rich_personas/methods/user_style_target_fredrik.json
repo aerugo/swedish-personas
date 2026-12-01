@@ -1,0 +1,16 @@
+{
+  "id": "user_fredrik_sunell_2026_11_29",
+  "provenance": "User-supplied synthetic biography; target for writing quality, not Swedish statistical evidence.",
+  "text": "Fredrik Sunell driver ett etablerat byggkonsultföretag och är nöjd med företagets nuvarande ekonomi. Han bor i en villa med sin hustru, som han vanligen äter middag tillsammans med. Han har en hög inkomst och ett stort sparande. För sex år sedan dömdes han för ett skattebrott. Han har avtjänat den påföljd som domen innebar. Fredrik har inte berättat hur han ser på sitt tidigare brott i dag. Han fortsätter att umgås med samma två nära vänner som före domen. I arbetet granskar han offerter innan de skickas till kunder och han kan bedöma mängder och kostnader utifrån byggritningar. Han lagar gärna fisk i ugn.",
+  "qualities": [
+    "Concrete person, relationships and practical actions",
+    "History can be stated without a moral arc or inferred motive",
+    "Statistical foundations and compatible ordinary fictional detail coexist",
+    "No requirement that every person share these topics or this order"
+  ],
+  "does_not_establish": [
+    "Crime, wealth, occupation or relationship prevalence",
+    "Facts to transfer to other synthetic people",
+    "A compulsory biography structure"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "method": "GET",
+  "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB2606/data?lang=sv&outputFormat=json-stat2&valueCodes%5BRegion%5D=00%2C01%2C03%2C04%2C05%2C06%2C07%2C08%2C09%2C10%2C12%2C13%2C14%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25&valueCodes%5BYrkesstallning%5D=ANST%2CEGAB%2CEGF%C3%96R%2CTOT&valueCodes%5BKon%5D=1%2C2&valueCodes%5BAlder%5D=15-24%2C25-54%2C55-74%2C15-74&valueCodes%5BFodelseregion%5D=tot%2Cin%2Cut&valueCodes%5BContentsCode%5D=00000106&valueCodes%5BTid%5D=2025M12",
+  "selection": {
+    "Region": [
+      "00",
+      "01",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "12",
+      "13",
+      "14",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "Yrkesstallning": [
+      "ANST",
+      "EGAB",
+      "EGFÖR",
+      "TOT"
+    ],
+    "Kon": [
+      "1",
+      "2"
+    ],
+    "Alder": [
+      "15-24",
+      "25-54",
+      "55-74",
+      "15-74"
+    ],
+    "Fodelseregion": [
+      "tot",
+      "in",
+      "ut"
+    ],
+    "ContentsCode": [
+      "00000106"
+    ],
+    "Tid": [
+      "2025M12"
+    ]
+  }
+}

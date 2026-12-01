@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-01T03:10:39.479731+00:00",
+  "status": "partial_original_readings_merged",
+  "previous_review_file_sha256": "038d2bb37feea066b0764f0e195209509a28339e00fef45ba4d58151ba4349a6",
+  "review_file_sha256": "5564fa64d8af5d734cfa0bb750c13be714b90af5cf611277863b9e14a560b8dd",
+  "originals_read": 71,
+  "accepted_delivery_checkpoint": 55,
+  "new_originals_read": 16,
+  "new_findings": 57,
+  "new_major": 9,
+  "new_minor": 48,
+  "all55_previous_entries_unchanged": true,
+  "remaining_unmaterialized": 29,
+  "new_revision_acceptance_pending": 16,
+  "scope": "Master original-reading register only. No provider calls, revised-profile creation, or new acceptance claim."
+}

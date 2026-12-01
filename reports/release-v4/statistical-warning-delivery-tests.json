@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-12-01T02:48:45.060472+00:00",
+  "status": "passed",
+  "tests": 16,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 1.828,
+  "source_sha256": {
+    "src/report_delivery.py": "021e9612a75086e92979d3ac438ff7bd4a9e3af19d5d292995d56063f108a65c",
+    "tests/test_report_delivery.py": "d998f48a29da151e1befea38df30b37b47ebae688ce0aeec1a6617b639514361"
+  },
+  "source_changed_during_test": false,
+  "log": "reports/release-v4/statistical-warning-delivery-tests.log",
+  "log_sha256": "71648147e71cc04318358d0385f4c849b838f411bdbf65b6fcc53da6654c9750",
+  "real_fixed_sample_projection": {
+    "audit_path": "reports/release-v4/fixed100-activity-overlap-audit.json",
+    "audit_file_sha256": "65956829c543e238b735e257ed9bc079f979b4d1b0de89740be772ab96697fee",
+    "audit_canonical_sha256": "26884e830d642865a462b3d6d44e47091f1b5bfe8e91d31b29614b2dad154d8a",
+    "sample_file_sha256": "02dde6a0a52fe0b67855d9a4f171e9fb5191f58f9ff991e02f9ec5764bc73e67",
+    "sample_count": 100,
+    "warning_count": 14,
+    "affected_people": 14,
+    "scope": "Exactly the fixed 100 sampled statistical records. No biography-text audit, provider call, new draw, operational source change, or estimate of 10M prevalence.",
+    "assessed_utc": "2026-12-01T02:43:31.478507+00:00",
+    "population_prevalence_estimate": false,
+    "fixed_values_changed": false,
+    "narrative_findings_changed": false
+  },
+  "unflagged_people_with_empty_list": 86,
+  "sample_bytes_unchanged": true,
+  "scope": "16 focused offline delivery tests, including five new warning binding/projection tests and eleven existing delivery tests. The 11 are also covered by the earlier 88-case run; do not sum overlapping runs. Actual fixed-sample warning projection verified separately; canonical full attach still waits for population and biography acceptance. No provider calls."
+}
