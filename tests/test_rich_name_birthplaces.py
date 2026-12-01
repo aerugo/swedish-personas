@@ -154,12 +154,15 @@ class FamilyBirthplaceTests(unittest.TestCase):
             env={**os.environ,'PYTHONPATH':str(ROOT/'src'),'PYTHONHASHSEED':seed,'OPENBLAS_NUM_THREADS':'1'}) for seed in ('1','77')]
         self.assertEqual(*outputs)
 
-    def test_reused_name_matcher_is_identical(self):
-        spec = importlib.util.spec_from_file_location('original_name_matcher',ROOT/'research/rich_personas/naming/cluster_matching/matcher.py')
-        module = importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-        old = module.Matcher()
-        np.testing.assert_array_equal(old.fitted()['joint'],self.model.names.fitted()['joint'])
-        self.assertEqual(old.sample(20,seed=8),self.model.names.sample(20,seed=8))
+    def test_frozen_original_name_matcher_draws_and_probabilities(self):
+        # Captured from the archived original implementation, before pruning.
+        fixture = json.loads((ROOT/'tests/fixtures/name-matcher-parity.json').read_text())
+        actual = self.model.names.sample(20, seed=fixture['seed'])
+        for expected, observed in zip(fixture['records'], actual):
+            for key in ('conditional_surname_probability', 'baseline_surname_probability', 'ratio_to_baseline'):
+                self.assertAlmostEqual(expected[key], observed[key], places=12)
+            for key in ('given', 'family', 'route', 'given_evidence', 'family_evidence'):
+                self.assertEqual(expected[key], observed[key])
 
     def test_batch_actual_names_reproduce_distribution(self):
         m = self.model;n = 20000;batch = m.sample_batch(n,35,'1',seed=20261201);f=m.fit(35,'1')

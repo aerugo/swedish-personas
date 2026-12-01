@@ -1,0 +1,1167 @@
+{
+  "source_commit": "0dfe5a2ec27a83123b47744ee816997cefa717b5",
+  "source_path": "research/rich_personas/naming/cluster_matching/matcher.py",
+  "seed": 8,
+  "records": [
+    {
+      "given": "Tommy",
+      "family": "Palmqvist",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.00044020976089144723,
+      "baseline_surname_probability": 0.000390103419625182,
+      "ratio_to_baseline": 1.128443737597605,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Tommy",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 1,
+        "overlapping_clusters": [
+          {
+            "id": 1,
+            "relative_strength": 0.5416720509529114
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.2707052230834961
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.1876227706670761
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Palmqvist",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 4,
+        "overlapping_clusters": [
+          {
+            "id": 4,
+            "relative_strength": 0.39155063033103943
+          },
+          {
+            "id": 21,
+            "relative_strength": 0.3448631465435028
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.26358622312545776
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Asif",
+      "family": "Hiller",
+      "generation_eligible": true,
+      "conditional_surname_probability": 5.2777975179766e-06,
+      "baseline_surname_probability": 5.257670908079653e-05,
+      "ratio_to_baseline": 0.10038280467242669,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Asif",
+        "role": "given",
+        "legacy_family": "AR",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 22,
+        "overlapping_clusters": [
+          {
+            "id": 22,
+            "relative_strength": 0.40096765756607056
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.3290759027004242
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.26995643973350525
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Hiller",
+        "role": "family",
+        "legacy_family": "WEU",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 10,
+        "overlapping_clusters": [
+          {
+            "id": 10,
+            "relative_strength": 0.463739812374115
+          },
+          {
+            "id": 9,
+            "relative_strength": 0.29588910937309265
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.24037107825279236
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Niclas",
+      "family": "Karlsson",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.02129851411893671,
+      "baseline_surname_probability": 0.01870188443031374,
+      "ratio_to_baseline": 1.138843211137275,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Niclas",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 9,
+        "overlapping_clusters": [
+          {
+            "id": 9,
+            "relative_strength": 0.4622175693511963
+          },
+          {
+            "id": 2,
+            "relative_strength": 0.32235050201416016
+          },
+          {
+            "id": 22,
+            "relative_strength": 0.21543195843696594
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Karlsson",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 21,
+        "overlapping_clusters": [
+          {
+            "id": 21,
+            "relative_strength": 0.455240935087204
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.3478046953678131
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.1969543695449829
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Patricio",
+      "family": "Gonzalez",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.005130484375982123,
+      "baseline_surname_probability": 8.995458363074184e-05,
+      "ratio_to_baseline": 57.034162895383446,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Patricio",
+        "role": "given",
+        "legacy_family": "LAT",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 19,
+        "overlapping_clusters": [
+          {
+            "id": 19,
+            "relative_strength": 0.4858701229095459
+          },
+          {
+            "id": 5,
+            "relative_strength": 0.36863023042678833
+          },
+          {
+            "id": 15,
+            "relative_strength": 0.14549964666366577
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Gonzalez",
+        "role": "family",
+        "legacy_family": "LAT",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 13,
+        "overlapping_clusters": [
+          {
+            "id": 13,
+            "relative_strength": 0.4742982089519501
+          },
+          {
+            "id": 19,
+            "relative_strength": 0.31949180364608765
+          },
+          {
+            "id": 15,
+            "relative_strength": 0.2062099725008011
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Jawad",
+      "family": "Videll",
+      "generation_eligible": true,
+      "conditional_surname_probability": 1.5325254639317502e-05,
+      "baseline_surname_probability": 3.3775187846336096e-05,
+      "ratio_to_baseline": 0.4537429875754184,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Jawad",
+        "role": "given",
+        "legacy_family": "AR",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 6,
+        "overlapping_clusters": [
+          {
+            "id": 6,
+            "relative_strength": 0.503717303276062
+          },
+          {
+            "id": 12,
+            "relative_strength": 0.2845739424228668
+          },
+          {
+            "id": 20,
+            "relative_strength": 0.21170870959758759
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Videll",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 3,
+        "overlapping_clusters": [
+          {
+            "id": 3,
+            "relative_strength": 0.41553446650505066
+          },
+          {
+            "id": 19,
+            "relative_strength": 0.34356415271759033
+          },
+          {
+            "id": 5,
+            "relative_strength": 0.240901380777359
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Alfred",
+      "family": "Åkerman",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.00026423977539198244,
+      "baseline_surname_probability": 0.00023102228486893893,
+      "ratio_to_baseline": 1.1437847891682316,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Alfred",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 3,
+        "overlapping_clusters": [
+          {
+            "id": 3,
+            "relative_strength": 0.4531649947166443
+          },
+          {
+            "id": 17,
+            "relative_strength": 0.2950808107852936
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.25175413489341736
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Åkerman",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 10,
+        "overlapping_clusters": [
+          {
+            "id": 10,
+            "relative_strength": 0.3548300862312317
+          },
+          {
+            "id": 1,
+            "relative_strength": 0.3446322977542877
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.30053767561912537
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Mohammad",
+      "family": "Ahmadi",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.001872886649374061,
+      "baseline_surname_probability": 0.00036173226183425965,
+      "ratio_to_baseline": 5.177549383837348,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Mohammad",
+        "role": "given",
+        "legacy_family": "AR",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 22,
+        "overlapping_clusters": [
+          {
+            "id": 22,
+            "relative_strength": 0.502093493938446
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.2582130432128906
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.23969343304634094
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Ahmadi",
+        "role": "family",
+        "legacy_family": "IR",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 22,
+        "overlapping_clusters": [
+          {
+            "id": 22,
+            "relative_strength": 0.3385184109210968
+          },
+          {
+            "id": 12,
+            "relative_strength": 0.3358820974826813
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.3255994915962219
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Mikael",
+      "family": "Lövgren",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.0004964905470602525,
+      "baseline_surname_probability": 0.0004399781136782717,
+      "ratio_to_baseline": 1.1284437375976042,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Mikael",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 1,
+        "overlapping_clusters": [
+          {
+            "id": 1,
+            "relative_strength": 0.5962018370628357
+          },
+          {
+            "id": 20,
+            "relative_strength": 0.21402350068092346
+          },
+          {
+            "id": 10,
+            "relative_strength": 0.18977467715740204
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Lövgren",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 21,
+        "overlapping_clusters": [
+          {
+            "id": 21,
+            "relative_strength": 0.40191251039505005
+          },
+          {
+            "id": 3,
+            "relative_strength": 0.32125407457351685
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.2768334448337555
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Mustaf",
+      "family": "Bjelke",
+      "generation_eligible": true,
+      "conditional_surname_probability": 2.427135010442445e-05,
+      "baseline_surname_probability": 2.8033405912458967e-05,
+      "ratio_to_baseline": 0.8658009726045263,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Mustaf",
+        "role": "given",
+        "legacy_family": "UNKNOWN",
+        "legacy_evidence": "unclassified_no_identity_inference",
+        "cluster": 4,
+        "overlapping_clusters": [
+          {
+            "id": 4,
+            "relative_strength": 0.3906107544898987
+          },
+          {
+            "id": 22,
+            "relative_strength": 0.32098498940467834
+          },
+          {
+            "id": 12,
+            "relative_strength": 0.288404256105423
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Bjelke",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 1,
+        "overlapping_clusters": [
+          {
+            "id": 1,
+            "relative_strength": 0.5330406427383423
+          },
+          {
+            "id": 20,
+            "relative_strength": 0.28158628940582275
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.18537303805351257
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Mani",
+      "family": "Tengblad",
+      "generation_eligible": true,
+      "conditional_surname_probability": 3.073542094016585e-05,
+      "baseline_surname_probability": 3.073542094016585e-05,
+      "ratio_to_baseline": 1.0,
+      "route": "unresolved_exact_baseline",
+      "given_evidence": {
+        "original": "Mani",
+        "role": "given",
+        "legacy_family": "UNKNOWN",
+        "legacy_evidence": "unclassified_no_identity_inference",
+        "cluster": 18,
+        "overlapping_clusters": [
+          {
+            "id": 18,
+            "relative_strength": 0.5203141570091248
+          },
+          {
+            "id": 6,
+            "relative_strength": 0.2840098440647125
+          },
+          {
+            "id": 5,
+            "relative_strength": 0.19567596912384033
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Tengblad",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 4,
+        "overlapping_clusters": [
+          {
+            "id": 4,
+            "relative_strength": 0.37775495648384094
+          },
+          {
+            "id": 16,
+            "relative_strength": 0.3143959641456604
+          },
+          {
+            "id": 21,
+            "relative_strength": 0.30784907937049866
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Mattias",
+      "family": "Glimåker",
+      "generation_eligible": true,
+      "conditional_surname_probability": 2.927182946682462e-06,
+      "baseline_surname_probability": 2.927182946682462e-06,
+      "ratio_to_baseline": 1.0,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Mattias",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 8,
+        "overlapping_clusters": [
+          {
+            "id": 8,
+            "relative_strength": 0.4302803874015808
+          },
+          {
+            "id": 10,
+            "relative_strength": 0.2911744713783264
+          },
+          {
+            "id": 11,
+            "relative_strength": 0.278545081615448
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Glimåker",
+        "role": "family",
+        "legacy_family": "UNKNOWN",
+        "legacy_evidence": "unclassified_no_identity_inference",
+        "cluster": 10,
+        "overlapping_clusters": [
+          {
+            "id": 10,
+            "relative_strength": 0.41479113698005676
+          },
+          {
+            "id": 23,
+            "relative_strength": 0.31952181458473206
+          },
+          {
+            "id": 9,
+            "relative_strength": 0.2656870484352112
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Pelle",
+      "family": "Skoglund",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.0009035792217203379,
+      "baseline_surname_probability": 0.0007911274833206794,
+      "ratio_to_baseline": 1.1421411097079492,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Pelle",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 2,
+        "overlapping_clusters": [
+          {
+            "id": 2,
+            "relative_strength": 0.41609513759613037
+          },
+          {
+            "id": 11,
+            "relative_strength": 0.37701040506362915
+          },
+          {
+            "id": 1,
+            "relative_strength": 0.2068943977355957
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Skoglund",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 4,
+        "overlapping_clusters": [
+          {
+            "id": 4,
+            "relative_strength": 0.4083428978919983
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.29714781045913696
+          },
+          {
+            "id": 21,
+            "relative_strength": 0.29450929164886475
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Elvis",
+      "family": "Ulfström",
+      "generation_eligible": true,
+      "conditional_surname_probability": 3.1111205756956118e-06,
+      "baseline_surname_probability": 7.317957366706155e-06,
+      "ratio_to_baseline": 0.4251351053027439,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Elvis",
+        "role": "given",
+        "legacy_family": "BALK",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 22,
+        "overlapping_clusters": [
+          {
+            "id": 22,
+            "relative_strength": 0.38395777344703674
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.30831536650657654
+          },
+          {
+            "id": 12,
+            "relative_strength": 0.3077268898487091
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Ulfström",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "declared_suffix_heuristic",
+        "cluster": 21,
+        "overlapping_clusters": [
+          {
+            "id": 21,
+            "relative_strength": 0.6956081986427307
+          },
+          {
+            "id": 3,
+            "relative_strength": 0.15427812933921814
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.15011359751224518
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Anton",
+      "family": "Brun",
+      "generation_eligible": true,
+      "conditional_surname_probability": 5.2414128457304435e-05,
+      "baseline_surname_probability": 4.683492714691939e-05,
+      "ratio_to_baseline": 1.1191247995941853,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Anton",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 22,
+        "overlapping_clusters": [
+          {
+            "id": 22,
+            "relative_strength": 0.5458105206489563
+          },
+          {
+            "id": 9,
+            "relative_strength": 0.2615739703178406
+          },
+          {
+            "id": 8,
+            "relative_strength": 0.19261552393436432
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Brun",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 8,
+        "overlapping_clusters": [
+          {
+            "id": 8,
+            "relative_strength": 0.41765880584716797
+          },
+          {
+            "id": 1,
+            "relative_strength": 0.3040791451931
+          },
+          {
+            "id": 10,
+            "relative_strength": 0.27826201915740967
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Henry",
+      "family": "Vidén",
+      "generation_eligible": true,
+      "conditional_surname_probability": 7.404379671071636e-05,
+      "baseline_surname_probability": 6.473577670547753e-05,
+      "ratio_to_baseline": 1.143784789168232,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Henry",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 8,
+        "overlapping_clusters": [
+          {
+            "id": 8,
+            "relative_strength": 0.37882331013679504
+          },
+          {
+            "id": 9,
+            "relative_strength": 0.3361673355102539
+          },
+          {
+            "id": 22,
+            "relative_strength": 0.28500938415527344
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Vidén",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 3,
+        "overlapping_clusters": [
+          {
+            "id": 3,
+            "relative_strength": 0.7781529426574707
+          },
+          {
+            "id": 21,
+            "relative_strength": 0.12472063302993774
+          },
+          {
+            "id": 17,
+            "relative_strength": 0.09712639451026917
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Niklas",
+      "family": "Fransson",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.0016520136834813556,
+      "baseline_surname_probability": 0.0014443396162688196,
+      "ratio_to_baseline": 1.1437847891682311,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Niklas",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 7,
+        "overlapping_clusters": [
+          {
+            "id": 7,
+            "relative_strength": 0.3587431311607361
+          },
+          {
+            "id": 20,
+            "relative_strength": 0.34766125679016113
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.2935956120491028
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Fransson",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 8,
+        "overlapping_clusters": [
+          {
+            "id": 8,
+            "relative_strength": 0.38890859484672546
+          },
+          {
+            "id": 21,
+            "relative_strength": 0.34435468912124634
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.2667366862297058
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Hamza",
+      "family": "Amer",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.0002696210299284968,
+      "baseline_surname_probability": 3.816596226635979e-05,
+      "ratio_to_baseline": 7.064436841571421,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Hamza",
+        "role": "given",
+        "legacy_family": "AR",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 5,
+        "overlapping_clusters": [
+          {
+            "id": 5,
+            "relative_strength": 0.4319722056388855
+          },
+          {
+            "id": 7,
+            "relative_strength": 0.308240681886673
+          },
+          {
+            "id": 23,
+            "relative_strength": 0.2597871422767639
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Amer",
+        "role": "family",
+        "legacy_family": "AR",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 22,
+        "overlapping_clusters": [
+          {
+            "id": 22,
+            "relative_strength": 0.4610302150249481
+          },
+          {
+            "id": 12,
+            "relative_strength": 0.3441380560398102
+          },
+          {
+            "id": 9,
+            "relative_strength": 0.1948317140340805
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Isac",
+      "family": "Darj",
+      "generation_eligible": true,
+      "conditional_surname_probability": 2.25167918975574e-06,
+      "baseline_surname_probability": 2.25167918975574e-06,
+      "ratio_to_baseline": 1.0,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Isac",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 3,
+        "overlapping_clusters": [
+          {
+            "id": 3,
+            "relative_strength": 0.45281079411506653
+          },
+          {
+            "id": 22,
+            "relative_strength": 0.281501442193985
+          },
+          {
+            "id": 9,
+            "relative_strength": 0.2656877040863037
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Darj",
+        "role": "family",
+        "legacy_family": "UNKNOWN",
+        "legacy_evidence": "unclassified_no_identity_inference",
+        "cluster": 10,
+        "overlapping_clusters": [
+          {
+            "id": 10,
+            "relative_strength": 0.38403385877609253
+          },
+          {
+            "id": 20,
+            "relative_strength": 0.3138198256492615
+          },
+          {
+            "id": 1,
+            "relative_strength": 0.30214640498161316
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Karl",
+      "family": "Wikström",
+      "generation_eligible": true,
+      "conditional_surname_probability": 0.0008383821921671855,
+      "baseline_surname_probability": 0.0007444051401332476,
+      "ratio_to_baseline": 1.1262444964003286,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Karl",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 4,
+        "overlapping_clusters": [
+          {
+            "id": 4,
+            "relative_strength": 0.4329773485660553
+          },
+          {
+            "id": 20,
+            "relative_strength": 0.3004157543182373
+          },
+          {
+            "id": 1,
+            "relative_strength": 0.266606867313385
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Wikström",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 21,
+        "overlapping_clusters": [
+          {
+            "id": 21,
+            "relative_strength": 0.6684843301773071
+          },
+          {
+            "id": 4,
+            "relative_strength": 0.18074381351470947
+          },
+          {
+            "id": 14,
+            "relative_strength": 0.1507718563079834
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    },
+    {
+      "given": "Ola",
+      "family": "Avander",
+      "generation_eligible": true,
+      "conditional_surname_probability": 3.0363674705066608e-05,
+      "baseline_surname_probability": 2.6907566317581095e-05,
+      "ratio_to_baseline": 1.128443737597604,
+      "route": "joint_cluster_family_coupling",
+      "given_evidence": {
+        "original": "Ola",
+        "role": "given",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 1,
+        "overlapping_clusters": [
+          {
+            "id": 1,
+            "relative_strength": 0.3561190366744995
+          },
+          {
+            "id": 5,
+            "relative_strength": 0.32509860396385193
+          },
+          {
+            "id": 16,
+            "relative_strength": 0.31878235936164856
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "family_evidence": {
+        "original": "Avander",
+        "role": "family",
+        "legacy_family": "SV",
+        "legacy_evidence": "legacy_model_label",
+        "cluster": 17,
+        "overlapping_clusters": [
+          {
+            "id": 17,
+            "relative_strength": 0.43244224786758423
+          },
+          {
+            "id": 22,
+            "relative_strength": 0.293558806180954
+          },
+          {
+            "id": 0,
+            "relative_strength": 0.2739989459514618
+          }
+        ],
+        "strengths_are_confidence": false,
+        "personal_ethnicity": null,
+        "generation_eligible": true
+      },
+      "independent_cultural_validation": false
+    }
+  ]
+}

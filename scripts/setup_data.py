@@ -17,6 +17,10 @@ import tempfile
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
+REFERENCE_INPUTS = frozenset({
+    "artifacts/rich/baseline_v1/style_targets.json",
+    "artifacts/rich/baseline_v1/v3_reference_subset.json",
+})
 
 
 def sha256(path):
@@ -30,7 +34,7 @@ def sha256(path):
 def destination(root, name):
     parts = PurePosixPath(name)
     if (not parts.parts or parts.is_absolute() or ".." in parts.parts or "\\" in name or
-            parts.parts[0] not in {"data", "research"}):
+            (parts.parts[0] not in {"data", "research"} and name not in REFERENCE_INPUTS)):
         raise ValueError("Unsafe runtime input path: " + name)
     path = Path(root) / str(parts)
     if path.is_symlink() or not path.resolve().is_relative_to(Path(root).resolve()):

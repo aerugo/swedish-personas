@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "baseline_commit": "0dfe5a2ec27a83123b47744ee816997cefa717b5",
+  "published_archives": [
+    {
+      "id": "development-history-v1",
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/development-history-v1.tar.gz",
+      "archive_sha256": "b94dfaa24013df61fba7426445928de58d1226c56066923f56860f9b085988a9",
+      "manifest_sha256": "1e86ba1d17ae0af626554639b5ef9c85a98f2f15428dc1dedca0d6be4af89bed",
+      "files_verified": 1362,
+      "anonymous_download": true,
+      "verified_at_utc": "2026-12-01T15:57:42.271673+00:00"
+    },
+    {
+      "id": "statistical-evidence-v1",
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/statistical-evidence-v1.tar.gz",
+      "archive_sha256": "ad923824a24568d65a025781c1008532d8ee2196ee63337c46dd931e094fa2f3",
+      "manifest_sha256": "3ce0e887ff25411e209be0140408c45079f605f62e91459bc49a9478465d6c96",
+      "files_verified": 983,
+      "anonymous_download": true,
+      "verified_at_utc": "2026-12-01T15:57:48.453415+00:00"
+    },
+    {
+      "id": "name-model-evidence-v1",
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/name-model-evidence-v1.tar.gz",
+      "archive_sha256": "5a42a079303c52d9b647ee95d7001eeb50f3599072815725d2187bb506e50124",
+      "manifest_sha256": "d033d725083884d46502002336c587bc4f2a698745cc3815788b5a4213d59bd7",
+      "files_verified": 116,
+      "anonymous_download": true,
+      "verified_at_utc": "2026-12-01T15:58:27.375118+00:00"
+    },
+    {
+      "id": "runtime-inputs-v2",
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/runtime-inputs-v2.tar.gz",
+      "archive_sha256": "a4c22750df60d43ff33be73b807838dd7fc711b75a9b3591b39c271710924df6",
+      "files_verified": 38,
+      "anonymous_download": true,
+      "verified_at_utc": "2026-12-01T15:58:31.605203+00:00"
+    }
+  ],
+  "source_metadata_sha256": "5f9b12aa8a86ef694b8eadee063bc243548ae5149003e992c1e8903daab20535",
+  "pruning_authorized_after_this_verification": true
+}

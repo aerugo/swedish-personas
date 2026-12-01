@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "0dfe5a2ec27a83123b47744ee816997cefa717b5",
+  "release": "https://github.com/aerugo/swedish-personas/releases/tag/evidence-v1",
+  "archives": {
+    "development-history-v1": {
+      "manifest": "evidence/development-history-v1.manifest.json",
+      "manifest_sha256": "1e86ba1d17ae0af626554639b5ef9c85a98f2f15428dc1dedca0d6be4af89bed",
+      "files": 1362,
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/development-history-v1.tar.gz",
+      "bytes": 189185719,
+      "sha256": "b94dfaa24013df61fba7426445928de58d1226c56066923f56860f9b085988a9"
+    },
+    "statistical-evidence-v1": {
+      "manifest": "evidence/statistical-evidence-v1.manifest.json",
+      "manifest_sha256": "3ce0e887ff25411e209be0140408c45079f605f62e91459bc49a9478465d6c96",
+      "files": 983,
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/statistical-evidence-v1.tar.gz",
+      "bytes": 80150367,
+      "sha256": "ad923824a24568d65a025781c1008532d8ee2196ee63337c46dd931e094fa2f3"
+    },
+    "name-model-evidence-v1": {
+      "manifest": "evidence/name-model-evidence-v1.manifest.json",
+      "manifest_sha256": "d033d725083884d46502002336c587bc4f2a698745cc3815788b5a4213d59bd7",
+      "files": 116,
+      "url": "https://github.com/aerugo/swedish-personas/releases/download/evidence-v1/name-model-evidence-v1.tar.gz",
+      "bytes": 691495238,
+      "sha256": "5a42a079303c52d9b647ee95d7001eeb50f3599072815725d2187bb506e50124"
+    }
+  },
+  "source_metadata": {
+    "path": "evidence/source-metadata.json",
+    "sha256": "5f9b12aa8a86ef694b8eadee063bc243548ae5149003e992c1e8903daab20535"
+  }
+}
