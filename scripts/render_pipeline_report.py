@@ -17,9 +17,10 @@ def inline(s):
   placeholders.append(tag(m));return f'\x00{len(placeholders)-1}\x00'
  s=re.sub(r'`([^`]+)`',lambda m:keep(m,lambda x:'<code>'+x[1]+'</code>'),s)
  def link(m):
-  url=m[2]
+  url, separator, title=m[2].partition(" &quot;")
+  attribute=(' title="'+title.removesuffix("&quot;")+'"') if separator else ""
   if not url.startswith(('../','http','#')):url='../docs/'+url
-  return '<a href="'+url+'">'+m[1]+'</a>'
+  return '<a href="'+url+'"'+attribute+'>'+m[1]+'</a>'
  s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',lambda m:keep(m,link),s)
  s=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',s)
  s=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',s)

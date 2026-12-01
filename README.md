@@ -182,3 +182,6 @@ Code: [MIT](LICENSE-CODE). Synthetic data: [CC BY 4.0](LICENSE-DATA), with
 attribution to the project and the applicable statistical sources. Source
 registries retain publisher, measurement and reference-period information.
 This campaign prepares a local candidate; publication is a separate action.
+
+The [evidence-preserving PR cleanup](docs/PR_CLEANUP.md) documents archive contents,
+directory reductions and fresh-checkout verification.

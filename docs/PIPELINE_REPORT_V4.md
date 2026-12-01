@@ -14,10 +14,10 @@ response, and an accepted portrait are separate results.
 | Evidence | What it establishes |
 | --- | --- |
 | [Published v3 card](../hub_v3/README.md) | The previous release: 100,000 personas with eleven text fields and linked work profiles. |
-| [Frozen pipeline anatomy](../reports/pipeline-anatomy-2026-11-30/report.html) | A reconstruction of Eva Toukabri through recipe 0.30, with exact inputs, prompts, outputs, and export lineage. |
-| [Historical verification](../reports/pipeline-anatomy-2026-11-30/verification.json) | 36 recorded reconstruction checks, with no inference calls. The scope is fidelity and lineage, not prose or population acceptance. |
+| [Frozen pipeline anatomy](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/report.html") | A reconstruction of Eva Toukabri through recipe 0.30, with exact inputs, prompts, outputs, and export lineage. |
+| [Historical verification](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/verification.json") | 36 recorded reconstruction checks, with no inference calls. The scope is fidelity and lineage, not prose or population acceptance. |
 | [All 75 historical findings](HISTORICAL_FINDINGS_V4.md) | Every original finding, its unchanged evidence, the current mechanism, and its remaining acceptance question. No historical content finding is declared fixed merely because the implementation changed. |
-| [Name and family-birthplace report](../reports/name-family-birthplaces-2026-12-01/report.html) | The new statistical mechanism, its distributions, examples, source reconciliation, and verification. |
+| [Name and family-birthplace report](EVIDENCE.md#historical-reports "Archived original: reports/name-family-birthplaces-2026-12-01/report.html") | The new statistical mechanism, its distributions, examples, source reconciliation, and verification. |
 | [Prepared statistical sampler](../src/rich_sampling.py), [stage orchestration](../src/rich_pipeline.py), and [generation CLI](../src/rich_generate.py) | The executable development workflow and its explicit options. |
 | [Release notes](RELEASE_NOTES_V4.md) | Changes from v3, delivery status, and acceptance boundaries. |
 
@@ -231,8 +231,8 @@ The model's source and assumption boundaries are material:
   establishing its superiority over 96 clusters. Naming dictionary labels are
   not used as birthplace ground truth.
 
-The saved [89-test record](../reports/name-family-birthplaces-2026-12-01/tests.json)
-and [100,000-draw verification](../reports/name-family-birthplaces-2026-12-01/verification.json)
+The saved [89-test record](EVIDENCE.md#historical-reports "Archived original: reports/name-family-birthplaces-2026-12-01/tests.json")
+and [100,000-draw verification](EVIDENCE.md#historical-reports "Archived original: reports/name-family-birthplaces-2026-12-01/verification.json")
 cover numerical and behavioral contracts. The latter draws actual name pairs
 and country states across all 202 age/registered-sex contexts, with county
 marginalized. It records maximum analytical population-margin error of about
@@ -337,9 +337,9 @@ responses. Unknown error usage is not zero; availability alone would not have
 established these execution results.
 
 Exact historical prompts and responses can be inspected through the
-[historical pipeline report](../reports/pipeline-anatomy-2026-11-30/report.html#panel-graph),
-including the saved [prose request](../reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json)
-and [final response](../reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt).
+[historical pipeline report](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/report.html"),
+including the saved [prose request](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/exact-requests/prose/request.json")
+and [final response](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/exact-requests/prose/raw-response.txt").
 New runs retain per-person stage files under `stages/<person-id>/`. Context-budget
 blocks occur before dispatch. A started request without a saved response remains
 an uncertain terminal dispatch; an automatic retry must not conceal that state.
@@ -348,7 +348,7 @@ an uncertain terminal dispatch; an automatic retry must not conceal that state.
 
 Ella is a fictional 28-year-old in Karlskrona, fixed population index `942060`
 and ID `1d2a24d492d52ebfba986dba3a8c430a`. She belongs to the accepted
-55-person checkpoint. Her [complete public trace](../reports/release-v4/worked-example-ella.json)
+55-person checkpoint. Her [complete public trace](EVIDENCE.md#historical-reports "Archived original: reports/release-v4/worked-example-ella.json")
 contains the exact requests, final answers, accepted results, validation and
 hashes, followed by both correction layers and the accepted eleven texts and
 two lists. This is one completed witness, not full-cohort or population acceptance.
@@ -504,7 +504,7 @@ bounded high-cardinality tables and cross-tabs declare truncation. Structured
 objects expose their scalar children. The [operating and UX contract](REPORT_UX.md)
 describes the API, offline behavior, and verification. All 100 accepted biographies
 and their public traces are attached. The original
-[28-check fixture](../reports/release-v4/ui-fixture/checks.json) and later 28-check
+[28-check fixture](EVIDENCE.md#historical-reports "Archived original: reports/release-v4/ui-fixture/checks.json") and later 28-check
 10M development run remain historical evidence; the latter had no exported
 biographies and four labelled inline fixtures. Final delivered-source browser
 and public-content verification are tracked in the [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).

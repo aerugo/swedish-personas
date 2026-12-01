@@ -149,3 +149,12 @@ The public-artifact check concerns the actual served output, including safe trac
 ## Verification scope
 
 `tests/test_finalize_release.py` uses temporary directories and small opaque data bytes to exercise acceptance boundaries. It checks read-only readiness, successful manifest/register binding and rejection of partial/fixture/model/contract/stale/path/data-integrity cases. These tests are neither a 10M validation nor a completed 100-biography review. The live release must still produce every required upstream result and both explicit final review inputs.
+
+## Archived release baseline
+
+Historical seals and their original document requirements are preserved in the
+development-history archive. Replaying a historical seal requires the complete
+restored baseline and its separately retained run artifacts. Current R09 document
+review binds `docs/EVIDENCE.md` and `evidence/README.md` in place of the retired
+working plan and status diary; this requires a new explicit review, never a
+retrospective edit to an existing seal.

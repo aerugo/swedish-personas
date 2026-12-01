@@ -7,9 +7,9 @@ pairing test set, so encoder predictions are inspectable candidates and are not
 used to select surnames. Enable this version explicitly with
 `--name-model evidence`; the existing `auto` behavior remains version 1.
 
-Open the [interactive evidence report](../reports/name-evidence-2026-11-30/report.html)
+Open the [interactive evidence report](EVIDENCE.md#historical-reports "Archived original: reports/name-evidence-2026-11-30/report.html")
 for the graph, measurements, complete receipts and integration trace. The
-[original pipeline anatomy](../reports/pipeline-anatomy-2026-11-30/report.html)
+[original pipeline anatomy](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/report.html")
 remains a frozen account of the earlier 47-step pipeline and its ten review
 issue classes. Its historical persona and prompts have not been rewritten.
 

@@ -44,7 +44,7 @@ FINALS = {REPORT + "release-manifest.json", REPORT + "acceptance-register.json"}
 AUDIT_EXCLUSIONS = FINALS | {REPORT + name for name in (
     "public-artifact-audit-final.json", "release-operational-acceptance.json",
     "release-review.json", "finalizer-readiness-development.json", "release-readiness.json")}
-DOCS = ("README.md", "docs/RELEASE_V4_POR.md", "docs/RELEASE_V4_STATUS.md",
+DOCS = ("README.md", "docs/EVIDENCE.md", "evidence/README.md",
         "docs/RELEASE_NOTES_V4.md", "docs/PIPELINE_REPORT_V4.md",
         "docs/HISTORICAL_FINDINGS_V4.md", "docs/REPORT_UX.md",
         "docs/RELEASE_FINALIZATION.md")

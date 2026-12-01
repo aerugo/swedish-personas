@@ -67,8 +67,8 @@ old/new paths and preservation hashes.
    Codex dependency and differs from the frozen 100-portrait editorial audit;
    offline tests do not establish an actual cluster deployment.
 6. **Experiment retirement.** Nineteen inactive implementations move from `src/`
-   into `experiments/archive/`, with dedicated tests and explicit historical
-   drivers. The current pipeline has no archive imports. Historical release tools
+   into the versioned development-history archive, together with dedicated
+   tests, explicit historical drivers and their original dependencies. The current pipeline has no archive imports. Historical release tools
    with real callers remain supported.
 7. **Documentation and interface.** The README now links current operations.
    Preserved diaries and old plans are indexed as history. `report_v4/` supplies

@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "baseline_commit": "0dfe5a2ec27a83123b47744ee816997cefa717b5",
+  "upstream_commit": "52f3388b0eeee1bb0c420664d9e55b48bec1b870",
+  "source_pruned_commit": "1666779",
+  "files_pruned": 1146,
+  "tracked_research_before": 1005,
+  "tracked_research_after": 105,
+  "evidence_properties": 231,
+  "evidence_identifiers": 4,
+  "published_download_verification": "evidence/archive-verification.json",
+  "fresh_setup": {
+    "command": "uv sync --locked && uv run --locked python scripts/setup_data.py",
+    "runtime_inputs_verified": 124,
+    "runtime_inputs_installed": 38,
+    "anonymous_download": true
+  },
+  "focused_tests": {
+    "passed": 210,
+    "command": "PYTHONPATH=src:tests OPENBLAS_NUM_THREADS=1 uv run --locked python -m unittest test_setup_data test_evidence_archive test_grounded_population test_rich_components test_rich_name_dependencies test_rich_name_birthplaces test_rich_health_crime test_population_store test_population_projection test_rich_automatic_runtime test_rich_generate test_rich_assessment test_rich_name_evidence test_rich_scouting test_rich_styleguide test_finalize_release test_population_assets",
+    "final_link_and_document_update_recheck": {
+      "passed": 55,
+      "modules": [
+        "test_finalize_release",
+        "test_population_assets"
+      ],
+      "overlap_with_210": true
+    }
+  },
+  "end_to_end": {
+    "status": "passed",
+    "sampled_people": 12,
+    "repeatable_prefix": 4,
+    "full_writer_cli_sampled_people": 4,
+    "materialized_population": 32,
+    "name_model": "family-birthplaces",
+    "recipe": "rich-swedish-development-0.30",
+    "name_and_family_provenance": true,
+    "provider_calls": 0,
+    "regional_migration_inputs": true,
+    "scope": "Fresh-install runtime check; no historical large-run fixtures required."
+  },
+  "fixed_seed_parity": {
+    "status": "passed",
+    "seed": 2026120101,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      15,
+      20,
+      33,
+      50,
+      80,
+      100,
+      150
+    ],
+    "complete_record_sha256": "0cb2943b21a341b40ee4e67744dded12738a04c277f41a503725bce36effb383",
+    "includes": "All names, values, probability distributions, draws, receipts and joint state; no statistical code or input bytes changed.",
+    "fresh_checkout_verified": true,
+    "runtime_inputs_verified": 124,
+    "runtime_inputs_downloaded": 38
+  },
+  "browser": {
+    "status": "passed",
+    "properties": 235,
+    "checks": [
+      "search",
+      "values and transformation links",
+      "source archive expansion",
+      "personality assumptions",
+      "indirect model archive links",
+      "390px layout",
+      "no JavaScript errors"
+    ]
+  },
+  "limitations": [
+    "Historical fixture-dependent tests require separately retained run artifacts; this is not a claim that full unittest discovery passes on a fresh checkout.",
+    "No new inference requests or Slurm deployment were performed.",
+    "Missing publisher captures, retrieval dates and licenses in the original baseline remain explicitly recorded gaps."
+  ]
+}

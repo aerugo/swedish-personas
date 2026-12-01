@@ -185,7 +185,7 @@ statistical record without an invented biography. The final delivered-source
 desktop/mobile, public-content and restart evidence is tracked in the
 [acceptance register](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/docs/RELEASE_V4_STATUS.md).
 
-The original [28-check fixture](../reports/release-v4/ui-fixture/checks.json)
+The original [28-check fixture](EVIDENCE.md#historical-reports "Archived original: reports/release-v4/ui-fixture/checks.json")
 used 120 development records. A later 28-check 10M development run had no exported
 biographies and four explicitly labelled inline rendering fixtures. Its source
 binding predates the final age wording and is preserved as development evidence,

@@ -331,10 +331,10 @@ production detects cycles within ordinary bounded validation instead.
 
 | Artifact | Recorded result | Limit |
 | --- | --- | --- |
-| [Pipeline anatomy summary](../reports/pipeline-anatomy-2026-11-30/build-summary.json) | 47 steps, 161 documents, 75 findings, 12 categories. | Frozen Eva/Gemma and 20-person development review. |
-| [Anatomy verification](../reports/pipeline-anatomy-2026-11-30/verification.json) | 36 reconstruction checks passed, 202 frozen code/source hashes verified, no inference calls. | Lineage, prompt reconstruction, and export fidelity only. |
-| [Name/family tests](../reports/name-family-birthplaces-2026-12-01/tests.json) | Saved run: 89 tests, no failures or errors. | Historical test receipt; rerun after changes. |
-| [Name/family simulation](../reports/name-family-birthplaces-2026-12-01/verification.json) | 100,000 actual name-pair/state draws across 202 age/sex contexts; numerical/behavioral scope passed. | Independent calibration false; full-rich activation false in that receipt. |
+| [Pipeline anatomy summary](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/build-summary.json") | 47 steps, 161 documents, 75 findings, 12 categories. | Frozen Eva/Gemma and 20-person development review. |
+| [Anatomy verification](EVIDENCE.md#historical-reports "Archived original: reports/pipeline-anatomy-2026-11-30/verification.json") | 36 reconstruction checks passed, 202 frozen code/source hashes verified, no inference calls. | Lineage, prompt reconstruction, and export fidelity only. |
+| [Name/family tests](EVIDENCE.md#historical-reports "Archived original: reports/name-family-birthplaces-2026-12-01/tests.json") | Saved run: 89 tests, no failures or errors. | Historical test receipt; rerun after changes. |
+| [Name/family simulation](EVIDENCE.md#historical-reports "Archived original: reports/name-family-birthplaces-2026-12-01/verification.json") | 100,000 actual name-pair/state draws across 202 age/sex contexts; numerical/behavioral scope passed. | Independent calibration false; full-rich activation false in that receipt. |
 
 These are inspected saved results. They are not new test executions by this
 documentation pass and do not establish completion of the new delivery.
@@ -356,14 +356,10 @@ version-0.3 selector remains solely for old continuous-life cases; repairing
 that research driver's selector/request-representation drift does not change
 the production path.
 
-Historical plan/POR/goal documents retain their content with historical
-banners. Execution chronology is consolidated in the repository-only
-`docs/history/V4_EXECUTION_NOTES_2026-12-01.md`, while the live acceptance
-register holds current gates and blockers. The four repository-only indexes
-and records are `docs/history/README.md`, `docs/history/README_BEFORE_V4.md`,
-`research/README.md` and `experiments/archive/README.md`; their local research
-and run-artifact references are not report-server links. The
-[cleanup audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/cleanup-audit.json) verifies 65 original-file
+Historical plan/POR/goal documents, execution notes and their original indexes
+are preserved unchanged in the versioned [evidence archives](EVIDENCE.md).
+The maintained property index replaces the scattered working-note tree; the
+original [cleanup audit](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/reports/release-v4/cleanup-audit.json) verifies 65 original-file
 hashes against the campaign snapshot and audits 495 Python files for
 syntax/import structure.
 
@@ -516,3 +512,9 @@ Retired 60 globally empty properties: nine unused base aliases and 51 disabled, 
 The current report uses a physically pruned Parquet projection with 235 catalog entries and 231 statistical distributions. All retained Arrow columns across 1,000 shards were read back and compared exactly against the original 10 million rows. Identities, conditional values, assignment origins, source-scope reasons and all 100 biography texts remain unchanged. The static report bundle and launcher use the same schema. The original population, frozen runtimes, source snapshots, requests and earlier release seal remain historical evidence; that seal is not a seal of this later source revision.
 
 [Field cleanup and verification](FIELD_CLEANUP_V4.md) records the current methodology and acceptance separately from the prior sealed release.
+
+## Evidence packaging and PR cleanup
+
+Original publications, training inputs, experiments and generated research reports
+now live in checksum-pinned release archives. See the [cleanup results](PR_CLEANUP.md)
+for directory reductions, preservation guarantees and fresh-install verification.

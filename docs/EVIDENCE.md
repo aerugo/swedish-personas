@@ -93,3 +93,31 @@ available; the index explicitly records the missing original capture. Cleanup
 does not replace that evidence with a newer publication or invent a hash.
 Similarly, fitted name associations, household joints and cross-instrument
 personality mappings remain modelling assumptions, not independent validation.
+
+## Historical reports
+
+Links from maintained documentation to historical reports lead here. Their link
+titles preserve the exact original path; the archive manifests list every file.
+Restore the development archive to open reports locally, with their original
+assets and embedded data:
+
+```sh
+uv run --locked python scripts/evidence_archive.py development-history-v1 --restore /path/to/history
+uv run python -m http.server 8001 --directory /path/to/history
+```
+
+Then browse the applicable original report path:
+
+| Report | Restored path |
+|---|---|
+| Pipeline anatomy and exact requests | `reports/pipeline-anatomy-2026-11-30/report.html` |
+| Historical review findings | `reports/review-2026-11-30/report.html` |
+| Family-birthplace model | `reports/name-family-birthplaces-2026-12-01/report.html` |
+| Naming validation | `reports/naming-validation-2026-11-30/report.html` |
+| Name evidence hierarchy | `reports/name-evidence-2026-11-30/report.html` |
+| Release checks and snapshots | `reports/release-v4/` |
+
+Replaying source-dependent experiments also requires the other two archives and
+any original run artifacts explicitly named in their manifests. Existing links
+to `artifacts/` in export/grounded-pipeline documentation refer to those separate
+local runs, not files claimed to exist in a fresh source checkout.

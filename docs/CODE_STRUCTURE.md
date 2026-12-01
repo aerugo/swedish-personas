@@ -76,20 +76,17 @@ checkout code. Current source evidence is indexed in `evidence/`.
 | `research/rich_personas/` | Maintained statistical parameters, source catalogs and transformations. Original publications and historical experiments are archived; runtime inputs are restored at unchanged paths by setup. |
 | `artifacts/`, generated `reports/`, frozen snapshots | Historical and current run evidence. Keep outside ordinary source review, with manifests and concise indexes. No deletion is implied by deprecation. |
 
-The archive contains nineteen implementations removed from the current source
-tree; eighteen test modules now live under `tests/experimental/` and remain in
-ordinary unittest discovery. One additional frozen v0.3 narrative selector is
-preserved for the old continuous-life experiment; it is not a current selector.
-Research drivers keep their established paths and
-import the archive explicitly. The [migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json)
-records every move and hash. The repository-only archive guide, `experiments/archive/README.md`,
-explains execution and frozen-run compatibility. There are no import shims in
-`src/` and no package initialization that runs experiments or changes import paths.
+The development-history archive preserves the nineteen retired implementations,
+their experimental tests, research drivers and original dependencies together.
+They no longer participate in current unittest discovery. The original
+[migration map](https://github.com/aerugo/swedish-personas/blob/0dfe5a2ec27a83123b47744ee816997cefa717b5/experiments/archive/migration.json)
+records moves and hashes. Restore all three [evidence archives](EVIDENCE.md)
+into a separate directory to inspect that original layout. There are no archive
+import shims or experiment initialization in the maintained runtime.
 
-The top-level README now presents current entry points. Its accumulated diary
-and the original working-note register remain in the repository-only history
-index, `docs/history/README.md`. These indexes link to local research and run
-artifacts; they are not report-server navigation.
+Working notes, old plans and the original history indexes are preserved unchanged
+in the same archives. The maintained [evidence index](../evidence/README.md)
+connects active properties to their source material.
 The [historical findings register](HISTORICAL_FINDINGS_V4.md) accounts for all
 75 review observations without treating cleanup or structural checks as proof
 that scientific and editorial issues are fixed.

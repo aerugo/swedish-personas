@@ -83,7 +83,7 @@ PYTHONPATH=src:tests .venv/bin/python -m unittest tests.test_rich_name_dependenc
 PYTHONPATH=src .venv/bin/python research/rich_personas/naming/audit.py
 ```
 
-The [validation report](../reports/naming-validation-2026-11-30/report.html)
+The [validation report](EVIDENCE.md#historical-reports "Archived original: reports/naming-validation-2026-11-30/report.html")
 contains analytic probability comparisons, sensitivity tests, 10,000 draws,
 64 matched full-pipeline samples, the first 100 outcomes without selection, all
 inputs/outputs for one draw, and the source/assumption inventory. Test names are
@@ -95,7 +95,7 @@ The live integration selection and scope are declared in
 The final validation ran 154 targeted tests, 10,000 deterministic naming draws,
 132 analytic contexts and 64 matched full sampling records. All three
 predeclared live records completed on Nemotron 3.5 Super VL and retained their
-names. Their [complete stage traces](../reports/naming-validation-2026-11-30/live-trace.html)
+names. Their [complete stage traces](EVIDENCE.md#historical-reports "Archived original: reports/naming-validation-2026-11-30/live-trace.html")
 include every request, context, response and retry. The earlier failed Gemma
 run is preserved and is not counted as an end-to-end pass.
 
@@ -122,4 +122,4 @@ byte encoder benchmark, overlapping cluster review queues and uncertainty-weight
 pairing with exact baseline fallback. Candidate predictions are not promoted
 without independent calibration. This document and its original validation
 artifacts describe version 1; see [the version-2 implementation](NAME_EVIDENCE_HIERARCHY.md)
-and [new evidence report](../reports/name-evidence-2026-11-30/report.html).
+and [new evidence report](EVIDENCE.md#historical-reports "Archived original: reports/name-evidence-2026-11-30/report.html").

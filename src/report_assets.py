@@ -18,7 +18,7 @@ DOCUMENTS = frozenset((
     "HISTORICAL_FINDINGS_V4.md", "RELEASE_NOTES_V4.md", "NAME_FAMILY_BIRTHPLACES.md",
     "REPORT_UX.md", "PIPELINE_REPORT_V4.md", "RELEASE_V4_STATUS.md", "RELEASE_V4_POR.md", "RUNNING_ON_SLURM.md",
     "RICH_PERSONAS_POR.md", "POPULATION_ACCEPTANCE_V4.md",
-    "CODE_STRUCTURE.md", "RELEASE_FINALIZATION.md", "REVIEWING_V4.md", "FIELD_CLEANUP_V4.md"))
+    "EVIDENCE.md", "PR_CLEANUP.md", "CODE_STRUCTURE.md", "RELEASE_FINALIZATION.md", "REVIEWING_V4.md", "FIELD_CLEANUP_V4.md"))
 SOURCE_FILES = frozenset(name + ".py" for name in (
     "rich_sampling", "rich_pipeline", "rich_generate", "biography_polish", "rich_believability",
     "rich_temperament", "rich_temperament_aspects", "rich_work", "rich_styleguide",
@@ -36,6 +36,7 @@ NESTED_RELEASE_EVIDENCE = frozenset((
     "reports/release-v4/historical-findings-inputs/biography-review-at-assessment.json"))
 # Individual reader references; their containing folders are not public roots.
 EVIDENCE_FILES = frozenset((
+    "evidence/index.html", "evidence/properties.json",
     "config/release-v4.json", "config/population-api-evidence.schema.json",
     "experiments/archive/migration.json",
     "research/rich_personas/methods/writer_styleguide_sv_v1.txt",

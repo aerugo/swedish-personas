@@ -12,6 +12,9 @@ from report_assets import resolve_public_asset, read_public_asset
 
 
 NEW_READER_ROUTES = (
+    'docs/EVIDENCE.md',
+    'evidence/index.html',
+    'evidence/properties.json',
     'docs/CODE_STRUCTURE.md',
     'docs/RELEASE_FINALIZATION.md',
     'docs/REVIEWING_V4.md',
